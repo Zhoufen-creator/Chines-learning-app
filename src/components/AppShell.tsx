@@ -1,0 +1,61 @@
+import type { ReactNode } from 'react';
+import { Link, useLocation } from 'react-router';
+import { vi } from '../i18n/vi';
+
+interface NavItem {
+  label: string;
+  to: string;
+  /** Path prefix under which the link counts as active. */
+  matchPrefix: string;
+  exact?: boolean;
+}
+
+const NAV_ITEMS: readonly NavItem[] = [
+  { label: vi.nav.today, to: '/', matchPrefix: '/', exact: true },
+  { label: vi.nav.journey, to: '/hanh-trinh/1', matchPrefix: '/hanh-trinh' },
+  { label: vi.nav.review, to: '/on-tap', matchPrefix: '/on-tap' },
+  { label: vi.nav.dictionary, to: '/tu-dien', matchPrefix: '/tu-dien' },
+  { label: vi.nav.progress, to: '/tien-do', matchPrefix: '/tien-do' },
+  { label: vi.nav.settings, to: '/cai-dat', matchPrefix: '/cai-dat' },
+];
+
+function isActive(item: NavItem, pathname: string): boolean {
+  if (item.exact) return pathname === item.matchPrefix;
+  return (
+    pathname === item.matchPrefix || pathname.startsWith(`${item.matchPrefix}/`)
+  );
+}
+
+export default function AppShell({ children }: { children: ReactNode }) {
+  const { pathname } = useLocation();
+  return (
+    <div className="min-h-screen bg-slate-50 text-slate-900 lg:flex">
+      <nav
+        aria-label={vi.nav.ariaLabel}
+        className="fixed inset-x-0 bottom-0 z-10 border-t border-slate-200 bg-white lg:inset-y-0 lg:right-auto lg:w-56 lg:border-t-0 lg:border-r"
+      >
+        <ul className="flex lg:h-full lg:flex-col lg:gap-1 lg:p-3">
+          {NAV_ITEMS.map((item) => {
+            const active = isActive(item, pathname);
+            return (
+              <li key={item.to} className="flex-1 lg:flex-none">
+                <Link
+                  to={item.to}
+                  aria-current={active ? 'page' : undefined}
+                  className={`block px-1 py-3 text-center text-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-600 lg:rounded-md lg:px-3 lg:text-left lg:text-base ${
+                    active
+                      ? 'bg-red-50 font-bold text-red-700'
+                      : 'text-slate-700 hover:bg-slate-100'
+                  }`}
+                >
+                  {item.label}
+                </Link>
+              </li>
+            );
+          })}
+        </ul>
+      </nav>
+      <main className="flex-1 p-4 pb-20 lg:ml-56 lg:p-8">{children}</main>
+    </div>
+  );
+}

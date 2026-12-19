@@ -1,5 +1,28 @@
+import { Navigate, Route, Routes } from 'react-router';
+import AppShell from './components/AppShell';
+import DictionaryPage from './pages/DictionaryPage';
+import JourneyPage from './pages/JourneyPage';
+import ProgressPage from './pages/ProgressPage';
+import ReviewPage from './pages/ReviewPage';
+import SettingsPage from './pages/SettingsPage';
+import TodayPage from './pages/TodayPage';
+
 export default function App() {
   return (
-    <h1 className="p-4 text-3xl font-bold text-red-600">Học tiếng Trung</h1>
+    <AppShell>
+      <Routes>
+        <Route path="/" element={<TodayPage />} />
+        <Route
+          path="/hanh-trinh"
+          element={<Navigate to="/hanh-trinh/1" replace />}
+        />
+        <Route path="/hanh-trinh/:level" element={<JourneyPage />} />
+        <Route path="/on-tap" element={<ReviewPage />} />
+        <Route path="/tu-dien" element={<DictionaryPage />} />
+        <Route path="/tien-do" element={<ProgressPage />} />
+        <Route path="/cai-dat" element={<SettingsPage />} />
+        <Route path="*" element={<Navigate to="/" replace />} />
+      </Routes>
+    </AppShell>
   );
 }
