@@ -17,7 +17,15 @@
     "moduleDetection": "force",
     "skipLibCheck": true,
     "allowJs": true,
+    "allowImportingTsExtensions": true,
     "noEmit": true
   },
-  "include": ["src", "scripts", "tests", "vite.config.ts", "eslint.config.js"]
+  "include": [
+    "src",
+    "scripts",
+    "tests",
+    "vite.config.ts",
+    "vitest.config.ts",
+    "eslint.config.js"
+  ]
 }
