@@ -38,5 +38,45 @@
       "Hỏi có/không bằng 吗: thêm 吗 vào cuối câu trần thuật, ví dụ 你是小王吗？ Hỏi lại cùng chủ đề dùng 呢: 我很好，你呢？",
       "很 đứng trước tính từ: 我很好. 也 và 都 đứng trước động từ hoặc tính từ: 我也很好, 我们都很好; khi dùng cùng nhau thì 也 đứng trước 都."
     ]
+  },
+  {
+    "id": "h1-l02",
+    "level": 1,
+    "order": 2,
+    "title": "Tôi tên là Minh",
+    "topic": "Tên và quốc tịch",
+    "mapStop": "北京大学",
+    "wordIds": [
+      "h1-0176",
+      "h1-0328",
+      "h1-0245",
+      "h1-0325",
+      "h1-0067",
+      "h1-0306",
+      "h1-0116",
+      "h1-0179",
+      "h1-0305",
+      "h1-0128",
+      "h1-0477",
+      "h1-0021",
+      "h1-0250",
+      "h1-0252",
+      "h1-0419",
+      "h1-0209",
+      "h1-0062",
+      "h1-0063",
+      "h1-0365",
+      "h1-0441",
+      "h1-0236",
+      "h1-0232",
+      "h1-0464",
+      "h1-0254"
+    ],
+    "dialogueId": "h1-d02",
+    "grammarNotes": [
+      "Hỏi và nói tên: 你叫什么名字？ trả lời 我叫阿明. 什么 đứng đúng chỗ của phần cần hỏi, không đảo trật tự như tiếng Việt.",
+      "Chỉ sở hữu bằng 的: 我的同学, 你们的老师. Với người thân thiết hoặc nhóm quen thuộc, 的 thường được lược bỏ, ví dụ 我们老师.",
+      "Quốc tịch dùng 是…人: 我是越南人. Hỏi bằng 你是哪国人？ Phủ định của 有 là 没有: 我没有中国同学."
+    ]
   }
 ]

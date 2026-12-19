@@ -85,5 +85,92 @@
       }
     ],
     "properNouns": ["北京"]
+  },
+  {
+    "id": "h1-d02",
+    "episode": 2,
+    "title": "Tôi tên là Minh",
+    "characters": ["minh", "xiaowang", "li-laoshi"],
+    "lines": [
+      {
+        "speaker": "xiaowang",
+        "zh": "阿明，这是北京大学。",
+        "pinyin": "Ā Míng, zhè shì Běi jīng Dà xué.",
+        "vi": "A Minh, đây là Đại học Bắc Kinh."
+      },
+      {
+        "speaker": "minh",
+        "zh": "北京大学很好！你是大学生吗？",
+        "pinyin": "Běi jīng Dà xué hěn hǎo! Nǐ shì dà xué sheng ma?",
+        "vi": "Đại học Bắc Kinh tuyệt quá! Bạn là sinh viên phải không?"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "是，我是大学生。你也是大学生吗？",
+        "pinyin": "Shì, wǒ shì dà xué sheng. Nǐ yě shì dà xué sheng ma?",
+        "vi": "Ừ, tớ là sinh viên. Bạn cũng là sinh viên chứ?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "是，我也是大学生。我是越南人，你是中国人吗？",
+        "pinyin": "Shì, wǒ yě shì dà xué sheng. Wǒ shì Yuè nán rén, nǐ shì Zhōng guó rén ma?",
+        "vi": "Đúng, mình cũng là sinh viên. Mình là người Việt Nam, còn bạn là người Trung Quốc phải không?"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "我是中国人。那是我们的老师！",
+        "pinyin": "Wǒ shì Zhōng guó rén. Nà shì wǒ men de lǎo shī!",
+        "vi": "Tớ là người Trung Quốc. Kia là thầy giáo của tụi mình!"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "李老师，您好！这是我的同学，阿明。",
+        "pinyin": "Lǐ lǎo shī, nín hǎo! Zhè shì wǒ de tóng xué, Ā Míng.",
+        "vi": "Chào thầy Lý ạ! Đây là bạn học của em, A Minh."
+      },
+      {
+        "speaker": "li-laoshi",
+        "zh": "你好，阿明！你叫什么名字？",
+        "pinyin": "Nǐ hǎo, Ā Míng! Nǐ jiào shén me míng zi?",
+        "vi": "Chào em, A Minh! Em tên là gì?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "老师好！我叫阿明。认识您，我很高兴！",
+        "pinyin": "Lǎo shī hǎo! Wǒ jiào Ā Míng. Rèn shi nín, wǒ hěn gāo xìng!",
+        "vi": "Em chào thầy! Em tên là A Minh. Được quen thầy, em rất vui!"
+      },
+      {
+        "speaker": "li-laoshi",
+        "zh": "我也很高兴！你是哪国人？",
+        "pinyin": "Wǒ yě hěn gāo xìng! Nǐ shì nǎ guó rén?",
+        "vi": "Thầy cũng rất vui! Em là người nước nào?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "我是越南人。我没有中国同学。",
+        "pinyin": "Wǒ shì Yuè nán rén. Wǒ méi yǒu Zhōng guó tóng xué.",
+        "vi": "Em là người Việt Nam. Em chưa có bạn học người Trung Quốc."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "你有我！我是你的同学。",
+        "pinyin": "Nǐ yǒu wǒ! Wǒ shì nǐ de tóng xué.",
+        "vi": "Bạn có tớ mà! Tớ là bạn học của bạn."
+      },
+      {
+        "speaker": "li-laoshi",
+        "zh": "好！你们都是我的学生。",
+        "pinyin": "Hǎo! Nǐ men dōu shì wǒ de xué sheng.",
+        "vi": "Tốt! Các em đều là học sinh của thầy."
+      },
+      {
+        "speaker": "minh",
+        "zh": "谢谢老师！老师再见！",
+        "pinyin": "Xiè xie lǎo shī! Lǎo shī zài jiàn!",
+        "vi": "Cảm ơn thầy! Em chào thầy ạ!"
+      }
+    ],
+    "properNouns": ["北京大学", "越南"]
   }
 ]

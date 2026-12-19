@@ -393,5 +393,407 @@
     },
     "mnemonic": "问 là 门 (cửa) + 口 (miệng): đứng ở cửa mở miệng hỏi.",
     "reviewed": false
+  },
+  {
+    "id": "h1-0176",
+    "hanzi": "叫",
+    "pinyin": "jiào",
+    "tones": [4],
+    "hanViet": "khiếu",
+    "meaningVi": ["gọi là", "tên là", "gọi"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我叫阿明。",
+      "pinyin": "Wǒ jiào Ā Míng.",
+      "vi": "Tôi tên là A Minh."
+    },
+    "mnemonic": "叫 có bộ 口 (miệng): dùng miệng để gọi tên người khác.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0328",
+    "hanzi": "什么",
+    "pinyin": "shén me",
+    "tones": [2, 0],
+    "hanViet": "thập ma",
+    "meaningVi": ["gì", "cái gì"],
+    "pos": "Pron",
+    "level": 1,
+    "example": {
+      "zh": "你叫什么名字？",
+      "pinyin": "Nǐ jiào shén me míng zi?",
+      "vi": "Bạn tên là gì?"
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0245",
+    "hanzi": "名字",
+    "pinyin": "míng zi",
+    "tones": [2, 0],
+    "hanViet": "danh tự",
+    "meaningVi": ["tên", "họ tên"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我的名字是阿明。",
+      "pinyin": "Wǒ de míng zi shì Ā Míng.",
+      "vi": "Tên của tôi là A Minh."
+    },
+    "mnemonic": "名 là 夕 (buổi tối) + 口 (miệng): trời tối không thấy mặt, phải gọi tên nhau.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0325",
+    "hanzi": "谁",
+    "pinyin": "shéi",
+    "tones": [2],
+    "hanViet": "thùy",
+    "meaningVi": ["ai"],
+    "pos": "Pron",
+    "level": 1,
+    "example": {
+      "zh": "他是谁？",
+      "pinyin": "Tā shì shéi?",
+      "vi": "Anh ấy là ai?"
+    },
+    "mnemonic": "谁 có bộ 讠(lời nói): dùng lời để hỏi \"ai\".",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0067",
+    "hanzi": "的",
+    "pinyin": "de",
+    "tones": [0],
+    "hanViet": "đích",
+    "meaningVi": ["của", "trợ từ chỉ sở hữu"],
+    "pos": "Aux",
+    "level": 1,
+    "example": {
+      "zh": "这是你的名字吗？",
+      "pinyin": "Zhè shì nǐ de míng zi ma?",
+      "vi": "Đây là tên của bạn phải không?"
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0306",
+    "hanzi": "认识",
+    "pinyin": "rèn shi",
+    "tones": [4, 0],
+    "hanViet": "nhận thức",
+    "meaningVi": ["quen biết", "biết (người)"],
+    "pos": "V/N",
+    "level": 1,
+    "example": {
+      "zh": "你认识他吗？",
+      "pinyin": "Nǐ rèn shi tā ma?",
+      "vi": "Bạn có quen anh ấy không?"
+    },
+    "mnemonic": "认 có bộ 讠(lời nói): nói chuyện với nhau thì mới nhận ra và quen nhau.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0116",
+    "hanzi": "高兴",
+    "pinyin": "gāo xìng",
+    "tones": [1, 4],
+    "hanViet": "cao hứng",
+    "meaningVi": ["vui", "vui mừng"],
+    "pos": "Adj",
+    "level": 1,
+    "example": {
+      "zh": "他们都很高兴。",
+      "pinyin": "Tā men dōu hěn gāo xìng.",
+      "vi": "Họ đều rất vui."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0179",
+    "hanzi": "介绍",
+    "pinyin": "jiè shào",
+    "tones": [4, 4],
+    "hanViet": "giới thiệu",
+    "meaningVi": ["giới thiệu"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "请你介绍他。",
+      "pinyin": "Qǐng nǐ jiè shào tā.",
+      "vi": "Mời bạn giới thiệu anh ấy."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0305",
+    "hanzi": "人",
+    "pinyin": "rén",
+    "tones": [2],
+    "hanViet": "nhân",
+    "meaningVi": ["người"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "他是北京人。",
+      "pinyin": "Tā shì Běi jīng rén.",
+      "vi": "Anh ấy là người Bắc Kinh."
+    },
+    "emoji": "🧑",
+    "mnemonic": "人 trông như một người đang dang hai chân bước đi.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0128",
+    "hanzi": "国",
+    "pinyin": "guó",
+    "tones": [2],
+    "hanViet": "quốc",
+    "meaningVi": ["nước", "quốc gia"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "他们是哪国人？",
+      "pinyin": "Tā men shì nǎ guó rén?",
+      "vi": "Họ là người nước nào?"
+    },
+    "mnemonic": "国 là 囗 (đường biên) bao quanh 玉 (ngọc): đất nước là nơi giữ báu vật.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0477",
+    "hanzi": "中国",
+    "pinyin": "zhōng guó",
+    "tones": [1, 2],
+    "hanViet": "trung quốc",
+    "meaningVi": ["Trung Quốc"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "小王是中国学生。",
+      "pinyin": "Xiǎo Wáng shì Zhōng guó xué sheng.",
+      "vi": "Tiểu Vương là học sinh Trung Quốc."
+    },
+    "mnemonic": "中 là một nét xuyên qua giữa ô vuông: \"ở giữa\"; 中国 là \"nước ở giữa\".",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0021",
+    "hanzi": "北京",
+    "pinyin": "běi jīng",
+    "tones": [3, 1],
+    "hanViet": "bắc kinh",
+    "meaningVi": ["Bắc Kinh"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我的同学是北京人。",
+      "pinyin": "Wǒ de tóng xué shì Běi jīng rén.",
+      "vi": "Bạn học của tôi là người Bắc Kinh."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0250",
+    "hanzi": "哪",
+    "pinyin": "nǎ",
+    "tones": [3],
+    "hanViet": "na",
+    "meaningVi": ["nào"],
+    "pos": "Pron",
+    "level": 1,
+    "example": {
+      "zh": "你的老师是哪国人？",
+      "pinyin": "Nǐ de lǎo shī shì nǎ guó rén?",
+      "vi": "Thầy giáo của bạn là người nước nào?"
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0252",
+    "hanzi": "哪儿",
+    "pinyin": "nǎr",
+    "tones": [3],
+    "hanViet": "na nhi",
+    "meaningVi": ["ở đâu", "đâu"],
+    "pos": "Pron",
+    "level": 1,
+    "example": {
+      "zh": "他是哪儿人？",
+      "pinyin": "Tā shì nǎr rén?",
+      "vi": "Anh ấy là người ở đâu?"
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0419",
+    "hanzi": "学生",
+    "pinyin": "xué shēng",
+    "tones": [2, 1],
+    "hanViet": "học sinh",
+    "meaningVi": ["học sinh", "sinh viên"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我是学生，他是老师。",
+      "pinyin": "Wǒ shì xué sheng, tā shì lǎo shī.",
+      "vi": "Tôi là học sinh, anh ấy là giáo viên."
+    },
+    "emoji": "🧑‍🎓",
+    "mnemonic": "学 có 子 (đứa trẻ) dưới mái nhà: học sinh là đứa trẻ ngồi trong lớp.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0209",
+    "hanzi": "老师",
+    "pinyin": "lǎo shī",
+    "tones": [3, 1],
+    "hanViet": "lão sư",
+    "meaningVi": ["thầy giáo", "cô giáo", "giáo viên"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "你们的老师好吗？",
+      "pinyin": "Nǐ men de lǎo shī hǎo ma?",
+      "vi": "Thầy cô của các bạn có khỏe không?"
+    },
+    "emoji": "🧑‍🏫",
+    "mnemonic": "老 là ông cụ có tóc dài chống gậy: người nhiều tuổi, nhiều kinh nghiệm thì làm thầy.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0062",
+    "hanzi": "大学",
+    "pinyin": "dà xué",
+    "tones": [4, 2],
+    "hanViet": "đại học",
+    "meaningVi": ["đại học", "trường đại học"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "这是我的大学。",
+      "pinyin": "Zhè shì wǒ de dà xué.",
+      "vi": "Đây là trường đại học của tôi."
+    },
+    "emoji": "🏫",
+    "mnemonic": "大 là người dang rộng hai tay: \"to lớn\"; 大学 là nơi học ở bậc \"lớn\".",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0063",
+    "hanzi": "大学生",
+    "pinyin": "dà xué shēng",
+    "tones": [4, 2, 1],
+    "hanViet": "đại học sinh",
+    "meaningVi": ["sinh viên"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "你们都是大学生吗？",
+      "pinyin": "Nǐ men dōu shì dà xué sheng ma?",
+      "vi": "Các bạn đều là sinh viên phải không?"
+    },
+    "emoji": "🎓",
+    "mnemonic": "大学生 = 大学 (đại học) + 生 (sinh): người học ở đại học.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0365",
+    "hanzi": "同学",
+    "pinyin": "tóng xué",
+    "tones": [2, 2],
+    "hanViet": "đồng học",
+    "meaningVi": ["bạn học", "bạn cùng lớp"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "他是我的同学。",
+      "pinyin": "Tā shì wǒ de tóng xué.",
+      "vi": "Anh ấy là bạn học của tôi."
+    },
+    "mnemonic": "同 là \"cùng\": cùng một khung, cùng một nơi; 同学 là người cùng học với mình.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0441",
+    "hanzi": "有",
+    "pinyin": "yǒu",
+    "tones": [3],
+    "hanViet": "hữu",
+    "meaningVi": ["có"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "你有同学吗？",
+      "pinyin": "Nǐ yǒu tóng xué ma?",
+      "vi": "Bạn có bạn học không?"
+    },
+    "mnemonic": "有 là bàn tay (ナ) cầm miếng thịt (月): cầm trong tay nghĩa là \"có\".",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0236",
+    "hanzi": "没有",
+    "pinyin": "méi yǒu",
+    "tones": [2, 3],
+    "hanViet": "một hữu",
+    "meaningVi": ["không có", "chưa có"],
+    "pos": "V/Adv",
+    "level": 1,
+    "example": {
+      "zh": "我没有老师。",
+      "pinyin": "Wǒ méi yǒu lǎo shī.",
+      "vi": "Tôi không có thầy giáo."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0232",
+    "hanzi": "没",
+    "pinyin": "méi",
+    "tones": [2],
+    "hanViet": "một",
+    "meaningVi": ["không", "chưa"],
+    "pos": "Adv/V",
+    "level": 1,
+    "example": {
+      "zh": "我没认识他。",
+      "pinyin": "Wǒ méi rèn shi tā.",
+      "vi": "Tôi chưa quen anh ấy."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0464",
+    "hanzi": "这",
+    "pinyin": "zhè",
+    "tones": [4],
+    "hanViet": "giá",
+    "meaningVi": ["này", "đây"],
+    "pos": "Pron",
+    "level": 1,
+    "example": {
+      "zh": "这是谁？",
+      "pinyin": "Zhè shì shéi?",
+      "vi": "Đây là ai?"
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0254",
+    "hanzi": "那",
+    "pinyin": "nà",
+    "tones": [4],
+    "hanViet": "na",
+    "meaningVi": ["kia", "đó"],
+    "pos": "Pron",
+    "level": 1,
+    "example": {
+      "zh": "那是我的同学。",
+      "pinyin": "Nà shì wǒ de tóng xué.",
+      "vi": "Kia là bạn học của tôi."
+    },
+    "reviewed": false
   }
 ]
