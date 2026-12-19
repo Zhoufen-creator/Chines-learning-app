@@ -1,0 +1,30 @@
+[
+  {
+    "id": "minh",
+    "hanzi": "阿明",
+    "pinyin": "Ā Míng",
+    "nameVi": "Minh",
+    "roleVi": "Du học sinh Việt Nam, nhân vật chính của câu chuyện"
+  },
+  {
+    "id": "xiaowang",
+    "hanzi": "小王",
+    "pinyin": "Xiǎo Wáng",
+    "nameVi": "Tiểu Vương",
+    "roleVi": "Bạn cùng phòng của Minh"
+  },
+  {
+    "id": "li-laoshi",
+    "hanzi": "李老师",
+    "pinyin": "Lǐ lǎoshī",
+    "nameVi": "Thầy Lý",
+    "roleVi": "Giáo viên tiếng Trung của Minh"
+  },
+  {
+    "id": "zhang-ayi",
+    "hanzi": "张阿姨",
+    "pinyin": "Zhāng āyí",
+    "nameVi": "Dì Trương",
+    "roleVi": "Chủ tiệm tạp hóa gần ký túc xá"
+  }
+]

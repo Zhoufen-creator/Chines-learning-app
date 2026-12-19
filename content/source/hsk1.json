@@ -1,0 +1,3426 @@
+[
+  {
+    "id": "h1-0001",
+    "hanzi": "爱",
+    "pinyin": "ài",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0002",
+    "hanzi": "爱好",
+    "pinyin": "ài hào",
+    "level": 1,
+    "pos": "V/N"
+  },
+  {
+    "id": "h1-0003",
+    "hanzi": "八",
+    "pinyin": "bā",
+    "level": 1,
+    "pos": "Num"
+  },
+  {
+    "id": "h1-0004",
+    "hanzi": "爸爸",
+    "pinyin": "bà ba",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0005",
+    "hanzi": "吧",
+    "pinyin": "ba",
+    "level": 1,
+    "pos": "Aux"
+  },
+  {
+    "id": "h1-0006",
+    "hanzi": "白",
+    "pinyin": "bái",
+    "level": 1,
+    "pos": "Adj"
+  },
+  {
+    "id": "h1-0007",
+    "hanzi": "白天",
+    "pinyin": "bái tiān",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0008",
+    "hanzi": "百",
+    "pinyin": "bǎi",
+    "level": 1,
+    "pos": "Num"
+  },
+  {
+    "id": "h1-0009",
+    "hanzi": "班",
+    "pinyin": "bān",
+    "level": 1,
+    "pos": "N/M"
+  },
+  {
+    "id": "h1-0010",
+    "hanzi": "半",
+    "pinyin": "bàn",
+    "level": 1,
+    "pos": "Num"
+  },
+  {
+    "id": "h1-0011",
+    "hanzi": "半年",
+    "pinyin": "bàn nián",
+    "level": 1
+  },
+  {
+    "id": "h1-0012",
+    "hanzi": "半天",
+    "pinyin": "bàn tiān",
+    "level": 1
+  },
+  {
+    "id": "h1-0013",
+    "hanzi": "帮",
+    "pinyin": "bāng",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0014",
+    "hanzi": "帮忙",
+    "pinyin": "bāng máng",
+    "level": 1
+  },
+  {
+    "id": "h1-0015",
+    "hanzi": "包",
+    "pinyin": "bāo",
+    "level": 1,
+    "pos": "N/M/V"
+  },
+  {
+    "id": "h1-0016",
+    "hanzi": "包子",
+    "pinyin": "bāo zi",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0017",
+    "hanzi": "杯",
+    "pinyin": "bēi",
+    "level": 1,
+    "pos": "M"
+  },
+  {
+    "id": "h1-0018",
+    "hanzi": "杯子",
+    "pinyin": "bēi zi",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0019",
+    "hanzi": "北",
+    "pinyin": "běi",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0020",
+    "hanzi": "北边",
+    "pinyin": "běi bian",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0021",
+    "hanzi": "北京",
+    "pinyin": "běi jīng",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0022",
+    "hanzi": "本",
+    "pinyin": "běn",
+    "level": 1,
+    "pos": "M"
+  },
+  {
+    "id": "h1-0023",
+    "hanzi": "本子",
+    "pinyin": "běn zi",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0024",
+    "hanzi": "比",
+    "pinyin": "bǐ",
+    "level": 1,
+    "pos": "Prep/V"
+  },
+  {
+    "id": "h1-0025",
+    "hanzi": "别",
+    "pinyin": "bié",
+    "level": 1,
+    "pos": "Adv"
+  },
+  {
+    "id": "h1-0026",
+    "hanzi": "别的",
+    "pinyin": "bié de",
+    "level": 1,
+    "pos": "Pron"
+  },
+  {
+    "id": "h1-0027",
+    "hanzi": "别人",
+    "pinyin": "bié rén",
+    "level": 1,
+    "pos": "Pron"
+  },
+  {
+    "id": "h1-0028",
+    "hanzi": "病",
+    "pinyin": "bìng",
+    "level": 1,
+    "pos": "N/V"
+  },
+  {
+    "id": "h1-0029",
+    "hanzi": "病人",
+    "pinyin": "bìng rén",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0030",
+    "hanzi": "不大",
+    "pinyin": "bù dà",
+    "level": 1
+  },
+  {
+    "id": "h1-0031",
+    "hanzi": "不对",
+    "pinyin": "bù duì",
+    "level": 1,
+    "pos": "Adj"
+  },
+  {
+    "id": "h1-0032",
+    "hanzi": "不客气",
+    "pinyin": "bù kè qì",
+    "level": 1
+  },
+  {
+    "id": "h1-0033",
+    "hanzi": "不用",
+    "pinyin": "bù yòng",
+    "level": 1,
+    "pos": "Adv"
+  },
+  {
+    "id": "h1-0034",
+    "hanzi": "不",
+    "pinyin": "bù",
+    "level": 1,
+    "pos": "Adv"
+  },
+  {
+    "id": "h1-0035",
+    "hanzi": "菜",
+    "pinyin": "cài",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0036",
+    "hanzi": "茶",
+    "pinyin": "chá",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0037",
+    "hanzi": "差",
+    "pinyin": "chà",
+    "level": 1,
+    "pos": "V/Adj"
+  },
+  {
+    "id": "h1-0038",
+    "hanzi": "常",
+    "pinyin": "cháng",
+    "level": 1,
+    "pos": "Adv"
+  },
+  {
+    "id": "h1-0039",
+    "hanzi": "常常",
+    "pinyin": "cháng cháng",
+    "level": 1,
+    "pos": "Adv"
+  },
+  {
+    "id": "h1-0040",
+    "hanzi": "唱",
+    "pinyin": "chàng",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0041",
+    "hanzi": "唱歌",
+    "pinyin": "chàng gē",
+    "level": 1
+  },
+  {
+    "id": "h1-0042",
+    "hanzi": "车",
+    "pinyin": "chē",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0043",
+    "hanzi": "车票",
+    "pinyin": "chē piào",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0044",
+    "hanzi": "车上",
+    "pinyin": "chē shang",
+    "level": 1
+  },
+  {
+    "id": "h1-0045",
+    "hanzi": "车站",
+    "pinyin": "chē zhàn",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0046",
+    "hanzi": "吃",
+    "pinyin": "chī",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0047",
+    "hanzi": "吃饭",
+    "pinyin": "chī fàn",
+    "level": 1
+  },
+  {
+    "id": "h1-0048",
+    "hanzi": "出",
+    "pinyin": "chū",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0049",
+    "hanzi": "出来",
+    "pinyin": "chū lái",
+    "level": 1
+  },
+  {
+    "id": "h1-0050",
+    "hanzi": "出去",
+    "pinyin": "chū qù",
+    "level": 1
+  },
+  {
+    "id": "h1-0051",
+    "hanzi": "穿",
+    "pinyin": "chuān",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0052",
+    "hanzi": "床",
+    "pinyin": "chuáng",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0053",
+    "hanzi": "次",
+    "pinyin": "cì",
+    "level": 1,
+    "pos": "M"
+  },
+  {
+    "id": "h1-0054",
+    "hanzi": "从",
+    "pinyin": "cóng",
+    "level": 1,
+    "pos": "Prep"
+  },
+  {
+    "id": "h1-0055",
+    "hanzi": "错",
+    "pinyin": "cuò",
+    "level": 1,
+    "pos": "Adj/N"
+  },
+  {
+    "id": "h1-0056",
+    "hanzi": "打",
+    "pinyin": "dǎ",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0057",
+    "hanzi": "打车",
+    "pinyin": "dǎ chē",
+    "level": 1
+  },
+  {
+    "id": "h1-0058",
+    "hanzi": "打电话",
+    "pinyin": "dǎ diàn huà",
+    "level": 1
+  },
+  {
+    "id": "h1-0059",
+    "hanzi": "打开",
+    "pinyin": "dǎ kāi",
+    "level": 1
+  },
+  {
+    "id": "h1-0060",
+    "hanzi": "打球",
+    "pinyin": "dǎ qiú",
+    "level": 1
+  },
+  {
+    "id": "h1-0061",
+    "hanzi": "大",
+    "pinyin": "dà",
+    "level": 1,
+    "pos": "Adj"
+  },
+  {
+    "id": "h1-0062",
+    "hanzi": "大学",
+    "pinyin": "dà xué",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0063",
+    "hanzi": "大学生",
+    "pinyin": "dà xué shēng",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0064",
+    "hanzi": "到",
+    "pinyin": "dào",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0065",
+    "hanzi": "得到",
+    "pinyin": "dé dào",
+    "level": 1
+  },
+  {
+    "id": "h1-0066",
+    "hanzi": "地",
+    "pinyin": "de",
+    "level": 1,
+    "pos": "Aux"
+  },
+  {
+    "id": "h1-0067",
+    "hanzi": "的",
+    "pinyin": "de",
+    "level": 1,
+    "pos": "Aux"
+  },
+  {
+    "id": "h1-0068",
+    "hanzi": "等",
+    "pinyin": "děng",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0069",
+    "hanzi": "地",
+    "pinyin": "dì",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0070",
+    "hanzi": "地点",
+    "pinyin": "dì diǎn",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0071",
+    "hanzi": "地方",
+    "pinyin": "dì fang",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0072",
+    "hanzi": "地上",
+    "pinyin": "dì shang",
+    "level": 1
+  },
+  {
+    "id": "h1-0073",
+    "hanzi": "地图",
+    "pinyin": "dì tú",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0074",
+    "hanzi": "弟弟",
+    "pinyin": "dì di",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0075",
+    "hanzi": "第",
+    "pinyin": "dì",
+    "level": 1,
+    "pos": "Prefix"
+  },
+  {
+    "id": "h1-0076",
+    "hanzi": "点",
+    "pinyin": "diǎn",
+    "level": 1,
+    "pos": "M/V/N"
+  },
+  {
+    "id": "h1-0077",
+    "hanzi": "电",
+    "pinyin": "diàn",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0078",
+    "hanzi": "电话",
+    "pinyin": "diàn huà",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0079",
+    "hanzi": "电脑",
+    "pinyin": "diàn nǎo",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0080",
+    "hanzi": "电视",
+    "pinyin": "diàn shì",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0081",
+    "hanzi": "电视机",
+    "pinyin": "diàn shì jī",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0082",
+    "hanzi": "电影",
+    "pinyin": "diàn yǐng",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0083",
+    "hanzi": "电影院",
+    "pinyin": "diàn yǐng yuàn",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0084",
+    "hanzi": "东",
+    "pinyin": "dōng",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0085",
+    "hanzi": "东边",
+    "pinyin": "dōng bian",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0086",
+    "hanzi": "东西",
+    "pinyin": "dōng xi",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0087",
+    "hanzi": "动",
+    "pinyin": "dòng",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0088",
+    "hanzi": "动作",
+    "pinyin": "dòng zuò",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0089",
+    "hanzi": "都",
+    "pinyin": "dōu",
+    "level": 1,
+    "pos": "Adv"
+  },
+  {
+    "id": "h1-0090",
+    "hanzi": "读",
+    "pinyin": "dú",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0091",
+    "hanzi": "读书",
+    "pinyin": "dú shū",
+    "level": 1
+  },
+  {
+    "id": "h1-0092",
+    "hanzi": "对",
+    "pinyin": "duì",
+    "level": 1,
+    "pos": "Adj"
+  },
+  {
+    "id": "h1-0093",
+    "hanzi": "对不起",
+    "pinyin": "duì bu qǐ",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0094",
+    "hanzi": "多",
+    "pinyin": "duō",
+    "level": 1,
+    "pos": "Adj/Pron"
+  },
+  {
+    "id": "h1-0095",
+    "hanzi": "多少",
+    "pinyin": "duō shao",
+    "level": 1,
+    "pos": "Pron"
+  },
+  {
+    "id": "h1-0096",
+    "hanzi": "饿",
+    "pinyin": "è",
+    "level": 1,
+    "pos": "Adj/V"
+  },
+  {
+    "id": "h1-0097",
+    "hanzi": "儿子",
+    "pinyin": "ér zi",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0098",
+    "hanzi": "二",
+    "pinyin": "èr",
+    "level": 1,
+    "pos": "Num"
+  },
+  {
+    "id": "h1-0099",
+    "hanzi": "饭",
+    "pinyin": "fàn",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0100",
+    "hanzi": "饭店",
+    "pinyin": "fàn diàn",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0101",
+    "hanzi": "房间",
+    "pinyin": "fáng jiān",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0102",
+    "hanzi": "房子",
+    "pinyin": "fáng zi",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0103",
+    "hanzi": "放",
+    "pinyin": "fàng",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0104",
+    "hanzi": "放假",
+    "pinyin": "fàng jià",
+    "level": 1
+  },
+  {
+    "id": "h1-0105",
+    "hanzi": "放学",
+    "pinyin": "fàng xué",
+    "level": 1
+  },
+  {
+    "id": "h1-0106",
+    "hanzi": "飞",
+    "pinyin": "fēi",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0107",
+    "hanzi": "飞机",
+    "pinyin": "fēi jī",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0108",
+    "hanzi": "非常",
+    "pinyin": "fēi cháng",
+    "level": 1,
+    "pos": "Adv"
+  },
+  {
+    "id": "h1-0109",
+    "hanzi": "分",
+    "pinyin": "fēn",
+    "level": 1,
+    "pos": "N/M"
+  },
+  {
+    "id": "h1-0110",
+    "hanzi": "风",
+    "pinyin": "fēng",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0111",
+    "hanzi": "干",
+    "pinyin": "gān",
+    "level": 1,
+    "pos": "Adj"
+  },
+  {
+    "id": "h1-0112",
+    "hanzi": "干净",
+    "pinyin": "gān jìng",
+    "level": 1,
+    "pos": "Adj"
+  },
+  {
+    "id": "h1-0113",
+    "hanzi": "干",
+    "pinyin": "gàn",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0114",
+    "hanzi": "干什么",
+    "pinyin": "gàn shén me",
+    "level": 1
+  },
+  {
+    "id": "h1-0115",
+    "hanzi": "高",
+    "pinyin": "gāo",
+    "level": 1,
+    "pos": "Adj"
+  },
+  {
+    "id": "h1-0116",
+    "hanzi": "高兴",
+    "pinyin": "gāo xìng",
+    "level": 1,
+    "pos": "Adj"
+  },
+  {
+    "id": "h1-0117",
+    "hanzi": "告诉",
+    "pinyin": "gào su",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0118",
+    "hanzi": "哥哥",
+    "pinyin": "gē ge",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0119",
+    "hanzi": "歌",
+    "pinyin": "gē",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0120",
+    "hanzi": "个",
+    "pinyin": "gè",
+    "level": 1,
+    "pos": "M"
+  },
+  {
+    "id": "h1-0121",
+    "hanzi": "给",
+    "pinyin": "gěi",
+    "level": 1,
+    "pos": "V/Prep"
+  },
+  {
+    "id": "h1-0122",
+    "hanzi": "跟",
+    "pinyin": "gēn",
+    "level": 1,
+    "pos": "Prep/Conj/V"
+  },
+  {
+    "id": "h1-0123",
+    "hanzi": "工人",
+    "pinyin": "gōng rén",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0124",
+    "hanzi": "工作",
+    "pinyin": "gōng zuò",
+    "level": 1,
+    "pos": "V/N"
+  },
+  {
+    "id": "h1-0125",
+    "hanzi": "关",
+    "pinyin": "guān",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0126",
+    "hanzi": "关上",
+    "pinyin": "guān shang",
+    "level": 1
+  },
+  {
+    "id": "h1-0127",
+    "hanzi": "贵",
+    "pinyin": "guì",
+    "level": 1,
+    "pos": "Adj"
+  },
+  {
+    "id": "h1-0128",
+    "hanzi": "国",
+    "pinyin": "guó",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0129",
+    "hanzi": "国家",
+    "pinyin": "guó jiā",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0130",
+    "hanzi": "国外",
+    "pinyin": "guó wài",
+    "level": 1
+  },
+  {
+    "id": "h1-0131",
+    "hanzi": "过",
+    "pinyin": "guò",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0132",
+    "hanzi": "还",
+    "pinyin": "hái",
+    "level": 1,
+    "pos": "Adv"
+  },
+  {
+    "id": "h1-0133",
+    "hanzi": "还是",
+    "pinyin": "hái shi",
+    "level": 1,
+    "pos": "Adv/Conj"
+  },
+  {
+    "id": "h1-0134",
+    "hanzi": "还有",
+    "pinyin": "hái yǒu",
+    "level": 1
+  },
+  {
+    "id": "h1-0135",
+    "hanzi": "孩子",
+    "pinyin": "hái zi",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0136",
+    "hanzi": "汉语",
+    "pinyin": "hàn yǔ",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0137",
+    "hanzi": "汉字",
+    "pinyin": "hàn zì",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0138",
+    "hanzi": "好",
+    "pinyin": "hǎo",
+    "level": 1,
+    "pos": "Adj"
+  },
+  {
+    "id": "h1-0139",
+    "hanzi": "好吃",
+    "pinyin": "hǎo chī",
+    "level": 1,
+    "pos": "Adj"
+  },
+  {
+    "id": "h1-0140",
+    "hanzi": "好看",
+    "pinyin": "hǎo kàn",
+    "level": 1,
+    "pos": "Adj"
+  },
+  {
+    "id": "h1-0141",
+    "hanzi": "好听",
+    "pinyin": "hǎo tīng",
+    "level": 1,
+    "pos": "Adj"
+  },
+  {
+    "id": "h1-0142",
+    "hanzi": "好玩儿",
+    "pinyin": "hǎo wánr",
+    "level": 1,
+    "pos": "Adj"
+  },
+  {
+    "id": "h1-0143",
+    "hanzi": "号",
+    "pinyin": "hào",
+    "level": 1,
+    "pos": "N/M"
+  },
+  {
+    "id": "h1-0144",
+    "hanzi": "喝",
+    "pinyin": "hē",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0145",
+    "hanzi": "和",
+    "pinyin": "hé",
+    "level": 1,
+    "pos": "Prep/Conj"
+  },
+  {
+    "id": "h1-0146",
+    "hanzi": "很",
+    "pinyin": "hěn",
+    "level": 1,
+    "pos": "Adv"
+  },
+  {
+    "id": "h1-0147",
+    "hanzi": "后",
+    "pinyin": "hòu",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0148",
+    "hanzi": "后边",
+    "pinyin": "hòu bian",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0149",
+    "hanzi": "后天",
+    "pinyin": "hòu tiān",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0150",
+    "hanzi": "花",
+    "pinyin": "huā",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0151",
+    "hanzi": "话",
+    "pinyin": "huà",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0152",
+    "hanzi": "坏",
+    "pinyin": "huài",
+    "level": 1,
+    "pos": "Adj"
+  },
+  {
+    "id": "h1-0153",
+    "hanzi": "还",
+    "pinyin": "huán",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0154",
+    "hanzi": "回",
+    "pinyin": "huí",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0155",
+    "hanzi": "回答",
+    "pinyin": "huí dá",
+    "level": 1,
+    "pos": "V/N"
+  },
+  {
+    "id": "h1-0156",
+    "hanzi": "回到",
+    "pinyin": "huí dào",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0157",
+    "hanzi": "回家",
+    "pinyin": "huí jiā",
+    "level": 1
+  },
+  {
+    "id": "h1-0158",
+    "hanzi": "回来",
+    "pinyin": "huí lái",
+    "level": 1
+  },
+  {
+    "id": "h1-0159",
+    "hanzi": "回去",
+    "pinyin": "huí qù",
+    "level": 1
+  },
+  {
+    "id": "h1-0160",
+    "hanzi": "会",
+    "pinyin": "huì",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0161",
+    "hanzi": "火车",
+    "pinyin": "huǒ chē",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0162",
+    "hanzi": "机场",
+    "pinyin": "jī chǎng",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0163",
+    "hanzi": "机票",
+    "pinyin": "jī piào",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0164",
+    "hanzi": "鸡蛋",
+    "pinyin": "jī dàn",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0165",
+    "hanzi": "几",
+    "pinyin": "jǐ",
+    "level": 1,
+    "pos": "Num/Pron"
+  },
+  {
+    "id": "h1-0166",
+    "hanzi": "记",
+    "pinyin": "jì",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0167",
+    "hanzi": "记得",
+    "pinyin": "jì de",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0168",
+    "hanzi": "记住",
+    "pinyin": "jì zhù",
+    "level": 1
+  },
+  {
+    "id": "h1-0169",
+    "hanzi": "家",
+    "pinyin": "jiā",
+    "level": 1,
+    "pos": "N/M"
+  },
+  {
+    "id": "h1-0170",
+    "hanzi": "家里",
+    "pinyin": "jiā li",
+    "level": 1
+  },
+  {
+    "id": "h1-0171",
+    "hanzi": "家人",
+    "pinyin": "jiā rén",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0172",
+    "hanzi": "间",
+    "pinyin": "jiān",
+    "level": 1,
+    "pos": "M"
+  },
+  {
+    "id": "h1-0173",
+    "hanzi": "见",
+    "pinyin": "jiàn",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0174",
+    "hanzi": "见面",
+    "pinyin": "jiàn miàn",
+    "level": 1
+  },
+  {
+    "id": "h1-0175",
+    "hanzi": "教",
+    "pinyin": "jiāo",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0176",
+    "hanzi": "叫",
+    "pinyin": "jiào",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0177",
+    "hanzi": "教学楼",
+    "pinyin": "jiào xué lóu",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0178",
+    "hanzi": "姐姐",
+    "pinyin": "jiě jie",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0179",
+    "hanzi": "介绍",
+    "pinyin": "jiè shào",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0180",
+    "hanzi": "今年",
+    "pinyin": "jīn nián",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0181",
+    "hanzi": "今天",
+    "pinyin": "jīn tiān",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0182",
+    "hanzi": "进",
+    "pinyin": "jìn",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0183",
+    "hanzi": "进来",
+    "pinyin": "jìn lái",
+    "level": 1
+  },
+  {
+    "id": "h1-0184",
+    "hanzi": "进去",
+    "pinyin": "jìn qù",
+    "level": 1
+  },
+  {
+    "id": "h1-0185",
+    "hanzi": "九",
+    "pinyin": "jiǔ",
+    "level": 1,
+    "pos": "Num"
+  },
+  {
+    "id": "h1-0186",
+    "hanzi": "就",
+    "pinyin": "jiù",
+    "level": 1,
+    "pos": "Adv"
+  },
+  {
+    "id": "h1-0187",
+    "hanzi": "觉得",
+    "pinyin": "jué de",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0188",
+    "hanzi": "开",
+    "pinyin": "kāi",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0189",
+    "hanzi": "开车",
+    "pinyin": "kāi chē",
+    "level": 1
+  },
+  {
+    "id": "h1-0190",
+    "hanzi": "开会",
+    "pinyin": "kāi huì",
+    "level": 1
+  },
+  {
+    "id": "h1-0191",
+    "hanzi": "开玩笑",
+    "pinyin": "kāi wán xiào",
+    "level": 1
+  },
+  {
+    "id": "h1-0192",
+    "hanzi": "看",
+    "pinyin": "kàn",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0193",
+    "hanzi": "看病",
+    "pinyin": "kàn bìng",
+    "level": 1
+  },
+  {
+    "id": "h1-0194",
+    "hanzi": "看到",
+    "pinyin": "kàn dào",
+    "level": 1
+  },
+  {
+    "id": "h1-0195",
+    "hanzi": "看见",
+    "pinyin": "kàn jiàn",
+    "level": 1
+  },
+  {
+    "id": "h1-0196",
+    "hanzi": "考",
+    "pinyin": "kǎo",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0197",
+    "hanzi": "考试",
+    "pinyin": "kǎo shì",
+    "level": 1
+  },
+  {
+    "id": "h1-0198",
+    "hanzi": "渴",
+    "pinyin": "kě",
+    "level": 1,
+    "pos": "Adj"
+  },
+  {
+    "id": "h1-0199",
+    "hanzi": "课",
+    "pinyin": "kè",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0200",
+    "hanzi": "课本",
+    "pinyin": "kè běn",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0201",
+    "hanzi": "课文",
+    "pinyin": "kè wén",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0202",
+    "hanzi": "口",
+    "pinyin": "kǒu",
+    "level": 1,
+    "pos": "M/N"
+  },
+  {
+    "id": "h1-0203",
+    "hanzi": "块",
+    "pinyin": "kuài",
+    "level": 1,
+    "pos": "N/M"
+  },
+  {
+    "id": "h1-0204",
+    "hanzi": "快",
+    "pinyin": "kuài",
+    "level": 1,
+    "pos": "Adj/Adv"
+  },
+  {
+    "id": "h1-0205",
+    "hanzi": "来",
+    "pinyin": "lái",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0206",
+    "hanzi": "来到",
+    "pinyin": "lái dào",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0207",
+    "hanzi": "老",
+    "pinyin": "lǎo",
+    "level": 1,
+    "pos": "Adj"
+  },
+  {
+    "id": "h1-0208",
+    "hanzi": "老人",
+    "pinyin": "lǎo rén",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0209",
+    "hanzi": "老师",
+    "pinyin": "lǎo shī",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0210",
+    "hanzi": "了",
+    "pinyin": "le",
+    "level": 1,
+    "pos": "Aux"
+  },
+  {
+    "id": "h1-0211",
+    "hanzi": "累",
+    "pinyin": "lèi",
+    "level": 1,
+    "pos": "Adj"
+  },
+  {
+    "id": "h1-0212",
+    "hanzi": "冷",
+    "pinyin": "lěng",
+    "level": 1,
+    "pos": "Adj"
+  },
+  {
+    "id": "h1-0213",
+    "hanzi": "里",
+    "pinyin": "lǐ",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0214",
+    "hanzi": "里边",
+    "pinyin": "lǐ bian",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0215",
+    "hanzi": "两",
+    "pinyin": "liǎng",
+    "level": 1,
+    "pos": "Num"
+  },
+  {
+    "id": "h1-0216",
+    "hanzi": "零",
+    "pinyin": "líng",
+    "level": 1,
+    "pos": "Num"
+  },
+  {
+    "id": "h1-0217",
+    "hanzi": "六",
+    "pinyin": "liù",
+    "level": 1,
+    "pos": "Num"
+  },
+  {
+    "id": "h1-0218",
+    "hanzi": "楼",
+    "pinyin": "lóu",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0219",
+    "hanzi": "楼上",
+    "pinyin": "lóu shàng",
+    "level": 1
+  },
+  {
+    "id": "h1-0220",
+    "hanzi": "楼下",
+    "pinyin": "lóu xià",
+    "level": 1
+  },
+  {
+    "id": "h1-0221",
+    "hanzi": "路",
+    "pinyin": "lù",
+    "level": 1,
+    "pos": "N/M"
+  },
+  {
+    "id": "h1-0222",
+    "hanzi": "路口",
+    "pinyin": "lù kǒu",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0223",
+    "hanzi": "路上",
+    "pinyin": "lù shang",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0224",
+    "hanzi": "妈妈",
+    "pinyin": "mā ma",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0225",
+    "hanzi": "马路",
+    "pinyin": "mǎ lù",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0226",
+    "hanzi": "马上",
+    "pinyin": "mǎ shàng",
+    "level": 1,
+    "pos": "Adv"
+  },
+  {
+    "id": "h1-0227",
+    "hanzi": "吗",
+    "pinyin": "ma",
+    "level": 1,
+    "pos": "Aux"
+  },
+  {
+    "id": "h1-0228",
+    "hanzi": "买",
+    "pinyin": "mǎi",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0229",
+    "hanzi": "慢",
+    "pinyin": "màn",
+    "level": 1,
+    "pos": "Adj"
+  },
+  {
+    "id": "h1-0230",
+    "hanzi": "忙",
+    "pinyin": "máng",
+    "level": 1,
+    "pos": "Adj"
+  },
+  {
+    "id": "h1-0231",
+    "hanzi": "毛",
+    "pinyin": "máo",
+    "level": 1,
+    "pos": "M"
+  },
+  {
+    "id": "h1-0232",
+    "hanzi": "没",
+    "pinyin": "méi",
+    "level": 1,
+    "pos": "Adv/V"
+  },
+  {
+    "id": "h1-0233",
+    "hanzi": "没关系",
+    "pinyin": "méi guān xi",
+    "level": 1
+  },
+  {
+    "id": "h1-0234",
+    "hanzi": "没什么",
+    "pinyin": "méi shén me",
+    "level": 1
+  },
+  {
+    "id": "h1-0235",
+    "hanzi": "没事儿",
+    "pinyin": "méi shìr",
+    "level": 1
+  },
+  {
+    "id": "h1-0236",
+    "hanzi": "没有",
+    "pinyin": "méi yǒu",
+    "level": 1,
+    "pos": "V/Adv"
+  },
+  {
+    "id": "h1-0237",
+    "hanzi": "妹妹",
+    "pinyin": "mèi mei",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0238",
+    "hanzi": "门",
+    "pinyin": "mén",
+    "level": 1,
+    "pos": "N/M"
+  },
+  {
+    "id": "h1-0239",
+    "hanzi": "门口",
+    "pinyin": "mén kǒu",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0240",
+    "hanzi": "门票",
+    "pinyin": "mén piào",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0241",
+    "hanzi": "们",
+    "pinyin": "men",
+    "level": 1,
+    "pos": "Suffix"
+  },
+  {
+    "id": "h1-0242",
+    "hanzi": "米饭",
+    "pinyin": "mǐ fàn",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0243",
+    "hanzi": "面包",
+    "pinyin": "miàn bāo",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0244",
+    "hanzi": "面条儿",
+    "pinyin": "miàn tiáor",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0245",
+    "hanzi": "名字",
+    "pinyin": "míng zi",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0246",
+    "hanzi": "明白",
+    "pinyin": "míng bai",
+    "level": 1,
+    "pos": "Adj/V"
+  },
+  {
+    "id": "h1-0247",
+    "hanzi": "明年",
+    "pinyin": "míng nián",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0248",
+    "hanzi": "明天",
+    "pinyin": "míng tiān",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0249",
+    "hanzi": "拿",
+    "pinyin": "ná",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0250",
+    "hanzi": "哪",
+    "pinyin": "nǎ",
+    "level": 1,
+    "pos": "Pron"
+  },
+  {
+    "id": "h1-0251",
+    "hanzi": "哪里",
+    "pinyin": "nǎ lǐ",
+    "level": 1,
+    "pos": "Pron"
+  },
+  {
+    "id": "h1-0252",
+    "hanzi": "哪儿",
+    "pinyin": "nǎr",
+    "level": 1,
+    "pos": "Pron"
+  },
+  {
+    "id": "h1-0253",
+    "hanzi": "哪些",
+    "pinyin": "nǎ xiē",
+    "level": 1,
+    "pos": "Pron"
+  },
+  {
+    "id": "h1-0254",
+    "hanzi": "那",
+    "pinyin": "nà",
+    "level": 1,
+    "pos": "Pron"
+  },
+  {
+    "id": "h1-0255",
+    "hanzi": "那边",
+    "pinyin": "nà biān",
+    "level": 1,
+    "pos": "Pron"
+  },
+  {
+    "id": "h1-0256",
+    "hanzi": "那里",
+    "pinyin": "nà lǐ",
+    "level": 1,
+    "pos": "Pron"
+  },
+  {
+    "id": "h1-0257",
+    "hanzi": "那儿",
+    "pinyin": "nàr",
+    "level": 1,
+    "pos": "Pron"
+  },
+  {
+    "id": "h1-0258",
+    "hanzi": "那些",
+    "pinyin": "nà xiē",
+    "level": 1,
+    "pos": "Pron"
+  },
+  {
+    "id": "h1-0259",
+    "hanzi": "奶",
+    "pinyin": "nǎi",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0260",
+    "hanzi": "奶奶",
+    "pinyin": "nǎi nai",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0261",
+    "hanzi": "男",
+    "pinyin": "nán",
+    "level": 1,
+    "pos": "Adj"
+  },
+  {
+    "id": "h1-0262",
+    "hanzi": "男孩儿",
+    "pinyin": "nán háir",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0263",
+    "hanzi": "男朋友",
+    "pinyin": "nán péng you",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0264",
+    "hanzi": "男人",
+    "pinyin": "nán rén",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0265",
+    "hanzi": "男生",
+    "pinyin": "nán shēng",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0266",
+    "hanzi": "南",
+    "pinyin": "nán",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0267",
+    "hanzi": "南边",
+    "pinyin": "nán bian",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0268",
+    "hanzi": "难",
+    "pinyin": "nán",
+    "level": 1,
+    "pos": "Adj"
+  },
+  {
+    "id": "h1-0269",
+    "hanzi": "呢",
+    "pinyin": "ne",
+    "level": 1,
+    "pos": "Aux"
+  },
+  {
+    "id": "h1-0270",
+    "hanzi": "能",
+    "pinyin": "néng",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0271",
+    "hanzi": "你",
+    "pinyin": "nǐ",
+    "level": 1,
+    "pos": "Pron"
+  },
+  {
+    "id": "h1-0272",
+    "hanzi": "你们",
+    "pinyin": "nǐ men",
+    "level": 1,
+    "pos": "Pron"
+  },
+  {
+    "id": "h1-0273",
+    "hanzi": "年",
+    "pinyin": "nián",
+    "level": 1,
+    "pos": "M"
+  },
+  {
+    "id": "h1-0274",
+    "hanzi": "您",
+    "pinyin": "nín",
+    "level": 1,
+    "pos": "Pron"
+  },
+  {
+    "id": "h1-0275",
+    "hanzi": "牛奶",
+    "pinyin": "niú nǎi",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0276",
+    "hanzi": "女",
+    "pinyin": "nǚ",
+    "level": 1,
+    "pos": "Adj"
+  },
+  {
+    "id": "h1-0277",
+    "hanzi": "女儿",
+    "pinyin": "nǚ ér",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0278",
+    "hanzi": "女孩儿",
+    "pinyin": "nǚ háir",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0279",
+    "hanzi": "女朋友",
+    "pinyin": "nǚ péng you",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0280",
+    "hanzi": "女人",
+    "pinyin": "nǚ rén",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0281",
+    "hanzi": "女生",
+    "pinyin": "nǚ shēng",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0282",
+    "hanzi": "旁边",
+    "pinyin": "páng biān",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0283",
+    "hanzi": "跑",
+    "pinyin": "pǎo",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0284",
+    "hanzi": "朋友",
+    "pinyin": "péng you",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0285",
+    "hanzi": "票",
+    "pinyin": "piào",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0286",
+    "hanzi": "七",
+    "pinyin": "qī",
+    "level": 1,
+    "pos": "Num"
+  },
+  {
+    "id": "h1-0287",
+    "hanzi": "起",
+    "pinyin": "qǐ",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0288",
+    "hanzi": "起床",
+    "pinyin": "qǐ chuáng",
+    "level": 1
+  },
+  {
+    "id": "h1-0289",
+    "hanzi": "起来",
+    "pinyin": "qǐ lái",
+    "level": 1
+  },
+  {
+    "id": "h1-0290",
+    "hanzi": "汽车",
+    "pinyin": "qì chē",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0291",
+    "hanzi": "前",
+    "pinyin": "qián",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0292",
+    "hanzi": "前边",
+    "pinyin": "qián bian",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0293",
+    "hanzi": "前天",
+    "pinyin": "qián tiān",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0294",
+    "hanzi": "钱",
+    "pinyin": "qián",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0295",
+    "hanzi": "钱包",
+    "pinyin": "qián bāo",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0296",
+    "hanzi": "请",
+    "pinyin": "qǐng",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0297",
+    "hanzi": "请假",
+    "pinyin": "qǐng jià",
+    "level": 1
+  },
+  {
+    "id": "h1-0298",
+    "hanzi": "请进",
+    "pinyin": "qǐng jìn",
+    "level": 1
+  },
+  {
+    "id": "h1-0299",
+    "hanzi": "请问",
+    "pinyin": "qǐng wèn",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0300",
+    "hanzi": "请坐",
+    "pinyin": "qǐng zuò",
+    "level": 1
+  },
+  {
+    "id": "h1-0301",
+    "hanzi": "球",
+    "pinyin": "qiú",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0302",
+    "hanzi": "去",
+    "pinyin": "qù",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0303",
+    "hanzi": "去年",
+    "pinyin": "qù nián",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0304",
+    "hanzi": "热",
+    "pinyin": "rè",
+    "level": 1,
+    "pos": "Adj/V"
+  },
+  {
+    "id": "h1-0305",
+    "hanzi": "人",
+    "pinyin": "rén",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0306",
+    "hanzi": "认识",
+    "pinyin": "rèn shi",
+    "level": 1,
+    "pos": "V/N"
+  },
+  {
+    "id": "h1-0307",
+    "hanzi": "认真",
+    "pinyin": "rèn zhēn",
+    "level": 1,
+    "pos": "Adj"
+  },
+  {
+    "id": "h1-0308",
+    "hanzi": "日",
+    "pinyin": "rì",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0309",
+    "hanzi": "日期",
+    "pinyin": "rì qī",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0310",
+    "hanzi": "肉",
+    "pinyin": "ròu",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0311",
+    "hanzi": "三",
+    "pinyin": "sān",
+    "level": 1,
+    "pos": "Num"
+  },
+  {
+    "id": "h1-0312",
+    "hanzi": "山",
+    "pinyin": "shān",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0313",
+    "hanzi": "商场",
+    "pinyin": "shāng chǎng",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0314",
+    "hanzi": "商店",
+    "pinyin": "shāng diàn",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0315",
+    "hanzi": "上",
+    "pinyin": "shàng",
+    "level": 1,
+    "pos": "N/V"
+  },
+  {
+    "id": "h1-0316",
+    "hanzi": "上班",
+    "pinyin": "shàng bān",
+    "level": 1
+  },
+  {
+    "id": "h1-0317",
+    "hanzi": "上边",
+    "pinyin": "shàng bian",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0318",
+    "hanzi": "上车",
+    "pinyin": "shàng chē",
+    "level": 1
+  },
+  {
+    "id": "h1-0319",
+    "hanzi": "上次",
+    "pinyin": "shàng cì",
+    "level": 1
+  },
+  {
+    "id": "h1-0320",
+    "hanzi": "上课",
+    "pinyin": "shàng kè",
+    "level": 1
+  },
+  {
+    "id": "h1-0321",
+    "hanzi": "上网",
+    "pinyin": "shàng wǎng",
+    "level": 1
+  },
+  {
+    "id": "h1-0322",
+    "hanzi": "上午",
+    "pinyin": "shàng wǔ",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0323",
+    "hanzi": "上学",
+    "pinyin": "shàng xué",
+    "level": 1
+  },
+  {
+    "id": "h1-0324",
+    "hanzi": "少",
+    "pinyin": "shǎo",
+    "level": 1,
+    "pos": "Adj/V"
+  },
+  {
+    "id": "h1-0325",
+    "hanzi": "谁",
+    "pinyin": "shéi",
+    "level": 1,
+    "pos": "Pron"
+  },
+  {
+    "id": "h1-0326",
+    "hanzi": "身上",
+    "pinyin": "shēn shang",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0327",
+    "hanzi": "身体",
+    "pinyin": "shēn tǐ",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0328",
+    "hanzi": "什么",
+    "pinyin": "shén me",
+    "level": 1,
+    "pos": "Pron"
+  },
+  {
+    "id": "h1-0329",
+    "hanzi": "生病",
+    "pinyin": "shēng bìng",
+    "level": 1
+  },
+  {
+    "id": "h1-0330",
+    "hanzi": "生气",
+    "pinyin": "shēng qì",
+    "level": 1
+  },
+  {
+    "id": "h1-0331",
+    "hanzi": "生日",
+    "pinyin": "shēng rì",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0332",
+    "hanzi": "十",
+    "pinyin": "shí",
+    "level": 1,
+    "pos": "Num"
+  },
+  {
+    "id": "h1-0333",
+    "hanzi": "时候",
+    "pinyin": "shí hou",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0334",
+    "hanzi": "时间",
+    "pinyin": "shí jiān",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0335",
+    "hanzi": "事",
+    "pinyin": "shì",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0336",
+    "hanzi": "试",
+    "pinyin": "shì",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0337",
+    "hanzi": "是",
+    "pinyin": "shì",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0338",
+    "hanzi": "是不是",
+    "pinyin": "shì bu shì",
+    "level": 1
+  },
+  {
+    "id": "h1-0339",
+    "hanzi": "手",
+    "pinyin": "shǒu",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0340",
+    "hanzi": "手机",
+    "pinyin": "shǒu jī",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0341",
+    "hanzi": "书",
+    "pinyin": "shū",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0342",
+    "hanzi": "书包",
+    "pinyin": "shū bāo",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0343",
+    "hanzi": "书店",
+    "pinyin": "shū diàn",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0344",
+    "hanzi": "树",
+    "pinyin": "shù",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0345",
+    "hanzi": "水",
+    "pinyin": "shuǐ",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0346",
+    "hanzi": "水果",
+    "pinyin": "shuǐ guǒ",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0347",
+    "hanzi": "睡",
+    "pinyin": "shuì",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0348",
+    "hanzi": "睡觉",
+    "pinyin": "shuì jiào",
+    "level": 1
+  },
+  {
+    "id": "h1-0349",
+    "hanzi": "说",
+    "pinyin": "shuō",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0350",
+    "hanzi": "说话",
+    "pinyin": "shuō huà",
+    "level": 1
+  },
+  {
+    "id": "h1-0351",
+    "hanzi": "四",
+    "pinyin": "sì",
+    "level": 1,
+    "pos": "Num"
+  },
+  {
+    "id": "h1-0352",
+    "hanzi": "送",
+    "pinyin": "sòng",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0353",
+    "hanzi": "岁",
+    "pinyin": "suì",
+    "level": 1,
+    "pos": "M"
+  },
+  {
+    "id": "h1-0354",
+    "hanzi": "他",
+    "pinyin": "tā",
+    "level": 1,
+    "pos": "Pron"
+  },
+  {
+    "id": "h1-0355",
+    "hanzi": "他们",
+    "pinyin": "tā men",
+    "level": 1,
+    "pos": "Pron"
+  },
+  {
+    "id": "h1-0356",
+    "hanzi": "她",
+    "pinyin": "tā",
+    "level": 1,
+    "pos": "Pron"
+  },
+  {
+    "id": "h1-0357",
+    "hanzi": "她们",
+    "pinyin": "tā men",
+    "level": 1,
+    "pos": "Pron"
+  },
+  {
+    "id": "h1-0358",
+    "hanzi": "太",
+    "pinyin": "tài",
+    "level": 1,
+    "pos": "Adv"
+  },
+  {
+    "id": "h1-0359",
+    "hanzi": "天",
+    "pinyin": "tiān",
+    "level": 1,
+    "pos": "N/M"
+  },
+  {
+    "id": "h1-0360",
+    "hanzi": "天气",
+    "pinyin": "tiān qì",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0361",
+    "hanzi": "听",
+    "pinyin": "tīng",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0362",
+    "hanzi": "听到",
+    "pinyin": "tīng dào",
+    "level": 1
+  },
+  {
+    "id": "h1-0363",
+    "hanzi": "听见",
+    "pinyin": "tīng jiàn",
+    "level": 1
+  },
+  {
+    "id": "h1-0364",
+    "hanzi": "听写",
+    "pinyin": "tīng xiě",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0365",
+    "hanzi": "同学",
+    "pinyin": "tóng xué",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0366",
+    "hanzi": "图书馆",
+    "pinyin": "tú shū guǎn",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0367",
+    "hanzi": "外",
+    "pinyin": "wài",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0368",
+    "hanzi": "外边",
+    "pinyin": "wài bian",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0369",
+    "hanzi": "外国",
+    "pinyin": "wài guó",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0370",
+    "hanzi": "外语",
+    "pinyin": "wài yǔ",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0371",
+    "hanzi": "玩儿",
+    "pinyin": "wánr",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0372",
+    "hanzi": "晚",
+    "pinyin": "wǎn",
+    "level": 1,
+    "pos": "Adj"
+  },
+  {
+    "id": "h1-0373",
+    "hanzi": "晚饭",
+    "pinyin": "wǎn fàn",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0374",
+    "hanzi": "晚上",
+    "pinyin": "wǎn shang",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0375",
+    "hanzi": "网上",
+    "pinyin": "wǎng shang",
+    "level": 1
+  },
+  {
+    "id": "h1-0376",
+    "hanzi": "网友",
+    "pinyin": "wǎng yǒu",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0377",
+    "hanzi": "忘",
+    "pinyin": "wàng",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0378",
+    "hanzi": "忘记",
+    "pinyin": "wàng jì",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0379",
+    "hanzi": "问",
+    "pinyin": "wèn",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0380",
+    "hanzi": "我",
+    "pinyin": "wǒ",
+    "level": 1,
+    "pos": "Pron"
+  },
+  {
+    "id": "h1-0381",
+    "hanzi": "我们",
+    "pinyin": "wǒ men",
+    "level": 1,
+    "pos": "Pron"
+  },
+  {
+    "id": "h1-0382",
+    "hanzi": "五",
+    "pinyin": "wǔ",
+    "level": 1,
+    "pos": "Num"
+  },
+  {
+    "id": "h1-0383",
+    "hanzi": "午饭",
+    "pinyin": "wǔ fàn",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0384",
+    "hanzi": "西",
+    "pinyin": "xī",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0385",
+    "hanzi": "西边",
+    "pinyin": "xī bian",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0386",
+    "hanzi": "洗",
+    "pinyin": "xǐ",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0387",
+    "hanzi": "洗手间",
+    "pinyin": "xǐ shǒu jiān",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0388",
+    "hanzi": "喜欢",
+    "pinyin": "xǐ huan",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0389",
+    "hanzi": "下",
+    "pinyin": "xià",
+    "level": 1,
+    "pos": "N/V"
+  },
+  {
+    "id": "h1-0390",
+    "hanzi": "下班",
+    "pinyin": "xià bān",
+    "level": 1
+  },
+  {
+    "id": "h1-0391",
+    "hanzi": "下边",
+    "pinyin": "xià bian",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0392",
+    "hanzi": "下车",
+    "pinyin": "xià chē",
+    "level": 1
+  },
+  {
+    "id": "h1-0393",
+    "hanzi": "下次",
+    "pinyin": "xià cì",
+    "level": 1
+  },
+  {
+    "id": "h1-0394",
+    "hanzi": "下课",
+    "pinyin": "xià kè",
+    "level": 1
+  },
+  {
+    "id": "h1-0395",
+    "hanzi": "下午",
+    "pinyin": "xià wǔ",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0396",
+    "hanzi": "下雨",
+    "pinyin": "xià yǔ",
+    "level": 1
+  },
+  {
+    "id": "h1-0397",
+    "hanzi": "先",
+    "pinyin": "xiān",
+    "level": 1,
+    "pos": "Adv"
+  },
+  {
+    "id": "h1-0398",
+    "hanzi": "先生",
+    "pinyin": "xiān sheng",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0399",
+    "hanzi": "现在",
+    "pinyin": "xiàn zài",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0400",
+    "hanzi": "想",
+    "pinyin": "xiǎng",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0401",
+    "hanzi": "小",
+    "pinyin": "xiǎo",
+    "level": 1,
+    "pos": "Adj"
+  },
+  {
+    "id": "h1-0402",
+    "hanzi": "小孩儿",
+    "pinyin": "xiǎo háir",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0403",
+    "hanzi": "小姐",
+    "pinyin": "xiǎo jiě",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0404",
+    "hanzi": "小朋友",
+    "pinyin": "xiǎo péng yǒu",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0405",
+    "hanzi": "小时",
+    "pinyin": "xiǎo shí",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0406",
+    "hanzi": "小学",
+    "pinyin": "xiǎo xué",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0407",
+    "hanzi": "小学生",
+    "pinyin": "xiǎo xué shēng",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0408",
+    "hanzi": "笑",
+    "pinyin": "xiào",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0409",
+    "hanzi": "写",
+    "pinyin": "xiě",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0410",
+    "hanzi": "谢谢",
+    "pinyin": "xiè xie",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0411",
+    "hanzi": "新",
+    "pinyin": "xīn",
+    "level": 1,
+    "pos": "Adj"
+  },
+  {
+    "id": "h1-0412",
+    "hanzi": "新年",
+    "pinyin": "xīn nián",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0413",
+    "hanzi": "星期",
+    "pinyin": "xīng qī",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0414",
+    "hanzi": "星期日",
+    "pinyin": "xīng qī rì",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0415",
+    "hanzi": "星期天",
+    "pinyin": "xīng qī tiān",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0416",
+    "hanzi": "行",
+    "pinyin": "xíng",
+    "level": 1,
+    "pos": "V/Adj"
+  },
+  {
+    "id": "h1-0417",
+    "hanzi": "休息",
+    "pinyin": "xiū xi",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0418",
+    "hanzi": "学",
+    "pinyin": "xué",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0419",
+    "hanzi": "学生",
+    "pinyin": "xué shēng",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0420",
+    "hanzi": "学习",
+    "pinyin": "xué xí",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0421",
+    "hanzi": "学校",
+    "pinyin": "xué xiào",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0422",
+    "hanzi": "学院",
+    "pinyin": "xué yuàn",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0423",
+    "hanzi": "要",
+    "pinyin": "yào",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0424",
+    "hanzi": "爷爷",
+    "pinyin": "yé ye",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0425",
+    "hanzi": "也",
+    "pinyin": "yě",
+    "level": 1,
+    "pos": "Adv"
+  },
+  {
+    "id": "h1-0426",
+    "hanzi": "页",
+    "pinyin": "yè",
+    "level": 1,
+    "pos": "M"
+  },
+  {
+    "id": "h1-0427",
+    "hanzi": "一",
+    "pinyin": "yī",
+    "level": 1,
+    "pos": "Num"
+  },
+  {
+    "id": "h1-0428",
+    "hanzi": "衣服",
+    "pinyin": "yī fu",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0429",
+    "hanzi": "医生",
+    "pinyin": "yī shēng",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0430",
+    "hanzi": "医院",
+    "pinyin": "yī yuàn",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0431",
+    "hanzi": "一半",
+    "pinyin": "yī bàn",
+    "level": 1,
+    "pos": "Num"
+  },
+  {
+    "id": "h1-0432",
+    "hanzi": "一会儿",
+    "pinyin": "yī huìr",
+    "level": 1
+  },
+  {
+    "id": "h1-0433",
+    "hanzi": "一块儿",
+    "pinyin": "yī kuàir",
+    "level": 1,
+    "pos": "N/Adv"
+  },
+  {
+    "id": "h1-0434",
+    "hanzi": "一下儿",
+    "pinyin": "yī xiàr",
+    "level": 1
+  },
+  {
+    "id": "h1-0435",
+    "hanzi": "一样",
+    "pinyin": "yī yàng",
+    "level": 1,
+    "pos": "Adj"
+  },
+  {
+    "id": "h1-0436",
+    "hanzi": "一边",
+    "pinyin": "yī biān",
+    "level": 1,
+    "pos": "N/Adv"
+  },
+  {
+    "id": "h1-0437",
+    "hanzi": "一点儿",
+    "pinyin": "yī diǎnr",
+    "level": 1
+  },
+  {
+    "id": "h1-0438",
+    "hanzi": "一起",
+    "pinyin": "yī qǐ",
+    "level": 1,
+    "pos": "Adv/N"
+  },
+  {
+    "id": "h1-0439",
+    "hanzi": "一些",
+    "pinyin": "yī xiē",
+    "level": 1
+  },
+  {
+    "id": "h1-0440",
+    "hanzi": "用",
+    "pinyin": "yòng",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0441",
+    "hanzi": "有",
+    "pinyin": "yǒu",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0442",
+    "hanzi": "有的",
+    "pinyin": "yǒu de",
+    "level": 1,
+    "pos": "Pron"
+  },
+  {
+    "id": "h1-0443",
+    "hanzi": "有名",
+    "pinyin": "yǒu míng",
+    "level": 1
+  },
+  {
+    "id": "h1-0444",
+    "hanzi": "有时候",
+    "pinyin": "yǒu shí hou",
+    "level": 1,
+    "pos": "Adv"
+  },
+  {
+    "id": "h1-0445",
+    "hanzi": "有些",
+    "pinyin": "yǒu xiē",
+    "level": 1,
+    "pos": "Pron"
+  },
+  {
+    "id": "h1-0446",
+    "hanzi": "有用",
+    "pinyin": "yǒu yòng",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0447",
+    "hanzi": "右",
+    "pinyin": "yòu",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0448",
+    "hanzi": "右边",
+    "pinyin": "yòu bian",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0449",
+    "hanzi": "雨",
+    "pinyin": "yǔ",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0450",
+    "hanzi": "元",
+    "pinyin": "yuán",
+    "level": 1,
+    "pos": "M"
+  },
+  {
+    "id": "h1-0451",
+    "hanzi": "远",
+    "pinyin": "yuǎn",
+    "level": 1,
+    "pos": "Adj"
+  },
+  {
+    "id": "h1-0452",
+    "hanzi": "月",
+    "pinyin": "yuè",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0453",
+    "hanzi": "再",
+    "pinyin": "zài",
+    "level": 1,
+    "pos": "Adv"
+  },
+  {
+    "id": "h1-0454",
+    "hanzi": "再见",
+    "pinyin": "zài jiàn",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0455",
+    "hanzi": "在",
+    "pinyin": "zài",
+    "level": 1,
+    "pos": "V/Prep/Adv"
+  },
+  {
+    "id": "h1-0456",
+    "hanzi": "在家",
+    "pinyin": "zài jiā",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0457",
+    "hanzi": "早",
+    "pinyin": "zǎo",
+    "level": 1,
+    "pos": "Adj"
+  },
+  {
+    "id": "h1-0458",
+    "hanzi": "早饭",
+    "pinyin": "zǎo fàn",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0459",
+    "hanzi": "早上",
+    "pinyin": "zǎo shang",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0460",
+    "hanzi": "怎么",
+    "pinyin": "zěn me",
+    "level": 1,
+    "pos": "Pron"
+  },
+  {
+    "id": "h1-0461",
+    "hanzi": "站",
+    "pinyin": "zhàn",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0462",
+    "hanzi": "找",
+    "pinyin": "zhǎo",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0463",
+    "hanzi": "找到",
+    "pinyin": "zhǎo dào",
+    "level": 1
+  },
+  {
+    "id": "h1-0464",
+    "hanzi": "这",
+    "pinyin": "zhè",
+    "level": 1,
+    "pos": "Pron"
+  },
+  {
+    "id": "h1-0465",
+    "hanzi": "这边",
+    "pinyin": "zhè biān",
+    "level": 1,
+    "pos": "Pron"
+  },
+  {
+    "id": "h1-0466",
+    "hanzi": "这里",
+    "pinyin": "zhè lǐ",
+    "level": 1,
+    "pos": "Pron"
+  },
+  {
+    "id": "h1-0467",
+    "hanzi": "这儿",
+    "pinyin": "zhèr",
+    "level": 1,
+    "pos": "Pron"
+  },
+  {
+    "id": "h1-0468",
+    "hanzi": "这些",
+    "pinyin": "zhè xiē",
+    "level": 1,
+    "pos": "Pron"
+  },
+  {
+    "id": "h1-0469",
+    "hanzi": "着",
+    "pinyin": "zhe",
+    "level": 1,
+    "pos": "Aux"
+  },
+  {
+    "id": "h1-0470",
+    "hanzi": "真",
+    "pinyin": "zhēn",
+    "level": 1,
+    "pos": "Adv/Adj"
+  },
+  {
+    "id": "h1-0471",
+    "hanzi": "真的",
+    "pinyin": "zhēn de",
+    "level": 1
+  },
+  {
+    "id": "h1-0472",
+    "hanzi": "正",
+    "pinyin": "zhèng",
+    "level": 1,
+    "pos": "Adv"
+  },
+  {
+    "id": "h1-0473",
+    "hanzi": "正在",
+    "pinyin": "zhèng zài",
+    "level": 1,
+    "pos": "Adv"
+  },
+  {
+    "id": "h1-0474",
+    "hanzi": "知道",
+    "pinyin": "zhī dào",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0475",
+    "hanzi": "知识",
+    "pinyin": "zhī shi",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0476",
+    "hanzi": "中",
+    "pinyin": "zhōng",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0477",
+    "hanzi": "中国",
+    "pinyin": "zhōng guó",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0478",
+    "hanzi": "中间",
+    "pinyin": "zhōng jiān",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0479",
+    "hanzi": "中文",
+    "pinyin": "zhōng wén",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0480",
+    "hanzi": "中午",
+    "pinyin": "zhōng wǔ",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0481",
+    "hanzi": "中学",
+    "pinyin": "zhōng xué",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0482",
+    "hanzi": "中学生",
+    "pinyin": "zhōng xué shēng",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0483",
+    "hanzi": "重",
+    "pinyin": "zhòng",
+    "level": 1,
+    "pos": "Adj"
+  },
+  {
+    "id": "h1-0484",
+    "hanzi": "重要",
+    "pinyin": "zhòng yào",
+    "level": 1,
+    "pos": "Adj"
+  },
+  {
+    "id": "h1-0485",
+    "hanzi": "住",
+    "pinyin": "zhù",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0486",
+    "hanzi": "准备",
+    "pinyin": "zhǔn bèi",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0487",
+    "hanzi": "桌子",
+    "pinyin": "zhuō zi",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0488",
+    "hanzi": "字",
+    "pinyin": "zì",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0489",
+    "hanzi": "子",
+    "pinyin": "zi",
+    "level": 1,
+    "pos": "Suffix"
+  },
+  {
+    "id": "h1-0490",
+    "hanzi": "走",
+    "pinyin": "zǒu",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0491",
+    "hanzi": "走路",
+    "pinyin": "zǒu lù",
+    "level": 1
+  },
+  {
+    "id": "h1-0492",
+    "hanzi": "最",
+    "pinyin": "zuì",
+    "level": 1,
+    "pos": "Adv"
+  },
+  {
+    "id": "h1-0493",
+    "hanzi": "最好",
+    "pinyin": "zuì hǎo",
+    "level": 1,
+    "pos": "Adv"
+  },
+  {
+    "id": "h1-0494",
+    "hanzi": "最后",
+    "pinyin": "zuì hòu",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0495",
+    "hanzi": "昨天",
+    "pinyin": "zuó tiān",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0496",
+    "hanzi": "左",
+    "pinyin": "zuǒ",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0497",
+    "hanzi": "左边",
+    "pinyin": "zuǒ bian",
+    "level": 1,
+    "pos": "N"
+  },
+  {
+    "id": "h1-0498",
+    "hanzi": "坐",
+    "pinyin": "zuò",
+    "level": 1,
+    "pos": "V"
+  },
+  {
+    "id": "h1-0499",
+    "hanzi": "坐下",
+    "pinyin": "zuò xia",
+    "level": 1
+  },
+  {
+    "id": "h1-0500",
+    "hanzi": "做",
+    "pinyin": "zuò",
+    "level": 1,
+    "pos": "V"
+  }
+]
