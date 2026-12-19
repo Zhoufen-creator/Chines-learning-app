@@ -115,5 +115,43 @@
       "Số đếm + 个 + danh từ: 七个同学. Trước lượng từ và trước 百 dùng 两 thay cho 二: 两个老师, 两百个老师. Số ghép: 二十一 là 21, 一百零五 là 105, số 0 ở giữa đọc là 零.",
       "Nói tuổi bằng số + 岁, không cần 是: 我二十岁。 Hỏi bạn đồng lứa dùng 你多大？ Cũng dùng 大 để so tuổi: 我大你一岁 (tôi hơn bạn một tuổi)."
     ]
+  },
+  {
+    "id": "h1-l04",
+    "level": 1,
+    "order": 4,
+    "title": "Gia đình của tôi",
+    "topic": "Gia đình",
+    "mapStop": "什刹海",
+    "wordIds": [
+      "h1-0004",
+      "h1-0224",
+      "h1-0118",
+      "h1-0178",
+      "h1-0074",
+      "h1-0237",
+      "h1-0424",
+      "h1-0260",
+      "h1-0169",
+      "h1-0171",
+      "h1-0170",
+      "h1-0097",
+      "h1-0277",
+      "h1-0135",
+      "h1-0284",
+      "h1-0145",
+      "h1-0455",
+      "h1-0456",
+      "h1-0001",
+      "h1-0400",
+      "h1-0005",
+      "h1-0157"
+    ],
+    "dialogueId": "h1-d04",
+    "grammarNotes": [
+      "和 nối hai danh từ ngang hàng: 哥哥和姐姐. Khi đếm người trong nhà dùng 有 + số + 个 + 人: 我家有五个人. Với người thân thiết, 的 thường được bỏ: 我家, 我妹妹.",
+      "在 chỉ nơi chốn, đứng trước địa điểm: 他们在越南, 我的朋友在北京. 在家 nghĩa là \"ở nhà\" và 回家 là \"về nhà\". Phủ định đặt 不 trước 在: 他不在家.",
+      "想 vừa là \"nhớ\" vừa là \"muốn\": 我想爸爸 (tôi nhớ bố), 我想回家 (tôi muốn về nhà). 爱 là \"yêu, thương\": 我爱我的家人. 吧 ở cuối câu để gợi ý nhẹ nhàng: 我们回家吧！"
+    ]
   }
 ]

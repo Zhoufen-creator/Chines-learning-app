@@ -1144,5 +1144,386 @@
     },
     "mnemonic": "Bộ 人 (người) cùng một nét dọc: một cá thể, một đơn vị.",
     "reviewed": false
+  },
+  {
+    "id": "h1-0004",
+    "hanzi": "爸爸",
+    "pinyin": "bà ba",
+    "tones": [4, 0],
+    "hanViet": "bả bả",
+    "meaningVi": ["bố", "ba"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我爸爸是老师。",
+      "pinyin": "Wǒ bà ba shì lǎo shī.",
+      "vi": "Bố tôi là giáo viên."
+    },
+    "emoji": "👨",
+    "mnemonic": "父 (cha) ở trên, 巴 ở dưới: người cha đứng trên cao che chở cả nhà. Lặp 爸爸 như tiếng bập bẹ gọi \"ba ba\".",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0224",
+    "hanzi": "妈妈",
+    "pinyin": "mā ma",
+    "tones": [1, 0],
+    "hanViet": "ma ma",
+    "meaningVi": ["mẹ", "má"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我妈妈是中国人。",
+      "pinyin": "Wǒ mā ma shì Zhōng guó rén.",
+      "vi": "Mẹ tôi là người Trung Quốc."
+    },
+    "emoji": "👩",
+    "mnemonic": "Bộ 女 (phụ nữ) + 马 (ngựa, đọc \"mǎ\" gần giống \"mā\"): người phụ nữ chăm lo cả nhà.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0118",
+    "hanzi": "哥哥",
+    "pinyin": "gē ge",
+    "tones": [1, 0],
+    "hanViet": "ca ca",
+    "meaningVi": ["anh trai", "anh"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我有两个哥哥。",
+      "pinyin": "Wǒ yǒu liǎng gè gē ge.",
+      "vi": "Tôi có hai người anh trai."
+    },
+    "mnemonic": "哥 gồm hai chữ 可 chồng lên nhau: anh lớn \"hơn một bậc\", lặp 哥哥 cho thân mật.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0178",
+    "hanzi": "姐姐",
+    "pinyin": "jiě jie",
+    "tones": [3, 0],
+    "hanViet": "tỷ tỷ",
+    "meaningVi": ["chị gái", "chị"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我姐姐是大学生。",
+      "pinyin": "Wǒ jiě jie shì dà xué shēng.",
+      "vi": "Chị gái tôi là sinh viên."
+    },
+    "mnemonic": "Bộ 女 (phụ nữ) + 且: người con gái lớn trong nhà, gọi là chị.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0074",
+    "hanzi": "弟弟",
+    "pinyin": "dì di",
+    "tones": [4, 0],
+    "hanViet": "đệ đệ",
+    "meaningVi": ["em trai"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我弟弟十岁。",
+      "pinyin": "Wǒ dì di shí suì.",
+      "vi": "Em trai tôi mười tuổi."
+    },
+    "mnemonic": "弟 giống cái thang nhiều bậc nối nhau: em trai đi sau anh, bước theo từng bậc.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0237",
+    "hanzi": "妹妹",
+    "pinyin": "mèi mei",
+    "tones": [4, 0],
+    "hanViet": "muội muội",
+    "meaningVi": ["em gái"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "你有妹妹吗？",
+      "pinyin": "Nǐ yǒu mèi mei ma?",
+      "vi": "Bạn có em gái không?"
+    },
+    "mnemonic": "Bộ 女 (phụ nữ) + 未 (chưa): cô gái \"chưa lớn\", tức em gái.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0424",
+    "hanzi": "爷爷",
+    "pinyin": "yé ye",
+    "tones": [2, 0],
+    "hanViet": "da da",
+    "meaningVi": ["ông nội", "ông"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我爷爷八十岁。",
+      "pinyin": "Wǒ yé ye bā shí suì.",
+      "vi": "Ông nội tôi tám mươi tuổi."
+    },
+    "emoji": "👴",
+    "mnemonic": "Phần trên là 父 (cha): ông là \"cha của cha\", nên lặp 爷爷.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0260",
+    "hanzi": "奶奶",
+    "pinyin": "nǎi nai",
+    "tones": [3, 0],
+    "hanViet": "nãi nãi",
+    "meaningVi": ["bà nội", "bà"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我奶奶很爱我。",
+      "pinyin": "Wǒ nǎi nai hěn ài wǒ.",
+      "vi": "Bà nội rất thương tôi."
+    },
+    "emoji": "👵",
+    "mnemonic": "Bộ 女 (phụ nữ) + 乃: người phụ nữ lớn tuổi từng cho cháu bú sữa, nên 奶 còn có nghĩa là sữa.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0169",
+    "hanzi": "家",
+    "pinyin": "jiā",
+    "tones": [1],
+    "hanViet": "gia",
+    "meaningVi": ["nhà", "gia đình"],
+    "pos": "N/M",
+    "level": 1,
+    "example": {
+      "zh": "你家有几个人？",
+      "pinyin": "Nǐ jiā yǒu jǐ gè rén?",
+      "vi": "Nhà bạn có mấy người?"
+    },
+    "emoji": "🏠",
+    "mnemonic": "Mái nhà 宀 che trên con heo 豕: ngày xưa nhà nào cũng nuôi heo, có heo là có nhà.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0171",
+    "hanzi": "家人",
+    "pinyin": "jiā rén",
+    "tones": [1, 2],
+    "hanViet": "gia nhân",
+    "meaningVi": ["người nhà", "thành viên gia đình"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "你的家人好吗？",
+      "pinyin": "Nǐ de jiā rén hǎo ma?",
+      "vi": "Người nhà của bạn có khỏe không?"
+    },
+    "emoji": "👨‍👩‍👧‍👦",
+    "mnemonic": "家 (nhà) + 人 (người): những người trong nhà.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0170",
+    "hanzi": "家里",
+    "pinyin": "jiā li",
+    "tones": [1, 0],
+    "hanViet": "gia lý",
+    "meaningVi": ["trong nhà"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "他家里有三个人。",
+      "pinyin": "Tā jiā li yǒu sān gè rén.",
+      "vi": "Nhà anh ấy có ba người."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0097",
+    "hanzi": "儿子",
+    "pinyin": "ér zi",
+    "tones": [2, 0],
+    "hanViet": "nhi tử",
+    "meaningVi": ["con trai"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "他有一个儿子。",
+      "pinyin": "Tā yǒu yī gè ér zi.",
+      "vi": "Anh ấy có một con trai."
+    },
+    "emoji": "👦",
+    "mnemonic": "儿 là hình đứa bé có đầu to, chân nhỏ; 子 cũng là hình em bé: con trai trong nhà.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0277",
+    "hanzi": "女儿",
+    "pinyin": "nǚ ér",
+    "tones": [3, 2],
+    "hanViet": "nữ nhi",
+    "meaningVi": ["con gái"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "她有两个女儿。",
+      "pinyin": "Tā yǒu liǎng gè nǚ ér.",
+      "vi": "Cô ấy có hai con gái."
+    },
+    "emoji": "👧",
+    "mnemonic": "女 (người con gái) + 儿 (đứa trẻ): đứa trẻ là con gái.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0135",
+    "hanzi": "孩子",
+    "pinyin": "hái zi",
+    "tones": [2, 0],
+    "hanViet": "hài tử",
+    "meaningVi": ["đứa trẻ", "con cái"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我有两个孩子。",
+      "pinyin": "Wǒ yǒu liǎng gè hái zi.",
+      "vi": "Tôi có hai đứa con."
+    },
+    "emoji": "🧒",
+    "mnemonic": "Bộ 子 (đứa bé) + 亥: một em bé nhỏ, nên 孩子 là trẻ con.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0284",
+    "hanzi": "朋友",
+    "pinyin": "péng you",
+    "tones": [2, 0],
+    "hanViet": "bằng hữu",
+    "meaningVi": ["bạn bè", "bạn"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "他是我的朋友。",
+      "pinyin": "Tā shì wǒ de péng you.",
+      "vi": "Anh ấy là bạn của tôi."
+    },
+    "emoji": "🧑‍🤝‍🧑",
+    "mnemonic": "朋 là hai chữ 月 (trăng) đứng cạnh nhau như hai người bạn sánh vai; 友 là hai bàn tay (又) nắm lấy nhau.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0145",
+    "hanzi": "和",
+    "pinyin": "hé",
+    "tones": [2],
+    "hanViet": "hòa",
+    "meaningVi": ["và", "với", "cùng"],
+    "pos": "Prep/Conj",
+    "level": 1,
+    "example": {
+      "zh": "我和你都是同学。",
+      "pinyin": "Wǒ hé nǐ dōu shì tóng xué.",
+      "vi": "Tôi và bạn đều là bạn học."
+    },
+    "mnemonic": "Bộ 禾 (lúa) + 口 (miệng): cùng nhau ăn cơm thì hòa thuận, nên 和 là \"cùng, và\".",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0455",
+    "hanzi": "在",
+    "pinyin": "zài",
+    "tones": [4],
+    "hanViet": "tại",
+    "meaningVi": ["ở", "đang", "tại"],
+    "pos": "V/Prep/Adv",
+    "level": 1,
+    "example": {
+      "zh": "我的朋友在北京。",
+      "pinyin": "Wǒ de péng you zài Běi jīng.",
+      "vi": "Bạn của tôi ở Bắc Kinh."
+    },
+    "mnemonic": "Bộ 土 (đất) ở dưới: đứng trên mảnh đất này, nghĩa là \"ở tại\" đây.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0456",
+    "hanzi": "在家",
+    "pinyin": "zài jiā",
+    "tones": [4, 1],
+    "hanViet": "tại gia",
+    "meaningVi": ["ở nhà"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "爸爸妈妈都在家。",
+      "pinyin": "Bà ba mā ma dōu zài jiā.",
+      "vi": "Bố mẹ đều ở nhà."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0001",
+    "hanzi": "爱",
+    "pinyin": "ài",
+    "tones": [4],
+    "hanViet": "ái",
+    "meaningVi": ["yêu", "thương", "thích"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我爱我的妈妈。",
+      "pinyin": "Wǒ ài wǒ de mā ma.",
+      "vi": "Tôi yêu mẹ của tôi."
+    },
+    "mnemonic": "爱 có 友 (bạn bè) ở dưới: tình yêu bắt đầu từ sự thân thiết, che chở bằng cánh tay 爪 ở trên.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0400",
+    "hanzi": "想",
+    "pinyin": "xiǎng",
+    "tones": [3],
+    "hanViet": "tưởng",
+    "meaningVi": ["nhớ", "muốn", "nghĩ"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我很想你。",
+      "pinyin": "Wǒ hěn xiǎng nǐ.",
+      "vi": "Tôi rất nhớ bạn."
+    },
+    "mnemonic": "相 (nhìn nhau) trên 心 (tim): nhìn mà trong tim cứ nghĩ, nên là nhớ.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0005",
+    "hanzi": "吧",
+    "pinyin": "ba",
+    "tones": [0],
+    "hanViet": "",
+    "meaningVi": ["nhé", "nào", "đúng không (trợ từ)"],
+    "pos": "Aux",
+    "level": 1,
+    "example": {
+      "zh": "你是老师吧？",
+      "pinyin": "Nǐ shì lǎo shī ba?",
+      "vi": "Bạn là giáo viên đúng không?"
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0157",
+    "hanzi": "回家",
+    "pinyin": "huí jiā",
+    "tones": [2, 1],
+    "hanViet": "hồi gia",
+    "meaningVi": ["về nhà"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我想回家。",
+      "pinyin": "Wǒ xiǎng huí jiā.",
+      "vi": "Tôi muốn về nhà."
+    },
+    "mnemonic": "回 là hình xoáy tròn đi rồi quay lại chỗ cũ: đi một vòng rồi về nhà.",
+    "reviewed": false
   }
 ]

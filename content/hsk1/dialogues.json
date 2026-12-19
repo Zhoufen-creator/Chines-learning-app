@@ -259,5 +259,98 @@
       }
     ],
     "properNouns": ["未名湖"]
+  },
+  {
+    "id": "h1-d04",
+    "episode": 4,
+    "title": "Gia đình của tôi",
+    "characters": ["minh", "xiaowang"],
+    "lines": [
+      {
+        "speaker": "xiaowang",
+        "zh": "阿明，这是什刹海。",
+        "pinyin": "Ā Míng, zhè shì Shí chà Hǎi.",
+        "vi": "A Minh, đây là hồ Thập Sát."
+      },
+      {
+        "speaker": "minh",
+        "zh": "什刹海很好！小王，你家里有几个人？",
+        "pinyin": "Shí chà Hǎi hěn hǎo! Xiǎo Wáng, nǐ jiā li yǒu jǐ gè rén?",
+        "vi": "Hồ Thập Sát đẹp quá! Tiểu Vương, nhà bạn có mấy người?"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "我家有五个人：爸爸、妈妈、哥哥、姐姐和我。",
+        "pinyin": "Wǒ jiā yǒu wǔ gè rén: bà ba, mā ma, gē ge, jiě jie hé wǒ.",
+        "vi": "Nhà tớ có năm người: bố, mẹ, anh trai, chị gái và tớ."
+      },
+      {
+        "speaker": "minh",
+        "zh": "你有哥哥和姐姐，很好！我没有哥哥，也没有姐姐。",
+        "pinyin": "Nǐ yǒu gē ge hé jiě jie, hěn hǎo! Wǒ méi yǒu gē ge, yě méi yǒu jiě jie.",
+        "vi": "Bạn có anh trai và chị gái, tuyệt quá! Mình không có anh trai, cũng không có chị gái."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "你有弟弟和妹妹吗？",
+        "pinyin": "Nǐ yǒu dì di hé mèi mei ma?",
+        "vi": "Bạn có em trai và em gái không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "我有一个妹妹，没有弟弟。我妹妹十岁。",
+        "pinyin": "Wǒ yǒu yī gè mèi mei, méi yǒu dì di. Wǒ mèi mei shí suì.",
+        "vi": "Mình có một em gái, không có em trai. Em gái mình mười tuổi."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "你爸爸妈妈在越南吗？",
+        "pinyin": "Nǐ bà ba mā ma zài Yuè nán ma?",
+        "vi": "Bố mẹ bạn ở Việt Nam à?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "在，他们在家。爷爷奶奶也在家。",
+        "pinyin": "Zài, tā men zài jiā. Yé ye nǎi nai yě zài jiā.",
+        "vi": "Ừ, bố mẹ mình ở nhà. Ông bà cũng ở nhà."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "你想家吗？",
+        "pinyin": "Nǐ xiǎng jiā ma?",
+        "vi": "Bạn nhớ nhà không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "想！我爱我的家人。我想爸爸，也想妈妈。",
+        "pinyin": "Xiǎng! Wǒ ài wǒ de jiā rén. Wǒ xiǎng bà ba, yě xiǎng mā ma.",
+        "vi": "Nhớ chứ! Mình yêu gia đình mình. Mình nhớ bố, cũng nhớ mẹ."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "你在北京有朋友，我是你的朋友！",
+        "pinyin": "Nǐ zài Běi jīng yǒu péng you, wǒ shì nǐ de péng you!",
+        "vi": "Bạn ở Bắc Kinh có bạn mà, tớ là bạn của bạn!"
+      },
+      {
+        "speaker": "minh",
+        "zh": "谢谢你，小王！",
+        "pinyin": "Xiè xie nǐ, Xiǎo Wáng!",
+        "vi": "Cảm ơn bạn, Tiểu Vương!"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "不客气。我们回家吧！",
+        "pinyin": "Bù kè qì. Wǒ men huí jiā ba!",
+        "vi": "Không có gì. Tụi mình về nhà nhé!"
+      },
+      {
+        "speaker": "minh",
+        "zh": "好，回家！",
+        "pinyin": "Hǎo, huí jiā!",
+        "vi": "Ừ, về nhà thôi!"
+      }
+    ],
+    "properNouns": ["什刹海", "越南"]
   }
 ]
