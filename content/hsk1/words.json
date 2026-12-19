@@ -1,0 +1,397 @@
+[
+  {
+    "id": "h1-0271",
+    "hanzi": "你",
+    "pinyin": "nǐ",
+    "tones": [3],
+    "hanViet": "nhĩ",
+    "meaningVi": ["bạn", "anh/chị/em (ngôi thứ hai)"],
+    "pos": "Pron",
+    "level": 1,
+    "example": {
+      "zh": "你是老师吗？",
+      "pinyin": "Nǐ shì lǎo shī ma?",
+      "vi": "Bạn là giáo viên phải không?"
+    },
+    "mnemonic": "Bộ 亻(người) bên trái: 你 là \"người đối diện\" đang nói chuyện với bạn.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0274",
+    "hanzi": "您",
+    "pinyin": "nín",
+    "tones": [2],
+    "hanViet": "",
+    "meaningVi": ["ngài", "ông/bà (cách nói lịch sự)"],
+    "pos": "Pron",
+    "level": 1,
+    "example": {
+      "zh": "老师，您好！",
+      "pinyin": "Lǎo shī, nín hǎo!",
+      "vi": "Chào thầy/cô ạ!"
+    },
+    "mnemonic": "您 là 你 thêm 心 (tim): xưng hô kính trọng, nói từ trái tim.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0380",
+    "hanzi": "我",
+    "pinyin": "wǒ",
+    "tones": [3],
+    "hanViet": "ngã",
+    "meaningVi": ["tôi", "mình"],
+    "pos": "Pron",
+    "level": 1,
+    "example": {
+      "zh": "我是学生。",
+      "pinyin": "Wǒ shì xué sheng.",
+      "vi": "Tôi là học sinh."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0354",
+    "hanzi": "他",
+    "pinyin": "tā",
+    "tones": [1],
+    "hanViet": "tha",
+    "meaningVi": ["anh ấy", "ông ấy", "cậu ấy"],
+    "pos": "Pron",
+    "level": 1,
+    "example": {
+      "zh": "他是我的朋友。",
+      "pinyin": "Tā shì wǒ de péng you.",
+      "vi": "Anh ấy là bạn của tôi."
+    },
+    "mnemonic": "Bộ 亻(người) + 也: 他 chỉ một người nam khác.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0356",
+    "hanzi": "她",
+    "pinyin": "tā",
+    "tones": [1],
+    "hanViet": "tha",
+    "meaningVi": ["cô ấy", "chị ấy", "bà ấy"],
+    "pos": "Pron",
+    "level": 1,
+    "example": {
+      "zh": "她是我的老师。",
+      "pinyin": "Tā shì wǒ de lǎo shī.",
+      "vi": "Cô ấy là giáo viên của tôi."
+    },
+    "mnemonic": "Bộ 女(nữ) + 也: 她 chỉ một người nữ.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0272",
+    "hanzi": "你们",
+    "pinyin": "nǐ men",
+    "tones": [3, 0],
+    "hanViet": "nhĩ môn",
+    "meaningVi": ["các bạn", "các anh/chị"],
+    "pos": "Pron",
+    "level": 1,
+    "example": {
+      "zh": "你们好！",
+      "pinyin": "Nǐ men hǎo!",
+      "vi": "Chào các bạn!"
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0381",
+    "hanzi": "我们",
+    "pinyin": "wǒ men",
+    "tones": [3, 0],
+    "hanViet": "ngã môn",
+    "meaningVi": ["chúng tôi", "chúng ta"],
+    "pos": "Pron",
+    "level": 1,
+    "example": {
+      "zh": "我们都是学生。",
+      "pinyin": "Wǒ men dōu shì xué sheng.",
+      "vi": "Chúng tôi đều là học sinh."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0355",
+    "hanzi": "他们",
+    "pinyin": "tā men",
+    "tones": [1, 0],
+    "hanViet": "tha môn",
+    "meaningVi": ["họ", "các anh ấy"],
+    "pos": "Pron",
+    "level": 1,
+    "example": {
+      "zh": "他们都很好。",
+      "pinyin": "Tā men dōu hěn hǎo.",
+      "vi": "Họ đều rất tốt."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0357",
+    "hanzi": "她们",
+    "pinyin": "tā men",
+    "tones": [1, 0],
+    "hanViet": "tha môn",
+    "meaningVi": ["họ (nhóm toàn nữ)", "các cô ấy"],
+    "pos": "Pron",
+    "level": 1,
+    "example": {
+      "zh": "她们也是老师。",
+      "pinyin": "Tā men yě shì lǎo shī.",
+      "vi": "Họ cũng là giáo viên."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0241",
+    "hanzi": "们",
+    "pinyin": "men",
+    "tones": [0],
+    "hanViet": "môn",
+    "meaningVi": ["(hậu tố chỉ số nhiều cho người)"],
+    "pos": "Suffix",
+    "level": 1,
+    "example": {
+      "zh": "老师们好！",
+      "pinyin": "Lǎo shī men hǎo!",
+      "vi": "Chào các thầy cô!"
+    },
+    "mnemonic": "Bộ 亻(người) + 门 (cửa): nhiều người đứng ở cửa, nghĩa là số nhiều.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0138",
+    "hanzi": "好",
+    "pinyin": "hǎo",
+    "tones": [3],
+    "hanViet": "hảo",
+    "meaningVi": ["tốt", "khỏe", "ổn"],
+    "pos": "Adj",
+    "level": 1,
+    "example": {
+      "zh": "你好！我是阿明。",
+      "pinyin": "Nǐ hǎo! Wǒ shì Ā Míng.",
+      "vi": "Xin chào! Tôi là Minh."
+    },
+    "mnemonic": "女 (phụ nữ) + 子 (đứa con): người mẹ có con thì thấy \"tốt\", hạnh phúc.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0146",
+    "hanzi": "很",
+    "pinyin": "hěn",
+    "tones": [3],
+    "hanViet": "ngận",
+    "meaningVi": ["rất", "lắm"],
+    "pos": "Adv",
+    "level": 1,
+    "example": {
+      "zh": "我很好。",
+      "pinyin": "Wǒ hěn hǎo.",
+      "vi": "Tôi rất khỏe."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0227",
+    "hanzi": "吗",
+    "pinyin": "ma",
+    "tones": [0],
+    "hanViet": "",
+    "meaningVi": ["à?", "không? (trợ từ nghi vấn)"],
+    "pos": "Aux",
+    "level": 1,
+    "example": {
+      "zh": "你是学生吗？",
+      "pinyin": "Nǐ shì xué sheng ma?",
+      "vi": "Bạn là học sinh phải không?"
+    },
+    "mnemonic": "Bộ 口 (miệng) + 马: có miệng hỏi thì cuối câu thêm 吗.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0269",
+    "hanzi": "呢",
+    "pinyin": "ne",
+    "tones": [0],
+    "hanViet": "",
+    "meaningVi": ["còn... thì sao?", "nhé (trợ từ)"],
+    "pos": "Aux",
+    "level": 1,
+    "example": {
+      "zh": "我很好，你呢？",
+      "pinyin": "Wǒ hěn hǎo, nǐ ne?",
+      "vi": "Tôi rất khỏe, còn bạn thì sao?"
+    },
+    "mnemonic": "Bộ 口 (miệng) bên trái: từ dùng để hỏi lại ở cuối câu.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0337",
+    "hanzi": "是",
+    "pinyin": "shì",
+    "tones": [4],
+    "hanViet": "thị",
+    "meaningVi": ["là"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "他是中国人。",
+      "pinyin": "Tā shì Zhōng guó rén.",
+      "vi": "Anh ấy là người Trung Quốc."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0034",
+    "hanzi": "不",
+    "pinyin": "bù",
+    "tones": [4],
+    "hanViet": "bất",
+    "meaningVi": ["không"],
+    "pos": "Adv",
+    "level": 1,
+    "example": {
+      "zh": "我不是老师。",
+      "pinyin": "Wǒ bù shì lǎo shī.",
+      "vi": "Tôi không phải là giáo viên."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0425",
+    "hanzi": "也",
+    "pinyin": "yě",
+    "tones": [3],
+    "hanViet": "dã",
+    "meaningVi": ["cũng"],
+    "pos": "Adv",
+    "level": 1,
+    "example": {
+      "zh": "我也是学生。",
+      "pinyin": "Wǒ yě shì xué sheng.",
+      "vi": "Tôi cũng là học sinh."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0089",
+    "hanzi": "都",
+    "pinyin": "dōu",
+    "tones": [1],
+    "hanViet": "đô",
+    "meaningVi": ["đều", "tất cả"],
+    "pos": "Adv",
+    "level": 1,
+    "example": {
+      "zh": "我们都很好。",
+      "pinyin": "Wǒ men dōu hěn hǎo.",
+      "vi": "Chúng tôi đều rất khỏe."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0410",
+    "hanzi": "谢谢",
+    "pinyin": "xiè xie",
+    "tones": [4, 0],
+    "hanViet": "tạ tạ",
+    "meaningVi": ["cảm ơn"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "谢谢你！",
+      "pinyin": "Xiè xie nǐ!",
+      "vi": "Cảm ơn bạn!"
+    },
+    "mnemonic": "Bộ 讠(lời nói) + 射: lời nói gửi đi để cảm ơn.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0032",
+    "hanzi": "不客气",
+    "pinyin": "bù kè qì",
+    "tones": [4, 4, 4],
+    "hanViet": "bất khách khí",
+    "meaningVi": ["đừng khách sáo", "không có gì"],
+    "pos": "Expr",
+    "level": 1,
+    "example": {
+      "zh": "谢谢！——不客气。",
+      "pinyin": "Xiè xie! —— Bù kè qì.",
+      "vi": "Cảm ơn! — Không có gì."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0093",
+    "hanzi": "对不起",
+    "pinyin": "duì bu qǐ",
+    "tones": [4, 0, 3],
+    "hanViet": "đối bất khởi",
+    "meaningVi": ["xin lỗi", "có lỗi"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "对不起，老师！",
+      "pinyin": "Duì bu qǐ, lǎo shī!",
+      "vi": "Xin lỗi thầy/cô!"
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0233",
+    "hanzi": "没关系",
+    "pinyin": "méi guān xi",
+    "tones": [2, 1, 0],
+    "hanViet": "một quan hệ",
+    "meaningVi": ["không sao", "không có gì"],
+    "pos": "Expr",
+    "level": 1,
+    "example": {
+      "zh": "对不起！——没关系。",
+      "pinyin": "Duì bu qǐ! —— Méi guān xi.",
+      "vi": "Xin lỗi! — Không sao đâu."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0454",
+    "hanzi": "再见",
+    "pinyin": "zài jiàn",
+    "tones": [4, 4],
+    "hanViet": "tái kiến",
+    "meaningVi": ["tạm biệt", "hẹn gặp lại"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "老师，再见！",
+      "pinyin": "Lǎo shī, zài jiàn!",
+      "vi": "Chào tạm biệt thầy/cô!"
+    },
+    "mnemonic": "见 là 目 (mắt) trên đôi chân: đi tới và nhìn thấy nhau; 再 là \"lại một lần nữa\".",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0299",
+    "hanzi": "请问",
+    "pinyin": "qǐng wèn",
+    "tones": [3, 4],
+    "hanViet": "thỉnh vấn",
+    "meaningVi": ["xin hỏi", "cho tôi hỏi"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "请问，你是老师吗？",
+      "pinyin": "Qǐng wèn, nǐ shì lǎo shī ma?",
+      "vi": "Xin hỏi, bạn là giáo viên phải không?"
+    },
+    "mnemonic": "问 là 门 (cửa) + 口 (miệng): đứng ở cửa mở miệng hỏi.",
+    "reviewed": false
+  }
+]

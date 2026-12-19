@@ -1,0 +1,42 @@
+[
+  {
+    "id": "h1-l01",
+    "level": 1,
+    "order": 1,
+    "title": "Xin chào, Bắc Kinh!",
+    "topic": "Chào hỏi",
+    "mapStop": "首都国际机场",
+    "wordIds": [
+      "h1-0271",
+      "h1-0274",
+      "h1-0380",
+      "h1-0354",
+      "h1-0356",
+      "h1-0272",
+      "h1-0381",
+      "h1-0355",
+      "h1-0357",
+      "h1-0241",
+      "h1-0138",
+      "h1-0146",
+      "h1-0227",
+      "h1-0269",
+      "h1-0337",
+      "h1-0034",
+      "h1-0425",
+      "h1-0089",
+      "h1-0410",
+      "h1-0032",
+      "h1-0093",
+      "h1-0233",
+      "h1-0454",
+      "h1-0299"
+    ],
+    "dialogueId": "h1-d01",
+    "grammarNotes": [
+      "Câu với 是: A 是 B nghĩa là \"A là B\", ví dụ 我是阿明. Phủ định thêm 不 trước 是: 我不是老师.",
+      "Hỏi có/không bằng 吗: thêm 吗 vào cuối câu trần thuật, ví dụ 你是小王吗？ Hỏi lại cùng chủ đề dùng 呢: 我很好，你呢？",
+      "很 đứng trước tính từ: 我很好. 也 và 都 đứng trước động từ hoặc tính từ: 我也很好, 我们都很好; khi dùng cùng nhau thì 也 đứng trước 都."
+    ]
+  }
+]

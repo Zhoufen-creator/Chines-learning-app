@@ -1,0 +1,89 @@
+[
+  {
+    "id": "h1-d01",
+    "episode": 1,
+    "title": "Xin chào, Bắc Kinh!",
+    "characters": ["minh", "xiaowang"],
+    "lines": [
+      {
+        "speaker": "minh",
+        "zh": "你好！请问，你是小王吗？",
+        "pinyin": "Nǐ hǎo! Qǐng wèn, nǐ shì Xiǎo Wáng ma?",
+        "vi": "Xin chào! Xin hỏi, bạn là Tiểu Vương phải không?"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "是，我是小王。你是阿明吗？",
+        "pinyin": "Shì, wǒ shì Xiǎo Wáng. Nǐ shì Ā Míng ma?",
+        "vi": "Đúng, tớ là Tiểu Vương. Bạn là A Minh phải không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "是！我是阿明。你好！",
+        "pinyin": "Shì! Wǒ shì Ā Míng. Nǐ hǎo!",
+        "vi": "Đúng! Mình là A Minh. Chào bạn!"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "你好！你好吗？",
+        "pinyin": "Nǐ hǎo! Nǐ hǎo ma?",
+        "vi": "Chào bạn! Bạn khỏe không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "我很好。你呢？",
+        "pinyin": "Wǒ hěn hǎo. Nǐ ne?",
+        "vi": "Mình rất khỏe. Còn bạn?"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "我也很好。我们都很好！",
+        "pinyin": "Wǒ yě hěn hǎo. Wǒ men dōu hěn hǎo!",
+        "vi": "Tớ cũng rất khỏe. Hai đứa mình đều khỏe!"
+      },
+      {
+        "speaker": "minh",
+        "zh": "谢谢你！",
+        "pinyin": "Xiè xie nǐ!",
+        "vi": "Cảm ơn bạn!"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "不客气。",
+        "pinyin": "Bù kè qì.",
+        "vi": "Không có gì."
+      },
+      {
+        "speaker": "minh",
+        "zh": "对不起！",
+        "pinyin": "Duì bu qǐ!",
+        "vi": "Xin lỗi nhé!"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "没关系！",
+        "pinyin": "Méi guān xi!",
+        "vi": "Không sao đâu!"
+      },
+      {
+        "speaker": "minh",
+        "zh": "请问，北京好吗？",
+        "pinyin": "Qǐng wèn, Běi jīng hǎo ma?",
+        "vi": "Xin hỏi, Bắc Kinh có tốt không?"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "北京很好！",
+        "pinyin": "Běi jīng hěn hǎo!",
+        "vi": "Bắc Kinh rất tuyệt!"
+      },
+      {
+        "speaker": "minh",
+        "zh": "你好，北京！",
+        "pinyin": "Nǐ hǎo, Běi jīng!",
+        "vi": "Xin chào, Bắc Kinh!"
+      }
+    ],
+    "properNouns": ["北京"]
+  }
+]
