@@ -13,7 +13,8 @@
     "validate:content": "tsx scripts/validate-content.ts",
     "build:content": "tsx scripts/build-content.ts",
     "build": "npm run build:content && vite build",
-    "check": "npm run lint && npm run typecheck && npm run test && npm run validate:content && npm run build"
+    "check": "npm run lint && npm run typecheck && npm run test && npm run validate:content && npm run build",
+    "test:e2e": "npm run build && playwright test"
   },
   "dependencies": {
     "react": "^19.3.1",
@@ -22,6 +23,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.66.1",
     "@tailwindcss/vite": "^4.3.5",
     "@testing-library/dom": "^10.4.2",
     "@testing-library/jest-dom": "^8.0.0",
