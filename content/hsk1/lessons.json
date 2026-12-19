@@ -153,5 +153,44 @@
       "在 chỉ nơi chốn, đứng trước địa điểm: 他们在越南, 我的朋友在北京. 在家 nghĩa là \"ở nhà\" và 回家 là \"về nhà\". Phủ định đặt 不 trước 在: 他不在家.",
       "想 vừa là \"nhớ\" vừa là \"muốn\": 我想爸爸 (tôi nhớ bố), 我想回家 (tôi muốn về nhà). 爱 là \"yêu, thương\": 我爱我的家人. 吧 ở cuối câu để gợi ý nhẹ nhàng: 我们回家吧！"
     ]
+  },
+  {
+    "id": "h1-l05",
+    "level": 1,
+    "order": 5,
+    "title": "Hôm nay là ngày mấy?",
+    "topic": "Ngày tháng",
+    "mapStop": "景山公园",
+    "wordIds": [
+      "h1-0181",
+      "h1-0248",
+      "h1-0495",
+      "h1-0293",
+      "h1-0149",
+      "h1-0180",
+      "h1-0247",
+      "h1-0303",
+      "h1-0273",
+      "h1-0452",
+      "h1-0308",
+      "h1-0143",
+      "h1-0413",
+      "h1-0414",
+      "h1-0415",
+      "h1-0309",
+      "h1-0331",
+      "h1-0412",
+      "h1-0359",
+      "h1-0011",
+      "h1-0012",
+      "h1-0010",
+      "h1-0411"
+    ],
+    "dialogueId": "h1-d05",
+    "grammarNotes": [
+      "Ngày tháng đi từ lớn đến nhỏ: 年 → 月 → 号, ví dụ 十月八号. Hỏi bằng 今天是几月几号？ Thứ trong tuần là 星期 + số: 星期一, 星期二… 星期六; Chủ nhật là 星期天 hoặc 星期日. Hỏi: 今天星期几？",
+      "Từ chỉ thời gian như 昨天, 今天, 明天, 去年, 明年 đứng ngay sau chủ ngữ hoặc đầu câu, trước động từ, không cần giới từ: 去年我在家, 我明年想回家.",
+      "Với ngày tháng, thứ và tuổi, khẩu ngữ thường lược 是: 今天星期天, 我今年二十一岁. Muốn phủ định thì phải có 不是: 今天不是星期天."
+    ]
   }
 ]

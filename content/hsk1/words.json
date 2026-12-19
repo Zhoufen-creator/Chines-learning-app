@@ -1525,5 +1525,391 @@
     },
     "mnemonic": "回 là hình xoáy tròn đi rồi quay lại chỗ cũ: đi một vòng rồi về nhà.",
     "reviewed": false
+  },
+  {
+    "id": "h1-0181",
+    "hanzi": "今天",
+    "pinyin": "jīn tiān",
+    "tones": [1, 1],
+    "hanViet": "kim thiên",
+    "meaningVi": ["hôm nay"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "今天我很高兴。",
+      "pinyin": "Jīn tiān wǒ hěn gāo xìng.",
+      "vi": "Hôm nay tôi rất vui."
+    },
+    "mnemonic": "今 như mái nhà che lấy khoảnh khắc hiện tại; 天 là 一 đặt trên 大: bầu trời trên đầu người. Hôm nay là ngày \"ngay bây giờ\".",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0248",
+    "hanzi": "明天",
+    "pinyin": "míng tiān",
+    "tones": [2, 1],
+    "hanViet": "minh thiên",
+    "meaningVi": ["ngày mai"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "明天你在家吗？",
+      "pinyin": "Míng tiān nǐ zài jiā ma?",
+      "vi": "Ngày mai bạn có ở nhà không?"
+    },
+    "mnemonic": "明 = 日 (mặt trời) + 月 (mặt trăng): trời sáng. Ngày mai là ngày trời sẽ sáng lên.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0495",
+    "hanzi": "昨天",
+    "pinyin": "zuó tiān",
+    "tones": [2, 1],
+    "hanViet": "tạc thiên",
+    "meaningVi": ["hôm qua"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "昨天我在家，爸爸妈妈也在家。",
+      "pinyin": "Zuó tiān wǒ zài jiā, bà ba mā ma yě zài jiā.",
+      "vi": "Hôm qua tôi ở nhà, bố mẹ cũng ở nhà."
+    },
+    "mnemonic": "昨 = 日 (ngày) + 乍 (vừa mới): ngày vừa mới qua là hôm qua.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0293",
+    "hanzi": "前天",
+    "pinyin": "qián tiān",
+    "tones": [2, 1],
+    "hanViet": "tiền thiên",
+    "meaningVi": ["hôm kia"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "前天是星期五。",
+      "pinyin": "Qián tiān shì xīng qī wǔ.",
+      "vi": "Hôm kia là thứ Sáu."
+    },
+    "mnemonic": "前 nghĩa là \"phía trước\": ngày ở phía trước hôm qua là hôm kia.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0149",
+    "hanzi": "后天",
+    "pinyin": "hòu tiān",
+    "tones": [4, 1],
+    "hanViet": "hậu thiên",
+    "meaningVi": ["ngày kia"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "后天我们在北京。",
+      "pinyin": "Hòu tiān wǒ men zài Běi jīng.",
+      "vi": "Ngày kia chúng tôi ở Bắc Kinh."
+    },
+    "mnemonic": "后 nghĩa là \"phía sau\": ngày ở phía sau ngày mai là ngày kia.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0180",
+    "hanzi": "今年",
+    "pinyin": "jīn nián",
+    "tones": [1, 2],
+    "hanViet": "kim niên",
+    "meaningVi": ["năm nay"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我今年二十岁。",
+      "pinyin": "Wǒ jīn nián èr shí suì.",
+      "vi": "Năm nay tôi hai mươi tuổi."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0247",
+    "hanzi": "明年",
+    "pinyin": "míng nián",
+    "tones": [2, 2],
+    "hanViet": "minh niên",
+    "meaningVi": ["sang năm", "năm sau"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "明年他想回家。",
+      "pinyin": "Míng nián tā xiǎng huí jiā.",
+      "vi": "Sang năm anh ấy muốn về nhà."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0303",
+    "hanzi": "去年",
+    "pinyin": "qù nián",
+    "tones": [4, 2],
+    "hanViet": "khứ niên",
+    "meaningVi": ["năm ngoái"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "去年我家有四个人。",
+      "pinyin": "Qù nián wǒ jiā yǒu sì gè rén.",
+      "vi": "Năm ngoái nhà tôi có bốn người."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0273",
+    "hanzi": "年",
+    "pinyin": "nián",
+    "tones": [2],
+    "hanViet": "niên",
+    "meaningVi": ["năm"],
+    "pos": "M",
+    "level": 1,
+    "example": {
+      "zh": "我一年没有回家。",
+      "pinyin": "Wǒ yī nián méi yǒu huí jiā.",
+      "vi": "Tôi một năm rồi chưa về nhà."
+    },
+    "mnemonic": "年 xưa vẽ người gánh bó lúa (禾) về nhà sau vụ mùa: một mùa lúa là một năm.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0452",
+    "hanzi": "月",
+    "pinyin": "yuè",
+    "tones": [4],
+    "hanViet": "nguyệt",
+    "meaningVi": ["tháng", "mặt trăng"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "一个月有三十天。",
+      "pinyin": "Yī gè yuè yǒu sān shí tiān.",
+      "vi": "Một tháng có ba mươi ngày."
+    },
+    "emoji": "🌙",
+    "mnemonic": "月 là hình mảnh trăng khuyết; mỗi vòng trăng tròn khuyết là một tháng.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0308",
+    "hanzi": "日",
+    "pinyin": "rì",
+    "tones": [4],
+    "hanViet": "nhật",
+    "meaningVi": ["ngày", "mặt trời"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "今天是十月八日。",
+      "pinyin": "Jīn tiān shì shí yuè bā rì.",
+      "vi": "Hôm nay là ngày 8 tháng 10."
+    },
+    "mnemonic": "日 là hình mặt trời; mỗi lần mặt trời mọc là một ngày. Dạng viết trang trọng của 号.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0143",
+    "hanzi": "号",
+    "pinyin": "hào",
+    "tones": [4],
+    "hanViet": "hiệu",
+    "meaningVi": ["ngày (trong tháng)", "số hiệu"],
+    "pos": "N/M",
+    "level": 1,
+    "example": {
+      "zh": "我的生日是三月五号。",
+      "pinyin": "Wǒ de shēng rì shì sān yuè wǔ hào.",
+      "vi": "Sinh nhật tôi là ngày 5 tháng 3."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0413",
+    "hanzi": "星期",
+    "pinyin": "xīng qī",
+    "tones": [1, 1],
+    "hanViet": "tinh kỳ",
+    "meaningVi": ["tuần", "thứ (trong tuần)"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "一个星期有七天。",
+      "pinyin": "Yī gè xīng qī yǒu qī tiān.",
+      "vi": "Một tuần có bảy ngày."
+    },
+    "mnemonic": "星 = 日 + 生: những đốm sáng nhỏ \"sinh\" ra trên trời là các vì sao.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0414",
+    "hanzi": "星期日",
+    "pinyin": "xīng qī rì",
+    "tones": [1, 1, 4],
+    "hanViet": "tinh kỳ nhật",
+    "meaningVi": ["Chủ nhật"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "星期日我们都在家。",
+      "pinyin": "Xīng qī rì wǒ men dōu zài jiā.",
+      "vi": "Chủ nhật chúng tôi đều ở nhà."
+    },
+    "mnemonic": "星期 (tuần) + 日 (ngày): ngày cuối tuần. Dạng hơi trang trọng của 星期天.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0415",
+    "hanzi": "星期天",
+    "pinyin": "xīng qī tiān",
+    "tones": [1, 1, 1],
+    "hanViet": "tinh kỳ thiên",
+    "meaningVi": ["Chủ nhật"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "星期天你想回家吗？",
+      "pinyin": "Xīng qī tiān nǐ xiǎng huí jiā ma?",
+      "vi": "Chủ nhật bạn có muốn về nhà không?"
+    },
+    "mnemonic": "Khẩu ngữ hay dùng 天 thay cho 日: 星期天 = 星期日.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0309",
+    "hanzi": "日期",
+    "pinyin": "rì qī",
+    "tones": [4, 1],
+    "hanViet": "nhật kỳ",
+    "meaningVi": ["ngày tháng", "ngày"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "今天的日期是十月八号。",
+      "pinyin": "Jīn tiān de rì qī shì shí yuè bā hào.",
+      "vi": "Ngày tháng hôm nay là mùng 8 tháng 10."
+    },
+    "mnemonic": "日 (ngày) + 期 (kỳ hạn): ngày đã định trên lịch.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0331",
+    "hanzi": "生日",
+    "pinyin": "shēng rì",
+    "tones": [1, 4],
+    "hanViet": "sinh nhật",
+    "meaningVi": ["sinh nhật"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "你的生日是几月几号？",
+      "pinyin": "Nǐ de shēng rì shì jǐ yuè jǐ hào?",
+      "vi": "Sinh nhật bạn là ngày mấy tháng mấy?"
+    },
+    "emoji": "🎂",
+    "mnemonic": "生 (sinh ra) + 日 (ngày): ngày bạn sinh ra là sinh nhật.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0412",
+    "hanzi": "新年",
+    "pinyin": "xīn nián",
+    "tones": [1, 2],
+    "hanViet": "tân niên",
+    "meaningVi": ["năm mới"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "新年我们都在家。",
+      "pinyin": "Xīn nián wǒ men dōu zài jiā.",
+      "vi": "Năm mới chúng tôi đều ở nhà."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0359",
+    "hanzi": "天",
+    "pinyin": "tiān",
+    "tones": [1],
+    "hanViet": "thiên",
+    "meaningVi": ["ngày", "trời"],
+    "pos": "N/M",
+    "level": 1,
+    "example": {
+      "zh": "我有两天在家。",
+      "pinyin": "Wǒ yǒu liǎng tiān zài jiā.",
+      "vi": "Tôi có hai ngày ở nhà."
+    },
+    "mnemonic": "天 = 一 đặt trên 大 (người dang tay): bầu trời nằm trên đầu người. Cũng là \"một ngày\" khi mặt trời đi hết bầu trời.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0011",
+    "hanzi": "半年",
+    "pinyin": "bàn nián",
+    "tones": [4, 2],
+    "hanViet": "bán niên",
+    "meaningVi": ["nửa năm"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "他在北京半年。",
+      "pinyin": "Tā zài Běi jīng bàn nián.",
+      "vi": "Anh ấy ở Bắc Kinh nửa năm."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0012",
+    "hanzi": "半天",
+    "pinyin": "bàn tiān",
+    "tones": [4, 1],
+    "hanViet": "bán thiên",
+    "meaningVi": ["nửa ngày"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我在家半天，想爸爸妈妈。",
+      "pinyin": "Wǒ zài jiā bàn tiān, xiǎng bà ba mā ma.",
+      "vi": "Tôi ở nhà nửa ngày, nhớ bố mẹ."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0010",
+    "hanzi": "半",
+    "pinyin": "bàn",
+    "tones": [4],
+    "hanViet": "bán",
+    "meaningVi": ["một nửa", "nửa"],
+    "pos": "Num",
+    "level": 1,
+    "example": {
+      "zh": "他有半个月不在家。",
+      "pinyin": "Tā yǒu bàn gè yuè bù zài jiā.",
+      "vi": "Anh ấy nửa tháng không ở nhà."
+    },
+    "mnemonic": "半 = 八 (chia ra) + 牛 (con bò): chia con bò làm đôi, mỗi bên là một nửa.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0411",
+    "hanzi": "新",
+    "pinyin": "xīn",
+    "tones": [1],
+    "hanViet": "tân",
+    "meaningVi": ["mới"],
+    "pos": "Adj",
+    "level": 1,
+    "example": {
+      "zh": "我有一个新朋友。",
+      "pinyin": "Wǒ yǒu yī gè xīn péng you.",
+      "vi": "Tôi có một người bạn mới."
+    },
+    "mnemonic": "新 = 亲 + 斤 (cái rìu): dùng rìu đốn cây để làm đồ mới.",
+    "reviewed": false
   }
 ]

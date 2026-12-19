@@ -352,5 +352,86 @@
       }
     ],
     "properNouns": ["什刹海", "越南"]
+  },
+  {
+    "id": "h1-d05",
+    "episode": 5,
+    "title": "Hôm nay là ngày mấy?",
+    "characters": ["minh", "xiaowang"],
+    "lines": [
+      {
+        "speaker": "xiaowang",
+        "zh": "阿明，这是景山公园。",
+        "pinyin": "Ā Míng, zhè shì Jǐng shān Gōng yuán.",
+        "vi": "A Minh, đây là công viên Cảnh Sơn."
+      },
+      {
+        "speaker": "minh",
+        "zh": "景山公园很大！小王，今天是几月几号？",
+        "pinyin": "Jǐng shān Gōng yuán hěn dà! Xiǎo Wáng, jīn tiān shì jǐ yuè jǐ hào?",
+        "vi": "Công viên Cảnh Sơn rộng quá! Tiểu Vương, hôm nay là ngày mấy tháng mấy?"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "今天是十月八号，星期天。",
+        "pinyin": "Jīn tiān shì shí yuè bā hào, xīng qī tiān.",
+        "vi": "Hôm nay là ngày 8 tháng 10, Chủ nhật."
+      },
+      {
+        "speaker": "minh",
+        "zh": "那昨天是星期六，明天是星期一。",
+        "pinyin": "Nà zuó tiān shì xīng qī liù, míng tiān shì xīng qī yī.",
+        "vi": "Vậy hôm qua là thứ Bảy, ngày mai là thứ Hai."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "是！后天是星期二，也是我的生日。",
+        "pinyin": "Shì! Hòu tiān shì xīng qī èr, yě shì wǒ de shēng rì.",
+        "vi": "Đúng! Ngày kia là thứ Ba, cũng là sinh nhật của tớ."
+      },
+      {
+        "speaker": "minh",
+        "zh": "你的生日？你今年多大？",
+        "pinyin": "Nǐ de shēng rì? Nǐ jīn nián duō dà?",
+        "vi": "Sinh nhật của bạn á? Năm nay bạn bao nhiêu tuổi?"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "我今年二十一岁，后天二十二岁，我大你两岁。",
+        "pinyin": "Wǒ jīn nián èr shí yī suì, hòu tiān èr shí èr suì, wǒ dà nǐ liǎng suì.",
+        "vi": "Năm nay tớ hai mươi mốt tuổi, ngày kia hai mươi hai, tớ hơn bạn hai tuổi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我的生日在明年三月。去年我在家，爸爸妈妈都在。",
+        "pinyin": "Wǒ de shēng rì zài míng nián sān yuè. Qù nián wǒ zài jiā, bà ba mā ma dōu zài.",
+        "vi": "Sinh nhật mình vào tháng 3 sang năm. Năm ngoái mình ở nhà, bố mẹ đều ở đó."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "今年你在北京，我们是你的家人！新年你也在北京吗？",
+        "pinyin": "Jīn nián nǐ zài Běi jīng, wǒ men shì nǐ de jiā rén! Xīn nián nǐ yě zài Běi jīng ma?",
+        "vi": "Năm nay bạn ở Bắc Kinh, tụi tớ là người nhà của bạn! Năm mới bạn cũng ở Bắc Kinh chứ?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "在！新年我在北京，明年我想回家。",
+        "pinyin": "Zài! Xīn nián wǒ zài Běi jīng, míng nián wǒ xiǎng huí jiā.",
+        "vi": "Có! Năm mới mình ở Bắc Kinh, sang năm mình muốn về nhà."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "好！后天是我的生日，你是我的好朋友，我很高兴！",
+        "pinyin": "Hǎo! Hòu tiān shì wǒ de shēng rì, nǐ shì wǒ de hǎo péng you, wǒ hěn gāo xìng!",
+        "vi": "Được! Ngày kia là sinh nhật tớ, bạn là bạn tốt của tớ, tớ rất vui!"
+      },
+      {
+        "speaker": "minh",
+        "zh": "谢谢你，小王！后天是你的生日，我们在家吧！",
+        "pinyin": "Xiè xie nǐ, Xiǎo Wáng! Hòu tiān shì nǐ de shēng rì, wǒ men zài jiā ba!",
+        "vi": "Cảm ơn bạn, Tiểu Vương! Ngày kia là sinh nhật bạn, mình ở nhà nhé!"
+      }
+    ],
+    "properNouns": ["景山公园"]
   }
 ]
