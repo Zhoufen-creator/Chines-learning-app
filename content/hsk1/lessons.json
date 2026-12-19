@@ -78,5 +78,42 @@
       "Chỉ sở hữu bằng 的: 我的同学, 你们的老师. Với người thân thiết hoặc nhóm quen thuộc, 的 thường được lược bỏ, ví dụ 我们老师.",
       "Quốc tịch dùng 是…人: 我是越南人. Hỏi bằng 你是哪国人？ Phủ định của 有 là 没有: 我没有中国同学."
     ]
+  },
+  {
+    "id": "h1-l03",
+    "level": 1,
+    "order": 3,
+    "title": "Đếm số bên hồ",
+    "topic": "Số đếm và tuổi",
+    "mapStop": "未名湖",
+    "wordIds": [
+      "h1-0427",
+      "h1-0098",
+      "h1-0311",
+      "h1-0351",
+      "h1-0382",
+      "h1-0217",
+      "h1-0286",
+      "h1-0003",
+      "h1-0185",
+      "h1-0332",
+      "h1-0216",
+      "h1-0215",
+      "h1-0008",
+      "h1-0165",
+      "h1-0095",
+      "h1-0353",
+      "h1-0094",
+      "h1-0061",
+      "h1-0401",
+      "h1-0324",
+      "h1-0120"
+    ],
+    "dialogueId": "h1-d03",
+    "grammarNotes": [
+      "几 hỏi số lượng nhỏ và luôn đi với lượng từ: 你有几个同学？ 多少 hỏi số lượng bất kỳ, có thể bỏ lượng từ: 你们大学有多少学生？",
+      "Số đếm + 个 + danh từ: 七个同学. Trước lượng từ và trước 百 dùng 两 thay cho 二: 两个老师, 两百个老师. Số ghép: 二十一 là 21, 一百零五 là 105, số 0 ở giữa đọc là 零.",
+      "Nói tuổi bằng số + 岁, không cần 是: 我二十岁。 Hỏi bạn đồng lứa dùng 你多大？ Cũng dùng 大 để so tuổi: 我大你一岁 (tôi hơn bạn một tuổi)."
+    ]
   }
 ]

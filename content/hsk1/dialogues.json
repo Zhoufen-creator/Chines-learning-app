@@ -172,5 +172,92 @@
       }
     ],
     "properNouns": ["北京大学", "越南"]
+  },
+  {
+    "id": "h1-d03",
+    "episode": 3,
+    "title": "Đếm số bên hồ",
+    "characters": ["minh", "xiaowang"],
+    "lines": [
+      {
+        "speaker": "xiaowang",
+        "zh": "阿明，这是未名湖。",
+        "pinyin": "Ā Míng, zhè shì Wèi míng Hú.",
+        "vi": "A Minh, đây là hồ Vị Danh."
+      },
+      {
+        "speaker": "minh",
+        "zh": "未名湖很大！你们大学有多少学生？",
+        "pinyin": "Wèi míng Hú hěn dà! Nǐ men dà xué yǒu duō shao xué shēng?",
+        "vi": "Hồ Vị Danh rộng quá! Trường các bạn có bao nhiêu sinh viên?"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "很多！有两百个老师，学生很多很多！",
+        "pinyin": "Hěn duō! Yǒu liǎng bǎi gè lǎo shī, xué shēng hěn duō hěn duō!",
+        "vi": "Nhiều lắm! Có hai trăm thầy cô, còn sinh viên thì rất rất nhiều!"
+      },
+      {
+        "speaker": "minh",
+        "zh": "我没有很多同学。你有几个同学？",
+        "pinyin": "Wǒ méi yǒu hěn duō tóng xué. Nǐ yǒu jǐ gè tóng xué?",
+        "vi": "Mình không có nhiều bạn học. Còn bạn có mấy người bạn học?"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "我有七个同学，他们都是中国人。",
+        "pinyin": "Wǒ yǒu qī gè tóng xué, tā men dōu shì Zhōng guó rén.",
+        "vi": "Tớ có bảy người bạn học, họ đều là người Trung Quốc."
+      },
+      {
+        "speaker": "minh",
+        "zh": "七个，很好！我有一个中国同学，是你！",
+        "pinyin": "Qī gè, hěn hǎo! Wǒ yǒu yī gè Zhōng guó tóng xué, shì nǐ!",
+        "vi": "Bảy người, tuyệt quá! Mình có một bạn học người Trung Quốc, chính là bạn!"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "我也很高兴！你多大？",
+        "pinyin": "Wǒ yě hěn gāo xìng! Nǐ duō dà?",
+        "vi": "Tớ cũng rất vui! Bạn bao nhiêu tuổi?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "我二十岁。你呢？",
+        "pinyin": "Wǒ èr shí suì. Nǐ ne?",
+        "vi": "Mình hai mươi tuổi. Còn bạn?"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "我二十一岁，我大你一岁。",
+        "pinyin": "Wǒ èr shí yī suì, wǒ dà nǐ yī suì.",
+        "vi": "Tớ hai mươi mốt tuổi, tớ hơn bạn một tuổi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "那你是大同学，我是小同学！",
+        "pinyin": "Nà nǐ shì dà tóng xué, wǒ shì xiǎo tóng xué!",
+        "vi": "Vậy bạn là bạn học lớn, mình là bạn học nhỏ nhé!"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "不是不是，我们都是大学生，都是同学！",
+        "pinyin": "Bù shì bù shì, wǒ men dōu shì dà xué shēng, dōu shì tóng xué!",
+        "vi": "Không phải đâu, tụi mình đều là sinh viên, đều là bạn học mà!"
+      },
+      {
+        "speaker": "minh",
+        "zh": "好！我们都是同学。谢谢你，小王！",
+        "pinyin": "Hǎo! Wǒ men dōu shì tóng xué. Xiè xie nǐ, Xiǎo Wáng!",
+        "vi": "Ừ! Tụi mình đều là bạn học. Cảm ơn bạn, Tiểu Vương!"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "不客气！",
+        "pinyin": "Bù kè qì!",
+        "vi": "Không có gì!"
+      }
+    ],
+    "properNouns": ["未名湖"]
   }
 ]

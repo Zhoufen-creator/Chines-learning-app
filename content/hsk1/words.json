@@ -795,5 +795,354 @@
       "vi": "Kia là bạn học của tôi."
     },
     "reviewed": false
+  },
+  {
+    "id": "h1-0427",
+    "hanzi": "一",
+    "pinyin": "yī",
+    "tones": [1],
+    "hanViet": "nhất",
+    "meaningVi": ["một", "số 1"],
+    "pos": "Num",
+    "level": 1,
+    "example": {
+      "zh": "我有一个好同学。",
+      "pinyin": "Wǒ yǒu yī gè hǎo tóng xué.",
+      "vi": "Tôi có một người bạn học tốt."
+    },
+    "mnemonic": "Một nét ngang duy nhất: đúng là số 1.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0098",
+    "hanzi": "二",
+    "pinyin": "èr",
+    "tones": [4],
+    "hanViet": "nhị",
+    "meaningVi": ["hai", "số 2"],
+    "pos": "Num",
+    "level": 1,
+    "example": {
+      "zh": "她有二十个中国同学。",
+      "pinyin": "Tā yǒu èr shí gè Zhōng guó tóng xué.",
+      "vi": "Cô ấy có hai mươi bạn học người Trung Quốc."
+    },
+    "mnemonic": "Hai nét ngang xếp chồng: số 2.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0311",
+    "hanzi": "三",
+    "pinyin": "sān",
+    "tones": [1],
+    "hanViet": "tam",
+    "meaningVi": ["ba", "số 3"],
+    "pos": "Num",
+    "level": 1,
+    "example": {
+      "zh": "我们三个人都是学生。",
+      "pinyin": "Wǒ men sān gè rén dōu shì xué shēng.",
+      "vi": "Ba người chúng tôi đều là học sinh."
+    },
+    "mnemonic": "Ba nét ngang xếp chồng: số 3.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0351",
+    "hanzi": "四",
+    "pinyin": "sì",
+    "tones": [4],
+    "hanViet": "tứ",
+    "meaningVi": ["bốn", "số 4"],
+    "pos": "Num",
+    "level": 1,
+    "example": {
+      "zh": "他有四个同学。",
+      "pinyin": "Tā yǒu sì gè tóng xué.",
+      "vi": "Anh ấy có bốn người bạn học."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0382",
+    "hanzi": "五",
+    "pinyin": "wǔ",
+    "tones": [3],
+    "hanViet": "ngũ",
+    "meaningVi": ["năm", "số 5"],
+    "pos": "Num",
+    "level": 1,
+    "example": {
+      "zh": "五个学生都很好。",
+      "pinyin": "Wǔ gè xué shēng dōu hěn hǎo.",
+      "vi": "Năm học sinh đều rất giỏi."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0217",
+    "hanzi": "六",
+    "pinyin": "liù",
+    "tones": [4],
+    "hanViet": "lục",
+    "meaningVi": ["sáu", "số 6"],
+    "pos": "Num",
+    "level": 1,
+    "example": {
+      "zh": "她们六个人都是大学生。",
+      "pinyin": "Tā men liù gè rén dōu shì dà xué shēng.",
+      "vi": "Sáu người bọn họ đều là sinh viên."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0286",
+    "hanzi": "七",
+    "pinyin": "qī",
+    "tones": [1],
+    "hanViet": "thất",
+    "meaningVi": ["bảy", "số 7"],
+    "pos": "Num",
+    "level": 1,
+    "example": {
+      "zh": "我有七个中国同学。",
+      "pinyin": "Wǒ yǒu qī gè Zhōng guó tóng xué.",
+      "vi": "Tôi có bảy bạn học người Trung Quốc."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0003",
+    "hanzi": "八",
+    "pinyin": "bā",
+    "tones": [1],
+    "hanViet": "bát",
+    "meaningVi": ["tám", "số 8"],
+    "pos": "Num",
+    "level": 1,
+    "example": {
+      "zh": "八个人是我的同学。",
+      "pinyin": "Bā gè rén shì wǒ de tóng xué.",
+      "vi": "Tám người này là bạn học của tôi."
+    },
+    "mnemonic": "Hai nét tách ra hai bên như đang chia đôi: nhớ \"bát\" là chia ra, tám.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0185",
+    "hanzi": "九",
+    "pinyin": "jiǔ",
+    "tones": [3],
+    "hanViet": "cửu",
+    "meaningVi": ["chín", "số 9"],
+    "pos": "Num",
+    "level": 1,
+    "example": {
+      "zh": "他们九个人都是我的同学。",
+      "pinyin": "Tā men jiǔ gè rén dōu shì wǒ de tóng xué.",
+      "vi": "Chín người họ đều là bạn học của tôi."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0332",
+    "hanzi": "十",
+    "pinyin": "shí",
+    "tones": [2],
+    "hanViet": "thập",
+    "meaningVi": ["mười", "số 10"],
+    "pos": "Num",
+    "level": 1,
+    "example": {
+      "zh": "十个学生都是中国人。",
+      "pinyin": "Shí gè xué shēng dōu shì Zhōng guó rén.",
+      "vi": "Mười học sinh đều là người Trung Quốc."
+    },
+    "mnemonic": "Nét ngang cắt nét dọc như dấu cộng: số 10.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0216",
+    "hanzi": "零",
+    "pinyin": "líng",
+    "tones": [2],
+    "hanViet": "linh",
+    "meaningVi": ["không", "số 0", "lẻ (giữa các số)"],
+    "pos": "Num",
+    "level": 1,
+    "example": {
+      "zh": "大学有一百零五个老师。",
+      "pinyin": "Dà xué yǒu yī bǎi líng wǔ gè lǎo shī.",
+      "vi": "Trường đại học có một trăm linh năm giáo viên."
+    },
+    "mnemonic": "Bộ 雨 (mưa) ở trên: những giọt mưa rơi lẻ tẻ, gợi số lẻ và số không.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0215",
+    "hanzi": "两",
+    "pinyin": "liǎng",
+    "tones": [3],
+    "hanViet": "lưỡng",
+    "meaningVi": ["hai (trước lượng từ)", "cặp"],
+    "pos": "Num",
+    "level": 1,
+    "example": {
+      "zh": "我们有两个老师。",
+      "pinyin": "Wǒ men yǒu liǎng gè lǎo shī.",
+      "vi": "Chúng tôi có hai giáo viên."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0008",
+    "hanzi": "百",
+    "pinyin": "bǎi",
+    "tones": [3],
+    "hanViet": "bách",
+    "meaningVi": ["trăm", "một trăm"],
+    "pos": "Num",
+    "level": 1,
+    "example": {
+      "zh": "大学有三百个老师。",
+      "pinyin": "Dà xué yǒu sān bǎi gè lǎo shī.",
+      "vi": "Trường đại học có ba trăm giáo viên."
+    },
+    "mnemonic": "Nét 一 đặt trên 白 (trắng): \"một\" cộng \"trắng\" đọc là bǎi, trăm.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0165",
+    "hanzi": "几",
+    "pinyin": "jǐ",
+    "tones": [3],
+    "hanViet": "kỷ",
+    "meaningVi": ["mấy", "vài"],
+    "pos": "Num/Pron",
+    "level": 1,
+    "example": {
+      "zh": "你有几个同学？",
+      "pinyin": "Nǐ yǒu jǐ gè tóng xué?",
+      "vi": "Bạn có mấy người bạn học?"
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0095",
+    "hanzi": "多少",
+    "pinyin": "duō shao",
+    "tones": [1, 0],
+    "hanViet": "đa thiểu",
+    "meaningVi": ["bao nhiêu"],
+    "pos": "Pron",
+    "level": 1,
+    "example": {
+      "zh": "你们大学有多少学生？",
+      "pinyin": "Nǐ men dà xué yǒu duō shao xué shēng?",
+      "vi": "Trường đại học của các bạn có bao nhiêu sinh viên?"
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0353",
+    "hanzi": "岁",
+    "pinyin": "suì",
+    "tones": [4],
+    "hanViet": "tuế",
+    "meaningVi": ["tuổi"],
+    "pos": "M",
+    "level": 1,
+    "example": {
+      "zh": "我二十岁，你呢？",
+      "pinyin": "Wǒ èr shí suì, nǐ ne?",
+      "vi": "Tôi hai mươi tuổi, còn bạn?"
+    },
+    "mnemonic": "Bộ 山 (núi) nằm trên: năm tháng chồng lên nhau như núi, thành tuổi.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0094",
+    "hanzi": "多",
+    "pinyin": "duō",
+    "tones": [1],
+    "hanViet": "đa",
+    "meaningVi": ["nhiều", "hơn (khi hỏi mức độ)"],
+    "pos": "Adj/Pron",
+    "level": 1,
+    "example": {
+      "zh": "我有很多中国同学。",
+      "pinyin": "Wǒ yǒu hěn duō Zhōng guó tóng xué.",
+      "vi": "Tôi có rất nhiều bạn học người Trung Quốc."
+    },
+    "mnemonic": "Hai chữ 夕 (buổi tối) chồng lên nhau: hết đêm này đến đêm khác, thật nhiều.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0061",
+    "hanzi": "大",
+    "pinyin": "dà",
+    "tones": [4],
+    "hanViet": "đại",
+    "meaningVi": ["to", "lớn", "già (tuổi)"],
+    "pos": "Adj",
+    "level": 1,
+    "example": {
+      "zh": "北京大学很大。",
+      "pinyin": "Běi jīng Dà xué hěn dà.",
+      "vi": "Đại học Bắc Kinh rất lớn."
+    },
+    "mnemonic": "Hình người dang rộng hai tay hai chân: to lớn.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0401",
+    "hanzi": "小",
+    "pinyin": "xiǎo",
+    "tones": [3],
+    "hanViet": "tiểu",
+    "meaningVi": ["nhỏ", "bé"],
+    "pos": "Adj",
+    "level": 1,
+    "example": {
+      "zh": "这个学生很小，他十岁。",
+      "pinyin": "Zhè gè xué shēng hěn xiǎo, tā shí suì.",
+      "vi": "Học sinh này còn nhỏ, em ấy mười tuổi."
+    },
+    "mnemonic": "Một nét giữa và hai chấm hai bên: những hạt nhỏ xíu.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0324",
+    "hanzi": "少",
+    "pinyin": "shǎo",
+    "tones": [3],
+    "hanViet": "thiểu",
+    "meaningVi": ["ít", "thiếu"],
+    "pos": "Adj/V",
+    "level": 1,
+    "example": {
+      "zh": "我的中国同学很少。",
+      "pinyin": "Wǒ de Zhōng guó tóng xué hěn shǎo.",
+      "vi": "Bạn học người Trung Quốc của tôi rất ít."
+    },
+    "mnemonic": "小 (nhỏ) thêm một nét phẩy: bị bớt đi một chút nên còn ít.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0120",
+    "hanzi": "个",
+    "pinyin": "gè",
+    "tones": [4],
+    "hanViet": "cá",
+    "meaningVi": ["cái", "người", "con (lượng từ chung)"],
+    "pos": "M",
+    "level": 1,
+    "example": {
+      "zh": "这个老师很好。",
+      "pinyin": "Zhè gè lǎo shī hěn hǎo.",
+      "vi": "Thầy giáo này rất tốt."
+    },
+    "mnemonic": "Bộ 人 (người) cùng một nét dọc: một cá thể, một đơn vị.",
+    "reviewed": false
   }
 ]
