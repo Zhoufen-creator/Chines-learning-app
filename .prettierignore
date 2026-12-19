@@ -1,0 +1,13 @@
+README.md
+docs/
+CLAUDE.md
+.claude/
+harness.toml
+.mcp.json
+.harness/
+dist/
+coverage/
+playwright-report/
+test-results/
+node_modules/
+package-lock.json

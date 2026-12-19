@@ -1,0 +1,14 @@
+.harness/
+node_modules/
+dist/
+coverage/
+playwright-report/
+test-results/
+*.local
+
+# Owner-approved: never commit
+docs/
+CLAUDE.md
+.claude/
+harness.toml
+.mcp.json
