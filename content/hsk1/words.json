@@ -1911,5 +1911,372 @@
     },
     "mnemonic": "新 = 亲 + 斤 (cái rìu): dùng rìu đốn cây để làm đồ mới.",
     "reviewed": false
+  },
+  {
+    "id": "h1-0399",
+    "hanzi": "现在",
+    "pinyin": "xiàn zài",
+    "tones": [4, 4],
+    "hanViet": "hiện tại",
+    "meaningVi": ["bây giờ", "hiện nay"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "现在是上午九点。",
+      "pinyin": "Xiàn zài shì shàng wǔ jiǔ diǎn.",
+      "vi": "Bây giờ là chín giờ sáng."
+    },
+    "mnemonic": "现 có bộ 王 (ngọc) và 见 (thấy): ngọc hiện ra ngay trước mắt, tức là lúc này.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0076",
+    "hanzi": "点",
+    "pinyin": "diǎn",
+    "tones": [3],
+    "hanViet": "điểm",
+    "meaningVi": ["giờ (chỉ giờ đồng hồ)", "chấm, điểm"],
+    "pos": "M/V/N",
+    "level": 1,
+    "example": {
+      "zh": "现在三点。",
+      "pinyin": "Xiàn zài sān diǎn.",
+      "vi": "Bây giờ là ba giờ."
+    },
+    "mnemonic": "Dưới 点 là bốn chấm 灬 như đốm lửa nhỏ: mỗi chấm là một điểm, một mốc giờ trên đồng hồ.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0109",
+    "hanzi": "分",
+    "pinyin": "fēn",
+    "tones": [1],
+    "hanViet": "phân",
+    "meaningVi": ["phút", "chia"],
+    "pos": "N/M",
+    "level": 1,
+    "example": {
+      "zh": "现在九点十分。",
+      "pinyin": "Xiàn zài jiǔ diǎn shí fēn.",
+      "vi": "Bây giờ là chín giờ mười phút."
+    },
+    "mnemonic": "分 = 八 (tách ra) + 刀 (dao): dao chẻ ra làm hai nên là chia, cũng là phần nhỏ của một giờ.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0334",
+    "hanzi": "时间",
+    "pinyin": "shí jiān",
+    "tones": [2, 1],
+    "hanViet": "thời gian",
+    "meaningVi": ["thời gian", "khoảng thời gian"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我今天没有时间。",
+      "pinyin": "Wǒ jīn tiān méi yǒu shí jiān.",
+      "vi": "Hôm nay tôi không có thời gian."
+    },
+    "mnemonic": "间 = 门 (cửa) + 日 (mặt trời): nắng lọt qua khe cửa, nhìn nắng là biết thời gian trôi.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0333",
+    "hanzi": "时候",
+    "pinyin": "shí hou",
+    "tones": [2, 0],
+    "hanViet": "thời hậu",
+    "meaningVi": ["lúc", "khi"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "你来的时候，我在家。",
+      "pinyin": "Nǐ lái de shí hou, wǒ zài jiā.",
+      "vi": "Lúc bạn đến, tôi đang ở nhà."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0405",
+    "hanzi": "小时",
+    "pinyin": "xiǎo shí",
+    "tones": [3, 2],
+    "hanViet": "tiểu thời",
+    "meaningVi": ["giờ đồng hồ", "tiếng"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我有两个小时的时间。",
+      "pinyin": "Wǒ yǒu liǎng gè xiǎo shí de shí jiān.",
+      "vi": "Tôi có hai tiếng đồng hồ."
+    },
+    "mnemonic": "Phân biệt: 两点 là 2 giờ (mốc giờ), còn 两个小时 là 2 tiếng (khoảng thời gian).",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0322",
+    "hanzi": "上午",
+    "pinyin": "shàng wǔ",
+    "tones": [4, 3],
+    "hanViet": "thượng ngọ",
+    "meaningVi": ["buổi sáng", "trước trưa"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我上午在家。",
+      "pinyin": "Wǒ shàng wǔ zài jiā.",
+      "vi": "Buổi sáng tôi ở nhà."
+    },
+    "mnemonic": "午 là giữa trưa: 上 (trên, trước) 午 là sáng, 中 (giữa) 午 là trưa, 下 (dưới, sau) 午 là chiều.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0480",
+    "hanzi": "中午",
+    "pinyin": "zhōng wǔ",
+    "tones": [1, 3],
+    "hanViet": "trung ngọ",
+    "meaningVi": ["buổi trưa"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我们中午在家吧。",
+      "pinyin": "Wǒ men zhōng wǔ zài jiā ba.",
+      "vi": "Trưa nay tụi mình ở nhà nhé."
+    },
+    "mnemonic": "中 là giữa: 中午 là đúng giữa ngày.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0395",
+    "hanzi": "下午",
+    "pinyin": "xià wǔ",
+    "tones": [4, 3],
+    "hanViet": "hạ ngọ",
+    "meaningVi": ["buổi chiều", "sau trưa"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "你下午有时间吗？",
+      "pinyin": "Nǐ xià wǔ yǒu shí jiān ma?",
+      "vi": "Buổi chiều bạn có thời gian không?"
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0374",
+    "hanzi": "晚上",
+    "pinyin": "wǎn shang",
+    "tones": [3, 0],
+    "hanViet": "vãn thượng",
+    "meaningVi": ["buổi tối", "tối"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我们晚上九点回家。",
+      "pinyin": "Wǒ men wǎn shang jiǔ diǎn huí jiā.",
+      "vi": "Chín giờ tối tụi mình về nhà."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0459",
+    "hanzi": "早上",
+    "pinyin": "zǎo shang",
+    "tones": [3, 0],
+    "hanViet": "tảo thượng",
+    "meaningVi": ["buổi sáng sớm", "sáng sớm"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我早上六点起床。",
+      "pinyin": "Wǒ zǎo shang liù diǎn qǐ chuáng.",
+      "vi": "Sáng sớm tôi dậy lúc sáu giờ."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0007",
+    "hanzi": "白天",
+    "pinyin": "bái tiān",
+    "tones": [2, 1],
+    "hanViet": "bạch thiên",
+    "meaningVi": ["ban ngày"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "白天我在大学。",
+      "pinyin": "Bái tiān wǒ zài dà xué.",
+      "vi": "Ban ngày tôi ở trường đại học."
+    },
+    "mnemonic": "白 (trắng, sáng) + 天 (trời): lúc trời sáng là ban ngày.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0457",
+    "hanzi": "早",
+    "pinyin": "zǎo",
+    "tones": [3],
+    "hanViet": "tảo",
+    "meaningVi": ["sớm", "chào buổi sáng"],
+    "pos": "Adj",
+    "level": 1,
+    "example": {
+      "zh": "你今天很早！",
+      "pinyin": "Nǐ jīn tiān hěn zǎo!",
+      "vi": "Hôm nay bạn đến sớm quá!"
+    },
+    "mnemonic": "早 = 日 (mặt trời) trên 十: mặt trời vừa nhô lên khỏi đường chân trời nên là buổi sớm.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0372",
+    "hanzi": "晚",
+    "pinyin": "wǎn",
+    "tones": [3],
+    "hanViet": "vãn",
+    "meaningVi": ["muộn", "tối"],
+    "pos": "Adj",
+    "level": 1,
+    "example": {
+      "zh": "我今天起床很晚。",
+      "pinyin": "Wǒ jīn tiān qǐ chuáng hěn wǎn.",
+      "vi": "Hôm nay tôi dậy rất muộn."
+    },
+    "mnemonic": "晚 có bộ 日 (mặt trời) bên trái: mặt trời đã xuống thì là buổi tối, là muộn.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0288",
+    "hanzi": "起床",
+    "pinyin": "qǐ chuáng",
+    "tones": [3, 2],
+    "hanViet": "khởi sàng",
+    "meaningVi": ["thức dậy", "ngủ dậy"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "你几点起床？",
+      "pinyin": "Nǐ jǐ diǎn qǐ chuáng?",
+      "vi": "Bạn mấy giờ thức dậy?"
+    },
+    "mnemonic": "床 = 广 (mái nhà) + 木 (gỗ): cái giường bằng gỗ. 起床 là \"rời khỏi giường\".",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0444",
+    "hanzi": "有时候",
+    "pinyin": "yǒu shí hou",
+    "tones": [3, 2, 0],
+    "hanViet": "hữu thời hậu",
+    "meaningVi": ["đôi khi", "thỉnh thoảng"],
+    "pos": "Adv",
+    "level": 1,
+    "example": {
+      "zh": "我有时候想家。",
+      "pinyin": "Wǒ yǒu shí hou xiǎng jiā.",
+      "vi": "Thỉnh thoảng tôi nhớ nhà."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0039",
+    "hanzi": "常常",
+    "pinyin": "cháng cháng",
+    "tones": [2, 2],
+    "hanViet": "thường thường",
+    "meaningVi": ["thường", "hay"],
+    "pos": "Adv",
+    "level": 1,
+    "example": {
+      "zh": "他常常在家。",
+      "pinyin": "Tā cháng cháng zài jiā.",
+      "vi": "Anh ấy thường ở nhà."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0038",
+    "hanzi": "常",
+    "pinyin": "cháng",
+    "tones": [2],
+    "hanViet": "thường",
+    "meaningVi": ["thường", "hay"],
+    "pos": "Adv",
+    "level": 1,
+    "example": {
+      "zh": "我常想爸爸妈妈。",
+      "pinyin": "Wǒ cháng xiǎng bà ba mā ma.",
+      "vi": "Tôi hay nhớ bố mẹ."
+    },
+    "mnemonic": "常 là dạng ngắn của 常常, hay dùng trong văn nói nhanh.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0423",
+    "hanzi": "要",
+    "pinyin": "yào",
+    "tones": [4],
+    "hanViet": "yếu",
+    "meaningVi": ["muốn", "phải", "cần"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "你明天要去大学吗？",
+      "pinyin": "Nǐ míng tiān yào qù dà xué ma?",
+      "vi": "Ngày mai bạn phải đến trường đại học không?"
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0302",
+    "hanzi": "去",
+    "pinyin": "qù",
+    "tones": [4],
+    "hanViet": "khứ",
+    "meaningVi": ["đi"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "你想去哪儿？",
+      "pinyin": "Nǐ xiǎng qù nǎr?",
+      "vi": "Bạn muốn đi đâu?"
+    },
+    "mnemonic": "去 có bộ 厶 và 土: rời khỏi mảnh đất này để đi nơi khác.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0205",
+    "hanzi": "来",
+    "pinyin": "lái",
+    "tones": [2],
+    "hanViet": "lai",
+    "meaningVi": ["đến", "tới"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "你来北京吗？",
+      "pinyin": "Nǐ lái Běi jīng ma?",
+      "vi": "Bạn có đến Bắc Kinh không?"
+    },
+    "mnemonic": "来 như cây lúa mì có hạt đang tới mùa: \"đến\", \"tới\" nơi người nói.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0348",
+    "hanzi": "睡觉",
+    "pinyin": "shuì jiào",
+    "tones": [4, 4],
+    "hanViet": "thụy giác",
+    "meaningVi": ["ngủ", "đi ngủ"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我晚上十点睡觉。",
+      "pinyin": "Wǒ wǎn shang shí diǎn shuì jiào.",
+      "vi": "Mười giờ tối tôi đi ngủ."
+    },
+    "mnemonic": "睡 có bộ 目 (mắt): nhắm mắt lại là ngủ.",
+    "reviewed": false
   }
 ]

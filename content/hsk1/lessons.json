@@ -192,5 +192,43 @@
       "Từ chỉ thời gian như 昨天, 今天, 明天, 去年, 明年 đứng ngay sau chủ ngữ hoặc đầu câu, trước động từ, không cần giới từ: 去年我在家, 我明年想回家.",
       "Với ngày tháng, thứ và tuổi, khẩu ngữ thường lược 是: 今天星期天, 我今年二十一岁. Muốn phủ định thì phải có 不是: 今天不是星期天."
     ]
+  },
+  {
+    "id": "h1-l06",
+    "level": 1,
+    "order": 6,
+    "title": "Một ngày bắt đầu từ sáng",
+    "topic": "Giờ giấc",
+    "mapStop": "北海公园",
+    "wordIds": [
+      "h1-0399",
+      "h1-0076",
+      "h1-0109",
+      "h1-0334",
+      "h1-0333",
+      "h1-0405",
+      "h1-0322",
+      "h1-0480",
+      "h1-0395",
+      "h1-0374",
+      "h1-0459",
+      "h1-0007",
+      "h1-0457",
+      "h1-0372",
+      "h1-0288",
+      "h1-0444",
+      "h1-0039",
+      "h1-0038",
+      "h1-0423",
+      "h1-0302",
+      "h1-0205",
+      "h1-0348"
+    ],
+    "dialogueId": "h1-d06",
+    "grammarNotes": [
+      "Nói giờ: số + 点 (+ số + 分), ví dụ 六点二十分. 半 là \"rưỡi\": 八点半. Giờ \"2\" dùng 两点, không dùng 二点. Hỏi giờ: 现在几点？",
+      "Từ chỉ thời gian đứng trước động từ, từ lớn đến nhỏ: 明天早上八点半去, 我早上六点起床. Có thể đặt sau chủ ngữ hoặc đầu câu: 早上我六点起床.",
+      "常常, 有时候, 也 đứng trước động từ: 我常常十点睡觉. 要 + động từ nghĩa là \"phải, cần\": 你要早起床. Rủ rê đi đâu dùng 我们去…吧: 我们去北海公园吧."
+    ]
   }
 ]

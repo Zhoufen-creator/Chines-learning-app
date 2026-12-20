@@ -445,5 +445,92 @@
       }
     ],
     "properNouns": ["景山公园"]
+  },
+  {
+    "id": "h1-d06",
+    "episode": 6,
+    "title": "Một ngày bắt đầu từ sáng",
+    "characters": ["minh", "xiaowang"],
+    "lines": [
+      {
+        "speaker": "minh",
+        "zh": "小王，现在几点？",
+        "pinyin": "Xiǎo Wáng, xiàn zài jǐ diǎn?",
+        "vi": "Tiểu Vương, bây giờ mấy giờ rồi?"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "现在早上六点二十分。",
+        "pinyin": "Xiàn zài zǎo shang liù diǎn èr shí fēn.",
+        "vi": "Bây giờ là sáu giờ hai mươi phút sáng."
+      },
+      {
+        "speaker": "minh",
+        "zh": "现在很早！我昨天晚上十一点睡觉，我想睡觉。",
+        "pinyin": "Xiàn zài hěn zǎo! Wǒ zuó tiān wǎn shang shí yī diǎn shuì jiào, wǒ xiǎng shuì jiào.",
+        "vi": "Sớm quá! Tối qua mười một giờ mình mới đi ngủ, giờ mình vẫn buồn ngủ."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "我常常十点睡觉，早上六点起床。你有时候很晚睡觉吗？",
+        "pinyin": "Wǒ cháng cháng shí diǎn shuì jiào, zǎo shang liù diǎn qǐ chuáng. Nǐ yǒu shí hou hěn wǎn shuì jiào ma?",
+        "vi": "Tớ thường mười giờ đi ngủ, sáu giờ sáng dậy. Thỉnh thoảng bạn cũng ngủ rất muộn à?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "有时候。在家我常常十一点睡觉，早上七点起床。",
+        "pinyin": "Yǒu shí hou. Zài jiā wǒ cháng cháng shí yī diǎn shuì jiào, zǎo shang qī diǎn qǐ chuáng.",
+        "vi": "Thỉnh thoảng. Ở nhà mình thường mười một giờ đi ngủ, bảy giờ sáng dậy."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "在北京，你要早睡觉，也要早起床！",
+        "pinyin": "Zài Běi jīng, nǐ yào zǎo shuì jiào, yě yào zǎo qǐ chuáng!",
+        "vi": "Ở Bắc Kinh, bạn phải đi ngủ sớm, cũng phải dậy sớm nhé!"
+      },
+      {
+        "speaker": "minh",
+        "zh": "好！小王，今天下午你有时间吗？",
+        "pinyin": "Hǎo! Xiǎo Wáng, jīn tiān xià wǔ nǐ yǒu shí jiān ma?",
+        "vi": "Được! Tiểu Vương, chiều nay bạn có thời gian không?"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "下午我要去大学，没有时间。明天上午你有时间吗？",
+        "pinyin": "Xià wǔ wǒ yào qù dà xué, méi yǒu shí jiān. Míng tiān shàng wǔ nǐ yǒu shí jiān ma?",
+        "vi": "Chiều tớ phải đến trường nên không có thời gian. Sáng mai bạn có thời gian không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "有！你想去哪儿？",
+        "pinyin": "Yǒu! Nǐ xiǎng qù nǎr?",
+        "vi": "Có! Bạn muốn đi đâu?"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "我们去北海公园吧！白天人很多，早上人很少。",
+        "pinyin": "Wǒ men qù Běi hǎi Gōng yuán ba! Bái tiān rén hěn duō, zǎo shang rén hěn shǎo.",
+        "vi": "Tụi mình đi công viên Bắc Hải đi! Ban ngày đông người, buổi sáng sớm thì rất ít người."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好！明天几点去？",
+        "pinyin": "Hǎo! Míng tiān jǐ diǎn qù?",
+        "vi": "Được! Ngày mai mấy giờ đi?"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "八点半。我七点来叫你，你要起床！",
+        "pinyin": "Bā diǎn bàn. Wǒ qī diǎn lái jiào nǐ, nǐ yào qǐ chuáng!",
+        "vi": "Tám rưỡi. Bảy giờ tớ sẽ đến gọi bạn, bạn phải dậy đấy!"
+      },
+      {
+        "speaker": "minh",
+        "zh": "好，我今天晚上九点睡觉！",
+        "pinyin": "Hǎo, wǒ jīn tiān wǎn shang jiǔ diǎn shuì jiào!",
+        "vi": "Được, tối nay chín giờ mình đi ngủ!"
+      }
+    ],
+    "properNouns": ["北海公园"]
   }
 ]
