@@ -340,5 +340,43 @@
       "So sánh hơn: A 比 B + tính từ, như 你说汉语比来的时候快了. So sánh bằng: A 和 B 一样 + tính từ, như 我的书包和你的一样重. Phủ định thì dùng 不: 他的汉语不差.",
       "了 đặt cuối câu báo một trạng thái đã thay đổi hoặc đã xảy ra: 太忙了, 我们都很累了, 那个桌子坏了."
     ]
+  },
+  {
+    "id": "h1-l10",
+    "level": 1,
+    "order": 10,
+    "title": "Cuối tuần thư giãn",
+    "topic": "Sở thích",
+    "mapStop": "奥林匹克公园",
+    "wordIds": [
+      "h1-0388",
+      "h1-0002",
+      "h1-0301",
+      "h1-0060",
+      "h1-0283",
+      "h1-0040",
+      "h1-0041",
+      "h1-0119",
+      "h1-0371",
+      "h1-0142",
+      "h1-0321",
+      "h1-0375",
+      "h1-0376",
+      "h1-0104",
+      "h1-0105",
+      "h1-0323",
+      "h1-0408",
+      "h1-0191",
+      "h1-0140",
+      "h1-0141",
+      "h1-0082",
+      "h1-0080"
+    ],
+    "dialogueId": "h1-d10",
+    "grammarNotes": [
+      "喜欢 + động từ hoặc danh từ nghĩa là \"thích\": 我喜欢跑, 我也喜欢看电影. 爱好是…: 我的爱好是唱歌.",
+      "好 đứng trước động từ tạo tính từ: 好看 (đẹp, hay để xem), 好听 (nghe hay), 好玩儿 (vui). Hỏi bằng 吗: 你唱歌好听吗？ Phủ định thêm 不: 不好听.",
+      "Nêu lần lượt các việc theo thời gian, không cần từ nối: 我们上午跑，下午打球，晚上看电影. 想 + 去 + nơi chốn: 我想去奥林匹克公园. 没 + động từ nghĩa là chưa/không: 没开玩笑."
+    ]
   }
 ]

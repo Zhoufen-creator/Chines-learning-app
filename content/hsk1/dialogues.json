@@ -787,5 +787,98 @@
       }
     ],
     "properNouns": ["清华大学", "阿明", "小王"]
+  },
+  {
+    "id": "h1-d10",
+    "episode": 10,
+    "title": "Cuối tuần thư giãn",
+    "characters": ["minh", "xiaowang"],
+    "lines": [
+      {
+        "speaker": "xiaowang",
+        "zh": "阿明，明天放假了！你想去哪儿玩儿？",
+        "pinyin": "Ā Míng, míng tiān fàng jià le! Nǐ xiǎng qù nǎr wánr?",
+        "vi": "A Minh, ngày mai được nghỉ rồi! Bạn muốn đi chơi ở đâu?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "放假真好，不上学，也不上课！我想去奥林匹克公园。",
+        "pinyin": "Fàng jià zhēn hǎo, bú shàng xué, yě bú shàng kè! Wǒ xiǎng qù Ào lín pǐ kè gōng yuán.",
+        "vi": "Được nghỉ thật tốt, không đến trường, cũng không lên lớp! Mình muốn đến Công viên Olympic."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "好！我喜欢跑，也喜欢打球。你的爱好是什么？",
+        "pinyin": "Hǎo! Wǒ xǐ huan pǎo, yě xǐ huan dǎ qiú. Nǐ de ài hào shì shén me?",
+        "vi": "Được! Mình thích chạy và cũng thích chơi bóng. Sở thích của bạn là gì?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "我的爱好是唱歌，我也喜欢看电影。",
+        "pinyin": "Wǒ de ài hào shì chàng gē, wǒ yě xǐ huan kàn diàn yǐng.",
+        "vi": "Sở thích của mình là hát, mình cũng thích xem phim."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "你唱歌好听吗？",
+        "pinyin": "Nǐ chàng gē hǎo tīng ma?",
+        "vi": "Bạn hát có hay không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "不太好听！我的同学听了，都笑了。",
+        "pinyin": "Bú tài hǎo tīng! Wǒ de tóng xué tīng le, dōu xiào le.",
+        "vi": "Không hay lắm! Bạn học của mình nghe xong đều cười."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "你开玩笑吧？",
+        "pinyin": "Nǐ kāi wán xiào ba?",
+        "vi": "Bạn nói đùa đấy à?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "没开玩笑！我的网友在网上也说不好听。",
+        "pinyin": "Méi kāi wán xiào! Wǒ de wǎng yǒu zài wǎng shang yě shuō bù hǎo tīng.",
+        "vi": "Không đùa đâu! Bạn trên mạng của mình cũng nói là không hay."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "好，我们上午跑，下午打球，晚上看电影。",
+        "pinyin": "Hǎo, wǒ men shàng wǔ pǎo, xià wǔ dǎ qiú, wǎn shang kàn diàn yǐng.",
+        "vi": "Được, buổi sáng chúng mình chạy, buổi chiều chơi bóng, buổi tối xem phim."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好！你看，奥林匹克公园真大，人也很多。",
+        "pinyin": "Hǎo! Nǐ kàn, Ào lín pǐ kè gōng yuán zhēn dà, rén yě hěn duō.",
+        "vi": "Được! Bạn xem, Công viên Olympic to thật, người cũng rất đông."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "他们都在跑，我们也跑吧！",
+        "pinyin": "Tā men dōu zài pǎo, wǒ men yě pǎo ba!",
+        "vi": "Họ đều đang chạy, chúng mình cũng chạy đi!"
+      },
+      {
+        "speaker": "minh",
+        "zh": "好，我们不太快，慢一点。",
+        "pinyin": "Hǎo, wǒ men bú tài kuài, màn yì diǎn.",
+        "vi": "Được, chúng mình đừng chạy quá nhanh, chậm một chút thôi."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "晚上你想看什么电影？",
+        "pinyin": "Wǎn shang nǐ xiǎng kàn shén me diàn yǐng?",
+        "vi": "Buổi tối bạn muốn xem phim gì?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "我喜欢好看的电影。今天我真高兴！",
+        "pinyin": "Wǒ xǐ huan hǎo kàn de diàn yǐng. Jīn tiān wǒ zhēn gāo xìng!",
+        "vi": "Mình thích phim hay. Hôm nay mình vui thật!"
+      }
+    ],
+    "properNouns": ["奥林匹克公园", "阿明", "小王"]
   }
 ]

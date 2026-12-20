@@ -3309,5 +3309,377 @@
     },
     "mnemonic": "田 (ruộng) trên 糸 (sợi tơ): làm ruộng, kéo tơ cả ngày thì mệt.",
     "reviewed": false
+  },
+  {
+    "id": "h1-0388",
+    "hanzi": "喜欢",
+    "pinyin": "xǐ huan",
+    "tones": [3, 0],
+    "hanViet": "hỉ hoan",
+    "meaningVi": ["thích", "yêu thích"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我喜欢北京。",
+      "pinyin": "Wǒ xǐ huan Běi jīng.",
+      "vi": "Tôi thích Bắc Kinh."
+    },
+    "mnemonic": "喜 có 口 (miệng) đang cười tươi; 欢 là vui mừng. Thích điều gì thì miệng cười vui.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0002",
+    "hanzi": "爱好",
+    "pinyin": "ài hào",
+    "tones": [4, 4],
+    "hanViet": "ái hiếu",
+    "meaningVi": ["sở thích", "thích"],
+    "pos": "V/N",
+    "level": 1,
+    "example": {
+      "zh": "我的爱好是看书。",
+      "pinyin": "Wǒ de ài hào shì kàn shū.",
+      "vi": "Sở thích của tôi là đọc sách."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0301",
+    "hanzi": "球",
+    "pinyin": "qiú",
+    "tones": [2],
+    "hanViet": "cầu",
+    "meaningVi": ["quả bóng", "bóng"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "这个球很大。",
+      "pinyin": "Zhè ge qiú hěn dà.",
+      "vi": "Quả bóng này rất to."
+    },
+    "emoji": "⚽",
+    "mnemonic": "Bộ 王 (ngọc) ở bên trái: quả cầu tròn bóng như viên ngọc.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0060",
+    "hanzi": "打球",
+    "pinyin": "dǎ qiú",
+    "tones": [3, 2],
+    "hanViet": "đả cầu",
+    "meaningVi": ["chơi bóng", "đánh bóng"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我们下午打球。",
+      "pinyin": "Wǒ men xià wǔ dǎ qiú.",
+      "vi": "Buổi chiều chúng tôi chơi bóng."
+    },
+    "mnemonic": "打 có bộ 扌 (tay): dùng tay đánh quả bóng.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0283",
+    "hanzi": "跑",
+    "pinyin": "pǎo",
+    "tones": [3],
+    "hanViet": "bào",
+    "meaningVi": ["chạy"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "你想去跑吗？",
+      "pinyin": "Nǐ xiǎng qù pǎo ma?",
+      "vi": "Bạn có muốn đi chạy không?"
+    },
+    "emoji": "🏃",
+    "mnemonic": "Bộ 足 (chân) bên trái: chạy là việc của đôi chân.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0040",
+    "hanzi": "唱",
+    "pinyin": "chàng",
+    "tones": [4],
+    "hanViet": "xướng",
+    "meaningVi": ["hát"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "他们都想唱。",
+      "pinyin": "Tā men dōu xiǎng chàng.",
+      "vi": "Họ đều muốn hát."
+    },
+    "mnemonic": "Bộ 口 (miệng) bên trái: hát phải mở miệng.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0041",
+    "hanzi": "唱歌",
+    "pinyin": "chàng gē",
+    "tones": [4, 1],
+    "hanViet": "xướng ca",
+    "meaningVi": ["hát", "ca hát"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "她喜欢唱歌。",
+      "pinyin": "Tā xǐ huan chàng gē.",
+      "vi": "Cô ấy thích hát."
+    },
+    "emoji": "🎤",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0119",
+    "hanzi": "歌",
+    "pinyin": "gē",
+    "tones": [1],
+    "hanViet": "ca",
+    "meaningVi": ["bài hát"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "你喜欢这个歌吗？",
+      "pinyin": "Nǐ xǐ huan zhè ge gē ma?",
+      "vi": "Bạn có thích bài hát này không?"
+    },
+    "emoji": "🎵",
+    "mnemonic": "哥 + 欠 (người há miệng): há miệng hát lên một bài ca.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0371",
+    "hanzi": "玩儿",
+    "pinyin": "wánr",
+    "tones": [2],
+    "hanViet": "ngoạn",
+    "meaningVi": ["chơi", "đi chơi"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "明天我们去北京玩儿。",
+      "pinyin": "Míng tiān wǒ men qù Běi jīng wánr.",
+      "vi": "Ngày mai chúng tôi đi Bắc Kinh chơi."
+    },
+    "mnemonic": "Bộ 王 (ngọc): cầm viên ngọc trong tay mân mê, nghĩa là chơi.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0142",
+    "hanzi": "好玩儿",
+    "pinyin": "hǎo wánr",
+    "tones": [3, 2],
+    "hanViet": "hảo ngoạn",
+    "meaningVi": ["vui", "thú vị"],
+    "pos": "Adj",
+    "level": 1,
+    "example": {
+      "zh": "北京很好玩儿。",
+      "pinyin": "Běi jīng hěn hǎo wánr.",
+      "vi": "Bắc Kinh rất thú vị."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0321",
+    "hanzi": "上网",
+    "pinyin": "shàng wǎng",
+    "tones": [4, 3],
+    "hanViet": "thượng võng",
+    "meaningVi": ["lên mạng", "vào mạng"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "他晚上常常上网。",
+      "pinyin": "Tā wǎn shang cháng cháng shàng wǎng.",
+      "vi": "Buổi tối anh ấy thường lên mạng."
+    },
+    "emoji": "💻",
+    "mnemonic": "网 trông như tấm lưới đan: lên mạng là lên tấm lưới.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0375",
+    "hanzi": "网上",
+    "pinyin": "wǎng shang",
+    "tones": [3, 0],
+    "hanViet": "võng thượng",
+    "meaningVi": ["trên mạng"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "你在网上看书吗？",
+      "pinyin": "Nǐ zài wǎng shang kàn shū ma?",
+      "vi": "Bạn đọc sách trên mạng à?"
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0376",
+    "hanzi": "网友",
+    "pinyin": "wǎng yǒu",
+    "tones": [3, 3],
+    "hanViet": "võng hữu",
+    "meaningVi": ["bạn trên mạng", "bạn qua mạng"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "她是我的网友。",
+      "pinyin": "Tā shì wǒ de wǎng yǒu.",
+      "vi": "Cô ấy là bạn trên mạng của tôi."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0104",
+    "hanzi": "放假",
+    "pinyin": "fàng jià",
+    "tones": [4, 4],
+    "hanViet": "phóng giả",
+    "meaningVi": ["nghỉ (lễ, hè)", "được nghỉ"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "明天放假，我不上课。",
+      "pinyin": "Míng tiān fàng jià, wǒ bú shàng kè.",
+      "vi": "Ngày mai nghỉ, tôi không lên lớp."
+    },
+    "mnemonic": "放 là buông, thả; 假 là kỳ nghỉ: buông việc học để nghỉ.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0105",
+    "hanzi": "放学",
+    "pinyin": "fàng xué",
+    "tones": [4, 2],
+    "hanViet": "phóng học",
+    "meaningVi": ["tan học", "tan trường"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "弟弟四点放学。",
+      "pinyin": "Dì di sì diǎn fàng xué.",
+      "vi": "Em trai bốn giờ tan học."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0323",
+    "hanzi": "上学",
+    "pinyin": "shàng xué",
+    "tones": [4, 2],
+    "hanViet": "thượng học",
+    "meaningVi": ["đi học", "đến trường"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "妹妹在北京上学。",
+      "pinyin": "Mèi mei zài Běi jīng shàng xué.",
+      "vi": "Em gái đi học ở Bắc Kinh."
+    },
+    "emoji": "🏫",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0408",
+    "hanzi": "笑",
+    "pinyin": "xiào",
+    "tones": [4],
+    "hanViet": "tiếu",
+    "meaningVi": ["cười"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "她很高兴，笑了。",
+      "pinyin": "Tā hěn gāo xìng, xiào le.",
+      "vi": "Cô ấy rất vui, cười rồi."
+    },
+    "emoji": "😄",
+    "mnemonic": "Phía trên là 竹 (tre) như hai hàng mắt cong lên khi cười.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0191",
+    "hanzi": "开玩笑",
+    "pinyin": "kāi wán xiào",
+    "tones": [1, 2, 4],
+    "hanViet": "khai ngoạn tiếu",
+    "meaningVi": ["nói đùa", "đùa"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "老师也常常开玩笑。",
+      "pinyin": "Lǎo shī yě cháng cháng kāi wán xiào.",
+      "vi": "Thầy cô cũng thường nói đùa."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0140",
+    "hanzi": "好看",
+    "pinyin": "hǎo kàn",
+    "tones": [3, 4],
+    "hanViet": "hảo khán",
+    "meaningVi": ["đẹp", "hay (để xem)"],
+    "pos": "Adj",
+    "level": 1,
+    "example": {
+      "zh": "她的书包很好看。",
+      "pinyin": "Tā de shū bāo hěn hǎo kàn.",
+      "vi": "Cặp sách của cô ấy rất đẹp."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0141",
+    "hanzi": "好听",
+    "pinyin": "hǎo tīng",
+    "tones": [3, 1],
+    "hanViet": "hảo thính",
+    "meaningVi": ["hay", "nghe hay"],
+    "pos": "Adj",
+    "level": 1,
+    "example": {
+      "zh": "这个老师的名字很好听。",
+      "pinyin": "Zhè ge lǎo shī de míng zi hěn hǎo tīng.",
+      "vi": "Tên của thầy giáo này nghe rất hay."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0082",
+    "hanzi": "电影",
+    "pinyin": "diàn yǐng",
+    "tones": [4, 3],
+    "hanViet": "điện ảnh",
+    "meaningVi": ["phim", "phim chiếu rạp"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我们晚上去看电影。",
+      "pinyin": "Wǒ men wǎn shang qù kàn diàn yǐng.",
+      "vi": "Buổi tối chúng tôi đi xem phim."
+    },
+    "emoji": "🎬",
+    "mnemonic": "电 (điện, tia chớp) + 影 (bóng): hình bóng chuyển động nhờ ánh sáng và điện.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0080",
+    "hanzi": "电视",
+    "pinyin": "diàn shì",
+    "tones": [4, 4],
+    "hanViet": "điện thị",
+    "meaningVi": ["ti vi", "truyền hình"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "爸爸在家看电视。",
+      "pinyin": "Bà ba zài jiā kàn diàn shì.",
+      "vi": "Bố xem ti vi ở nhà."
+    },
+    "emoji": "📺",
+    "reviewed": false
   }
 ]
