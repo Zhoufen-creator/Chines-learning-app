@@ -2278,5 +2278,399 @@
     },
     "mnemonic": "睡 có bộ 目 (mắt): nhắm mắt lại là ngủ.",
     "reviewed": false
+  },
+  {
+    "id": "h1-0136",
+    "hanzi": "汉语",
+    "pinyin": "hàn yǔ",
+    "tones": [4, 3],
+    "hanViet": "hán ngữ",
+    "meaningVi": ["tiếng Hán", "tiếng Trung"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我学习汉语。",
+      "pinyin": "Wǒ xué xí hàn yǔ.",
+      "vi": "Tôi học tiếng Hán."
+    },
+    "mnemonic": "语 có bộ 讠 (lời nói): 汉语 là lời nói của người Hán.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0137",
+    "hanzi": "汉字",
+    "pinyin": "hàn zì",
+    "tones": [4, 4],
+    "hanViet": "hán tự",
+    "meaningVi": ["chữ Hán"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "这个汉字怎么读？",
+      "pinyin": "Zhè ge hàn zì zěn me dú?",
+      "vi": "Chữ Hán này đọc thế nào?"
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0479",
+    "hanzi": "中文",
+    "pinyin": "zhōng wén",
+    "tones": [1, 2],
+    "hanViet": "trung văn",
+    "meaningVi": ["tiếng Trung", "văn tự Trung Quốc"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "你说中文吗？",
+      "pinyin": "Nǐ shuō zhōng wén ma?",
+      "vi": "Bạn nói tiếng Trung không?"
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0488",
+    "hanzi": "字",
+    "pinyin": "zì",
+    "tones": [4],
+    "hanViet": "tự",
+    "meaningVi": ["chữ", "chữ viết"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "这个字我不知道。",
+      "pinyin": "Zhè ge zì wǒ bù zhī dào.",
+      "vi": "Chữ này tôi không biết."
+    },
+    "mnemonic": "字: mái nhà 宀 che đứa trẻ 子, như đứa con được dạy chữ trong nhà.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0418",
+    "hanzi": "学",
+    "pinyin": "xué",
+    "tones": [2],
+    "hanViet": "học",
+    "meaningVi": ["học"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我在大学学汉语。",
+      "pinyin": "Wǒ zài dà xué xué hàn yǔ.",
+      "vi": "Tôi học tiếng Hán ở trường đại học."
+    },
+    "mnemonic": "学 có đứa trẻ 子 ở dưới mái: đứa trẻ ngồi học trong nhà.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0420",
+    "hanzi": "学习",
+    "pinyin": "xué xí",
+    "tones": [2, 2],
+    "hanViet": "học tập",
+    "meaningVi": ["học", "học tập"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我今天上午学习汉语。",
+      "pinyin": "Wǒ jīn tiān shàng wǔ xué xí hàn yǔ.",
+      "vi": "Sáng nay tôi học tiếng Hán."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0349",
+    "hanzi": "说",
+    "pinyin": "shuō",
+    "tones": [1],
+    "hanViet": "thuyết",
+    "meaningVi": ["nói"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "他说汉语很好。",
+      "pinyin": "Tā shuō hàn yǔ hěn hǎo.",
+      "vi": "Anh ấy nói tiếng Hán rất giỏi."
+    },
+    "mnemonic": "说 có bộ 讠 (lời nói): nói bằng lời.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0090",
+    "hanzi": "读",
+    "pinyin": "dú",
+    "tones": [2],
+    "hanViet": "độc",
+    "meaningVi": ["đọc"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "你读课文，我听。",
+      "pinyin": "Nǐ dú kè wén, wǒ tīng.",
+      "vi": "Bạn đọc bài khóa, tôi nghe."
+    },
+    "mnemonic": "读 có bộ 讠 (lời nói): đọc thành tiếng.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0409",
+    "hanzi": "写",
+    "pinyin": "xiě",
+    "tones": [3],
+    "hanViet": "tả",
+    "meaningVi": ["viết"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我想写汉字。",
+      "pinyin": "Wǒ xiǎng xiě hàn zì.",
+      "vi": "Tôi muốn viết chữ Hán."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0361",
+    "hanzi": "听",
+    "pinyin": "tīng",
+    "tones": [1],
+    "hanViet": "thính",
+    "meaningVi": ["nghe"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我听老师说。",
+      "pinyin": "Wǒ tīng lǎo shī shuō.",
+      "vi": "Tôi nghe thầy giáo nói."
+    },
+    "mnemonic": "听 có bộ 口 (miệng): có người nói thì mình nghe.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0192",
+    "hanzi": "看",
+    "pinyin": "kàn",
+    "tones": [4],
+    "hanViet": "khán",
+    "meaningVi": ["nhìn", "xem", "đọc"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "你看，这是我的课本。",
+      "pinyin": "Nǐ kàn, zhè shì wǒ de kè běn.",
+      "vi": "Bạn xem, đây là sách giáo khoa của tôi."
+    },
+    "mnemonic": "看 là bàn tay 手 che trên con mắt 目: giơ tay che nắng để nhìn.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0199",
+    "hanzi": "课",
+    "pinyin": "kè",
+    "tones": [4],
+    "hanViet": "khóa",
+    "meaningVi": ["bài học", "tiết học", "môn học"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "今天下午我有汉语课。",
+      "pinyin": "Jīn tiān xià wǔ wǒ yǒu hàn yǔ kè.",
+      "vi": "Chiều nay tôi có tiết tiếng Hán."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0320",
+    "hanzi": "上课",
+    "pinyin": "shàng kè",
+    "tones": [4, 4],
+    "hanViet": "thượng khóa",
+    "meaningVi": ["vào học", "lên lớp"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我们八点上课。",
+      "pinyin": "Wǒ men bā diǎn shàng kè.",
+      "vi": "Chúng tôi vào học lúc tám giờ."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0394",
+    "hanzi": "下课",
+    "pinyin": "xià kè",
+    "tones": [4, 4],
+    "hanViet": "hạ khóa",
+    "meaningVi": ["tan học", "hết giờ học"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "老师说：下课！",
+      "pinyin": "Lǎo shī shuō: xià kè!",
+      "vi": "Thầy giáo nói: tan học!"
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0200",
+    "hanzi": "课本",
+    "pinyin": "kè běn",
+    "tones": [4, 3],
+    "hanViet": "khóa bản",
+    "meaningVi": ["sách giáo khoa"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我的课本在家里。",
+      "pinyin": "Wǒ de kè běn zài jiā lǐ.",
+      "vi": "Sách giáo khoa của tôi ở nhà."
+    },
+    "emoji": "📖",
+    "mnemonic": "本 là cây 木 có nét ngang ở gốc: gốc cây, rồi thành quyển sách.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0201",
+    "hanzi": "课文",
+    "pinyin": "kè wén",
+    "tones": [4, 2],
+    "hanViet": "khóa văn",
+    "meaningVi": ["bài khóa", "bài đọc"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "这个课文有很多汉字。",
+      "pinyin": "Zhè ge kè wén yǒu hěn duō hàn zì.",
+      "vi": "Bài khóa này có rất nhiều chữ Hán."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0009",
+    "hanzi": "班",
+    "pinyin": "bān",
+    "tones": [1],
+    "hanViet": "ban",
+    "meaningVi": ["lớp", "nhóm"],
+    "pos": "N/M",
+    "level": 1,
+    "example": {
+      "zh": "我们班有二十个学生。",
+      "pinyin": "Wǒ men bān yǒu èr shí ge xué sheng.",
+      "vi": "Lớp chúng tôi có hai mươi học sinh."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0246",
+    "hanzi": "明白",
+    "pinyin": "míng bai",
+    "tones": [2, 0],
+    "hanViet": "minh bạch",
+    "meaningVi": ["hiểu", "rõ ràng"],
+    "pos": "Adj/V",
+    "level": 1,
+    "example": {
+      "zh": "老师说，你明白吗？",
+      "pinyin": "Lǎo shī shuō, nǐ míng bai ma?",
+      "vi": "Thầy nói, bạn hiểu không?"
+    },
+    "mnemonic": "明 gồm 日 (mặt trời) và 月 (mặt trăng): sáng rõ, nên là hiểu rõ.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0474",
+    "hanzi": "知道",
+    "pinyin": "zhī dào",
+    "tones": [1, 4],
+    "hanViet": "tri đạo",
+    "meaningVi": ["biết"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我不知道他的名字。",
+      "pinyin": "Wǒ bù zhī dào tā de míng zi.",
+      "vi": "Tôi không biết tên anh ấy."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0092",
+    "hanzi": "对",
+    "pinyin": "duì",
+    "tones": [4],
+    "hanViet": "đối",
+    "meaningVi": ["đúng", "phải"],
+    "pos": "Adj",
+    "level": 1,
+    "example": {
+      "zh": "你是学生，对吗？",
+      "pinyin": "Nǐ shì xué sheng, duì ma?",
+      "vi": "Bạn là học sinh, đúng không?"
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0055",
+    "hanzi": "错",
+    "pinyin": "cuò",
+    "tones": [4],
+    "hanViet": "thố",
+    "meaningVi": ["sai", "nhầm"],
+    "pos": "Adj/N",
+    "level": 1,
+    "example": {
+      "zh": "这个字写错。",
+      "pinyin": "Zhè ge zì xiě cuò.",
+      "vi": "Chữ này viết sai."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0460",
+    "hanzi": "怎么",
+    "pinyin": "zěn me",
+    "tones": [3, 0],
+    "hanViet": "",
+    "meaningVi": ["thế nào", "sao", "làm sao"],
+    "pos": "Pron",
+    "level": 1,
+    "example": {
+      "zh": "这个字怎么读？",
+      "pinyin": "Zhè ge zì zěn me dú?",
+      "vi": "Chữ này đọc thế nào?"
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0338",
+    "hanzi": "是不是",
+    "pinyin": "shì bu shì",
+    "tones": [4, 0, 4],
+    "hanViet": "thị bất thị",
+    "meaningVi": ["có phải không", "phải không"],
+    "pos": "Phrase",
+    "level": 1,
+    "example": {
+      "zh": "他是不是你的老师？",
+      "pinyin": "Tā shì bu shì nǐ de lǎo shī?",
+      "vi": "Anh ấy có phải thầy giáo của bạn không?"
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0031",
+    "hanzi": "不对",
+    "pinyin": "bù duì",
+    "tones": [4, 4],
+    "hanViet": "bất đối",
+    "meaningVi": ["không đúng", "sai"],
+    "pos": "Adj",
+    "level": 1,
+    "example": {
+      "zh": "不对，这是三。",
+      "pinyin": "Bú duì, zhè shì sān.",
+      "vi": "Không đúng, đây là số ba."
+    },
+    "reviewed": false
   }
 ]

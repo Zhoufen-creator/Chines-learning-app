@@ -532,5 +532,98 @@
       }
     ],
     "properNouns": ["北海公园"]
+  },
+  {
+    "id": "h1-d07",
+    "episode": 7,
+    "title": "Tiết học đầu tiên",
+    "characters": ["minh", "li-laoshi"],
+    "lines": [
+      {
+        "speaker": "li-laoshi",
+        "zh": "同学们好！今天我们上课，学习汉语。",
+        "pinyin": "Tóng xué men hǎo! Jīn tiān wǒ men shàng kè, xué xí hàn yǔ.",
+        "vi": "Chào các em! Hôm nay chúng ta vào học, học tiếng Hán."
+      },
+      {
+        "speaker": "li-laoshi",
+        "zh": "你们看课本，听我说。",
+        "pinyin": "Nǐ men kàn kè běn, tīng wǒ shuō.",
+        "vi": "Các em xem sách giáo khoa và nghe cô/thầy nói."
+      },
+      {
+        "speaker": "minh",
+        "zh": "老师，这是什么字？",
+        "pinyin": "Lǎo shī, zhè shì shén me zì?",
+        "vi": "Thầy ơi, đây là chữ gì ạ?"
+      },
+      {
+        "speaker": "li-laoshi",
+        "zh": "这是汉字“学”。你们读：学。",
+        "pinyin": "Zhè shì hàn zì “xué”. Nǐ men dú: xué.",
+        "vi": "Đây là chữ Hán “学”. Các em đọc: xué."
+      },
+      {
+        "speaker": "minh",
+        "zh": "学。学习的学，对吗？",
+        "pinyin": "Xué. Xué xí de xué, duì ma?",
+        "vi": "Xué. Là chữ “học” trong “học tập”, đúng không ạ?"
+      },
+      {
+        "speaker": "li-laoshi",
+        "zh": "对！你的汉语很好。现在你写这个字。",
+        "pinyin": "Duì! Nǐ de hàn yǔ hěn hǎo. Xiàn zài nǐ xiě zhè ge zì.",
+        "vi": "Đúng! Tiếng Hán của em rất tốt. Bây giờ em viết chữ này nhé."
+      },
+      {
+        "speaker": "minh",
+        "zh": "老师，我写的字，对不对？",
+        "pinyin": "Lǎo shī, wǒ xiě de zì, duì bu duì?",
+        "vi": "Thầy ơi, chữ em viết có đúng không ạ?"
+      },
+      {
+        "speaker": "li-laoshi",
+        "zh": "不对。你看课本，这个字怎么写？",
+        "pinyin": "Bú duì. Nǐ kàn kè běn, zhè ge zì zěn me xiě?",
+        "vi": "Chưa đúng. Em xem sách giáo khoa đi, chữ này viết thế nào?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "对，我知道，我写错。",
+        "pinyin": "Duì, wǒ zhī dào, wǒ xiě cuò.",
+        "vi": "Dạ đúng, em biết rồi, em viết sai."
+      },
+      {
+        "speaker": "li-laoshi",
+        "zh": "好。你们看课文，听我说。",
+        "pinyin": "Hǎo. Nǐ men kàn kè wén, tīng wǒ shuō.",
+        "vi": "Tốt. Các em xem bài khóa và nghe thầy nói."
+      },
+      {
+        "speaker": "minh",
+        "zh": "老师，我不明白！",
+        "pinyin": "Lǎo shī, wǒ bù míng bai!",
+        "vi": "Thầy ơi, em không hiểu!"
+      },
+      {
+        "speaker": "li-laoshi",
+        "zh": "很好！你不明白，要说“我不明白”。",
+        "pinyin": "Hěn hǎo! Nǐ bù míng bai, yào shuō “wǒ bù míng bai”.",
+        "vi": "Rất tốt! Em không hiểu thì phải nói “em không hiểu”."
+      },
+      {
+        "speaker": "li-laoshi",
+        "zh": "我们学习课文。下课！",
+        "pinyin": "Wǒ men xué xí kè wén. Xià kè!",
+        "vi": "Chúng ta học bài khóa. Tan học!"
+      },
+      {
+        "speaker": "minh",
+        "zh": "谢谢老师！",
+        "pinyin": "Xiè xie lǎo shī!",
+        "vi": "Em cảm ơn thầy ạ!"
+      }
+    ],
+    "properNouns": []
   }
 ]

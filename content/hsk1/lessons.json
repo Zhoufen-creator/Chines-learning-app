@@ -230,5 +230,45 @@
       "Từ chỉ thời gian đứng trước động từ, từ lớn đến nhỏ: 明天早上八点半去, 我早上六点起床. Có thể đặt sau chủ ngữ hoặc đầu câu: 早上我六点起床.",
       "常常, 有时候, 也 đứng trước động từ: 我常常十点睡觉. 要 + động từ nghĩa là \"phải, cần\": 你要早起床. Rủ rê đi đâu dùng 我们去…吧: 我们去北海公园吧."
     ]
+  },
+  {
+    "id": "h1-l07",
+    "level": 1,
+    "order": 7,
+    "title": "Tiết học đầu tiên",
+    "topic": "Lớp tiếng Hán",
+    "mapStop": "北京语言大学",
+    "wordIds": [
+      "h1-0136",
+      "h1-0137",
+      "h1-0479",
+      "h1-0488",
+      "h1-0418",
+      "h1-0420",
+      "h1-0349",
+      "h1-0090",
+      "h1-0409",
+      "h1-0361",
+      "h1-0192",
+      "h1-0199",
+      "h1-0320",
+      "h1-0394",
+      "h1-0200",
+      "h1-0201",
+      "h1-0009",
+      "h1-0246",
+      "h1-0474",
+      "h1-0092",
+      "h1-0055",
+      "h1-0460",
+      "h1-0338",
+      "h1-0031"
+    ],
+    "dialogueId": "h1-d07",
+    "grammarNotes": [
+      "Câu hỏi \"có phải không\": 是不是 hoặc đặt 对吗 ở cuối câu. Ví dụ: 你是学生，对吗？ Trả lời: 对 (đúng) hoặc 不对 (không đúng).",
+      "Hỏi cách làm gì dùng 怎么 + động từ: 这个字怎么写？ (chữ này viết thế nào?).",
+      "Phủ định bằng 不 + động từ: 我不明白, 我不知道. 不 đọc thành bú trước thanh 4: 不对 (bú duì)."
+    ]
   }
 ]
