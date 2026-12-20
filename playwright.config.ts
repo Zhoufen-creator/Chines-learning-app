@@ -1,7 +1,7 @@
 import { defineConfig, devices } from '@playwright/test';
 
 const PORT = 4173;
-const BASE_PATH = '/Chines-learning-app/';
+const BASE_URL = `http://localhost:${PORT}`;
 
 export default defineConfig({
   testDir: './tests/e2e',
@@ -9,12 +9,12 @@ export default defineConfig({
   forbidOnly: !!process.env.CI,
   reporter: [['list']],
   use: {
-    baseURL: `http://localhost:${PORT}${BASE_PATH}`,
+    baseURL: BASE_URL,
     trace: 'on-first-retry',
   },
   webServer: {
     command: `npm run preview -- --port ${PORT} --strictPort`,
-    url: `http://localhost:${PORT}${BASE_PATH}`,
+    url: BASE_URL,
     reuseExistingServer: false,
   },
   projects: [
