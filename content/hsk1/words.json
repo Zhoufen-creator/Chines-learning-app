@@ -2672,5 +2672,311 @@
       "vi": "Không đúng, đây là số ba."
     },
     "reviewed": false
+  },
+  {
+    "id": "h1-0421",
+    "hanzi": "学校",
+    "pinyin": "xué xiào",
+    "tones": [2, 4],
+    "hanViet": "học hiệu",
+    "meaningVi": ["trường học"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我的学校很大。",
+      "pinyin": "Wǒ de xué xiào hěn dà.",
+      "vi": "Trường của tôi rất lớn."
+    },
+    "emoji": "🏫",
+    "mnemonic": "Trường (校) là nơi có nhiều cây (bộ 木) trong sân, học sinh (学) đến học.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0422",
+    "hanzi": "学院",
+    "pinyin": "xué yuàn",
+    "tones": [2, 4],
+    "hanViet": "học viện",
+    "meaningVi": ["học viện", "viện (đào tạo)"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "他在汉语学院学习。",
+      "pinyin": "Tā zài hàn yǔ xué yuàn xué xí.",
+      "vi": "Anh ấy học ở học viện tiếng Hán."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0177",
+    "hanzi": "教学楼",
+    "pinyin": "jiào xué lóu",
+    "tones": [4, 2, 2],
+    "hanViet": "giáo học lâu",
+    "meaningVi": ["tòa nhà học", "tòa giảng đường"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我们的教学楼很新。",
+      "pinyin": "Wǒ men de jiào xué lóu hěn xīn.",
+      "vi": "Tòa nhà học của chúng tôi rất mới."
+    },
+    "emoji": "🏢",
+    "mnemonic": "楼 có bộ 木 (gỗ) vì ngày xưa nhà lầu làm bằng gỗ: 教学楼 là toà nhà để dạy và học.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0366",
+    "hanzi": "图书馆",
+    "pinyin": "tú shū guǎn",
+    "tones": [2, 1, 3],
+    "hanViet": "đồ thư quán",
+    "meaningVi": ["thư viện"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我星期天去图书馆。",
+      "pinyin": "Wǒ xīng qī tiān qù tú shū guǎn.",
+      "vi": "Chủ nhật tôi đến thư viện."
+    },
+    "emoji": "📚",
+    "mnemonic": "馆 có bộ 饣 (ăn) từng chỉ quán trọ; nay 馆 là nơi chứa sách: 图书馆 = nơi cất tranh vẽ và sách.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0406",
+    "hanzi": "小学",
+    "pinyin": "xiǎo xué",
+    "tones": [3, 2],
+    "hanViet": "tiểu học",
+    "meaningVi": ["tiểu học", "trường tiểu học"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我弟弟在小学。",
+      "pinyin": "Wǒ dì di zài xiǎo xué.",
+      "vi": "Em trai tôi học tiểu học."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0407",
+    "hanzi": "小学生",
+    "pinyin": "xiǎo xué shēng",
+    "tones": [3, 2, 1],
+    "hanViet": "tiểu học sinh",
+    "meaningVi": ["học sinh tiểu học"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "他是小学生，今年八岁。",
+      "pinyin": "Tā shì xiǎo xué shēng, jīn nián bā suì.",
+      "vi": "Em ấy là học sinh tiểu học, năm nay tám tuổi."
+    },
+    "emoji": "🧒",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0481",
+    "hanzi": "中学",
+    "pinyin": "zhōng xué",
+    "tones": [1, 2],
+    "hanViet": "trung học",
+    "meaningVi": ["trung học", "trường cấp hai, cấp ba"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我哥哥在中学。",
+      "pinyin": "Wǒ gē ge zài zhōng xué.",
+      "vi": "Anh trai tôi học trung học."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0482",
+    "hanzi": "中学生",
+    "pinyin": "zhōng xué shēng",
+    "tones": [1, 2, 1],
+    "hanViet": "trung học sinh",
+    "meaningVi": ["học sinh trung học"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "她是中学生，今年十五岁。",
+      "pinyin": "Tā shì zhōng xué shēng, jīn nián shí wǔ suì.",
+      "vi": "Cô ấy là học sinh trung học, năm nay mười lăm tuổi."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0341",
+    "hanzi": "书",
+    "pinyin": "shū",
+    "tones": [1],
+    "hanViet": "thư",
+    "meaningVi": ["sách"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "这是我的书。",
+      "pinyin": "Zhè shì wǒ de shū.",
+      "vi": "Đây là sách của tôi."
+    },
+    "emoji": "📖",
+    "mnemonic": "书 giống một cuốn sách có gáy và các trang xếp lại.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0091",
+    "hanzi": "读书",
+    "pinyin": "dú shū",
+    "tones": [2, 1],
+    "hanViet": "độc thư",
+    "meaningVi": ["đọc sách", "học bài"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我早上在家读书。",
+      "pinyin": "Wǒ zǎo shang zài jiā dú shū.",
+      "vi": "Buổi sáng tôi đọc sách ở nhà."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0342",
+    "hanzi": "书包",
+    "pinyin": "shū bāo",
+    "tones": [1, 1],
+    "hanViet": "thư bao",
+    "meaningVi": ["cặp sách", "ba lô đi học"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我的书包很大。",
+      "pinyin": "Wǒ de shū bāo hěn dà.",
+      "vi": "Cặp sách của tôi rất to."
+    },
+    "emoji": "🎒",
+    "mnemonic": "包 là bọc lại: 书包 là cái túi bọc sách.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0343",
+    "hanzi": "书店",
+    "pinyin": "shū diàn",
+    "tones": [1, 4],
+    "hanViet": "thư điếm",
+    "meaningVi": ["hiệu sách", "nhà sách"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我和朋友去书店。",
+      "pinyin": "Wǒ hé péng you qù shū diàn.",
+      "vi": "Tôi và bạn đi đến hiệu sách."
+    },
+    "emoji": "📚",
+    "mnemonic": "店 có bộ 广 (mái nhà): cửa hàng có mái, 书店 là cửa hàng bán sách.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0022",
+    "hanzi": "本",
+    "pinyin": "běn",
+    "tones": [3],
+    "hanViet": "bản",
+    "meaningVi": ["quyển", "cuốn (lượng từ cho sách)"],
+    "pos": "M",
+    "level": 1,
+    "example": {
+      "zh": "我有两本书。",
+      "pinyin": "Wǒ yǒu liǎng běn shū.",
+      "vi": "Tôi có hai quyển sách."
+    },
+    "mnemonic": "本 là chữ 木 (cây) có nét ngang ở gốc: gốc cây, nghĩa là gốc rễ, rồi thành lượng từ cho sách.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0023",
+    "hanzi": "本子",
+    "pinyin": "běn zi",
+    "tones": [3, 0],
+    "hanViet": "bản tử",
+    "meaningVi": ["vở", "quyển vở"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "你的本子在哪儿？",
+      "pinyin": "Nǐ de běn zi zài nǎr?",
+      "vi": "Quyển vở của bạn ở đâu?"
+    },
+    "emoji": "📓",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0487",
+    "hanzi": "桌子",
+    "pinyin": "zhuō zi",
+    "tones": [1, 0],
+    "hanViet": "trác tử",
+    "meaningVi": ["cái bàn", "bàn học"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "这个桌子很新。",
+      "pinyin": "Zhè ge zhuō zi hěn xīn.",
+      "vi": "Cái bàn này rất mới."
+    },
+    "emoji": "🪑",
+    "mnemonic": "桌 có bộ 木 (gỗ) ở dưới: bàn làm bằng gỗ.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0379",
+    "hanzi": "问",
+    "pinyin": "wèn",
+    "tones": [4],
+    "hanViet": "vấn",
+    "meaningVi": ["hỏi"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我想问老师。",
+      "pinyin": "Wǒ xiǎng wèn lǎo shī.",
+      "vi": "Tôi muốn hỏi thầy giáo."
+    },
+    "mnemonic": "问 có 门 (cửa) và 口 (miệng): đứng trước cửa mở miệng hỏi.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0155",
+    "hanzi": "回答",
+    "pinyin": "huí dá",
+    "tones": [2, 2],
+    "hanViet": "hồi đáp",
+    "meaningVi": ["trả lời", "câu trả lời"],
+    "pos": "V/N",
+    "level": 1,
+    "example": {
+      "zh": "老师问，我回答。",
+      "pinyin": "Lǎo shī wèn, wǒ huí dá.",
+      "vi": "Thầy hỏi, tôi trả lời."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0268",
+    "hanzi": "难",
+    "pinyin": "nán",
+    "tones": [2],
+    "hanViet": "nan",
+    "meaningVi": ["khó"],
+    "pos": "Adj",
+    "level": 1,
+    "example": {
+      "zh": "汉字很难。",
+      "pinyin": "Hàn zì hěn nán.",
+      "vi": "Chữ Hán rất khó."
+    },
+    "reviewed": false
   }
 ]

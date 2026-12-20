@@ -270,5 +270,39 @@
       "Hỏi cách làm gì dùng 怎么 + động từ: 这个字怎么写？ (chữ này viết thế nào?).",
       "Phủ định bằng 不 + động từ: 我不明白, 我不知道. 不 đọc thành bú trước thanh 4: 不对 (bú duì)."
     ]
+  },
+  {
+    "id": "h1-l08",
+    "level": 1,
+    "order": 8,
+    "title": "Đến thư viện",
+    "topic": "Trường học",
+    "mapStop": "国家图书馆",
+    "wordIds": [
+      "h1-0421",
+      "h1-0422",
+      "h1-0177",
+      "h1-0366",
+      "h1-0406",
+      "h1-0407",
+      "h1-0481",
+      "h1-0482",
+      "h1-0341",
+      "h1-0091",
+      "h1-0342",
+      "h1-0343",
+      "h1-0022",
+      "h1-0023",
+      "h1-0487",
+      "h1-0379",
+      "h1-0155",
+      "h1-0268"
+    ],
+    "dialogueId": "h1-d08",
+    "grammarNotes": [
+      "想 + động từ nghĩa là \"muốn làm gì\": 我想看汉语书. 要 + danh từ nghĩa là \"muốn lấy, cần\": 我要本子和书包. Đề nghị nhẹ nhàng: 我们去书店吧 hoặc 我们去…，好吗？",
+      "Câu hỏi chính phản lặp động từ hoặc tính từ với 不: 大不大？ (có to không?). Trả lời bằng chính từ đó: 很大 hoặc 不大. 也有 nghĩa là \"cũng có\": 有大学生，也有小学生.",
+      "Lượng từ đứng giữa số và danh từ: 一本书, 两个本子. 本 dùng cho sách, vở; 个 dùng chung. Số 2 đứng trước lượng từ phải là 两, không dùng 二."
+    ]
   }
 ]

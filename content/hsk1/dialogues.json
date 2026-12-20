@@ -625,5 +625,86 @@
       }
     ],
     "properNouns": []
+  },
+  {
+    "id": "h1-d08",
+    "episode": 8,
+    "title": "Đến thư viện",
+    "characters": ["minh", "xiaowang"],
+    "lines": [
+      {
+        "speaker": "xiaowang",
+        "zh": "阿明，今天不上课。我们去国家图书馆，好吗？",
+        "pinyin": "Ā Míng, jīn tiān bú shàng kè. Wǒ men qù Guó jiā tú shū guǎn, hǎo ma?",
+        "vi": "A Minh, hôm nay không có giờ học. Chúng mình đến Thư viện Quốc gia, được không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "好！国家图书馆大吗？",
+        "pinyin": "Hǎo! Guó jiā tú shū guǎn dà ma?",
+        "vi": "Được! Thư viện Quốc gia to không?"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "很大，有很多书，也有很多学生。",
+        "pinyin": "Hěn dà, yǒu hěn duō shū, yě yǒu hěn duō xué sheng.",
+        "vi": "Rất to, có rất nhiều sách và cũng có rất nhiều học sinh."
+      },
+      {
+        "speaker": "minh",
+        "zh": "都是大学生吗？",
+        "pinyin": "Dōu shì dà xué shēng ma?",
+        "vi": "Toàn là sinh viên đại học à?"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "有大学生，有中学生，也有小学生。他们常常来读书。",
+        "pinyin": "Yǒu dà xué shēng, yǒu zhōng xué shēng, yě yǒu xiǎo xué shēng. Tā men cháng cháng lái dú shū.",
+        "vi": "Có sinh viên đại học, có học sinh trung học, cũng có học sinh tiểu học. Họ thường đến đây đọc sách."
+      },
+      {
+        "speaker": "minh",
+        "zh": "这个桌子很大。我想读书。",
+        "pinyin": "Zhè ge zhuō zi hěn dà. Wǒ xiǎng dú shū.",
+        "vi": "Cái bàn này rất to. Mình muốn đọc sách."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "好。你想看什么书？",
+        "pinyin": "Hǎo. Nǐ xiǎng kàn shén me shū?",
+        "vi": "Được. Bạn muốn xem sách gì?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "我想看汉语书。汉字很难，我不明白。",
+        "pinyin": "Wǒ xiǎng kàn hàn yǔ shū. Hàn zì hěn nán, wǒ bù míng bai.",
+        "vi": "Mình muốn xem sách tiếng Hán. Chữ Hán rất khó, mình không hiểu."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "你问我吧，我回答你。现在下午三点，我们去书店，好吗？",
+        "pinyin": "Nǐ wèn wǒ ba, wǒ huí dá nǐ. Xiàn zài xià wǔ sān diǎn, wǒ men qù shū diàn, hǎo ma?",
+        "vi": "Bạn hỏi mình đi, mình trả lời bạn. Bây giờ là ba giờ chiều, chúng mình đến hiệu sách nhé, được không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "好！谢谢你，小王。我要本子和书包。",
+        "pinyin": "Hǎo! Xiè xie nǐ, Xiǎo Wáng. Wǒ yào běn zi hé shū bāo.",
+        "vi": "Được! Cảm ơn bạn, Tiểu Vương. Mình cần vở và cặp sách."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "这个书包很好，你要吗？",
+        "pinyin": "Zhè ge shū bāo hěn hǎo, nǐ yào ma?",
+        "vi": "Cái cặp này rất tốt, bạn lấy không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "要！我的本子很少，书包也不新。我要这个书包和两个本子。",
+        "pinyin": "Yào! Wǒ de běn zi hěn shǎo, shū bāo yě bù xīn. Wǒ yào zhè ge shū bāo hé liǎng ge běn zi.",
+        "vi": "Lấy! Vở của mình rất ít, cặp cũng không mới. Mình lấy cái cặp này và hai quyển vở."
+      }
+    ],
+    "properNouns": ["国家图书馆", "阿明", "小王"]
   }
 ]
