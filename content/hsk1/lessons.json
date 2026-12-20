@@ -74,9 +74,9 @@
     ],
     "dialogueId": "h1-d02",
     "grammarNotes": [
-      "Hỏi và nói tên: 你叫什么名字？ trả lời 我叫阿明. 什么 đứng đúng chỗ của phần cần hỏi, không đảo trật tự như tiếng Việt.",
+      "Hỏi và nói tên: 你叫什么名字？ trả lời 我叫阿明. 什么 đứng đúng chỗ của phần cần hỏi, không đưa lên đầu câu như một số ngôn ngữ khác.",
       "Chỉ sở hữu bằng 的: 我的同学, 你们的老师. Với người thân thiết hoặc nhóm quen thuộc, 的 thường được lược bỏ, ví dụ 我们老师.",
-      "Quốc tịch dùng 是…人: 我是越南人. Hỏi bằng 你是哪国人？ Phủ định của 有 là 没有: 我没有中国同学."
+      "Quốc tịch dùng 是…人: 我是越南人. Hỏi bằng 你是哪国人？ Phủ định của 有 là 没有: 我没有中国同学. 没 đứng trước động từ khác để nói việc chưa xảy ra: 我没叫他."
     ]
   },
   {
@@ -188,7 +188,7 @@
     ],
     "dialogueId": "h1-d05",
     "grammarNotes": [
-      "Ngày tháng đi từ lớn đến nhỏ: 年 → 月 → 号, ví dụ 十月八号. Hỏi bằng 今天是几月几号？ Thứ trong tuần là 星期 + số: 星期一, 星期二… 星期六; Chủ nhật là 星期天 hoặc 星期日. Hỏi: 今天星期几？",
+      "Ngày tháng đi từ lớn đến nhỏ: 年 → 月 → 号, ví dụ 十月八号. Hỏi bằng 今天是几月几号？ Thứ trong tuần là 星期 + số: 星期一, 星期二… 星期六; Chủ nhật là 星期天 hoặc 星期日. Hỏi: 今天星期几？ Trong văn viết, 日 thay cho 号: 十月八日.",
       "Từ chỉ thời gian như 昨天, 今天, 明天, 去年, 明年 đứng ngay sau chủ ngữ hoặc đầu câu, trước động từ, không cần giới từ: 去年我在家, 我明年想回家.",
       "Với ngày tháng, thứ và tuổi, khẩu ngữ thường lược 是: 今天星期天, 我今年二十一岁. Muốn phủ định thì phải có 不是: 今天不是星期天."
     ]

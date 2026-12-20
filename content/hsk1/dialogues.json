@@ -79,12 +79,12 @@
       },
       {
         "speaker": "minh",
-        "zh": "你好，北京！",
-        "pinyin": "Nǐ hǎo, Běi jīng!",
-        "vi": "Xin chào, Bắc Kinh!"
+        "zh": "你好，北京！你好，首都国际机场！",
+        "pinyin": "Nǐ hǎo, Běi jīng! Nǐ hǎo, Shǒu dū Guó jì Jī chǎng!",
+        "vi": "Xin chào, Bắc Kinh! Xin chào, sân bay quốc tế Thủ đô!"
       }
     ],
-    "properNouns": ["北京"]
+    "properNouns": ["北京", "首都国际机场"]
   },
   {
     "id": "h1-d02",
@@ -101,19 +101,19 @@
       {
         "speaker": "minh",
         "zh": "北京大学很好！你是大学生吗？",
-        "pinyin": "Běi jīng Dà xué hěn hǎo! Nǐ shì dà xué sheng ma?",
+        "pinyin": "Běi jīng Dà xué hěn hǎo! Nǐ shì dà xué shēng ma?",
         "vi": "Đại học Bắc Kinh tuyệt quá! Bạn là sinh viên phải không?"
       },
       {
         "speaker": "xiaowang",
         "zh": "是，我是大学生。你也是大学生吗？",
-        "pinyin": "Shì, wǒ shì dà xué sheng. Nǐ yě shì dà xué sheng ma?",
+        "pinyin": "Shì, wǒ shì dà xué shēng. Nǐ yě shì dà xué shēng ma?",
         "vi": "Ừ, tớ là sinh viên. Bạn cũng là sinh viên chứ?"
       },
       {
         "speaker": "minh",
         "zh": "是，我也是大学生。我是越南人，你是中国人吗？",
-        "pinyin": "Shì, wǒ yě shì dà xué sheng. Wǒ shì Yuè nán rén, nǐ shì Zhōng guó rén ma?",
+        "pinyin": "Shì, wǒ yě shì dà xué shēng. Wǒ shì Yuè nán rén, nǐ shì Zhōng guó rén ma?",
         "vi": "Đúng, mình cũng là sinh viên. Mình là người Việt Nam, còn bạn là người Trung Quốc phải không?"
       },
       {
@@ -121,6 +121,18 @@
         "zh": "我是中国人。那是我们的老师！",
         "pinyin": "Wǒ shì Zhōng guó rén. Nà shì wǒ men de lǎo shī!",
         "vi": "Tớ là người Trung Quốc. Kia là thầy giáo của tụi mình!"
+      },
+      {
+        "speaker": "minh",
+        "zh": "老师叫什么名字？",
+        "pinyin": "Lǎo shī jiào shén me míng zi?",
+        "vi": "Thầy giáo tên là gì vậy?"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "他是李老师！",
+        "pinyin": "Tā shì Lǐ lǎo shī!",
+        "vi": "Thầy là thầy Lý đó!"
       },
       {
         "speaker": "xiaowang",
@@ -161,7 +173,7 @@
       {
         "speaker": "li-laoshi",
         "zh": "好！你们都是我的学生。",
-        "pinyin": "Hǎo! Nǐ men dōu shì wǒ de xué sheng.",
+        "pinyin": "Hǎo! Nǐ men dōu shì wǒ de xué shēng.",
         "vi": "Tốt! Các em đều là học sinh của thầy."
       },
       {
@@ -187,9 +199,9 @@
       },
       {
         "speaker": "minh",
-        "zh": "未名湖很大！你们大学有多少学生？",
-        "pinyin": "Wèi míng Hú hěn dà! Nǐ men dà xué yǒu duō shao xué shēng?",
-        "vi": "Hồ Vị Danh rộng quá! Trường các bạn có bao nhiêu sinh viên?"
+        "zh": "未名湖很大！北京大学有多少学生？",
+        "pinyin": "Wèi míng Hú hěn dà! Běi jīng Dà xué yǒu duō shao xué shēng?",
+        "vi": "Hồ Vị Danh rộng quá! Đại học Bắc Kinh có bao nhiêu sinh viên?"
       },
       {
         "speaker": "xiaowang",
@@ -205,9 +217,9 @@
       },
       {
         "speaker": "xiaowang",
-        "zh": "我有七个同学，他们都是中国人。",
-        "pinyin": "Wǒ yǒu qī gè tóng xué, tā men dōu shì Zhōng guó rén.",
-        "vi": "Tớ có bảy người bạn học, họ đều là người Trung Quốc."
+        "zh": "我有七个同学：一、二、三、四、五、六、七！他们都是中国人。",
+        "pinyin": "Wǒ yǒu qī gè tóng xué: yī, èr, sān, sì, wǔ, liù, qī! Tā men dōu shì Zhōng guó rén.",
+        "vi": "Tớ có bảy người bạn học: một, hai, ba, bốn, năm, sáu, bảy! Họ đều là người Trung Quốc."
       },
       {
         "speaker": "minh",
@@ -235,14 +247,14 @@
       },
       {
         "speaker": "minh",
-        "zh": "那你是大同学，我是小同学！",
-        "pinyin": "Nà nǐ shì dà tóng xué, wǒ shì xiǎo tóng xué!",
-        "vi": "Vậy bạn là bạn học lớn, mình là bạn học nhỏ nhé!"
+        "zh": "那你大，我小！",
+        "pinyin": "Nà nǐ dà, wǒ xiǎo!",
+        "vi": "Vậy bạn lớn, mình nhỏ rồi!"
       },
       {
         "speaker": "xiaowang",
-        "zh": "不是不是，我们都是大学生，都是同学！",
-        "pinyin": "Bù shì bù shì, wǒ men dōu shì dà xué shēng, dōu shì tóng xué!",
+        "zh": "不不，我们都是大学生，都是同学！",
+        "pinyin": "Bù bù, wǒ men dōu shì dà xué shēng, dōu shì tóng xué!",
         "vi": "Không phải đâu, tụi mình đều là sinh viên, đều là bạn học mà!"
       },
       {
@@ -403,9 +415,9 @@
       },
       {
         "speaker": "minh",
-        "zh": "我的生日在明年三月。去年我在家，爸爸妈妈都在。",
-        "pinyin": "Wǒ de shēng rì zài míng nián sān yuè. Qù nián wǒ zài jiā, bà ba mā ma dōu zài.",
-        "vi": "Sinh nhật mình vào tháng 3 sang năm. Năm ngoái mình ở nhà, bố mẹ đều ở đó."
+        "zh": "我的生日是明年三月。去年我在家，爸爸妈妈都在。",
+        "pinyin": "Wǒ de shēng rì shì míng nián sān yuè. Qù nián wǒ zài jiā, bà ba mā ma dōu zài.",
+        "vi": "Sinh nhật mình là tháng 3 sang năm. Năm ngoái mình ở nhà, bố mẹ đều ở đó."
       },
       {
         "speaker": "xiaowang",

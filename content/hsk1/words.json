@@ -44,7 +44,7 @@
     "level": 1,
     "example": {
       "zh": "我是学生。",
-      "pinyin": "Wǒ shì xué sheng.",
+      "pinyin": "Wǒ shì xué shēng.",
       "vi": "Tôi là học sinh."
     },
     "reviewed": false
@@ -110,7 +110,7 @@
     "level": 1,
     "example": {
       "zh": "我们都是学生。",
-      "pinyin": "Wǒ men dōu shì xué sheng.",
+      "pinyin": "Wǒ men dōu shì xué shēng.",
       "vi": "Chúng tôi đều là học sinh."
     },
     "reviewed": false
@@ -208,7 +208,7 @@
     "level": 1,
     "example": {
       "zh": "你是学生吗？",
-      "pinyin": "Nǐ shì xué sheng ma?",
+      "pinyin": "Nǐ shì xué shēng ma?",
       "vi": "Bạn là học sinh phải không?"
     },
     "mnemonic": "Bộ 口 (miệng) + 马: có miệng hỏi thì cuối câu thêm 吗.",
@@ -274,7 +274,7 @@
     "level": 1,
     "example": {
       "zh": "我也是学生。",
-      "pinyin": "Wǒ yě shì xué sheng.",
+      "pinyin": "Wǒ yě shì xué shēng.",
       "vi": "Tôi cũng là học sinh."
     },
     "reviewed": false
@@ -572,7 +572,7 @@
     "level": 1,
     "example": {
       "zh": "小王是中国学生。",
-      "pinyin": "Xiǎo Wáng shì Zhōng guó xué sheng.",
+      "pinyin": "Xiǎo Wáng shì Zhōng guó xué shēng.",
       "vi": "Tiểu Vương là học sinh Trung Quốc."
     },
     "mnemonic": "中 là một nét xuyên qua giữa ô vuông: \"ở giữa\"; 中国 là \"nước ở giữa\".",
@@ -637,7 +637,7 @@
     "level": 1,
     "example": {
       "zh": "我是学生，他是老师。",
-      "pinyin": "Wǒ shì xué sheng, tā shì lǎo shī.",
+      "pinyin": "Wǒ shì xué shēng, tā shì lǎo shī.",
       "vi": "Tôi là học sinh, anh ấy là giáo viên."
     },
     "emoji": "🧑‍🎓",
@@ -691,7 +691,7 @@
     "level": 1,
     "example": {
       "zh": "你们都是大学生吗？",
-      "pinyin": "Nǐ men dōu shì dà xué sheng ma?",
+      "pinyin": "Nǐ men dōu shì dà xué shēng ma?",
       "vi": "Các bạn đều là sinh viên phải không?"
     },
     "emoji": "🎓",
@@ -758,9 +758,9 @@
     "pos": "Adv/V",
     "level": 1,
     "example": {
-      "zh": "我没认识他。",
-      "pinyin": "Wǒ méi rèn shi tā.",
-      "vi": "Tôi chưa quen anh ấy."
+      "zh": "我没叫他。",
+      "pinyin": "Wǒ méi jiào tā.",
+      "vi": "Tôi chưa gọi anh ấy."
     },
     "reviewed": false
   },
@@ -1105,7 +1105,7 @@
     "level": 1,
     "example": {
       "zh": "这个学生很小，他十岁。",
-      "pinyin": "Zhè gè xué shēng hěn xiǎo, tā shí suì.",
+      "pinyin": "Zhè ge xué shēng hěn xiǎo, tā shí suì.",
       "vi": "Học sinh này còn nhỏ, em ấy mười tuổi."
     },
     "mnemonic": "Một nét giữa và hai chấm hai bên: những hạt nhỏ xíu.",
@@ -1139,7 +1139,7 @@
     "level": 1,
     "example": {
       "zh": "这个老师很好。",
-      "pinyin": "Zhè gè lǎo shī hěn hǎo.",
+      "pinyin": "Zhè ge lǎo shī hěn hǎo.",
       "vi": "Thầy giáo này rất tốt."
     },
     "mnemonic": "Bộ 人 (người) cùng một nét dọc: một cá thể, một đơn vị.",
@@ -1279,7 +1279,7 @@
     "example": {
       "zh": "我奶奶很爱我。",
       "pinyin": "Wǒ nǎi nai hěn ài wǒ.",
-      "vi": "Bà nội rất thương tôi."
+      "vi": "Bà nội của tôi rất thương tôi."
     },
     "emoji": "👵",
     "mnemonic": "Bộ 女 (phụ nữ) + 乃: người phụ nữ lớn tuổi từng cho cháu bú sữa, nên 奶 còn có nghĩa là sữa.",
