@@ -15,7 +15,10 @@
     "import:source": "tsx scripts/import-source.ts",
     "build": "npm run build:content && vite build",
     "check": "npm run lint && npm run typecheck && npm run test && npm run validate:content && npm run build",
-    "test:e2e": "npm run build && playwright test"
+    "test:e2e": "npm run build && playwright test",
+    "db:start": "supabase start",
+    "db:stop": "supabase stop",
+    "test:db": "supabase test db"
   },
   "dependencies": {
     "react": "^19.3.1",
@@ -44,6 +47,7 @@
     "jsdom": "^31.3.0",
     "pinyin-pro": "^3.29.5",
     "prettier": "^3.10.3",
+    "supabase": "2.122.1",
     "tailwindcss": "^4.3.5",
     "tsx": "^4.23.16",
     "typescript": "^6.0.3",
