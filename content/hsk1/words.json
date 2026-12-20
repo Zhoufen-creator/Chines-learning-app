@@ -2978,5 +2978,336 @@
       "vi": "Chữ Hán rất khó."
     },
     "reviewed": false
+  },
+  {
+    "id": "h1-0358",
+    "hanzi": "太",
+    "pinyin": "tài",
+    "tones": [4],
+    "hanViet": "thái",
+    "meaningVi": ["quá", "rất (nhấn mạnh)"],
+    "pos": "Adv",
+    "level": 1,
+    "example": {
+      "zh": "今天太忙了！",
+      "pinyin": "Jīn tiān tài máng le!",
+      "vi": "Hôm nay bận quá!"
+    },
+    "mnemonic": "大 (to) thêm một chấm: to hơn mức bình thường nên là \"quá\".",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0108",
+    "hanzi": "非常",
+    "pinyin": "fēi cháng",
+    "tones": [1, 2],
+    "hanViet": "phi thường",
+    "meaningVi": ["rất", "vô cùng"],
+    "pos": "Adv",
+    "level": 1,
+    "example": {
+      "zh": "老师非常高兴。",
+      "pinyin": "Lǎo shī fēi cháng gāo xìng.",
+      "vi": "Thầy giáo rất vui."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0470",
+    "hanzi": "真",
+    "pinyin": "zhēn",
+    "tones": [1],
+    "hanViet": "chân",
+    "meaningVi": ["thật", "quả là"],
+    "pos": "Adv/Adj",
+    "level": 1,
+    "example": {
+      "zh": "这个学校真大！",
+      "pinyin": "Zhè ge xué xiào zhēn dà!",
+      "vi": "Ngôi trường này to thật!"
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0471",
+    "hanzi": "真的",
+    "pinyin": "zhēn de",
+    "tones": [1, 0],
+    "hanViet": "chân đích",
+    "meaningVi": ["thật sự", "thật không"],
+    "pos": "Adv",
+    "level": 1,
+    "example": {
+      "zh": "你真的想去吗？",
+      "pinyin": "Nǐ zhēn de xiǎng qù ma?",
+      "vi": "Bạn thật sự muốn đi à?"
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0492",
+    "hanzi": "最",
+    "pinyin": "zuì",
+    "tones": [4],
+    "hanViet": "tối",
+    "meaningVi": ["nhất", "hơn cả"],
+    "pos": "Adv",
+    "level": 1,
+    "example": {
+      "zh": "他是我最好的朋友。",
+      "pinyin": "Tā shì wǒ zuì hǎo de péng you.",
+      "vi": "Anh ấy là người bạn tốt nhất của tôi."
+    },
+    "mnemonic": "Dưới mũ trùm (冃) là 取 (lấy): lấy phần cao nhất, tức là \"nhất\".",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0024",
+    "hanzi": "比",
+    "pinyin": "bǐ",
+    "tones": [3],
+    "hanViet": "tỉ",
+    "meaningVi": ["hơn (so sánh)", "so sánh"],
+    "pos": "Prep/V",
+    "level": 1,
+    "example": {
+      "zh": "哥哥比我高。",
+      "pinyin": "Gē ge bǐ wǒ gāo.",
+      "vi": "Anh trai cao hơn tôi."
+    },
+    "mnemonic": "Hai người đứng cạnh nhau để so sánh.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0435",
+    "hanzi": "一样",
+    "pinyin": "yī yàng",
+    "tones": [1, 4],
+    "hanViet": "nhất dạng",
+    "meaningVi": ["giống nhau", "như nhau"],
+    "pos": "Adj",
+    "level": 1,
+    "example": {
+      "zh": "我的书和你的一样。",
+      "pinyin": "Wǒ de shū hé nǐ de yī yàng.",
+      "vi": "Sách của tôi giống sách của bạn."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0229",
+    "hanzi": "慢",
+    "pinyin": "màn",
+    "tones": [4],
+    "hanViet": "mạn",
+    "meaningVi": ["chậm"],
+    "pos": "Adj",
+    "level": 1,
+    "example": {
+      "zh": "请你慢慢说。",
+      "pinyin": "Qǐng nǐ màn màn shuō.",
+      "vi": "Xin bạn nói chậm thôi."
+    },
+    "mnemonic": "Bộ 忄 (tim) + 曼: lòng thong thả, kéo dài nên làm việc chậm.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0204",
+    "hanzi": "快",
+    "pinyin": "kuài",
+    "tones": [4],
+    "hanViet": "khoái",
+    "meaningVi": ["nhanh", "vui"],
+    "pos": "Adj/Adv",
+    "level": 1,
+    "example": {
+      "zh": "他说汉语很快。",
+      "pinyin": "Tā shuō Hàn yǔ hěn kuài.",
+      "vi": "Anh ấy nói tiếng Hán rất nhanh."
+    },
+    "mnemonic": "Bộ 忄 (tim) + 夬: lòng nóng lên thì làm nhanh, thấy khoái.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0230",
+    "hanzi": "忙",
+    "pinyin": "máng",
+    "tones": [2],
+    "hanViet": "mang",
+    "meaningVi": ["bận", "bận rộn"],
+    "pos": "Adj",
+    "level": 1,
+    "example": {
+      "zh": "妈妈今天很忙。",
+      "pinyin": "Mā ma jīn tiān hěn máng.",
+      "vi": "Hôm nay mẹ rất bận."
+    },
+    "mnemonic": "Bộ 忄 (tim) + 亡 (mất): bận đến mức quên cả tim, mất cả hồn.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0112",
+    "hanzi": "干净",
+    "pinyin": "gān jìng",
+    "tones": [1, 4],
+    "hanViet": "can tịnh",
+    "meaningVi": ["sạch", "sạch sẽ"],
+    "pos": "Adj",
+    "level": 1,
+    "example": {
+      "zh": "我的家很干净。",
+      "pinyin": "Wǒ de jiā hěn gān jìng.",
+      "vi": "Nhà của tôi rất sạch sẽ."
+    },
+    "mnemonic": "净 có bộ 冫 (băng): trong và sạch như nước đá.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0115",
+    "hanzi": "高",
+    "pinyin": "gāo",
+    "tones": [1],
+    "hanViet": "cao",
+    "meaningVi": ["cao"],
+    "pos": "Adj",
+    "level": 1,
+    "example": {
+      "zh": "你的弟弟很高。",
+      "pinyin": "Nǐ de dì di hěn gāo.",
+      "vi": "Em trai bạn rất cao."
+    },
+    "mnemonic": "Hình một tòa lầu cao có mái và cửa sổ.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0483",
+    "hanzi": "重",
+    "pinyin": "zhòng",
+    "tones": [4],
+    "hanViet": "trọng",
+    "meaningVi": ["nặng"],
+    "pos": "Adj",
+    "level": 1,
+    "example": {
+      "zh": "这个书包很重。",
+      "pinyin": "Zhè ge shū bāo hěn zhòng.",
+      "vi": "Cái cặp này rất nặng."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0484",
+    "hanzi": "重要",
+    "pinyin": "zhòng yào",
+    "tones": [4, 4],
+    "hanViet": "trọng yếu",
+    "meaningVi": ["quan trọng"],
+    "pos": "Adj",
+    "level": 1,
+    "example": {
+      "zh": "学习汉语很重要。",
+      "pinyin": "Xué xí Hàn yǔ hěn zhòng yào.",
+      "vi": "Học tiếng Hán rất quan trọng."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0207",
+    "hanzi": "老",
+    "pinyin": "lǎo",
+    "tones": [3],
+    "hanViet": "lão",
+    "meaningVi": ["già", "cũ"],
+    "pos": "Adj",
+    "level": 1,
+    "example": {
+      "zh": "我爷爷很老了。",
+      "pinyin": "Wǒ yé ye hěn lǎo le.",
+      "vi": "Ông tôi đã rất già rồi."
+    },
+    "mnemonic": "Bộ 耂 là người già tóc dài chống gậy.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0037",
+    "hanzi": "差",
+    "pinyin": "chà",
+    "tones": [4],
+    "hanViet": "sai",
+    "meaningVi": ["kém", "thiếu", "tệ"],
+    "pos": "V/Adj",
+    "level": 1,
+    "example": {
+      "zh": "他的汉语不差。",
+      "pinyin": "Tā de Hàn yǔ bú chà.",
+      "vi": "Tiếng Hán của anh ấy không tệ."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0152",
+    "hanzi": "坏",
+    "pinyin": "huài",
+    "tones": [4],
+    "hanViet": "hoại",
+    "meaningVi": ["hỏng", "xấu"],
+    "pos": "Adj",
+    "level": 1,
+    "example": {
+      "zh": "这个桌子坏了。",
+      "pinyin": "Zhè ge zhuō zi huài le.",
+      "vi": "Cái bàn này hỏng rồi."
+    },
+    "mnemonic": "Bộ 土 (đất) + 不: đất không tốt thì hỏng.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0493",
+    "hanzi": "最好",
+    "pinyin": "zuì hǎo",
+    "tones": [4, 3],
+    "hanViet": "tối hảo",
+    "meaningVi": ["tốt nhất", "tốt nhất là"],
+    "pos": "Adv",
+    "level": 1,
+    "example": {
+      "zh": "你最好早上去学校。",
+      "pinyin": "Nǐ zuì hǎo zǎo shang qù xué xiào.",
+      "vi": "Tốt nhất là bạn đến trường vào buổi sáng."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0210",
+    "hanzi": "了",
+    "pinyin": "le",
+    "tones": [0],
+    "hanViet": "liễu",
+    "meaningVi": ["rồi (đã xảy ra, thay đổi)"],
+    "pos": "Aux",
+    "level": 1,
+    "example": {
+      "zh": "我们都很累了。",
+      "pinyin": "Wǒ men dōu hěn lèi le.",
+      "vi": "Chúng tôi đều mệt rồi."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0211",
+    "hanzi": "累",
+    "pinyin": "lèi",
+    "tones": [4],
+    "hanViet": "lụy",
+    "meaningVi": ["mệt"],
+    "pos": "Adj",
+    "level": 1,
+    "example": {
+      "zh": "今天我很累。",
+      "pinyin": "Jīn tiān wǒ hěn lèi.",
+      "vi": "Hôm nay tôi rất mệt."
+    },
+    "mnemonic": "田 (ruộng) trên 糸 (sợi tơ): làm ruộng, kéo tơ cả ngày thì mệt.",
+    "reviewed": false
   }
 ]

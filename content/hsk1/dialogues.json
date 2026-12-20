@@ -706,5 +706,86 @@
       }
     ],
     "properNouns": ["国家图书馆", "阿明", "小王"]
+  },
+  {
+    "id": "h1-d09",
+    "episode": 9,
+    "title": "Bận mà vui",
+    "characters": ["minh", "xiaowang"],
+    "lines": [
+      {
+        "speaker": "xiaowang",
+        "zh": "阿明，这是清华大学。你看，这个学校真大！",
+        "pinyin": "Ā Míng, zhè shì Qīng huá dà xué. Nǐ kàn, zhè ge xué xiào zhēn dà!",
+        "vi": "A Minh, đây là Đại học Thanh Hoa. Bạn nhìn xem, ngôi trường này to thật!"
+      },
+      {
+        "speaker": "minh",
+        "zh": "真的很大！教学楼也很高。",
+        "pinyin": "Zhēn de hěn dà! Jiào xué lóu yě hěn gāo.",
+        "vi": "To thật! Tòa nhà giảng đường cũng rất cao."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "这个大学很老，也非常好。这个星期你忙吗？",
+        "pinyin": "Zhè ge dà xué hěn lǎo, yě fēi cháng hǎo. Zhè ge xīng qī nǐ máng ma?",
+        "vi": "Trường đại học này rất lâu đời và cũng rất tốt. Tuần này bạn có bận không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "太忙了！上午上课，下午写汉字，晚上读书。我真累！",
+        "pinyin": "Tài máng le! Shàng wǔ shàng kè, xià wǔ xiě hàn zì, wǎn shang dú shū. Wǒ zhēn lèi!",
+        "vi": "Bận quá! Buổi sáng lên lớp, buổi chiều viết chữ Hán, buổi tối đọc sách. Mình mệt thật!"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "你说汉语比来的时候快了。",
+        "pinyin": "Nǐ shuō hàn yǔ bǐ lái de shí hou kuài le.",
+        "vi": "Bạn nói tiếng Hán nhanh hơn lúc mới đến rồi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "真的吗？我说汉语很慢，写汉字也很慢。",
+        "pinyin": "Zhēn de ma? Wǒ shuō hàn yǔ hěn màn, xiě hàn zì yě hěn màn.",
+        "vi": "Thật không? Mình nói tiếng Hán rất chậm, viết chữ Hán cũng rất chậm."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "你的汉语不差！李老师说，最重要的是常常说。",
+        "pinyin": "Nǐ de hàn yǔ bú chà! Lǐ lǎo shī shuō, zuì zhòng yào de shì cháng cháng shuō.",
+        "vi": "Tiếng Hán của bạn không tệ đâu! Thầy Lý nói điều quan trọng nhất là thường xuyên nói."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好，我常常说。你看，我的书包太重了！",
+        "pinyin": "Hǎo, wǒ cháng cháng shuō. Nǐ kàn, wǒ de shū bāo tài zhòng le!",
+        "vi": "Được, mình sẽ thường xuyên nói. Bạn xem, cặp sách của mình nặng quá!"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "我的书包也很重，和你的一样！",
+        "pinyin": "Wǒ de shū bāo yě hěn zhòng, hé nǐ de yī yàng!",
+        "vi": "Cặp của mình cũng rất nặng, giống của bạn vậy!"
+      },
+      {
+        "speaker": "minh",
+        "zh": "我们都很累了。我们去图书馆读书吧。",
+        "pinyin": "Wǒ men dōu hěn lèi le. Wǒ men qù tú shū guǎn dú shū ba.",
+        "vi": "Chúng mình đều mệt rồi. Chúng mình đến thư viện đọc sách nhé."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "好。那个桌子坏了，这个桌子最好，很大，也很干净。",
+        "pinyin": "Hǎo. Nà ge zhuō zi huài le, zhè ge zhuō zi zuì hǎo, hěn dà, yě hěn gān jìng.",
+        "vi": "Được. Cái bàn kia hỏng rồi, cái bàn này tốt nhất, rất to và cũng rất sạch."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好，谢谢你，小王。今天我真高兴！",
+        "pinyin": "Hǎo, xiè xie nǐ, Xiǎo Wáng. Jīn tiān wǒ zhēn gāo xìng!",
+        "vi": "Được, cảm ơn bạn, Tiểu Vương. Hôm nay mình vui thật!"
+      }
+    ],
+    "properNouns": ["清华大学", "阿明", "小王"]
   }
 ]

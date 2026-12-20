@@ -304,5 +304,41 @@
       "Câu hỏi chính phản lặp động từ hoặc tính từ với 不: 大不大？ (có to không?). Trả lời bằng chính từ đó: 很大 hoặc 不大. 也有 nghĩa là \"cũng có\": 有大学生，也有小学生.",
       "Lượng từ đứng giữa số và danh từ: 一本书, 两个本子. 本 dùng cho sách, vở; 个 dùng chung. Số 2 đứng trước lượng từ phải là 两, không dùng 二."
     ]
+  },
+  {
+    "id": "h1-l09",
+    "level": 1,
+    "order": 9,
+    "title": "Bận mà vui",
+    "topic": "Tính chất và mức độ",
+    "mapStop": "清华大学",
+    "wordIds": [
+      "h1-0358",
+      "h1-0108",
+      "h1-0470",
+      "h1-0471",
+      "h1-0492",
+      "h1-0024",
+      "h1-0435",
+      "h1-0229",
+      "h1-0204",
+      "h1-0230",
+      "h1-0112",
+      "h1-0115",
+      "h1-0483",
+      "h1-0484",
+      "h1-0207",
+      "h1-0037",
+      "h1-0152",
+      "h1-0493",
+      "h1-0210",
+      "h1-0211"
+    ],
+    "dialogueId": "h1-d09",
+    "grammarNotes": [
+      "很, 非常, 真, 太 đứng trước tính từ để chỉ mức độ, không cần 是: 学校很大, 他非常忙, 这个学校真大. 太…了 nghĩa là \"quá…\": 我太累了. 最 + tính từ nghĩa là \"nhất\": 最好, 最重要.",
+      "So sánh hơn: A 比 B + tính từ, như 你说汉语比来的时候快了. So sánh bằng: A 和 B 一样 + tính từ, như 我的书包和你的一样重. Phủ định thì dùng 不: 他的汉语不差.",
+      "了 đặt cuối câu báo một trạng thái đã thay đổi hoặc đã xảy ra: 太忙了, 我们都很累了, 那个桌子坏了."
+    ]
   }
 ]
