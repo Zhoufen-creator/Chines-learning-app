@@ -466,9 +466,9 @@
       },
       {
         "speaker": "minh",
-        "zh": "现在很早！我昨天晚上十一点睡觉，我想睡觉。",
-        "pinyin": "Xiàn zài hěn zǎo! Wǒ zuó tiān wǎn shang shí yī diǎn shuì jiào, wǒ xiǎng shuì jiào.",
-        "vi": "Sớm quá! Tối qua mười một giờ mình mới đi ngủ, giờ mình vẫn buồn ngủ."
+        "zh": "现在很早！昨天是你的生日，我晚上十一点睡觉，我想睡觉。",
+        "pinyin": "Xiàn zài hěn zǎo! Zuó tiān shì nǐ de shēng rì, wǒ wǎn shang shí yī diǎn shuì jiào, wǒ xiǎng shuì jiào.",
+        "vi": "Sớm quá! Hôm qua là sinh nhật bạn, tối mình mười một giờ mới đi ngủ, giờ mình buồn ngủ."
       },
       {
         "speaker": "xiaowang",
@@ -542,14 +542,14 @@
       {
         "speaker": "li-laoshi",
         "zh": "同学们好！今天我们上课，学习汉语。",
-        "pinyin": "Tóng xué men hǎo! Jīn tiān wǒ men shàng kè, xué xí hàn yǔ.",
+        "pinyin": "Tóng xué men hǎo! Jīn tiān wǒ men shàng kè, xué xí Hàn yǔ.",
         "vi": "Chào các em! Hôm nay chúng ta vào học, học tiếng Hán."
       },
       {
         "speaker": "li-laoshi",
         "zh": "你们看课本，听我说。",
         "pinyin": "Nǐ men kàn kè běn, tīng wǒ shuō.",
-        "vi": "Các em xem sách giáo khoa và nghe cô/thầy nói."
+        "vi": "Các em xem sách giáo khoa và nghe thầy nói."
       },
       {
         "speaker": "minh",
@@ -572,7 +572,7 @@
       {
         "speaker": "li-laoshi",
         "zh": "对！你的汉语很好。现在你写这个字。",
-        "pinyin": "Duì! Nǐ de hàn yǔ hěn hǎo. Xiàn zài nǐ xiě zhè ge zì.",
+        "pinyin": "Duì! Nǐ de Hàn yǔ hěn hǎo. Xiàn zài nǐ xiě zhè ge zì.",
         "vi": "Đúng! Tiếng Hán của em rất tốt. Bây giờ em viết chữ này nhé."
       },
       {
@@ -584,7 +584,7 @@
       {
         "speaker": "li-laoshi",
         "zh": "不对。你看课本，这个字怎么写？",
-        "pinyin": "Bú duì. Nǐ kàn kè běn, zhè ge zì zěn me xiě?",
+        "pinyin": "Bù duì. Nǐ kàn kè běn, zhè ge zì zěn me xiě?",
         "vi": "Chưa đúng. Em xem sách giáo khoa đi, chữ này viết thế nào?"
       },
       {
@@ -635,13 +635,13 @@
       {
         "speaker": "xiaowang",
         "zh": "阿明，今天不上课。我们去国家图书馆，好吗？",
-        "pinyin": "Ā Míng, jīn tiān bú shàng kè. Wǒ men qù Guó jiā tú shū guǎn, hǎo ma?",
+        "pinyin": "Ā Míng, jīn tiān bù shàng kè. Wǒ men qù Guó jiā Tú shū guǎn, hǎo ma?",
         "vi": "A Minh, hôm nay không có giờ học. Chúng mình đến Thư viện Quốc gia, được không?"
       },
       {
         "speaker": "minh",
         "zh": "好！国家图书馆大吗？",
-        "pinyin": "Hǎo! Guó jiā tú shū guǎn dà ma?",
+        "pinyin": "Hǎo! Guó jiā Tú shū guǎn dà ma?",
         "vi": "Được! Thư viện Quốc gia to không?"
       },
       {
@@ -677,7 +677,7 @@
       {
         "speaker": "minh",
         "zh": "我想看汉语书。汉字很难，我不明白。",
-        "pinyin": "Wǒ xiǎng kàn hàn yǔ shū. Hàn zì hěn nán, wǒ bù míng bai.",
+        "pinyin": "Wǒ xiǎng kàn Hàn yǔ shū. Hàn zì hěn nán, wǒ bù míng bai.",
         "vi": "Mình muốn xem sách tiếng Hán. Chữ Hán rất khó, mình không hiểu."
       },
       {
@@ -701,11 +701,11 @@
       {
         "speaker": "minh",
         "zh": "要！我的本子很少，书包也不新。我要这个书包和两个本子。",
-        "pinyin": "Yào! Wǒ de běn zi hěn shǎo, shū bāo yě bù xīn. Wǒ yào zhè ge shū bāo hé liǎng ge běn zi.",
+        "pinyin": "Yào! Wǒ de běn zi hěn shǎo, shū bāo yě bù xīn. Wǒ yào zhè ge shū bāo hé liǎng gè běn zi.",
         "vi": "Lấy! Vở của mình rất ít, cặp cũng không mới. Mình lấy cái cặp này và hai quyển vở."
       }
     ],
-    "properNouns": ["国家图书馆", "阿明", "小王"]
+    "properNouns": ["国家图书馆"]
   },
   {
     "id": "h1-d09",
@@ -716,14 +716,14 @@
       {
         "speaker": "xiaowang",
         "zh": "阿明，这是清华大学。你看，这个学校真大！",
-        "pinyin": "Ā Míng, zhè shì Qīng huá dà xué. Nǐ kàn, zhè ge xué xiào zhēn dà!",
+        "pinyin": "Ā Míng, zhè shì Qīng huá Dà xué. Nǐ kàn, zhè ge xué xiào zhēn dà!",
         "vi": "A Minh, đây là Đại học Thanh Hoa. Bạn nhìn xem, ngôi trường này to thật!"
       },
       {
         "speaker": "minh",
-        "zh": "真的很大！教学楼也很高。",
-        "pinyin": "Zhēn de hěn dà! Jiào xué lóu yě hěn gāo.",
-        "vi": "To thật! Tòa nhà giảng đường cũng rất cao."
+        "zh": "真的很大！教学楼很高，也很新。",
+        "pinyin": "Zhēn de hěn dà! Jiào xué lóu hěn gāo, yě hěn xīn.",
+        "vi": "To thật! Tòa nhà giảng đường rất cao, cũng rất mới."
       },
       {
         "speaker": "xiaowang",
@@ -739,20 +739,20 @@
       },
       {
         "speaker": "xiaowang",
-        "zh": "你说汉语比来的时候快了。",
-        "pinyin": "Nǐ shuō hàn yǔ bǐ lái de shí hou kuài le.",
-        "vi": "Bạn nói tiếng Hán nhanh hơn lúc mới đến rồi."
+        "zh": "你的汉语比来的时候好了。",
+        "pinyin": "Nǐ de Hàn yǔ bǐ lái de shí hou hǎo le.",
+        "vi": "Tiếng Hán của bạn tốt hơn lúc mới đến rồi."
       },
       {
         "speaker": "minh",
         "zh": "真的吗？我说汉语很慢，写汉字也很慢。",
-        "pinyin": "Zhēn de ma? Wǒ shuō hàn yǔ hěn màn, xiě hàn zì yě hěn màn.",
+        "pinyin": "Zhēn de ma? Wǒ shuō Hàn yǔ hěn màn, xiě hàn zì yě hěn màn.",
         "vi": "Thật không? Mình nói tiếng Hán rất chậm, viết chữ Hán cũng rất chậm."
       },
       {
         "speaker": "xiaowang",
         "zh": "你的汉语不差！李老师说，最重要的是常常说。",
-        "pinyin": "Nǐ de hàn yǔ bú chà! Lǐ lǎo shī shuō, zuì zhòng yào de shì cháng cháng shuō.",
+        "pinyin": "Nǐ de Hàn yǔ bù chà! Lǐ lǎo shī shuō, zuì zhòng yào de shì cháng cháng shuō.",
         "vi": "Tiếng Hán của bạn không tệ đâu! Thầy Lý nói điều quan trọng nhất là thường xuyên nói."
       },
       {
@@ -786,7 +786,7 @@
         "vi": "Được, cảm ơn bạn, Tiểu Vương. Hôm nay mình vui thật!"
       }
     ],
-    "properNouns": ["清华大学", "阿明", "小王"]
+    "properNouns": ["清华大学"]
   },
   {
     "id": "h1-d10",
@@ -796,14 +796,14 @@
     "lines": [
       {
         "speaker": "xiaowang",
-        "zh": "阿明，明天放假了！你想去哪儿玩儿？",
-        "pinyin": "Ā Míng, míng tiān fàng jià le! Nǐ xiǎng qù nǎr wánr?",
-        "vi": "A Minh, ngày mai được nghỉ rồi! Bạn muốn đi chơi ở đâu?"
+        "zh": "阿明，今天放假了！你想去哪儿玩儿？",
+        "pinyin": "Ā Míng, jīn tiān fàng jià le! Nǐ xiǎng qù nǎr wánr?",
+        "vi": "A Minh, hôm nay được nghỉ rồi! Bạn muốn đi chơi ở đâu?"
       },
       {
         "speaker": "minh",
         "zh": "放假真好，不上学，也不上课！我想去奥林匹克公园。",
-        "pinyin": "Fàng jià zhēn hǎo, bú shàng xué, yě bú shàng kè! Wǒ xiǎng qù Ào lín pǐ kè gōng yuán.",
+        "pinyin": "Fàng jià zhēn hǎo, bù shàng xué, yě bù shàng kè! Wǒ xiǎng qù Ào lín pǐ kè Gōng yuán.",
         "vi": "Được nghỉ thật tốt, không đến trường, cũng không lên lớp! Mình muốn đến Công viên Olympic."
       },
       {
@@ -827,7 +827,7 @@
       {
         "speaker": "minh",
         "zh": "不太好听！我的同学听了，都笑了。",
-        "pinyin": "Bú tài hǎo tīng! Wǒ de tóng xué tīng le, dōu xiào le.",
+        "pinyin": "Bù tài hǎo tīng! Wǒ de tóng xué tīng le, dōu xiào le.",
         "vi": "Không hay lắm! Bạn học của mình nghe xong đều cười."
       },
       {
@@ -851,7 +851,7 @@
       {
         "speaker": "minh",
         "zh": "好！你看，奥林匹克公园真大，人也很多。",
-        "pinyin": "Hǎo! Nǐ kàn, Ào lín pǐ kè gōng yuán zhēn dà, rén yě hěn duō.",
+        "pinyin": "Hǎo! Nǐ kàn, Ào lín pǐ kè Gōng yuán zhēn dà, rén yě hěn duō.",
         "vi": "Được! Bạn xem, Công viên Olympic to thật, người cũng rất đông."
       },
       {
@@ -863,7 +863,7 @@
       {
         "speaker": "minh",
         "zh": "好，我们不太快，慢一点。",
-        "pinyin": "Hǎo, wǒ men bú tài kuài, màn yì diǎn.",
+        "pinyin": "Hǎo, wǒ men bù tài kuài, màn yī diǎn.",
         "vi": "Được, chúng mình đừng chạy quá nhanh, chậm một chút thôi."
       },
       {
@@ -879,6 +879,6 @@
         "vi": "Mình thích phim hay. Hôm nay mình vui thật!"
       }
     ],
-    "properNouns": ["奥林匹克公园", "阿明", "小王"]
+    "properNouns": ["奥林匹克公园"]
   }
 ]

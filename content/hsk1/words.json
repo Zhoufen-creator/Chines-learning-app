@@ -2290,7 +2290,7 @@
     "level": 1,
     "example": {
       "zh": "我学习汉语。",
-      "pinyin": "Wǒ xué xí hàn yǔ.",
+      "pinyin": "Wǒ xué xí Hàn yǔ.",
       "vi": "Tôi học tiếng Hán."
     },
     "mnemonic": "语 có bộ 讠 (lời nói): 汉语 là lời nói của người Hán.",
@@ -2323,7 +2323,7 @@
     "level": 1,
     "example": {
       "zh": "你说中文吗？",
-      "pinyin": "Nǐ shuō zhōng wén ma?",
+      "pinyin": "Nǐ shuō Zhōng wén ma?",
       "vi": "Bạn nói tiếng Trung không?"
     },
     "reviewed": false
@@ -2356,7 +2356,7 @@
     "level": 1,
     "example": {
       "zh": "我在大学学汉语。",
-      "pinyin": "Wǒ zài dà xué xué hàn yǔ.",
+      "pinyin": "Wǒ zài dà xué xué Hàn yǔ.",
       "vi": "Tôi học tiếng Hán ở trường đại học."
     },
     "mnemonic": "学 có đứa trẻ 子 ở dưới mái: đứa trẻ ngồi học trong nhà.",
@@ -2373,7 +2373,7 @@
     "level": 1,
     "example": {
       "zh": "我今天上午学习汉语。",
-      "pinyin": "Wǒ jīn tiān shàng wǔ xué xí hàn yǔ.",
+      "pinyin": "Wǒ jīn tiān shàng wǔ xué xí Hàn yǔ.",
       "vi": "Sáng nay tôi học tiếng Hán."
     },
     "reviewed": false
@@ -2388,9 +2388,9 @@
     "pos": "V",
     "level": 1,
     "example": {
-      "zh": "他说汉语很好。",
-      "pinyin": "Tā shuō hàn yǔ hěn hǎo.",
-      "vi": "Anh ấy nói tiếng Hán rất giỏi."
+      "zh": "老师说汉语，我听。",
+      "pinyin": "Lǎo shī shuō Hàn yǔ, wǒ tīng.",
+      "vi": "Thầy giáo nói tiếng Hán, tôi nghe."
     },
     "mnemonic": "说 có bộ 讠 (lời nói): nói bằng lời.",
     "reviewed": false
@@ -2473,7 +2473,7 @@
     "level": 1,
     "example": {
       "zh": "今天下午我有汉语课。",
-      "pinyin": "Jīn tiān xià wǔ wǒ yǒu hàn yǔ kè.",
+      "pinyin": "Jīn tiān xià wǔ wǒ yǒu Hàn yǔ kè.",
       "vi": "Chiều nay tôi có tiết tiếng Hán."
     },
     "reviewed": false
@@ -2538,9 +2538,9 @@
     "pos": "N",
     "level": 1,
     "example": {
-      "zh": "这个课文有很多汉字。",
-      "pinyin": "Zhè ge kè wén yǒu hěn duō hàn zì.",
-      "vi": "Bài khóa này có rất nhiều chữ Hán."
+      "zh": "今天的课文有很多汉字。",
+      "pinyin": "Jīn tiān de kè wén yǒu hěn duō hàn zì.",
+      "vi": "Bài khóa hôm nay có rất nhiều chữ Hán."
     },
     "reviewed": false
   },
@@ -2555,7 +2555,7 @@
     "level": 1,
     "example": {
       "zh": "我们班有二十个学生。",
-      "pinyin": "Wǒ men bān yǒu èr shí ge xué sheng.",
+      "pinyin": "Wǒ men bān yǒu èr shí gè xué sheng.",
       "vi": "Lớp chúng tôi có hai mươi học sinh."
     },
     "reviewed": false
@@ -2619,9 +2619,9 @@
     "pos": "Adj/N",
     "level": 1,
     "example": {
-      "zh": "这个字写错。",
-      "pinyin": "Zhè ge zì xiě cuò.",
-      "vi": "Chữ này viết sai."
+      "zh": "这个字你写错了。",
+      "pinyin": "Zhè ge zì nǐ xiě cuò le.",
+      "vi": "Chữ này bạn viết sai rồi."
     },
     "reviewed": false
   },
@@ -2630,7 +2630,7 @@
     "hanzi": "怎么",
     "pinyin": "zěn me",
     "tones": [3, 0],
-    "hanViet": "",
+    "hanViet": "chẩm ma",
     "meaningVi": ["thế nào", "sao", "làm sao"],
     "pos": "Pron",
     "level": 1,
@@ -2668,7 +2668,7 @@
     "level": 1,
     "example": {
       "zh": "不对，这是三。",
-      "pinyin": "Bú duì, zhè shì sān.",
+      "pinyin": "Bù duì, zhè shì sān.",
       "vi": "Không đúng, đây là số ba."
     },
     "reviewed": false
@@ -2702,7 +2702,7 @@
     "level": 1,
     "example": {
       "zh": "他在汉语学院学习。",
-      "pinyin": "Tā zài hàn yǔ xué yuàn xué xí.",
+      "pinyin": "Tā zài Hàn yǔ xué yuàn xué xí.",
       "vi": "Anh ấy học ở học viện tiếng Hán."
     },
     "reviewed": false
@@ -3117,7 +3117,7 @@
     "pinyin": "kuài",
     "tones": [4],
     "hanViet": "khoái",
-    "meaningVi": ["nhanh", "vui"],
+    "meaningVi": ["nhanh", "sắp (làm gì)"],
     "pos": "Adj/Adv",
     "level": 1,
     "example": {
@@ -3239,7 +3239,7 @@
     "level": 1,
     "example": {
       "zh": "他的汉语不差。",
-      "pinyin": "Tā de Hàn yǔ bú chà.",
+      "pinyin": "Tā de Hàn yǔ bù chà.",
       "vi": "Tiếng Hán của anh ấy không tệ."
     },
     "reviewed": false
@@ -3282,7 +3282,7 @@
     "hanzi": "了",
     "pinyin": "le",
     "tones": [0],
-    "hanViet": "liễu",
+    "hanViet": "",
     "meaningVi": ["rồi (đã xảy ra, thay đổi)"],
     "pos": "Aux",
     "level": 1,
@@ -3542,7 +3542,7 @@
     "level": 1,
     "example": {
       "zh": "明天放假，我不上课。",
-      "pinyin": "Míng tiān fàng jià, wǒ bú shàng kè.",
+      "pinyin": "Míng tiān fàng jià, wǒ bù shàng kè.",
       "vi": "Ngày mai nghỉ, tôi không lên lớp."
     },
     "mnemonic": "放 là buông, thả; 假 là kỳ nghỉ: buông việc học để nghỉ.",
