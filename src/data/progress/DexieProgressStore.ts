@@ -1,0 +1,199 @@
+import Dexie, { type EntityTable } from 'dexie';
+import type { SrsCard } from '../../lib/srs';
+import type {
+  AchievementRecord,
+  CardRecord,
+  LessonProgressInput,
+  LessonProgressRecord,
+  MetaRecord,
+  OutboxEntry,
+  PersonalRecord,
+  ProgressStore,
+  ReviewAnswer,
+  ReviewLogRecord,
+  SettingRecord,
+  SyncedTable,
+  WordReportRecord,
+} from './ProgressStore';
+
+export const DATABASE_NAME = 'hoc-tieng-trung';
+export const SCHEMA_VERSION = 1;
+
+export interface DexieProgressStoreOptions {
+  /** Database name; tests pass a unique one. */
+  name?: string;
+  /** Device clock; defaults to the real clock. */
+  clock?: () => Date;
+  /** UUID generator; defaults to `crypto.randomUUID`. */
+  uuid?: () => string;
+}
+
+class ProgressDatabase extends Dexie {
+  cards!: EntityTable<CardRecord, 'wordId'>;
+  reviewLogs!: EntityTable<ReviewLogRecord, 'id'>;
+  lessonProgress!: EntityTable<LessonProgressRecord, 'lessonId'>;
+  achievements!: EntityTable<AchievementRecord, 'id'>;
+  records!: EntityTable<PersonalRecord, 'key'>;
+  wordReports!: EntityTable<WordReportRecord, 'id'>;
+  settings!: EntityTable<SettingRecord, 'key'>;
+  outbox!: EntityTable<OutboxEntry, 'id'>;
+  meta!: EntityTable<MetaRecord, 'key'>;
+
+  constructor(name: string) {
+    super(name);
+    this.version(SCHEMA_VERSION).stores({
+      cards: 'wordId, due',
+      reviewLogs: 'id, wordId, at',
+      lessonProgress: 'lessonId',
+      achievements: 'id',
+      records: 'key',
+      wordReports: 'id',
+      settings: 'key',
+      outbox: '++id',
+      meta: 'key',
+    });
+  }
+}
+
+export class DexieProgressStore implements ProgressStore {
+  private readonly db: ProgressDatabase;
+  private readonly clock: () => Date;
+  private readonly uuid: () => string;
+  private readonly ready: Promise<string>;
+
+  constructor(options: DexieProgressStoreOptions = {}) {
+    this.db = new ProgressDatabase(options.name ?? DATABASE_NAME);
+    this.clock = options.clock ?? (() => new Date());
+    this.uuid = options.uuid ?? (() => crypto.randomUUID());
+    this.ready = this.initialise();
+    // Failures surface through the methods; never as an unhandled rejection.
+    this.ready.catch(() => undefined);
+  }
+
+  /** Writes meta schemaVersion and deviceId on first open; returns the deviceId. */
+  private initialise(): Promise<string> {
+    return this.db.transaction('rw', this.db.meta, async () => {
+      const existing = await this.db.meta.get('deviceId');
+      if (existing && typeof existing.value === 'string') {
+        return existing.value;
+      }
+      const deviceId = this.uuid();
+      await this.db.meta.bulkPut([
+        { key: 'schemaVersion', value: SCHEMA_VERSION },
+        { key: 'deviceId', value: deviceId },
+      ]);
+      return deviceId;
+    });
+  }
+
+  private now(): string {
+    return this.clock().toISOString();
+  }
+
+  private outboxEntry(
+    table: SyncedTable,
+    key: string,
+  ): Omit<OutboxEntry, 'id'> {
+    return { table, key };
+  }
+
+  /** Releases the connection (used by tests before deleting the database). */
+  close(): void {
+    this.db.close();
+  }
+
+  async getDeviceId(): Promise<string> {
+    return this.ready;
+  }
+
+  async getCard(wordId: string): Promise<CardRecord | undefined> {
+    await this.ready;
+    return this.db.cards.get(wordId);
+  }
+
+  async getCards(wordIds: readonly string[]): Promise<CardRecord[]> {
+    await this.ready;
+    const found = await this.db.cards.bulkGet([...wordIds]);
+    return found.filter((card): card is CardRecord => card !== undefined);
+  }
+
+  async getDueCards(now: Date): Promise<CardRecord[]> {
+    await this.ready;
+    return this.db.cards.where('due').belowOrEqual(now.toISOString()).toArray();
+  }
+
+  async saveReview(
+    card: SrsCard,
+    answer: ReviewAnswer,
+  ): Promise<{ card: CardRecord; log: ReviewLogRecord }> {
+    const deviceId = await this.ready;
+    const updatedAt = this.now();
+    const cardRecord: CardRecord = { ...card, updatedAt };
+    const log: ReviewLogRecord = {
+      id: this.uuid(),
+      wordId: card.wordId,
+      game: answer.game,
+      correct: answer.correct,
+      rating: answer.rating,
+      xp: answer.xp,
+      at: updatedAt,
+      deviceId,
+      updatedAt,
+    };
+    await this.db.transaction(
+      'rw',
+      [this.db.cards, this.db.reviewLogs, this.db.outbox],
+      async () => {
+        await this.db.cards.put(cardRecord);
+        // `add` (not `put`) so a duplicate id fails and rolls everything back.
+        await this.db.reviewLogs.add(log);
+        await this.db.outbox.bulkAdd([
+          this.outboxEntry('cards', cardRecord.wordId),
+          this.outboxEntry('reviewLogs', log.id),
+        ]);
+      },
+    );
+    return { card: cardRecord, log };
+  }
+
+  async getLessonProgress(
+    lessonId: string,
+  ): Promise<LessonProgressRecord | undefined> {
+    await this.ready;
+    return this.db.lessonProgress.get(lessonId);
+  }
+
+  async getAllLessonProgress(): Promise<LessonProgressRecord[]> {
+    await this.ready;
+    return this.db.lessonProgress.toArray();
+  }
+
+  async putLessonProgress(
+    input: LessonProgressInput,
+  ): Promise<LessonProgressRecord> {
+    await this.ready;
+    const record: LessonProgressRecord = {
+      lessonId: input.lessonId,
+      completedParts: [...input.completedParts],
+      bestQuizScore: input.bestQuizScore,
+      completedAt: input.completedAt,
+      updatedAt: this.now(),
+    };
+    await this.db.transaction(
+      'rw',
+      [this.db.lessonProgress, this.db.outbox],
+      async () => {
+        await this.db.lessonProgress.put(record);
+        await this.db.outbox.add(
+          this.outboxEntry('lessonProgress', record.lessonId),
+        );
+      },
+    );
+    return record;
+  }
+
+  async getOutbox(): Promise<OutboxEntry[]> {
+    await this.ready;
+    return this.db.outbox.orderBy('id').toArray();
+  }
+}

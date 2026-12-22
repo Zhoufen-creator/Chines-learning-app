@@ -39,4 +39,33 @@ export default defineConfig([
       '@typescript-eslint/no-explicit-any': 'error',
     },
   },
+  {
+    // UI code reaches storage only through ProgressStore (see CLAUDE.md).
+    files: [
+      'src/pages/**/*.{ts,tsx}',
+      'src/components/**/*.{ts,tsx}',
+      'src/games/**/*.{ts,tsx}',
+    ],
+    rules: {
+      'no-restricted-imports': [
+        'error',
+        {
+          paths: [
+            {
+              name: 'dexie',
+              message:
+                'Use ProgressStore (src/data/progress) instead of dexie.',
+            },
+          ],
+          patterns: [
+            {
+              regex: '^dexie(/.*)?$',
+              message:
+                'Use ProgressStore (src/data/progress) instead of dexie.',
+            },
+          ],
+        },
+      ],
+    },
+  },
 ]);

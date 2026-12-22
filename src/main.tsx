@@ -4,6 +4,7 @@ import { BrowserRouter } from 'react-router';
 import './index.css';
 import App from './App';
 import { ContentProvider } from './data/content/ContentContext';
+import { ProgressProvider } from './data/progress/ProgressContext';
 
 const container = document.getElementById('root');
 if (!container) {
@@ -14,7 +15,9 @@ createRoot(container).render(
   <StrictMode>
     <BrowserRouter>
       <ContentProvider>
-        <App />
+        <ProgressProvider>
+          <App />
+        </ProgressProvider>
       </ContentProvider>
     </BrowserRouter>
   </StrictMode>,
