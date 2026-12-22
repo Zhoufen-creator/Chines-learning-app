@@ -1,5 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { Pinyin } from '../../components/Pinyin';
+import WordReportDialog from '../../components/WordReportDialog';
+import { useProgress } from '../../data/progress/ProgressContext';
 import { vi } from '../../i18n/vi';
 import type { FlashcardQuestion } from '../../lib/session/types';
 import { SRS_RATING, type SrsRating } from '../../lib/srs';
@@ -7,6 +9,7 @@ import { useSpeaker } from '../../speech/SpeakerContext';
 import type { GameProps } from '../types';
 
 const t = vi.games.flashcard;
+const reportText = vi.wordReport;
 
 interface GradeOption {
   readonly key: string;
@@ -47,7 +50,10 @@ function FlashcardCard({
   onAnswer,
 }: GameProps<FlashcardQuestion>): React.JSX.Element {
   const speaker = useSpeaker();
+  const progress = useProgress();
   const [flipped, setFlipped] = useState(false);
+  const [reportOpen, setReportOpen] = useState(false);
+  const [reportSaved, setReportSaved] = useState(false);
   // Ref so a fast double input cannot grade the same card twice.
   const answered = useRef(false);
   const onAnswerRef = useRef(onAnswer);
@@ -64,7 +70,18 @@ function FlashcardCard({
     });
   }, []);
 
+  const wordId = word.id;
+  const submitReport = useCallback(
+    async (note: string) => {
+      await progress.addWordReport(wordId, note);
+      setReportSaved(true);
+    },
+    [progress, wordId],
+  );
+
   useEffect(() => {
+    // The report dialog owns the keyboard while it is open.
+    if (reportOpen) return;
     function onKeyDown(event: KeyboardEvent): void {
       if (event.repeat || event.defaultPrevented) return;
       if (event.ctrlKey || event.metaKey || event.altKey) return;
@@ -86,7 +103,7 @@ function FlashcardCard({
     }
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [flipped, grade]);
+  }, [flipped, grade, reportOpen]);
 
   return (
     <section
@@ -178,6 +195,25 @@ function FlashcardCard({
             ) : null}
           </dl>
         ) : null}
+        {flipped ? (
+          <div className="flex flex-col items-start gap-1">
+            <button
+              type="button"
+              onClick={(event) => {
+                // Safari does not focus buttons on click; make sure focus can return here.
+                event.currentTarget.focus();
+                setReportSaved(false);
+                setReportOpen(true);
+              }}
+              className={LISTEN_BUTTON_CLASS}
+            >
+              {reportText.open}
+            </button>
+            {reportSaved ? (
+              <p className="text-sm text-green-700">{reportText.saved}</p>
+            ) : null}
+          </div>
+        ) : null}
       </div>
 
       {flipped ? (
@@ -210,6 +246,13 @@ function FlashcardCard({
           <p className="text-xs text-slate-500">{t.flipHint}</p>
         </div>
       )}
+      {reportOpen ? (
+        <WordReportDialog
+          hanzi={word.hanzi}
+          onSubmit={submitReport}
+          onClose={() => setReportOpen(false)}
+        />
+      ) : null}
     </section>
   );
 }

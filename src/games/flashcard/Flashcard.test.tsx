@@ -1,6 +1,14 @@
-import { cleanup, fireEvent, render, screen } from '@testing-library/react';
+import {
+  cleanup,
+  fireEvent,
+  render,
+  screen,
+  within,
+} from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { afterEach, describe, expect, it, vi } from 'vitest';
+import { MemoryProgressStore } from '../../data/progress/MemoryProgressStore';
+import { ProgressProvider } from '../../data/progress/ProgressContext';
 import type { Word } from '../../data/schema';
 import { vi as viText } from '../../i18n/vi';
 import type { FlashcardQuestion } from '../../lib/session/types';
@@ -41,12 +49,15 @@ let speaker: FakeSpeaker;
 function setup() {
   const onAnswer = vi.fn();
   speaker = new FakeSpeaker();
+  const store = new MemoryProgressStore();
   const view = render(
-    <SpeakerProvider speaker={speaker}>
-      <Flashcard question={question} word={word} onAnswer={onAnswer} />
-    </SpeakerProvider>,
+    <ProgressProvider store={store}>
+      <SpeakerProvider speaker={speaker}>
+        <Flashcard question={question} word={word} onAnswer={onAnswer} />
+      </SpeakerProvider>
+    </ProgressProvider>,
   );
-  return { onAnswer, ...view };
+  return { onAnswer, store, ...view };
 }
 
 const t = viText.games.flashcard;
@@ -169,16 +180,21 @@ describe('Flashcard', () => {
 
   it('resets to the front when the question changes', async () => {
     const onAnswer = vi.fn();
+    const store = new MemoryProgressStore();
     const { rerender } = render(
-      <Flashcard question={question} word={word} onAnswer={onAnswer} />,
+      <ProgressProvider store={store}>
+        <Flashcard question={question} word={word} onAnswer={onAnswer} />
+      </ProgressProvider>,
     );
     await userEvent.click(screen.getByRole('button', { name: t.flip }));
     rerender(
-      <Flashcard
-        question={{ ...question, id: 'q2' }}
-        word={word}
-        onAnswer={onAnswer}
-      />,
+      <ProgressProvider store={store}>
+        <Flashcard
+          question={{ ...question, id: 'q2' }}
+          word={word}
+          onAnswer={onAnswer}
+        />
+      </ProgressProvider>,
     );
     expect(pinyinTexts()).toEqual([]);
   });
@@ -256,5 +272,63 @@ describe('Flashcard', () => {
     expect(onAnswer).not.toHaveBeenCalled();
     await user.keyboard('3');
     expect(onAnswer).toHaveBeenCalledTimes(1);
+  });
+
+  it('FR-17: Báo lỗi từ này saves a report for the current word without grading', async () => {
+    const { onAnswer, store } = setup();
+    const user = userEvent.setup();
+    expect(
+      screen.queryByRole('button', { name: viText.wordReport.open }),
+    ).not.toBeInTheDocument();
+    await user.keyboard(' ');
+    const opener = screen.getByRole('button', { name: viText.wordReport.open });
+    await user.click(opener);
+
+    const dialog = screen.getByRole('dialog');
+    const note = within(dialog).getByRole('textbox', {
+      name: viText.wordReport.noteLabel,
+    });
+    expect(note).toHaveFocus();
+    await user.keyboard('12 sai nghĩa 34 ');
+    expect(note).toHaveValue('12 sai nghĩa 34 ');
+    expect(onAnswer).not.toHaveBeenCalled();
+    expect(pinyinTexts()).toContain('píngguǒ');
+
+    await user.click(
+      within(dialog).getByRole('button', { name: viText.wordReport.submit }),
+    );
+    expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
+    expect(opener).toHaveFocus();
+    expect(screen.getByText(viText.wordReport.saved)).toBeInTheDocument();
+
+    const reports = await store.getWordReports();
+    expect(reports).toHaveLength(1);
+    expect(reports[0]).toMatchObject({
+      wordId: 'h1-0001',
+      note: '12 sai nghĩa 34',
+      resolved: false,
+    });
+    expect(onAnswer).not.toHaveBeenCalled();
+
+    // Shortcuts work again once the dialog is closed.
+    await user.keyboard('3');
+    expect(onAnswer).toHaveBeenCalledTimes(1);
+  });
+
+  it('FR-17: shortcuts stay off while the dialog is open and Huỷ closes it', async () => {
+    const { onAnswer } = setup();
+    const user = userEvent.setup();
+    await user.keyboard(' ');
+    await user.click(
+      screen.getByRole('button', { name: viText.wordReport.open }),
+    );
+    const dialog = screen.getByRole('dialog');
+    const cancel = within(dialog).getByRole('button', {
+      name: viText.wordReport.cancel,
+    });
+    cancel.focus();
+    await user.keyboard('{Enter}');
+    expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
+    expect(onAnswer).not.toHaveBeenCalled();
   });
 });
