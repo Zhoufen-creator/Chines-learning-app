@@ -98,6 +98,11 @@ export const vi = {
       exampleLabel: 'Ví dụ',
       mnemonicLabel: 'Mẹo nhớ',
       gradeGroupLabel: 'Tự chấm',
+      listen: 'Nghe',
+      listenSlow: 'Nghe chậm',
+      listenGroupLabel: 'Nghe từ',
+      listenExample: 'Nghe',
+      listenExampleLabel: 'Nghe câu ví dụ',
       grades: {
         again: 'Quên',
         hard: 'Khó',

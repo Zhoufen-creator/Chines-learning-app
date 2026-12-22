@@ -1,7 +1,9 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { Pinyin } from '../../components/Pinyin';
 import { vi } from '../../i18n/vi';
 import type { FlashcardQuestion } from '../../lib/session/types';
 import { SRS_RATING, type SrsRating } from '../../lib/srs';
+import { useSpeaker } from '../../speech/SpeakerContext';
 import type { GameProps } from '../types';
 
 const t = vi.games.flashcard;
@@ -30,10 +32,21 @@ function isTypingTarget(target: EventTarget | null): boolean {
   );
 }
 
+/** Listen buttons keep their own Space/Enter behaviour (play, no flip). */
+function isListenButton(target: EventTarget | null): boolean {
+  return (
+    target instanceof HTMLElement && target.closest('[data-listen]') !== null
+  );
+}
+
+const LISTEN_BUTTON_CLASS =
+  'rounded-lg border border-slate-300 px-3 py-1 text-sm font-medium hover:bg-slate-100';
+
 function FlashcardCard({
   word,
   onAnswer,
 }: GameProps<FlashcardQuestion>): React.JSX.Element {
+  const speaker = useSpeaker();
   const [flipped, setFlipped] = useState(false);
   // Ref so a fast double input cannot grade the same card twice.
   const answered = useRef(false);
@@ -59,6 +72,7 @@ function FlashcardCard({
 
       if (!flipped) {
         if (event.key === ' ' || event.key === 'Enter') {
+          if (isListenButton(event.target)) return;
           event.preventDefault();
           setFlipped(true);
         }
@@ -88,6 +102,28 @@ function FlashcardCard({
         <p lang="zh-Hans" className="text-6xl font-semibold">
           {word.hanzi}
         </p>
+        <div
+          role="group"
+          aria-label={t.listenGroupLabel}
+          className="flex gap-2"
+        >
+          <button
+            type="button"
+            data-listen=""
+            onClick={() => void speaker.speak(word.hanzi, 'normal')}
+            className={LISTEN_BUTTON_CLASS}
+          >
+            {t.listen}
+          </button>
+          <button
+            type="button"
+            data-listen=""
+            onClick={() => void speaker.speak(word.hanzi, 'slow')}
+            className={LISTEN_BUTTON_CLASS}
+          >
+            {t.listenSlow}
+          </button>
+        </div>
       </div>
 
       <div aria-live="polite" className="flex flex-col gap-3 text-left">
@@ -95,7 +131,9 @@ function FlashcardCard({
           <dl className="flex flex-col gap-2">
             <div>
               <dt className="text-sm text-slate-500">{t.pinyinLabel}</dt>
-              <dd className="text-2xl">{word.pinyin}</dd>
+              <dd className="text-2xl">
+                <Pinyin text={word.pinyin} />
+              </dd>
             </div>
             {word.hanViet ? (
               <div>
@@ -110,10 +148,23 @@ function FlashcardCard({
             <div>
               <dt className="text-sm text-slate-500">{t.exampleLabel}</dt>
               <dd>
-                <span lang="zh-Hans" className="block text-lg">
-                  {word.example.zh}
+                <span className="flex items-center justify-between gap-2">
+                  <span lang="zh-Hans" className="text-lg">
+                    {word.example.zh}
+                  </span>
+                  <button
+                    type="button"
+                    data-listen=""
+                    aria-label={t.listenExampleLabel}
+                    onClick={() =>
+                      void speaker.speak(word.example.zh, 'normal')
+                    }
+                    className={`shrink-0 ${LISTEN_BUTTON_CLASS}`}
+                  >
+                    {t.listenExample}
+                  </button>
                 </span>
-                <span className="block text-sm">{word.example.pinyin}</span>
+                <Pinyin text={word.example.pinyin} className="block text-sm" />
                 <span className="block text-sm text-slate-600">
                   {word.example.vi}
                 </span>

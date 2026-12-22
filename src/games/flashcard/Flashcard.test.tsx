@@ -5,6 +5,8 @@ import type { Word } from '../../data/schema';
 import { vi as viText } from '../../i18n/vi';
 import type { FlashcardQuestion } from '../../lib/session/types';
 import { SRS_RATING } from '../../lib/srs';
+import { FakeSpeaker } from '../../speech/FakeSpeaker';
+import { SpeakerProvider } from '../../speech/SpeakerContext';
 import Flashcard from './Flashcard';
 
 afterEach(cleanup);
@@ -34,33 +36,44 @@ const question: FlashcardQuestion = {
   wordId: word.id,
 };
 
+let speaker: FakeSpeaker;
+
 function setup() {
   const onAnswer = vi.fn();
+  speaker = new FakeSpeaker();
   const view = render(
-    <Flashcard question={question} word={word} onAnswer={onAnswer} />,
+    <SpeakerProvider speaker={speaker}>
+      <Flashcard question={question} word={word} onAnswer={onAnswer} />
+    </SpeakerProvider>,
   );
   return { onAnswer, ...view };
 }
 
 const t = viText.games.flashcard;
 
+/** Pinyin renders each syllable in its own span, so match on joined text. */
+function pinyinTexts(): string[] {
+  return Array.from(document.querySelectorAll('[lang="zh-Latn-pinyin"]')).map(
+    (el) => el.textContent ?? '',
+  );
+}
+
 describe('Flashcard', () => {
   it('shows hanzi and emoji but hides pinyin until flipped', () => {
     setup();
     expect(screen.getByText('苹果')).toBeInTheDocument();
     expect(screen.getByText('🍎')).toBeInTheDocument();
-    expect(screen.queryByText('píngguǒ')).not.toBeInTheDocument();
+    expect(pinyinTexts()).toEqual([]);
     expect(screen.queryByText(t.grades.good)).not.toBeInTheDocument();
   });
 
   it('shows pinyin, Hán Việt, meanings, example and mnemonic after flipping', async () => {
     setup();
     await userEvent.click(screen.getByRole('button', { name: t.flip }));
-    expect(screen.getByText('píngguǒ')).toBeInTheDocument();
+    expect(pinyinTexts()).toEqual(['píngguǒ', 'Wǒ xiǎng chī píngguǒ.']);
     expect(screen.getByText('bình quả')).toBeInTheDocument();
     expect(screen.getByText('quả táo; táo tây')).toBeInTheDocument();
     expect(screen.getByText('我想吃苹果。')).toBeInTheDocument();
-    expect(screen.getByText('Wǒ xiǎng chī píngguǒ.')).toBeInTheDocument();
     expect(screen.getByText('Tôi muốn ăn táo.')).toBeInTheDocument();
     expect(screen.getByText('Bình an, quả ngọt.')).toBeInTheDocument();
   });
@@ -92,7 +105,7 @@ describe('Flashcard', () => {
     await user.keyboard('4');
     expect(onAnswer).not.toHaveBeenCalled();
     await user.keyboard(' ');
-    expect(screen.getByText('píngguǒ')).toBeInTheDocument();
+    expect(pinyinTexts()).toContain('píngguǒ');
     await user.keyboard('4');
     expect(onAnswer).toHaveBeenCalledTimes(1);
     expect(onAnswer).toHaveBeenCalledWith({
@@ -132,16 +145,16 @@ describe('Flashcard', () => {
   it('ignores key repeats and keys typed in inputs', () => {
     const { onAnswer } = setup();
     fireEvent.keyDown(window, { key: ' ', repeat: true });
-    expect(screen.queryByText('píngguǒ')).not.toBeInTheDocument();
+    expect(pinyinTexts()).toEqual([]);
 
     const input = document.createElement('input');
     document.body.appendChild(input);
     fireEvent.keyDown(input, { key: ' ', bubbles: true });
-    expect(screen.queryByText('píngguǒ')).not.toBeInTheDocument();
+    expect(pinyinTexts()).toEqual([]);
     input.remove();
 
     fireEvent.keyDown(window, { key: ' ' });
-    expect(screen.getByText('píngguǒ')).toBeInTheDocument();
+    expect(pinyinTexts()).toContain('píngguǒ');
     expect(onAnswer).not.toHaveBeenCalled();
   });
 
@@ -167,6 +180,81 @@ describe('Flashcard', () => {
         onAnswer={onAnswer}
       />,
     );
-    expect(screen.queryByText('píngguǒ')).not.toBeInTheDocument();
+    expect(pinyinTexts()).toEqual([]);
+  });
+
+  it('FR-5: word Nghe and Nghe chậm speak the hanzi on both sides', async () => {
+    setup();
+    const user = userEvent.setup();
+    await user.click(screen.getByRole('button', { name: t.listen }));
+    await user.click(screen.getByRole('button', { name: t.listenSlow }));
+    await user.click(screen.getByRole('button', { name: t.flip }));
+    await user.click(screen.getByRole('button', { name: t.listen }));
+    await user.click(screen.getByRole('button', { name: t.listenSlow }));
+    expect(speaker.spoken).toEqual([
+      { text: '苹果', rate: 'normal' },
+      { text: '苹果', rate: 'slow' },
+      { text: '苹果', rate: 'normal' },
+      { text: '苹果', rate: 'slow' },
+    ]);
+  });
+
+  it('FR-5: the example Nghe button speaks the example sentence', async () => {
+    const { onAnswer } = setup();
+    const user = userEvent.setup();
+    expect(
+      screen.queryByRole('button', { name: t.listenExampleLabel }),
+    ).not.toBeInTheDocument();
+    await user.click(screen.getByRole('button', { name: t.flip }));
+    await user.click(
+      screen.getByRole('button', { name: t.listenExampleLabel }),
+    );
+    expect(speaker.spoken).toEqual([{ text: '我想吃苹果。', rate: 'normal' }]);
+    expect(onAnswer).not.toHaveBeenCalled();
+  });
+
+  it('colours the back pinyin by tone through the Pinyin component', async () => {
+    setup();
+    await userEvent.click(screen.getByRole('button', { name: t.flip }));
+    const [wordPinyin, examplePinyin] = Array.from(
+      document.querySelectorAll('[lang="zh-Latn-pinyin"]'),
+    );
+    expect(
+      Array.from(wordPinyin.querySelectorAll('[data-tone]')).map((el) =>
+        el.getAttribute('data-tone'),
+      ),
+    ).toEqual(['2', '3']);
+    const colored = examplePinyin.querySelectorAll('[data-tone]');
+    expect(colored.length).toBe(5);
+    expect((colored[0] as HTMLElement).style.color).toBe('var(--tone-3)');
+  });
+
+  it('Space or Enter on a listen button plays audio without flipping', async () => {
+    const { onAnswer } = setup();
+    const user = userEvent.setup();
+    const listen = screen.getByRole('button', { name: t.listen });
+    listen.focus();
+    await user.keyboard(' ');
+    await user.keyboard('{Enter}');
+    expect(speaker.spoken).toHaveLength(2);
+    expect(pinyinTexts()).toEqual([]);
+    expect(onAnswer).not.toHaveBeenCalled();
+  });
+
+  it('Space or Enter on a listen button after flipping does not grade', async () => {
+    const { onAnswer } = setup();
+    const user = userEvent.setup();
+    await user.keyboard(' ');
+    const example = screen.getByRole('button', { name: t.listenExampleLabel });
+    example.focus();
+    await user.keyboard(' ');
+    await user.keyboard('{Enter}');
+    expect(speaker.spoken).toEqual([
+      { text: '我想吃苹果。', rate: 'normal' },
+      { text: '我想吃苹果。', rate: 'normal' },
+    ]);
+    expect(onAnswer).not.toHaveBeenCalled();
+    await user.keyboard('3');
+    expect(onAnswer).toHaveBeenCalledTimes(1);
   });
 });
