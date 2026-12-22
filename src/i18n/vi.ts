@@ -98,6 +98,26 @@ export const vi = {
     },
     unavailable: 'Trò chơi này chưa sẵn sàng.',
   },
+  dialogue: {
+    episode: 'Tập',
+    togglesLabel: 'Tuỳ chọn hiển thị',
+    pinyin: 'Pinyin',
+    meaning: 'Nghĩa',
+    listen: 'Nghe',
+    listenSlow: 'Nghe chậm',
+    listenLine: 'Nghe câu này',
+    listenLineSlow: 'Nghe chậm câu này',
+    listenAll: 'Nghe cả bài',
+    stop: 'Dừng',
+    linesLabel: 'Các câu hội thoại',
+    popover: {
+      pinyinLabel: 'Pinyin',
+      hanVietLabel: 'Hán Việt',
+      meaningLabel: 'Nghĩa',
+      listen: 'Nghe',
+      close: 'Đóng',
+    },
+  },
   games: {
     flashcard: {
       title: 'Thẻ từ',
