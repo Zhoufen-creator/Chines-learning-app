@@ -5,6 +5,7 @@ import {
   isPinyinConsistent,
   splitSyllables,
   stripTones,
+  tokenizePinyin,
 } from './index';
 
 describe('splitSyllables', () => {
@@ -70,5 +71,69 @@ describe('isPinyinConsistent', () => {
     expect(isPinyinConsistent('学生', 'xué shēng', [2])).toBe(false);
     expect(isPinyinConsistent('学生', 'xué shēng', [2, 1, 0])).toBe(false);
     expect(isPinyinConsistent('一点儿', 'yì diǎn', [4, 3])).toBe(false);
+  });
+});
+
+describe('tokenizePinyin', () => {
+  it('splits a line into syllables and punctuation', () => {
+    const tokens = tokenizePinyin('Zhāng āyí, qǐng jìn.');
+    const syllables = tokens.filter((t) => t.type === 'syllable');
+    expect(syllables.map((t) => t.text)).toEqual([
+      'Zhāng',
+      'ā',
+      'yí',
+      'qǐng',
+      'jìn',
+    ]);
+    expect(syllables.map((t) => (t.type === 'syllable' ? t.tone : -1))).toEqual(
+      [1, 1, 2, 3, 4],
+    );
+    expect(
+      tokens.filter((t) => t.type === 'punctuation').map((t) => t.text),
+    ).toEqual([',', '.']);
+  });
+
+  it('joins back to the input unchanged', () => {
+    for (const s of [
+      'Zhāng āyí, qǐng jìn.',
+      'Nǐ hǎo ma?',
+      'xiānggǎng',
+      "Xī'ān — hǎo!",
+      '',
+    ]) {
+      expect(
+        tokenizePinyin(s)
+          .map((t) => t.text)
+          .join(''),
+      ).toBe(s);
+    }
+  });
+
+  it('gives neutral syllables tone 0 and splits glued syllables with codas', () => {
+    const tones = (s: string) =>
+      tokenizePinyin(s).flatMap((t) =>
+        t.type === 'syllable' ? [t.text + ':' + t.tone] : [],
+      );
+    expect(tones('de')).toEqual(['de:0']);
+    expect(tones('tiānjiāo')).toEqual(['tiān:1', 'jiāo:1']);
+    expect(tones('xiānggǎng')).toEqual(['xiāng:1', 'gǎng:3']);
+    expect(tones("Xī'ān")).toEqual(['Xī:1', 'ān:1']);
+  });
+
+  it('treats decomposed marks as part of the syllable', () => {
+    const tokens = tokenizePinyin('nu\u0308\u030c hǎo');
+    expect(tokens[0]).toEqual({
+      type: 'syllable',
+      text: 'nu\u0308\u030c',
+      tone: 3,
+    });
+  });
+
+  it('keeps spaces and non-pinyin characters apart from syllables', () => {
+    expect(tokenizePinyin('hǎo  你')).toEqual([
+      { type: 'syllable', text: 'hǎo', tone: 3 },
+      { type: 'space', text: '  ' },
+      { type: 'punctuation', text: '你' },
+    ]);
   });
 });

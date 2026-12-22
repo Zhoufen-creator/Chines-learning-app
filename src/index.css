@@ -1,1 +1,20 @@
 @import 'tailwindcss';
+
+/* Tone colours (PROJECT_SPEC 5.5): tones 1-4 plus grey for the neutral tone. */
+:root {
+  --tone-0: #6b7280;
+  --tone-1: #dc2626;
+  --tone-2: #15803d;
+  --tone-3: #2563eb;
+  --tone-4: #7e22ce;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --tone-0: #9ca3af;
+    --tone-1: #f87171;
+    --tone-2: #4ade80;
+    --tone-3: #60a5fa;
+    --tone-4: #c084fc;
+  }
+}
