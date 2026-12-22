@@ -669,5 +669,37 @@
       "Gọi tên các hành động với xe: 上车 (lên xe), 下车 (xuống xe), 打车 (bắt taxi), 开车 (lái xe). 坐 dùng cho phương tiện: 坐火车, 坐汽车. 车上 là trên xe, 车站 là nhà ga, bến xe.",
       "So sánh bằng 比: 坐火车比坐汽车快. Hỏi gợi ý bằng 好不好？ ở cuối câu: 我们再坐火车去玩儿，好不好？ 票 là vé; 车票 là vé xe, vé tàu; 门票 là vé vào cửa."
     ]
+  },
+  {
+    "id": "h1-l19",
+    "level": 1,
+    "order": 19,
+    "title": "Đêm bên Vạn Lý Trường Thành",
+    "topic": "Nhà cửa và thiên nhiên",
+    "mapStop": "长城",
+    "wordIds": [
+      "h1-0238",
+      "h1-0239",
+      "h1-0218",
+      "h1-0219",
+      "h1-0220",
+      "h1-0102",
+      "h1-0101",
+      "h1-0172",
+      "h1-0052",
+      "h1-0485",
+      "h1-0048",
+      "h1-0049",
+      "h1-0050",
+      "h1-0131",
+      "h1-0312",
+      "h1-0344"
+    ],
+    "dialogueId": "h1-d19",
+    "grammarNotes": [
+      "过 đi qua một nơi: 过了路口，就到房子了. 住 là ở, trọ: 我们住在山下. Lượng từ 间 dùng cho nhà và phòng: 一间小房子.",
+      "Phương vị với 楼: 楼上 (trên lầu), 楼下 (dưới lầu); 山上 (trên núi), 山下 (dưới núi). 门口 là chỗ cửa ra vào: 我在门口打电话.",
+      "出 + 来 / 去 chỉ hướng ra ngoài: 出来 là ra phía người nói, 出去 là ra ngoài xa người nói. 上楼来 / 上去 là lên lầu. 好不好？ ở cuối câu để hỏi ý kiến."
+    ]
   }
 ]

@@ -6471,5 +6471,283 @@
     },
     "mnemonic": "下 (dưới, sau) + 次 (lần): lần ở phía sau, tức là lần sau.",
     "reviewed": false
+  },
+  {
+    "id": "h1-0238",
+    "hanzi": "门",
+    "pinyin": "mén",
+    "tones": [2],
+    "hanViet": "môn",
+    "meaningVi": ["cửa", "cổng"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "你看，那个门很大。",
+      "pinyin": "Nǐ kàn, nà gè mén hěn dà.",
+      "vi": "Bạn nhìn, cái cổng kia rất lớn."
+    },
+    "emoji": "🚪",
+    "mnemonic": "门 giống hai cánh cửa mở ra hai bên.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0239",
+    "hanzi": "门口",
+    "pinyin": "mén kǒu",
+    "tones": [2, 3],
+    "hanViet": "môn khẩu",
+    "meaningVi": ["cửa ra vào", "trước cửa"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我在学校门口买了一个面包。",
+      "pinyin": "Wǒ zài xué xiào mén kǒu mǎi le yī gè miàn bāo.",
+      "vi": "Tôi mua một chiếc bánh mì ở cổng trường."
+    },
+    "mnemonic": "门 (cửa) + 口 (miệng, chỗ mở ra): chỗ miệng cửa.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0218",
+    "hanzi": "楼",
+    "pinyin": "lóu",
+    "tones": [2],
+    "hanViet": "lâu",
+    "meaningVi": ["tòa nhà", "lầu", "tầng"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我们学校有一个很高的楼。",
+      "pinyin": "Wǒ men xué xiào yǒu yī gè hěn gāo de lóu.",
+      "vi": "Trường chúng tôi có một tòa nhà rất cao."
+    },
+    "emoji": "🏢",
+    "mnemonic": "楼 có bộ 木 (gỗ) bên trái: ngày xưa lầu làm bằng gỗ.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0219",
+    "hanzi": "楼上",
+    "pinyin": "lóu shàng",
+    "tones": [2, 4],
+    "hanViet": "lâu thượng",
+    "meaningVi": ["trên lầu", "tầng trên"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我的房间在楼上。",
+      "pinyin": "Wǒ de fáng jiān zài lóu shàng.",
+      "vi": "Phòng của tôi ở trên lầu."
+    },
+    "mnemonic": "楼 (lầu) + 上 (trên): trên lầu.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0220",
+    "hanzi": "楼下",
+    "pinyin": "lóu xià",
+    "tones": [2, 4],
+    "hanViet": "lâu hạ",
+    "meaningVi": ["dưới lầu", "tầng dưới"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "楼下有一个商店。",
+      "pinyin": "Lóu xià yǒu yī gè shāng diàn.",
+      "vi": "Dưới lầu có một cửa hàng."
+    },
+    "mnemonic": "楼 (lầu) + 下 (dưới): dưới lầu.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0102",
+    "hanzi": "房子",
+    "pinyin": "fáng zi",
+    "tones": [2, 0],
+    "hanViet": "phòng tử",
+    "meaningVi": ["nhà", "căn nhà"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "他家的房子很大。",
+      "pinyin": "Tā jiā de fáng zi hěn dà.",
+      "vi": "Nhà của anh ấy rất lớn."
+    },
+    "emoji": "🏠",
+    "mnemonic": "房 có bộ 户 (một cánh cửa): ngôi nhà có cửa để ở.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0101",
+    "hanzi": "房间",
+    "pinyin": "fáng jiān",
+    "tones": [2, 1],
+    "hanViet": "phòng gian",
+    "meaningVi": ["phòng", "căn phòng"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "这个房间很干净。",
+      "pinyin": "Zhè gè fáng jiān hěn gān jìng.",
+      "vi": "Căn phòng này rất sạch."
+    },
+    "mnemonic": "房 (nhà) + 间 (khoảng giữa): các khoảng ngăn trong nhà là phòng.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0172",
+    "hanzi": "间",
+    "pinyin": "jiān",
+    "tones": [1],
+    "hanViet": "gian",
+    "meaningVi": ["căn (lượng từ cho phòng, nhà)"],
+    "pos": "M",
+    "level": 1,
+    "example": {
+      "zh": "我想买一间小房子。",
+      "pinyin": "Wǒ xiǎng mǎi yī jiān xiǎo fáng zi.",
+      "vi": "Tôi muốn mua một căn nhà nhỏ."
+    },
+    "mnemonic": "间 là 门 (cửa) bao quanh 日 (mặt trời): ánh sáng lọt qua khe cửa, nghĩa là khoảng giữa, từ đó thành lượng từ cho phòng.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0052",
+    "hanzi": "床",
+    "pinyin": "chuáng",
+    "tones": [2],
+    "hanViet": "sàng",
+    "meaningVi": ["giường"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我的床很干净。",
+      "pinyin": "Wǒ de chuáng hěn gān jìng.",
+      "vi": "Giường của tôi rất sạch."
+    },
+    "emoji": "🛏️",
+    "mnemonic": "床 có bộ 木 (gỗ) bên dưới: giường làm bằng gỗ.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0485",
+    "hanzi": "住",
+    "pinyin": "zhù",
+    "tones": [4],
+    "hanViet": "trú",
+    "meaningVi": ["ở", "sống", "trọ"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我家住在北京。",
+      "pinyin": "Wǒ jiā zhù zài Běi jīng.",
+      "vi": "Nhà tôi ở Bắc Kinh."
+    },
+    "mnemonic": "住 có bộ 亻 (người) và 主 (chủ): người ở lại trong nhà mình.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0048",
+    "hanzi": "出",
+    "pinyin": "chū",
+    "tones": [1],
+    "hanViet": "xuất",
+    "meaningVi": ["ra", "đi ra"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "她早上八点出门。",
+      "pinyin": "Tā zǎo shang bā diǎn chū mén.",
+      "vi": "Sáng tám giờ cô ấy ra khỏi nhà."
+    },
+    "mnemonic": "出 như một cái cây mọc ra khỏi miệng hố: đi ra ngoài.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0049",
+    "hanzi": "出来",
+    "pinyin": "chū lái",
+    "tones": [1, 2],
+    "hanViet": "xuất lai",
+    "meaningVi": ["ra đây", "đi ra (về phía người nói)"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "你快出来，我在门口。",
+      "pinyin": "Nǐ kuài chū lái, wǒ zài mén kǒu.",
+      "vi": "Bạn mau ra đây, mình ở trước cửa."
+    },
+    "mnemonic": "出 (ra) + 来 (đến): ra phía người nói.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0050",
+    "hanzi": "出去",
+    "pinyin": "chū qù",
+    "tones": [1, 4],
+    "hanViet": "xuất khứ",
+    "meaningVi": ["đi ra ngoài", "ra ngoài"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "他们都出去玩儿了。",
+      "pinyin": "Tā men dōu chū qù wánr le.",
+      "vi": "Họ đều ra ngoài chơi rồi."
+    },
+    "mnemonic": "出 (ra) + 去 (đi): ra ngoài, xa người nói.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0131",
+    "hanzi": "过",
+    "pinyin": "guò",
+    "tones": [4],
+    "hanViet": "quá",
+    "meaningVi": ["qua", "đi qua", "trải qua"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "过了这个路口，就是我的学校。",
+      "pinyin": "Guò le zhè gè lù kǒu, jiù shì wǒ de xué xiào.",
+      "vi": "Qua ngã tư này là đến trường của tôi."
+    },
+    "mnemonic": "过 có bộ 辶 (đi) bên trái: đi và vượt qua một chỗ.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0312",
+    "hanzi": "山",
+    "pinyin": "shān",
+    "tones": [1],
+    "hanViet": "sơn",
+    "meaningVi": ["núi"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "北京的西边有山。",
+      "pinyin": "Běi jīng de xī bian yǒu shān.",
+      "vi": "Phía tây Bắc Kinh có núi."
+    },
+    "emoji": "⛰️",
+    "mnemonic": "山 vẽ ba đỉnh núi nhô lên.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0344",
+    "hanzi": "树",
+    "pinyin": "shù",
+    "tones": [4],
+    "hanViet": "thụ",
+    "meaningVi": ["cây"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "山上有很多树。",
+      "pinyin": "Shān shang yǒu hěn duō shù.",
+      "vi": "Trên núi có rất nhiều cây."
+    },
+    "emoji": "🌳",
+    "mnemonic": "树 có bộ 木 (cây) bên trái: chữ về cây cối.",
+    "reviewed": false
   }
 ]

@@ -1576,5 +1576,92 @@
       }
     ],
     "properNouns": ["北京南站", "天津", "故宫"]
+  },
+  {
+    "id": "h1-d19",
+    "episode": 19,
+    "title": "Đêm bên Vạn Lý Trường Thành",
+    "characters": ["minh", "xiaowang"],
+    "lines": [
+      {
+        "speaker": "xiaowang",
+        "zh": "阿明，我们到长城了！上次去天津，这次来长城。你看，那是长城的门。",
+        "pinyin": "Ā Míng, wǒ men dào Cháng chéng le! Shàng cì qù Tiān jīn, zhè cì lái Cháng chéng. Nǐ kàn, nà shì Cháng chéng de mén.",
+        "vi": "A Minh, chúng ta đến Trường Thành rồi! Lần trước đi Thiên Tân, lần này đến Trường Thành. Bạn nhìn kìa, đó là cổng của Trường Thành."
+      },
+      {
+        "speaker": "minh",
+        "zh": "太大了！山上有很多树，还有高高的楼。",
+        "pinyin": "Tài dà le! Shān shang yǒu hěn duō shù, hái yǒu gāo gāo de lóu.",
+        "vi": "To quá! Trên núi có rất nhiều cây, còn có những tòa tháp cao cao."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "那是长城的楼。今天我们不上山，先去找住的地方。",
+        "pinyin": "Nà shì Cháng chéng de lóu. Jīn tiān wǒ men bù shàng shān, xiān qù zhǎo zhù de dì fang.",
+        "vi": "Đó là tháp của Trường Thành. Hôm nay chúng ta không lên núi, đi tìm chỗ ở trước."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我们住哪儿？山下有房子吗？",
+        "pinyin": "Wǒ men zhù nǎr? Shān xià yǒu fáng zi ma?",
+        "vi": "Chúng ta ở đâu? Dưới chân núi có nhà không?"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "有。我在网上找好了一间小房子，过了路口就到。",
+        "pinyin": "Yǒu. Wǒ zài wǎng shang zhǎo hǎo le yī jiān xiǎo fáng zi, guò le lù kǒu jiù dào.",
+        "vi": "Có. Mình tìm được một căn nhà nhỏ trên mạng rồi, qua ngã tư là đến."
+      },
+      {
+        "speaker": "minh",
+        "zh": "太好了！房子里有房间吗？有床吗？",
+        "pinyin": "Tài hǎo le! Fáng zi lǐ yǒu fáng jiān ma? Yǒu chuáng ma?",
+        "vi": "Tuyệt quá! Trong nhà có phòng không? Có giường không?"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "有。楼上是我们的房间，楼下是吃饭的地方，床也很干净。",
+        "pinyin": "Yǒu. Lóu shàng shì wǒ men de fáng jiān, lóu xià shì chī fàn de dì fang, chuáng yě hěn gān jìng.",
+        "vi": "Có. Trên lầu là phòng của chúng ta, dưới lầu là chỗ ăn cơm, giường cũng rất sạch."
+      },
+      {
+        "speaker": "minh",
+        "zh": "到了！这间房子不大，门口有很多树，真好看。你看，房子里出来了一个人。",
+        "pinyin": "Dào le! Zhè jiān fáng zi bù dà, mén kǒu yǒu hěn duō shù, zhēn hǎo kàn. Nǐ kàn, fáng zi lǐ chū lái le yī gè rén.",
+        "vi": "Đến rồi! Căn nhà này không lớn, trước cửa có nhiều cây, đẹp thật. Bạn nhìn kìa, có một người từ trong nhà đi ra."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "是房子的人。你先去楼上看房间，我在门口跟他说一下。",
+        "pinyin": "Shì fáng zi de rén. Nǐ xiān qù lóu shàng kàn fáng jiān, wǒ zài mén kǒu gēn tā shuō yī xià.",
+        "vi": "Là người của căn nhà. Bạn lên lầu xem phòng trước đi, mình nói với anh ấy một lát ở cửa."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好。小王，你快上楼来看！从房间里能看山，还能看长城的楼。",
+        "pinyin": "Hǎo. Xiǎo Wáng, nǐ kuài shàng lóu lái kàn! Cóng fáng jiān lǐ néng kàn shān, hái néng kàn Cháng chéng de lóu.",
+        "vi": "Được. Tiểu Vương, bạn mau lên lầu xem! Từ trong phòng có thể ngắm núi, còn ngắm được tháp của Trường Thành."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "真的吗？我跟他说好了，这就上去。",
+        "pinyin": "Zhēn de ma? Wǒ gēn tā shuō hǎo le, zhè jiù shàng qù.",
+        "vi": "Thật sao? Mình nói xong với anh ấy rồi, lên ngay đây."
+      },
+      {
+        "speaker": "minh",
+        "zh": "床也很干净！今天晚上我们住这儿，明天早上出去看长城，好不好？",
+        "pinyin": "Chuáng yě hěn gān jìng! Jīn tiān wǎn shang wǒ men zhù zhèr, míng tiān zǎo shang chū qù kàn Cháng chéng, hǎo bù hǎo?",
+        "vi": "Giường cũng rất sạch! Tối nay chúng ta ở đây, sáng mai ra ngoài xem Trường Thành, được không?"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "好！我们先吃饭，再睡觉。明天早上早一点儿起床。",
+        "pinyin": "Hǎo! Wǒ men xiān chī fàn, zài shuì jiào. Míng tiān zǎo shang zǎo yī diǎnr qǐ chuáng.",
+        "vi": "Được! Chúng ta ăn cơm trước, rồi đi ngủ. Sáng mai dậy sớm một chút."
+      }
+    ],
+    "properNouns": ["长城", "天津"]
   }
 ]
