@@ -1414,5 +1414,86 @@
       }
     ],
     "properNouns": ["鼓楼"]
+  },
+  {
+    "id": "h1-d17",
+    "episode": 17,
+    "title": "Bản đồ ở quảng trường Thiên An Môn",
+    "characters": ["minh", "xiaowang"],
+    "lines": [
+      {
+        "speaker": "xiaowang",
+        "zh": "阿明，这是天安门广场！你看，这是我在书店买的地图。",
+        "pinyin": "Ā Míng, zhè shì Tiān ān mén guǎng chǎng! Nǐ kàn, zhè shì wǒ zài shū diàn mǎi de dì tú.",
+        "vi": "A Minh, đây là quảng trường Thiên An Môn! Bạn xem, đây là tấm bản đồ mình mua ở hiệu sách."
+      },
+      {
+        "speaker": "minh",
+        "zh": "这个地方真大，人也很多！我们现在在地图上的哪个地点？",
+        "pinyin": "Zhè gè dì fang zhēn dà, rén yě hěn duō! Wǒ men xiàn zài zài dì tú shang de nǎ gè dì diǎn?",
+        "vi": "Nơi này rộng thật, người cũng rất đông! Bây giờ chúng ta ở địa điểm nào trên bản đồ?"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "在地图中间。你看，地图上边是北，下边是南，左边是西，右边是东。",
+        "pinyin": "Zài dì tú zhōng jiān. Nǐ kàn, dì tú shàng bian shì běi, xià bian shì nán, zuǒ bian shì xī, yòu bian shì dōng.",
+        "vi": "Ở giữa bản đồ. Bạn xem, phía trên bản đồ là bắc, phía dưới là nam, bên trái là tây, bên phải là đông."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我知道了：上北下南，左西右东。故宫在北边还是南边？",
+        "pinyin": "Wǒ zhī dào le: shàng běi xià nán, zuǒ xī yòu dōng. Gù gōng zài běi bian hái shi nán bian?",
+        "vi": "Mình biết rồi: trên bắc dưới nam, trái tây phải đông. Cố Cung ở phía bắc hay phía nam?"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "在北边。我们走路去吧！前边有一个路口，我想我们要走右边的路。",
+        "pinyin": "Zài běi bian. Wǒ men zǒu lù qù ba! Qián bian yǒu yī gè lù kǒu, wǒ xiǎng wǒ men yào zǒu yòu bian de lù.",
+        "vi": "Ở phía bắc. Chúng ta đi bộ đến đó nhé! Phía trước có một ngã tư, mình nghĩ chúng ta phải đi con đường bên phải."
+      },
+      {
+        "speaker": "minh",
+        "zh": "右边的路？地图上右边是东边，故宫在北边，不在东边吧？",
+        "pinyin": "Yòu bian de lù? Dì tú shang yòu bian shì dōng bian, Gù gōng zài běi bian, bù zài dōng bian ba?",
+        "vi": "Con đường bên phải sao? Trên bản đồ bên phải là phía đông, Cố Cung ở phía bắc, không ở phía đông nhỉ?"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "你说对了，是我看错了！左边是西边，右边是东边，我们不用走左边的路，也不用走右边的路，就走前边的马路。",
+        "pinyin": "Nǐ shuō duì le, shì wǒ kàn cuò le! Zuǒ bian shì xī bian, yòu bian shì dōng bian, wǒ men bù yòng zǒu zuǒ bian de lù, yě bù yòng zǒu yòu bian de lù, jiù zǒu qián bian de mǎ lù.",
+        "vi": "Bạn nói đúng, là mình xem nhầm! Bên trái là phía tây, bên phải là phía đông, chúng ta không cần đi đường bên trái, cũng không cần đi đường bên phải, cứ đi con đường phía trước."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好，我明白了！故宫远不远？我今天走了很多路，有些累。",
+        "pinyin": "Hǎo, wǒ míng bai le! Gù gōng yuǎn bù yuǎn? Wǒ jīn tiān zǒu le hěn duō lù, yǒu xiē lèi.",
+        "vi": "Vâng, mình hiểu rồi! Cố Cung có xa không? Hôm nay mình đã đi rất nhiều đường, hơi mệt."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "不太远，走路半小时。你累了，我们先在路口那边坐一下，喝水吧。",
+        "pinyin": "Bù tài yuǎn, zǒu lù bàn xiǎo shí. Nǐ lèi le, wǒ men xiān zài lù kǒu nà biān zuò yī xià, hē shuǐ ba.",
+        "vi": "Không xa lắm, đi bộ nửa tiếng. Bạn mệt rồi, chúng ta ra ngồi một lát bên ngã tư kia, uống nước nhé."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好，我们坐下。你的地图很有用，我也想买一个。",
+        "pinyin": "Hǎo, wǒ men zuò xià. Nǐ de dì tú hěn yǒu yòng, wǒ yě xiǎng mǎi yī gè.",
+        "vi": "Được, chúng ta ngồi xuống. Bản đồ của bạn rất hữu ích, mình cũng muốn mua một tấm."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "好，明天我们再去书店，我帮你买。",
+        "pinyin": "Hǎo, míng tiān wǒ men zài qù shū diàn, wǒ bāng nǐ mǎi.",
+        "vi": "Được, mai chúng ta lại đến hiệu sách, mình giúp bạn mua."
+      },
+      {
+        "speaker": "minh",
+        "zh": "谢谢你，小王！坐一下，我们就走路去故宫吧。",
+        "pinyin": "Xiè xie nǐ, Xiǎo Wáng! Zuò yī xià, wǒ men jiù zǒu lù qù Gù gōng ba.",
+        "vi": "Cảm ơn bạn, Tiểu Vương! Ngồi một lát, chúng ta sẽ đi bộ đến Cố Cung nhé."
+      }
+    ],
+    "properNouns": ["天安门广场", "故宫"]
   }
 ]

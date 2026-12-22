@@ -597,5 +597,43 @@
       "这里, 这儿, 这边 chỉ chỗ gần; 那里, 那儿, 那边 chỉ chỗ xa; 哪里, 哪儿 dùng để hỏi ở đâu. 儿 là âm uốn lưỡi của tiếng Bắc Kinh: 我在这儿. Hỏi đường: 请问，书店在哪儿？",
       "就 đặt trước 在 để nhấn mạnh đúng chỗ đó: 书店就在商店旁边, 我就在那儿. 不要 + động từ là đừng làm gì: 手机不要放在书包里边."
     ]
+  },
+  {
+    "id": "h1-l17",
+    "level": 1,
+    "order": 17,
+    "title": "Bản đồ và bốn phương",
+    "topic": "Phương hướng và bản đồ",
+    "mapStop": "天安门广场",
+    "wordIds": [
+      "h1-0084",
+      "h1-0384",
+      "h1-0266",
+      "h1-0019",
+      "h1-0085",
+      "h1-0385",
+      "h1-0267",
+      "h1-0020",
+      "h1-0496",
+      "h1-0447",
+      "h1-0497",
+      "h1-0448",
+      "h1-0221",
+      "h1-0225",
+      "h1-0222",
+      "h1-0223",
+      "h1-0490",
+      "h1-0491",
+      "h1-0073",
+      "h1-0071",
+      "h1-0070",
+      "h1-0451"
+    ],
+    "dialogueId": "h1-d17",
+    "grammarNotes": [
+      "Phương hướng: 东 (đông), 南 (nam), 西 (tây), 北 (bắc); thêm 边 để chỉ phía: 东边, 北边. Trên bản đồ: 上北下南, 左西右东. Hỏi chọn một trong hai bằng 还是: 故宫在北边还是南边？",
+      "左边 là bên trái, 右边 là bên phải. 走 + 的 + 马路 chỉ con đường nào: 在路口，我们要走左边的马路. 走路 là đi bộ: 我们走路去吧。",
+      "Hỏi xa hay gần bằng dạng chính phản 远不远？ Trả lời: 不远 hoặc 不太远 (không xa lắm). 地方 và 地点 đều là nơi chốn, 地点 thường dùng cho địa điểm cụ thể: 时间和地点。"
+    ]
   }
 ]

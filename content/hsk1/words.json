@@ -5782,5 +5782,381 @@
     },
     "mnemonic": "外 (ngoài) + 边 (phía): phía ngoài.",
     "reviewed": false
+  },
+  {
+    "id": "h1-0084",
+    "hanzi": "东",
+    "pinyin": "dōng",
+    "tones": [1],
+    "hanViet": "đông",
+    "meaningVi": ["phía đông"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "东、西、南、北，我都知道。",
+      "pinyin": "Dōng, xī, nán, běi, wǒ dōu zhī dào.",
+      "vi": "Đông, tây, nam, bắc, tôi đều biết."
+    },
+    "mnemonic": "东 giống mặt trời (日) mọc sau cây (木): mặt trời mọc ở phía đông.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0384",
+    "hanzi": "西",
+    "pinyin": "xī",
+    "tones": [1],
+    "hanViet": "tây",
+    "meaningVi": ["phía tây"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "你看，左边是东，右边是西。",
+      "pinyin": "Nǐ kàn, zuǒ bian shì dōng, yòu bian shì xī.",
+      "vi": "Bạn xem, bên trái là đông, bên phải là tây."
+    },
+    "mnemonic": "Chim về tổ lúc hoàng hôn, mặt trời lặn ở phía tây.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0266",
+    "hanzi": "南",
+    "pinyin": "nán",
+    "tones": [2],
+    "hanViet": "nam",
+    "meaningVi": ["phía nam"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "地图上，上边是北，下边是南。",
+      "pinyin": "Dì tú shang, shàng bian shì běi, xià bian shì nán.",
+      "vi": "Trên bản đồ, phía trên là bắc, phía dưới là nam."
+    },
+    "mnemonic": "Nhớ vần: nam - nán, phía dưới bản đồ.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0019",
+    "hanzi": "北",
+    "pinyin": "běi",
+    "tones": [3],
+    "hanViet": "bắc",
+    "meaningVi": ["phía bắc"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "北京的北，就是东西南北的北。",
+      "pinyin": "Běi jīng de běi, jiù shì dōng xī nán běi de běi.",
+      "vi": "Chữ Bắc trong Bắc Kinh chính là chữ bắc trong đông tây nam bắc."
+    },
+    "mnemonic": "北 là hai người quay lưng vào nhau: quay lưng về phía bắc.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0085",
+    "hanzi": "东边",
+    "pinyin": "dōng bian",
+    "tones": [1, 0],
+    "hanViet": "đông biên",
+    "meaningVi": ["phía đông", "bên đông"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "东边有一个小商店。",
+      "pinyin": "Dōng bian yǒu yī gè xiǎo shāng diàn.",
+      "vi": "Phía đông có một cửa hàng nhỏ."
+    },
+    "mnemonic": "东 (đông) + 边 (phía): phía đông.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0385",
+    "hanzi": "西边",
+    "pinyin": "xī bian",
+    "tones": [1, 0],
+    "hanViet": "tây biên",
+    "meaningVi": ["phía tây", "bên tây"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "你的学校在西边，我的学校在东边。",
+      "pinyin": "Nǐ de xué xiào zài xī bian, wǒ de xué xiào zài dōng bian.",
+      "vi": "Trường của bạn ở phía tây, trường của tôi ở phía đông."
+    },
+    "mnemonic": "西 (tây) + 边 (phía): phía tây.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0267",
+    "hanzi": "南边",
+    "pinyin": "nán bian",
+    "tones": [2, 0],
+    "hanViet": "nam biên",
+    "meaningVi": ["phía nam", "bên nam"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "书店在学校南边。",
+      "pinyin": "Shū diàn zài xué xiào nán bian.",
+      "vi": "Hiệu sách ở phía nam trường học."
+    },
+    "mnemonic": "南 (nam) + 边 (phía): phía nam.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0020",
+    "hanzi": "北边",
+    "pinyin": "běi bian",
+    "tones": [3, 0],
+    "hanViet": "bắc biên",
+    "meaningVi": ["phía bắc", "bên bắc"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "图书馆在教学楼北边。",
+      "pinyin": "Tú shū guǎn zài jiào xué lóu běi bian.",
+      "vi": "Thư viện ở phía bắc tòa nhà học."
+    },
+    "mnemonic": "北 (bắc) + 边 (phía): phía bắc.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0496",
+    "hanzi": "左",
+    "pinyin": "zuǒ",
+    "tones": [3],
+    "hanViet": "tả",
+    "meaningVi": ["bên trái"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "你的书包在左，我的书包在右。",
+      "pinyin": "Nǐ de shū bāo zài zuǒ, wǒ de shū bāo zài yòu.",
+      "vi": "Cặp của bạn ở bên trái, cặp của tôi ở bên phải."
+    },
+    "mnemonic": "左 có 工 (thợ): tay trái cầm dụng cụ giúp việc.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0447",
+    "hanzi": "右",
+    "pinyin": "yòu",
+    "tones": [4],
+    "hanViet": "hữu",
+    "meaningVi": ["bên phải"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "老师在我的右，小王在我的左。",
+      "pinyin": "Lǎo shī zài wǒ de yòu, Xiǎo Wáng zài wǒ de zuǒ.",
+      "vi": "Thầy ở bên phải tôi, Tiểu Vương ở bên trái tôi."
+    },
+    "mnemonic": "右 có 口 (miệng): tay phải cầm đũa đưa lên miệng.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0497",
+    "hanzi": "左边",
+    "pinyin": "zuǒ bian",
+    "tones": [3, 0],
+    "hanViet": "tả biên",
+    "meaningVi": ["bên trái"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我的书在书包左边。",
+      "pinyin": "Wǒ de shū zài shū bāo zuǒ bian.",
+      "vi": "Sách của tôi ở bên trái cặp."
+    },
+    "mnemonic": "左 (trái) + 边 (phía): bên trái.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0448",
+    "hanzi": "右边",
+    "pinyin": "yòu bian",
+    "tones": [4, 0],
+    "hanViet": "hữu biên",
+    "meaningVi": ["bên phải"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "学校在马路右边。",
+      "pinyin": "Xué xiào zài mǎ lù yòu bian.",
+      "vi": "Trường học ở bên phải con đường."
+    },
+    "mnemonic": "右 (phải) + 边 (phía): bên phải.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0221",
+    "hanzi": "路",
+    "pinyin": "lù",
+    "tones": [4],
+    "hanViet": "lộ",
+    "meaningVi": ["con đường", "đường đi"],
+    "pos": "N/M",
+    "level": 1,
+    "example": {
+      "zh": "这是去学校的路。",
+      "pinyin": "Zhè shì qù xué xiào de lù.",
+      "vi": "Đây là đường đi đến trường."
+    },
+    "mnemonic": "路 có bộ 足 (chân): nơi chân bước đi.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0225",
+    "hanzi": "马路",
+    "pinyin": "mǎ lù",
+    "tones": [3, 4],
+    "hanViet": "mã lộ",
+    "meaningVi": ["đường phố", "lòng đường"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "马路上人很多。",
+      "pinyin": "Mǎ lù shang rén hěn duō.",
+      "vi": "Trên đường phố có rất nhiều người."
+    },
+    "emoji": "🛣️",
+    "mnemonic": "马 (ngựa) + 路 (đường): đường cho ngựa xe chạy, tức là đường phố.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0222",
+    "hanzi": "路口",
+    "pinyin": "lù kǒu",
+    "tones": [4, 3],
+    "hanViet": "lộ khẩu",
+    "meaningVi": ["ngã tư", "chỗ giao đường"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "前边有一个路口，书店就在路口旁边。",
+      "pinyin": "Qián bian yǒu yī gè lù kǒu, shū diàn jiù zài lù kǒu páng biān.",
+      "vi": "Phía trước có một ngã tư, hiệu sách ở ngay cạnh ngã tư."
+    },
+    "mnemonic": "路 (đường) + 口 (cửa, chỗ vào): chỗ đường mở ra, tức là ngã tư.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0223",
+    "hanzi": "路上",
+    "pinyin": "lù shang",
+    "tones": [4, 0],
+    "hanViet": "lộ thượng",
+    "meaningVi": ["trên đường"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "你在路上，给我打电话吧。",
+      "pinyin": "Nǐ zài lù shang, gěi wǒ dǎ diàn huà ba.",
+      "vi": "Bạn đang trên đường thì gọi điện cho tôi nhé."
+    },
+    "mnemonic": "路 (đường) + 上 (trên): trên đường.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0490",
+    "hanzi": "走",
+    "pinyin": "zǒu",
+    "tones": [3],
+    "hanViet": "tẩu",
+    "meaningVi": ["đi bộ", "đi"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我们走吧，去学校。",
+      "pinyin": "Wǒ men zǒu ba, qù xué xiào.",
+      "vi": "Chúng ta đi thôi, đến trường."
+    },
+    "mnemonic": "走 có 土 và 止 (dừng) ở dưới: người dợm chân bước đi trên đất.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0491",
+    "hanzi": "走路",
+    "pinyin": "zǒu lù",
+    "tones": [3, 4],
+    "hanViet": "tẩu lộ",
+    "meaningVi": ["đi bộ"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我不累，我们走路去吧。",
+      "pinyin": "Wǒ bù lèi, wǒ men zǒu lù qù ba.",
+      "vi": "Tôi không mệt, chúng ta đi bộ đến đó nhé."
+    },
+    "mnemonic": "走 (đi) + 路 (đường): đi trên đường bằng chân, tức là đi bộ.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0073",
+    "hanzi": "地图",
+    "pinyin": "dì tú",
+    "tones": [4, 2],
+    "hanViet": "địa đồ",
+    "meaningVi": ["bản đồ"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我有一个中国地图。",
+      "pinyin": "Wǒ yǒu yī gè Zhōng guó dì tú.",
+      "vi": "Tôi có một tấm bản đồ Trung Quốc."
+    },
+    "emoji": "🗺️",
+    "mnemonic": "地 (đất) + 图 (tranh vẽ): bức vẽ của đất đai, tức là bản đồ.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0071",
+    "hanzi": "地方",
+    "pinyin": "dì fang",
+    "tones": [4, 0],
+    "hanViet": "địa phương",
+    "meaningVi": ["nơi", "chỗ"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "北京是一个很大的地方。",
+      "pinyin": "Běi jīng shì yī gè hěn dà de dì fang.",
+      "vi": "Bắc Kinh là một nơi rất lớn."
+    },
+    "mnemonic": "地 (đất) + 方 (hướng): chỗ đất, nơi chốn.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0070",
+    "hanzi": "地点",
+    "pinyin": "dì diǎn",
+    "tones": [4, 3],
+    "hanViet": "địa điểm",
+    "meaningVi": ["địa điểm"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "时间和地点，你都知道吗？",
+      "pinyin": "Shí jiān hé dì diǎn, nǐ dōu zhī dào ma?",
+      "vi": "Thời gian và địa điểm, bạn đều biết không?"
+    },
+    "mnemonic": "地 (đất) + 点 (điểm): một điểm trên mặt đất.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0451",
+    "hanzi": "远",
+    "pinyin": "yuǎn",
+    "tones": [3],
+    "hanViet": "viễn",
+    "meaningVi": ["xa"],
+    "pos": "Adj",
+    "level": 1,
+    "example": {
+      "zh": "学校不远，走路很快。",
+      "pinyin": "Xué xiào bù yuǎn, zǒu lù hěn kuài.",
+      "vi": "Trường không xa, đi bộ rất nhanh."
+    },
+    "mnemonic": "远 có bộ 辶 (đi) : đi mãi mới tới là xa.",
+    "reviewed": false
   }
 ]
