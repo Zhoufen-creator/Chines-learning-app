@@ -4117,7 +4117,7 @@
       "pinyin": "Wǒ xiǎng mǎi yī gè shū bāo.",
       "vi": "Tôi muốn mua một cái cặp sách."
     },
-    "mnemonic": "买 có 乛 phía trên như người đang đưa tay gom hàng về: mua là gom đồ về tay mình.",
+    "mnemonic": "Chữ phồn thể 買 có 贝 (vỏ sò, tiền xưa): bỏ tiền ra để lấy hàng về là mua.",
     "reviewed": false
   },
   {
@@ -4349,7 +4349,7 @@
     "hanzi": "一点儿",
     "pinyin": "yī diǎnr",
     "tones": [1, 3],
-    "hanViet": "nhất điểm",
+    "hanViet": "nhất điểm nhi",
     "meaningVi": ["một chút", "một ít"],
     "pos": "M",
     "level": 1,
@@ -4387,9 +4387,9 @@
     "pos": "Pron",
     "level": 1,
     "example": {
-      "zh": "有的书很好看。",
-      "pinyin": "Yǒu de shū hěn hǎo kàn.",
-      "vi": "Có quyển sách rất hay."
+      "zh": "有的书很好看，有的不好看。",
+      "pinyin": "Yǒu de shū hěn hǎo kàn, yǒu de bù hǎo kàn.",
+      "vi": "Có cuốn sách rất hay, có cuốn không hay."
     },
     "mnemonic": "有的……有的…… nghĩa là \"có cái…, có cái…\" để chia một nhóm làm hai.",
     "reviewed": false
@@ -4508,7 +4508,7 @@
     "level": 1,
     "example": {
       "zh": "我的电脑不快。",
-      "pinyin": "Wǒ de diàn nǎo bú kuài.",
+      "pinyin": "Wǒ de diàn nǎo bù kuài.",
       "vi": "Máy tính của tôi không nhanh."
     },
     "emoji": "💻",
@@ -4564,7 +4564,7 @@
       "pinyin": "Wǒ yòng shǒu jī kàn shū.",
       "vi": "Tôi dùng điện thoại để đọc sách."
     },
-    "mnemonic": "用 giống một cái thùng có các nét ngang: có thể mang ra dùng, đọc là \"dụng\" như trong \"sử dụng\".",
+    "mnemonic": "Nhớ âm Hán Việt \"dụng\" qua các từ quen: \"sử dụng\", \"công dụng\".",
     "reviewed": false
   },
   {
@@ -4595,7 +4595,7 @@
     "level": 1,
     "example": {
       "zh": "你不用买，我有。",
-      "pinyin": "Nǐ bú yòng mǎi, wǒ yǒu.",
+      "pinyin": "Nǐ bù yòng mǎi, wǒ yǒu.",
       "vi": "Bạn không cần mua, tôi có rồi."
     },
     "mnemonic": "不 (không) + 用 (dùng): không phải dùng đến, tức là không cần.",
@@ -4717,7 +4717,7 @@
       "pinyin": "Wǒ bāng nǐ mǎi.",
       "vi": "Tôi mua giúp bạn."
     },
-    "mnemonic": "帮 có 巾 (tấm vải) ở dưới: nhiều người cùng nâng đỡ nhau là giúp.",
+    "mnemonic": "Nhớ âm Hán Việt \"bang\" qua từ \"bang trợ\" (giúp đỡ).",
     "reviewed": false
   },
   {
@@ -4751,7 +4751,7 @@
       "pinyin": "Wǒ gào su bà ba, míng tiān wǒ huí jiā.",
       "vi": "Tôi nói với bố là ngày mai tôi về nhà."
     },
-    "mnemonic": "告 (báo) + 诉 (kể): kể cho người khác biết. Cả hai chữ đều có bộ 讠 hoặc liên quan lời nói.",
+    "mnemonic": "告 (báo, cho biết) + 诉 (bộ 讠 lời nói, kể ra): nói cho người khác biết.",
     "reviewed": false
   },
   {
@@ -4812,13 +4812,13 @@
     "pinyin": "xiān sheng",
     "tones": [1, 0],
     "hanViet": "tiên sinh",
-    "meaningVi": ["ông", "ngài", "thầy"],
+    "meaningVi": ["ông", "ngài", "thầy (cách gọi cũ)"],
     "pos": "N",
     "level": 1,
     "example": {
-      "zh": "他是我们的先生。",
-      "pinyin": "Tā shì wǒ men de xiān sheng.",
-      "vi": "Ông ấy là thầy của chúng tôi."
+      "zh": "那个先生是我爸爸的朋友。",
+      "pinyin": "Nà ge xiān sheng shì wǒ bà ba de péng you.",
+      "vi": "Ông kia là bạn của bố tôi."
     },
     "mnemonic": "先 (trước) + 生 (sinh ra): người sinh ra trước, người đi trước nên được kính trọng.",
     "reviewed": false

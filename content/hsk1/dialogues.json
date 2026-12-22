@@ -901,9 +901,9 @@
       },
       {
         "speaker": "xiaowang",
-        "zh": "我们去南锣鼓巷吧。南锣鼓巷有包子，也有面条儿。",
-        "pinyin": "Wǒ men qù Nán luó gǔ xiàng ba. Nán luó gǔ xiàng yǒu bāo zi, yě yǒu miàn tiáor.",
-        "vi": "Chúng mình đến ngõ Nam La Cổ Hạng đi. Ở đó có bánh bao, cũng có mì."
+        "zh": "我们去南锣鼓巷吧。南锣鼓巷有包子，有面条儿，也有米饭。",
+        "pinyin": "Wǒ men qù Nán luó gǔ xiàng ba. Nán luó gǔ xiàng yǒu bāo zi, yǒu miàn tiáor, yě yǒu mǐ fàn.",
+        "vi": "Chúng mình đến ngõ Nam La Cổ Hạng đi. Ở đó có bánh bao, có mì, cũng có cơm."
       },
       {
         "speaker": "minh",
@@ -931,21 +931,21 @@
       },
       {
         "speaker": "minh",
-        "zh": "我不喝牛奶，我想喝茶。这个杯子真大！我很渴。",
-        "pinyin": "Wǒ bù hē niú nǎi, wǒ xiǎng hē chá. Zhè ge bēi zi zhēn dà! Wǒ hěn kě.",
-        "vi": "Mình không uống sữa, mình muốn uống trà. Cái cốc này to thật! Mình khát lắm."
+        "zh": "我不喝牛奶，我想喝茶，也想喝水。我很渴！",
+        "pinyin": "Wǒ bù hē niú nǎi, wǒ xiǎng hē chá, yě xiǎng hē shuǐ. Wǒ hěn kě!",
+        "vi": "Mình không uống sữa, mình muốn uống trà, cũng muốn uống nước. Mình khát lắm!"
       },
       {
         "speaker": "xiaowang",
-        "zh": "好，一杯茶。你要水果吗？我要一杯水。",
-        "pinyin": "Hǎo, yī bēi chá. Nǐ yào shuǐ guǒ ma? Wǒ yào yī bēi shuǐ.",
-        "vi": "Được, một cốc trà. Bạn lấy hoa quả không? Mình lấy một cốc nước."
+        "zh": "好，一杯茶，一杯水。你要水果吗？",
+        "pinyin": "Hǎo, yī bēi chá, yī bēi shuǐ. Nǐ yào shuǐ guǒ ma?",
+        "vi": "Được, một cốc trà, một cốc nước. Bạn lấy hoa quả không?"
       },
       {
         "speaker": "minh",
-        "zh": "我要。水果好吃，包子也好吃！这个包子有肉，我最喜欢。",
-        "pinyin": "Wǒ yào. Shuǐ guǒ hǎo chī, bāo zi yě hǎo chī! Zhè ge bāo zi yǒu ròu, wǒ zuì xǐ huan.",
-        "vi": "Mình lấy. Hoa quả ngon, bánh bao cũng ngon! Cái bánh bao này có thịt, mình thích nhất."
+        "zh": "要！水果好吃，包子也好吃！这个包子有肉，我最喜欢。",
+        "pinyin": "Yào! Shuǐ guǒ hǎo chī, bāo zi yě hǎo chī! Zhè ge bāo zi yǒu ròu, wǒ zuì xǐ huan.",
+        "vi": "Lấy chứ! Hoa quả ngon, bánh bao cũng ngon! Cái bánh bao này có thịt, mình thích nhất."
       },
       {
         "speaker": "xiaowang",
@@ -1049,7 +1049,7 @@
       {
         "speaker": "zhang-ayi",
         "zh": "不客气，再见！",
-        "pinyin": "Bú kè qi, zài jiàn!",
+        "pinyin": "Bù kè qì, zài jiàn!",
         "vi": "Không có gì, tạm biệt!"
       },
       {
@@ -1081,14 +1081,14 @@
       },
       {
         "speaker": "minh",
-        "zh": "我的手机很老了，常常没电。我想买一个新的。",
-        "pinyin": "Wǒ de shǒu jī hěn lǎo le, cháng cháng méi diàn. Wǒ xiǎng mǎi yī gè xīn de.",
-        "vi": "Điện thoại của mình cũ lắm rồi, hay hết pin. Mình muốn mua một cái mới."
+        "zh": "我的手机不太好用，常常没电。我想买一个新的。",
+        "pinyin": "Wǒ de shǒu jī bù tài hǎo yòng, cháng cháng méi diàn. Wǒ xiǎng mǎi yī gè xīn de.",
+        "vi": "Điện thoại của mình không tiện dùng lắm, hay hết pin. Mình muốn mua một cái mới."
       },
       {
         "speaker": "xiaowang",
         "zh": "我帮你看看。这个很好用，也不太贵。",
-        "pinyin": "Wǒ bāng nǐ kàn kan. Zhè ge hěn hǎo yòng, yě bú tài guì.",
+        "pinyin": "Wǒ bāng nǐ kàn kan. Zhè ge hěn hǎo yòng, yě bù tài guì.",
         "vi": "Mình giúp bạn xem. Cái này rất dễ dùng, cũng không đắt lắm."
       },
       {
@@ -1124,7 +1124,7 @@
       {
         "speaker": "xiaowang",
         "zh": "你是学生，不用买太贵的。这个电脑不大，很有用。",
-        "pinyin": "Nǐ shì xué sheng, bú yòng mǎi tài guì de. Zhè ge diàn nǎo bú dà, hěn yǒu yòng.",
+        "pinyin": "Nǐ shì xué sheng, bù yòng mǎi tài guì de. Zhè ge diàn nǎo bù dà, hěn yǒu yòng.",
         "vi": "Bạn là sinh viên, không cần mua cái quá đắt. Cái máy tính này không to, rất hữu ích."
       },
       {
@@ -1148,7 +1148,7 @@
       {
         "speaker": "xiaowang",
         "zh": "不客气，我们是朋友。",
-        "pinyin": "Bú kè qi, wǒ men shì péng you.",
+        "pinyin": "Bù kè qì, wǒ men shì péng you.",
         "vi": "Không có gì, chúng ta là bạn mà."
       }
     ],
@@ -1198,15 +1198,15 @@
       },
       {
         "speaker": "minh",
-        "zh": "我不知道。张阿姨，这个饭店还有什么菜？",
-        "pinyin": "Wǒ bù zhī dào. Zhāng āyí, zhè ge fàn diàn hái yǒu shén me cài?",
-        "vi": "Cháu không biết. Dì Trương, nhà hàng này còn món gì ạ?"
+        "zh": "我不知道。小姐，请问，这个饭店还有什么菜？",
+        "pinyin": "Wǒ bù zhī dào. Xiǎo jiě, qǐng wèn, zhè ge fàn diàn hái yǒu shén me cài?",
+        "vi": "Cháu không biết. Cô ơi, xin hỏi, nhà hàng này còn món gì ạ?"
       },
       {
         "speaker": "zhang-ayi",
-        "zh": "有肉，有鸡蛋，还有面条儿。你们要米饭还是面条儿？",
-        "pinyin": "Yǒu ròu, yǒu jī dàn, hái yǒu miàn tiáor. Nǐ men yào mǐ fàn hái shi miàn tiáor?",
-        "vi": "Có thịt, có trứng, còn có mì nữa. Hai cháu lấy cơm hay mì?"
+        "zh": "小姐说，有肉，有鸡蛋，还有面条儿。你们要米饭还是面条儿？",
+        "pinyin": "Xiǎo jiě shuō, yǒu ròu, yǒu jī dàn, hái yǒu miàn tiáor. Nǐ men yào mǐ fàn hái shi miàn tiáor?",
+        "vi": "Cô phục vụ nói có thịt, có trứng, còn có mì nữa. Hai cháu lấy cơm hay mì?"
       },
       {
         "speaker": "minh",
@@ -1222,9 +1222,9 @@
       },
       {
         "speaker": "zhang-ayi",
-        "zh": "好。你们先坐，我就去叫小姐。",
-        "pinyin": "Hǎo. Nǐ men xiān zuò, wǒ jiù qù jiào xiǎo jiě.",
-        "vi": "Được. Hai cháu cứ ngồi trước, dì đi gọi cô phục vụ ngay."
+        "zh": "好，小姐就来了。我们先吃饭，再喝茶。",
+        "pinyin": "Hǎo, xiǎo jiě jiù lái le. Wǒ men xiān chī fàn, zài hē chá.",
+        "vi": "Được, cô phục vụ đến ngay đây. Chúng ta ăn cơm trước, rồi uống trà."
       },
       {
         "speaker": "minh",
@@ -1243,45 +1243,45 @@
     "lines": [
       {
         "speaker": "xiaowang",
-        "zh": "阿明，你来了！今天是我的生日，我的朋友都来了。",
-        "pinyin": "Ā Míng, nǐ lái le! Jīn tiān shì wǒ de shēng rì, wǒ de péng you dōu lái le.",
-        "vi": "A Minh, bạn đến rồi! Hôm nay là sinh nhật mình, bạn bè mình đều đến cả."
+        "zh": "阿明，你来了！今天是我哥哥的生日，他的朋友都来了。",
+        "pinyin": "Ā Míng, nǐ lái le! Jīn tiān shì wǒ gē ge de shēng rì, tā de péng you dōu lái le.",
+        "vi": "A Minh, bạn đến rồi! Hôm nay là sinh nhật anh trai mình, bạn bè của anh ấy đều đến cả."
       },
       {
         "speaker": "minh",
-        "zh": "小王，我给你买了一本书。这些都是你的朋友吗？",
-        "pinyin": "Xiǎo Wáng, wǒ gěi nǐ mǎi le yī běn shū. Zhè xiē dōu shì nǐ de péng you ma?",
-        "vi": "Tiểu Vương, mình mua cho bạn một cuốn sách. Những người này đều là bạn của bạn à?"
+        "zh": "小王，我给你哥哥买了一本书。这些都是他的朋友吗？",
+        "pinyin": "Xiǎo Wáng, wǒ gěi nǐ gē ge mǎi le yī běn shū. Zhè xiē dōu shì tā de péng you ma?",
+        "vi": "Tiểu Vương, mình mua cho anh trai bạn một cuốn sách. Những người này đều là bạn của anh ấy à?"
       },
       {
         "speaker": "xiaowang",
-        "zh": "谢谢你！对，那些男生是我的同学，他们都很高。",
-        "pinyin": "Xiè xie nǐ! Duì, nà xiē nán shēng shì wǒ de tóng xué, tā men dōu hěn gāo.",
-        "vi": "Cảm ơn bạn! Ừ, những nam sinh kia là bạn học của mình, họ đều rất cao."
+        "zh": "谢谢你！对，那些男生是我哥哥的同学，他们都很高。",
+        "pinyin": "Xiè xie nǐ! Duì, nà xiē nán shēng shì wǒ gē ge de tóng xué, tā men dōu hěn gāo.",
+        "vi": "Cảm ơn bạn! Ừ, những nam sinh kia là bạn học của anh trai mình, họ đều rất cao."
       },
       {
         "speaker": "minh",
-        "zh": "那些女生呢？她们也是你的同学吗？",
-        "pinyin": "Nà xiē nǚ shēng ne? Tā men yě shì nǐ de tóng xué ma?",
-        "vi": "Còn những nữ sinh kia? Họ cũng là bạn học của bạn à?"
+        "zh": "那些女生呢？她们也是你哥哥的同学吗？",
+        "pinyin": "Nà xiē nǚ shēng ne? Tā men yě shì nǐ gē ge de tóng xué ma?",
+        "vi": "Còn những nữ sinh kia? Họ cũng là bạn học của anh trai bạn à?"
       },
       {
         "speaker": "xiaowang",
-        "zh": "有的是同学，有的是朋友。你看，那个女生是我的女朋友。",
-        "pinyin": "Yǒu de shì tóng xué, yǒu de shì péng you. Nǐ kàn, nà ge nǚ shēng shì wǒ de nǚ péng you.",
-        "vi": "Có người là bạn học, có người là bạn bè. Bạn nhìn kìa, nữ sinh đó là bạn gái của mình."
+        "zh": "有的是同学，有的是朋友。你看，那个女生是我哥哥的女朋友。",
+        "pinyin": "Yǒu de shì tóng xué, yǒu de shì péng you. Nǐ kàn, nà ge nǚ shēng shì wǒ gē ge de nǚ péng you.",
+        "vi": "Có người là bạn học, có người là bạn bè. Bạn nhìn kìa, nữ sinh đó là bạn gái của anh trai mình."
       },
       {
         "speaker": "minh",
-        "zh": "真的吗？你有女朋友了，我不知道！",
-        "pinyin": "Zhēn de ma? Nǐ yǒu nǚ péng you le, wǒ bù zhī dào!",
-        "vi": "Thật à? Bạn có bạn gái rồi mà mình không biết!"
+        "zh": "真的吗？你哥哥有女朋友了，我不知道！",
+        "pinyin": "Zhēn de ma? Nǐ gē ge yǒu nǚ péng you le, wǒ bù zhī dào!",
+        "vi": "Thật à? Anh trai bạn có bạn gái rồi mà mình không biết!"
       },
       {
         "speaker": "xiaowang",
-        "zh": "我先给你介绍她，再认识别的朋友。你想认识哪些人？",
-        "pinyin": "Wǒ xiān gěi nǐ jiè shào tā, zài rèn shi bié de péng you. Nǐ xiǎng rèn shi nǎ xiē rén?",
-        "vi": "Mình giới thiệu cô ấy cho bạn trước, rồi bạn làm quen với những người bạn khác. Bạn muốn làm quen với những ai?"
+        "zh": "我先给你介绍她，你再认识别的朋友。你想认识哪些人？",
+        "pinyin": "Wǒ xiān gěi nǐ jiè shào tā, nǐ zài rèn shi bié de péng you. Nǐ xiǎng rèn shi nǎ xiē rén?",
+        "vi": "Mình giới thiệu chị ấy cho bạn trước, rồi bạn làm quen với những người bạn khác. Bạn muốn làm quen với những ai?"
       },
       {
         "speaker": "minh",
@@ -1291,9 +1291,9 @@
       },
       {
         "speaker": "xiaowang",
-        "zh": "他是我同学的弟弟，是个男孩儿，今年八岁，很爱笑。",
-        "pinyin": "Tā shì wǒ tóng xué de dì di, shì ge nán háir, jīn nián bā suì, hěn ài xiào.",
-        "vi": "Cậu bé là em trai của bạn học mình, là một bé trai, năm nay tám tuổi, rất hay cười."
+        "zh": "他是我哥哥朋友的弟弟，是个男孩儿，今年八岁，很爱笑。",
+        "pinyin": "Tā shì wǒ gē ge péng you de dì di, shì ge nán háir, jīn nián bā suì, hěn ài xiào.",
+        "vi": "Cậu bé là em trai của bạn anh mình, là một bé trai, năm nay tám tuổi, rất hay cười."
       },
       {
         "speaker": "minh",
@@ -1303,15 +1303,15 @@
       },
       {
         "speaker": "xiaowang",
-        "zh": "她是我妹妹，老人是我爷爷。我爸爸是工人，他也来了。",
-        "pinyin": "Tā shì wǒ mèi mei, lǎo rén shì wǒ yé ye. Wǒ bà ba shì gōng rén, tā yě lái le.",
-        "vi": "Đó là em gái mình, cụ già là ông nội mình. Bố mình là công nhân, bố cũng đến rồi."
+        "zh": "她是我哥哥同学的妹妹，老人是她爷爷。我爸爸是工人，他也来了。",
+        "pinyin": "Tā shì wǒ gē ge tóng xué de mèi mei, lǎo rén shì tā yé ye. Wǒ bà ba shì gōng rén, tā yě lái le.",
+        "vi": "Cô bé là em gái của bạn học anh mình, cụ già là ông của cô bé. Bố mình là công nhân, bố cũng đến rồi."
       },
       {
         "speaker": "zhang-ayi",
-        "zh": "阿明，小王，你们好！小王，生日好！我也来了。",
-        "pinyin": "Ā Míng, Xiǎo Wáng, nǐ men hǎo! Xiǎo Wáng, shēng rì hǎo! Wǒ yě lái le.",
-        "vi": "A Minh, Tiểu Vương, chào hai cháu! Tiểu Vương, chúc mừng sinh nhật! Dì cũng đến rồi."
+        "zh": "阿明，小王，你们好！今天是你哥哥的生日，我也来了。我给他买了一些水果。",
+        "pinyin": "Ā Míng, Xiǎo Wáng, nǐ men hǎo! Jīn tiān shì nǐ gē ge de shēng rì, wǒ yě lái le. Wǒ gěi tā mǎi le yī xiē shuǐ guǒ.",
+        "vi": "A Minh, Tiểu Vương, chào hai cháu! Hôm nay là sinh nhật anh trai cháu, dì cũng đến rồi. Dì mua cho anh ấy ít hoa quả."
       },
       {
         "speaker": "minh",
@@ -1321,9 +1321,9 @@
       },
       {
         "speaker": "xiaowang",
-        "zh": "谢谢你们！来，我们一起吃饭吧。",
-        "pinyin": "Xiè xie nǐ men! Lái, wǒ men yī qǐ chī fàn ba.",
-        "vi": "Cảm ơn mọi người! Nào, chúng ta cùng ăn cơm đi."
+        "zh": "谢谢你们！小朋友们，来，我们一起吃饭吧。",
+        "pinyin": "Xiè xie nǐ men! Xiǎo péng yǒu men, lái, wǒ men yī qǐ chī fàn ba.",
+        "vi": "Cảm ơn mọi người! Các bạn nhỏ, nào, chúng ta cùng ăn cơm đi."
       }
     ],
     "properNouns": ["三里屯"]
