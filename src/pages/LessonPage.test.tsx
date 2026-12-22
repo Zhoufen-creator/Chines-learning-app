@@ -221,11 +221,17 @@ describe('FR-2: LessonPage', () => {
   });
 
   it('FR-2: the other parts show a coming-soon note', async () => {
-    renderAt('/bai/h1-l01/hoi-thoai', makeContent(makeWords(3)), makeStore());
+    renderAt('/bai/h1-l01/kiem-tra', makeContent(makeWords(3)), makeStore());
     expect(await screen.findByText(text.partComingSoon)).toBeInTheDocument();
     expect(
       screen.queryByRole('region', { name: viText.games.flashcard.title }),
     ).not.toBeInTheDocument();
+  });
+
+  it('FR-2: the Hội thoại part shows the load error when the lesson has no dialogue', async () => {
+    renderAt('/bai/h1-l01/hoi-thoai', makeContent(makeWords(3)), makeStore());
+    expect(await screen.findByRole('alert')).toHaveTextContent(text.loadError);
+    expect(screen.queryByText(text.partComingSoon)).not.toBeInTheDocument();
   });
 
   it('FR-2: an unknown part goes back to the lesson and an unknown lesson shows a message', async () => {

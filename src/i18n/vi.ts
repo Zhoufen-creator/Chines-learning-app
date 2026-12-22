@@ -82,6 +82,18 @@ export const vi = {
           body: 'Hãy cài giọng Chinese (China) trong phần cài đặt giọng nói của thiết bị để nghe phát âm. Trong lúc đó, các chặng này dùng thẻ từ thay cho trò chơi cần nghe.',
         },
       },
+      dialogue: {
+        practice: 'Luyện tập',
+        practiceAgain: 'Luyện tập lại',
+        practiceHeading: 'Luyện tập hội thoại',
+        questionsLeft: 'Câu còn lại',
+        allDone: 'Bạn đã xong phần Hội thoại của bài này.',
+        completeError:
+          'Chưa lưu được tiến độ phần Hội thoại. Hãy mở lại bài để thử lại.',
+        partDone: 'Bạn đã xong phần Hội thoại!',
+        nextPart: 'Sang phần Kiểm tra',
+        backToReader: 'Xem lại hội thoại',
+      },
     },
     review: { title: 'Ôn tập', comingSoon: 'Phần ôn tập sẽ sớm ra mắt.' },
     dictionary: { title: 'Từ điển', comingSoon: 'Từ điển sẽ sớm ra mắt.' },

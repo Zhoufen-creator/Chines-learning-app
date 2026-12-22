@@ -1,6 +1,8 @@
 import type { ComponentType } from 'react';
 import { vi } from '../i18n/vi';
 import type { GameCode, Question } from '../lib/session/types';
+import Build from './build/Build';
+import Fill from './fill/Fill';
 import Flashcard from './flashcard/Flashcard';
 import ListenPick from './listen-pick/ListenPick';
 import Tone from './tone/Tone';
@@ -14,6 +16,8 @@ type GameRegistry = {
 /** Games that exist so far; later tasks add their component here. */
 const GAMES: GameRegistry = {
   flashcard: Flashcard,
+  build: Build,
+  fill: Fill,
   'listen-pick': ListenPick,
   tone: Tone,
 };

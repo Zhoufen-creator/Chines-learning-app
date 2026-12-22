@@ -1,5 +1,6 @@
 import { useEffect, useState, type KeyboardEvent } from 'react';
 import { Link, Navigate, useParams } from 'react-router';
+import DialoguePart from '../components/lesson/DialoguePart';
 import ListeningPart from '../components/lesson/ListeningPart';
 import NewWordsPart from '../components/lesson/NewWordsPart';
 import { useContent } from '../data/content/ContentContext';
@@ -128,6 +129,8 @@ function LessonBody({ lessonId, part }: { lessonId: string; part: PartSlug }) {
         <NewWordsPart key={lesson.id} lesson={lesson} />
       ) : part === 'nghe' ? (
         <ListeningPart key={lesson.id} lesson={lesson} />
+      ) : part === 'hoi-thoai' ? (
+        <DialoguePart key={lesson.id} lesson={lesson} />
       ) : (
         <p className="mt-4 text-slate-600">{text.partComingSoon}</p>
       )}

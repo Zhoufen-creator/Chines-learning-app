@@ -1,5 +1,10 @@
-import { cleanup, render, screen, waitFor } from '@testing-library/react';
-import userEvent from '@testing-library/user-event';
+import {
+  cleanup,
+  fireEvent,
+  render,
+  screen,
+  waitFor,
+} from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { MemoryProgressStore } from '../../data/progress/MemoryProgressStore';
 import { ProgressProvider } from '../../data/progress/ProgressContext';
@@ -67,10 +72,9 @@ describe('StageRunner', () => {
     ).toBeInTheDocument();
 
     for (let answered = 1; answered <= 2; answered++) {
-      await userEvent.click(screen.getByRole('button', { name: t.flip }));
-      await userEvent.click(
-        screen.getByRole('button', { name: t.grades.good }),
-      );
+      // Direct clicks keep this test fast under a loaded suite.
+      fireEvent.click(screen.getByRole('button', { name: t.flip }));
+      fireEvent.click(screen.getByRole('button', { name: t.grades.good }));
       await waitFor(() => expect(store.saved).toHaveLength(answered));
     }
 
