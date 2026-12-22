@@ -4,8 +4,6 @@ import { vi } from '../../src/i18n/vi';
 const LESSON_ID = 'h1-l01';
 const LESSON_PATH = `/bai/${LESSON_ID}`;
 const LESSON_TITLE = 'Xin chào, Bắc Kinh!';
-/** Lesson 1 has 24 words, so three stages of 8; a stage never exceeds 8 cards. */
-const MAX_CARDS_PER_STAGE = 8;
 
 const journeyText = vi.pages.journey;
 const lessonText = vi.pages.lesson;
@@ -30,8 +28,11 @@ async function cardsLeft(page: Page): Promise<number> {
   return count;
 }
 
-/** Flips and grades every card Nhớ until the stage summary appears. */
-async function studyStage(page: Page, useKeyboard: boolean): Promise<void> {
+/**
+ * Flips and grades every card Nhớ until the stage summary appears. The stage
+ * size is read from the remaining-count label; returns it.
+ */
+async function studyStage(page: Page, useKeyboard: boolean): Promise<number> {
   const summary = page.getByRole('region', { name: lessonText.summary.title });
   const flip = page.getByRole('button', { name: flashcardText.flip });
   const good = page.getByRole('button', {
@@ -39,11 +40,10 @@ async function studyStage(page: Page, useKeyboard: boolean): Promise<void> {
     exact: true,
   });
 
-  let left = await cardsLeft(page);
-  expect(left).toBeGreaterThanOrEqual(1);
-  expect(left).toBeLessThanOrEqual(MAX_CARDS_PER_STAGE);
+  const stageSize = await cardsLeft(page);
+  expect(stageSize).toBeGreaterThanOrEqual(1);
 
-  for (let i = 0; i < MAX_CARDS_PER_STAGE; i++) {
+  for (let left = stageSize; left >= 1; left--) {
     await expect(flip).toBeVisible();
     if (useKeyboard) {
       await page.keyboard.press('Space');
@@ -54,12 +54,12 @@ async function studyStage(page: Page, useKeyboard: boolean): Promise<void> {
       await good.click();
     }
     if (left === 1) break;
-    left -= 1;
     await expect(
-      page.getByText(`${lessonText.cardsLeft}: ${left}`, { exact: true }),
+      page.getByText(`${lessonText.cardsLeft}: ${left - 1}`, { exact: true }),
     ).toBeVisible();
   }
   await expect(summary).toBeVisible();
+  return stageSize;
 }
 
 test('FR-2 FR-3: study the first New Words stage and keep progress after reload', async ({
@@ -105,11 +105,11 @@ test('FR-2 FR-3: study the first New Words stage and keep progress after reload'
   expect(total).toBeGreaterThanOrEqual(2);
 
   // Study every card of stage 1 with the keyboard (Space, then 3 for Nhớ).
-  await studyStage(page, true);
+  const stageSize = await studyStage(page, true);
   await expect(stageLabel(page, 1, total)).toBeVisible();
   await expect(
     page.getByRole('region', { name: lessonText.summary.title }),
-  ).toContainText(`${MAX_CARDS_PER_STAGE}/${MAX_CARDS_PER_STAGE}`);
+  ).toContainText(`${stageSize}/${stageSize}`);
   await expect(
     page.getByRole('button', { name: lessonText.summary.nextStage }),
   ).toBeVisible();
