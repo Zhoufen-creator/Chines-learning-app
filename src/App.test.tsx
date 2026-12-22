@@ -3,12 +3,43 @@ import userEvent from '@testing-library/user-event';
 import { MemoryRouter } from 'react-router';
 import { afterEach, describe, expect, it } from 'vitest';
 import App from './App';
+import { ContentProvider } from './data/content/ContentContext';
+import type { ContentRepository } from './data/content/ContentRepository';
+import { ProgressProvider } from './data/progress/ProgressContext';
+import type { ProgressStore } from './data/progress/ProgressStore';
 import { vi as viText } from './i18n/vi';
+
+// Fakes so pages that read content/progress render without fetch or IndexedDB.
+const content: ContentRepository = {
+  getLevel: async () => null,
+  getLessons: async () => [],
+  getLesson: async () => null,
+  getWords: async () => [],
+  getDialogue: async () => null,
+  getCharacters: async () => [],
+  getSearchIndex: async () => [],
+};
+
+const progress: ProgressStore = {
+  getCard: async () => undefined,
+  getCards: async () => [],
+  getDueCards: async () => [],
+  saveReview: () => Promise.reject(new Error('not used')),
+  getLessonProgress: async () => undefined,
+  getAllLessonProgress: async () => [],
+  putLessonProgress: () => Promise.reject(new Error('not used')),
+  getDeviceId: async () => 'device',
+  getOutbox: async () => [],
+};
 
 function renderAt(path: string) {
   return render(
     <MemoryRouter initialEntries={[path]}>
-      <App />
+      <ContentProvider repository={content}>
+        <ProgressProvider store={progress}>
+          <App />
+        </ProgressProvider>
+      </ContentProvider>
     </MemoryRouter>,
   );
 }
