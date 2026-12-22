@@ -527,5 +527,38 @@
       "还是 dùng để hỏi chọn một trong hai: 你们要米饭还是面条儿？ 还有 nghĩa là còn có, 还 nghĩa là còn, thêm nữa: 这个饭店还有什么菜？ 你买了新手机，还请我吃饭！",
       "先 + động từ nghĩa là làm trước: 你们先坐. 就 đặt trước động từ nghĩa là làm ngay: 我就去叫小姐. 再 + động từ nghĩa là làm thêm, làm lại: 再要一个鸡蛋. 请坐 là câu mời lịch sự, 坐下 là ngồi xuống."
     ]
+  },
+  {
+    "id": "h1-l15",
+    "level": 1,
+    "order": 15,
+    "title": "Tiệc sinh nhật",
+    "topic": "Con người và bạn bè",
+    "mapStop": "三里屯",
+    "wordIds": [
+      "h1-0261",
+      "h1-0276",
+      "h1-0264",
+      "h1-0280",
+      "h1-0262",
+      "h1-0278",
+      "h1-0265",
+      "h1-0281",
+      "h1-0263",
+      "h1-0279",
+      "h1-0402",
+      "h1-0404",
+      "h1-0123",
+      "h1-0208",
+      "h1-0253",
+      "h1-0468",
+      "h1-0258"
+    ],
+    "dialogueId": "h1-d15",
+    "grammarNotes": [
+      "男 và 女 đặt trước danh từ để chỉ giới tính: 男生 là nam sinh, 女生 là nữ sinh, 男朋友 là bạn trai, 女朋友 là bạn gái. 小 + danh từ chỉ trẻ nhỏ: 小孩儿, 小朋友.",
+      "这些 và 那些 là dạng số nhiều của 这 và 那: 这些都是你的朋友吗？ 那些男生是我的同学. 哪些 dùng để hỏi những cái nào, những ai: 你想认识哪些人？",
+      "有的……，有的…… nghĩa là có người…, có người…: 有的是同学，有的是朋友. 给 + người + 介绍 nghĩa là giới thiệu cho ai: 我先给你介绍她. 再 + động từ nghĩa là làm tiếp sau đó."
+    ]
   }
 ]

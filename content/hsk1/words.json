@@ -5134,5 +5134,301 @@
       "vi": "Bạn ngồi trước đi, mình đi lấy trà."
     },
     "reviewed": false
+  },
+  {
+    "id": "h1-0261",
+    "hanzi": "男",
+    "pinyin": "nán",
+    "tones": [2],
+    "hanViet": "nam",
+    "meaningVi": ["con trai", "nam"],
+    "pos": "Adj",
+    "level": 1,
+    "example": {
+      "zh": "他是男生。",
+      "pinyin": "Tā shì nán shēng.",
+      "vi": "Cậu ấy là nam sinh."
+    },
+    "mnemonic": "Chữ 男 gồm 田 (ruộng) trên 力 (sức): đàn ông ra ruộng dùng sức cày cấy.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0276",
+    "hanzi": "女",
+    "pinyin": "nǚ",
+    "tones": [3],
+    "hanViet": "nữ",
+    "meaningVi": ["con gái", "nữ"],
+    "pos": "Adj",
+    "level": 1,
+    "example": {
+      "zh": "她是女老师。",
+      "pinyin": "Tā shì nǚ lǎo shī.",
+      "vi": "Cô ấy là cô giáo."
+    },
+    "mnemonic": "Chữ 女 giống người phụ nữ ngồi quỳ, hai tay đặt trước người.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0264",
+    "hanzi": "男人",
+    "pinyin": "nán rén",
+    "tones": [2, 2],
+    "hanViet": "nam nhân",
+    "meaningVi": ["đàn ông", "nam giới"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "那个男人是我爸爸。",
+      "pinyin": "Nà ge nán rén shì wǒ bà ba.",
+      "vi": "Người đàn ông kia là bố tôi."
+    },
+    "emoji": "👨",
+    "mnemonic": "男 (nam) + 人 (người): người thuộc nam giới là đàn ông.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0280",
+    "hanzi": "女人",
+    "pinyin": "nǚ rén",
+    "tones": [3, 2],
+    "hanViet": "nữ nhân",
+    "meaningVi": ["phụ nữ", "đàn bà"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "那个女人是我妈妈。",
+      "pinyin": "Nà ge nǚ rén shì wǒ mā ma.",
+      "vi": "Người phụ nữ kia là mẹ tôi."
+    },
+    "emoji": "👩",
+    "mnemonic": "女 (nữ) + 人 (người): người thuộc nữ giới là phụ nữ.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0262",
+    "hanzi": "男孩儿",
+    "pinyin": "nán háir",
+    "tones": [2, 2],
+    "hanViet": "nam hài nhi",
+    "meaningVi": ["bé trai", "cậu bé"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "这个男孩儿很爱笑。",
+      "pinyin": "Zhè ge nán háir hěn ài xiào.",
+      "vi": "Cậu bé này rất hay cười."
+    },
+    "emoji": "👦",
+    "mnemonic": "男 (nam) + 孩儿 (đứa trẻ): bé trai.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0278",
+    "hanzi": "女孩儿",
+    "pinyin": "nǚ háir",
+    "tones": [3, 2],
+    "hanViet": "nữ hài nhi",
+    "meaningVi": ["bé gái", "cô bé"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "那个女孩儿八岁了。",
+      "pinyin": "Nà ge nǚ háir bā suì le.",
+      "vi": "Cô bé kia tám tuổi rồi."
+    },
+    "emoji": "👧",
+    "mnemonic": "女 (nữ) + 孩儿 (đứa trẻ): bé gái.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0265",
+    "hanzi": "男生",
+    "pinyin": "nán shēng",
+    "tones": [2, 1],
+    "hanViet": "nam sinh",
+    "meaningVi": ["nam sinh", "bạn học nam"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我们班有十个男生。",
+      "pinyin": "Wǒ men bān yǒu shí ge nán shēng.",
+      "vi": "Lớp chúng tôi có mười nam sinh."
+    },
+    "mnemonic": "男 (nam) + 生 (học sinh): học sinh nam.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0281",
+    "hanzi": "女生",
+    "pinyin": "nǚ shēng",
+    "tones": [3, 1],
+    "hanViet": "nữ sinh",
+    "meaningVi": ["nữ sinh", "bạn học nữ"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我们班有八个女生。",
+      "pinyin": "Wǒ men bān yǒu bā ge nǚ shēng.",
+      "vi": "Lớp chúng tôi có tám nữ sinh."
+    },
+    "mnemonic": "女 (nữ) + 生 (học sinh): học sinh nữ.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0263",
+    "hanzi": "男朋友",
+    "pinyin": "nán péng you",
+    "tones": [2, 2, 0],
+    "hanViet": "nam bằng hữu",
+    "meaningVi": ["bạn trai", "bạn nam"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "她的男朋友在大学学习。",
+      "pinyin": "Tā de nán péng you zài dà xué xué xí.",
+      "vi": "Bạn trai của cô ấy đang học đại học."
+    },
+    "mnemonic": "男 (nam) + 朋友 (bạn): bạn nam, trong câu thường hiểu là bạn trai.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0279",
+    "hanzi": "女朋友",
+    "pinyin": "nǚ péng you",
+    "tones": [3, 2, 0],
+    "hanViet": "nữ bằng hữu",
+    "meaningVi": ["bạn gái", "bạn nữ"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "他的女朋友很高兴。",
+      "pinyin": "Tā de nǚ péng you hěn gāo xìng.",
+      "vi": "Bạn gái của anh ấy rất vui."
+    },
+    "mnemonic": "女 (nữ) + 朋友 (bạn): bạn nữ, trong câu thường hiểu là bạn gái.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0402",
+    "hanzi": "小孩儿",
+    "pinyin": "xiǎo háir",
+    "tones": [3, 2],
+    "hanViet": "tiểu hài nhi",
+    "meaningVi": ["trẻ con", "đứa trẻ"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "那个小孩儿在笑。",
+      "pinyin": "Nà ge xiǎo háir zài xiào.",
+      "vi": "Đứa trẻ kia đang cười."
+    },
+    "emoji": "🧒",
+    "mnemonic": "小 (nhỏ) + 孩儿 (đứa trẻ): đứa trẻ nhỏ.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0404",
+    "hanzi": "小朋友",
+    "pinyin": "xiǎo péng yǒu",
+    "tones": [3, 2, 3],
+    "hanViet": "tiểu bằng hữu",
+    "meaningVi": ["em nhỏ", "các bạn nhỏ"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "小朋友们都很爱吃面包。",
+      "pinyin": "Xiǎo péng yǒu men dōu hěn ài chī miàn bāo.",
+      "vi": "Các bạn nhỏ đều rất thích ăn bánh mì."
+    },
+    "mnemonic": "小 (nhỏ) + 朋友 (bạn): gọi thân mật trẻ em là bạn nhỏ.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0123",
+    "hanzi": "工人",
+    "pinyin": "gōng rén",
+    "tones": [1, 2],
+    "hanViet": "công nhân",
+    "meaningVi": ["công nhân"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "他爸爸是工人。",
+      "pinyin": "Tā bà ba shì gōng rén.",
+      "vi": "Bố anh ấy là công nhân."
+    },
+    "emoji": "👷",
+    "mnemonic": "工 giống cái thước thợ, 人 là người: người làm việc bằng tay nghề là công nhân.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0208",
+    "hanzi": "老人",
+    "pinyin": "lǎo rén",
+    "tones": [3, 2],
+    "hanViet": "lão nhân",
+    "meaningVi": ["người già", "cụ già"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "那个老人是我爷爷。",
+      "pinyin": "Nà ge lǎo rén shì wǒ yé ye.",
+      "vi": "Cụ già kia là ông nội tôi."
+    },
+    "emoji": "👴",
+    "mnemonic": "老 (già) + 人 (người): người già.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0253",
+    "hanzi": "哪些",
+    "pinyin": "nǎ xiē",
+    "tones": [3, 1],
+    "hanViet": "na ta",
+    "meaningVi": ["những cái nào", "những ai"],
+    "pos": "Pron",
+    "level": 1,
+    "example": {
+      "zh": "你想买哪些书？",
+      "pinyin": "Nǐ xiǎng mǎi nǎ xiē shū?",
+      "vi": "Bạn muốn mua những cuốn sách nào?"
+    },
+    "mnemonic": "哪 (nào) + 些 (những, một vài): những cái nào.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0468",
+    "hanzi": "这些",
+    "pinyin": "zhè xiē",
+    "tones": [4, 1],
+    "hanViet": "giá ta",
+    "meaningVi": ["những cái này", "những người này"],
+    "pos": "Pron",
+    "level": 1,
+    "example": {
+      "zh": "这些书都是我的。",
+      "pinyin": "Zhè xiē shū dōu shì wǒ de.",
+      "vi": "Những cuốn sách này đều là của tôi."
+    },
+    "mnemonic": "这 (này) + 些 (những): những cái này.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0258",
+    "hanzi": "那些",
+    "pinyin": "nà xiē",
+    "tones": [4, 1],
+    "hanViet": "na ta",
+    "meaningVi": ["những cái kia", "những người kia"],
+    "pos": "Pron",
+    "level": 1,
+    "example": {
+      "zh": "那些学生都是我的同学。",
+      "pinyin": "Nà xiē xué sheng dōu shì wǒ de tóng xué.",
+      "vi": "Những học sinh kia đều là bạn học của tôi."
+    },
+    "mnemonic": "那 (kia) + 些 (những): những cái kia.",
+    "reviewed": false
   }
 ]

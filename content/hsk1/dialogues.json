@@ -1234,5 +1234,98 @@
       }
     ],
     "properNouns": ["前门大街"]
+  },
+  {
+    "id": "h1-d15",
+    "episode": 15,
+    "title": "Tiệc sinh nhật ở Tam Lý Đồn",
+    "characters": ["minh", "xiaowang", "zhang-ayi"],
+    "lines": [
+      {
+        "speaker": "xiaowang",
+        "zh": "阿明，你来了！今天是我的生日，我的朋友都来了。",
+        "pinyin": "Ā Míng, nǐ lái le! Jīn tiān shì wǒ de shēng rì, wǒ de péng you dōu lái le.",
+        "vi": "A Minh, bạn đến rồi! Hôm nay là sinh nhật mình, bạn bè mình đều đến cả."
+      },
+      {
+        "speaker": "minh",
+        "zh": "小王，我给你买了一本书。这些都是你的朋友吗？",
+        "pinyin": "Xiǎo Wáng, wǒ gěi nǐ mǎi le yī běn shū. Zhè xiē dōu shì nǐ de péng you ma?",
+        "vi": "Tiểu Vương, mình mua cho bạn một cuốn sách. Những người này đều là bạn của bạn à?"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "谢谢你！对，那些男生是我的同学，他们都很高。",
+        "pinyin": "Xiè xie nǐ! Duì, nà xiē nán shēng shì wǒ de tóng xué, tā men dōu hěn gāo.",
+        "vi": "Cảm ơn bạn! Ừ, những nam sinh kia là bạn học của mình, họ đều rất cao."
+      },
+      {
+        "speaker": "minh",
+        "zh": "那些女生呢？她们也是你的同学吗？",
+        "pinyin": "Nà xiē nǚ shēng ne? Tā men yě shì nǐ de tóng xué ma?",
+        "vi": "Còn những nữ sinh kia? Họ cũng là bạn học của bạn à?"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "有的是同学，有的是朋友。你看，那个女生是我的女朋友。",
+        "pinyin": "Yǒu de shì tóng xué, yǒu de shì péng you. Nǐ kàn, nà ge nǚ shēng shì wǒ de nǚ péng you.",
+        "vi": "Có người là bạn học, có người là bạn bè. Bạn nhìn kìa, nữ sinh đó là bạn gái của mình."
+      },
+      {
+        "speaker": "minh",
+        "zh": "真的吗？你有女朋友了，我不知道！",
+        "pinyin": "Zhēn de ma? Nǐ yǒu nǚ péng you le, wǒ bù zhī dào!",
+        "vi": "Thật à? Bạn có bạn gái rồi mà mình không biết!"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "我先给你介绍她，再认识别的朋友。你想认识哪些人？",
+        "pinyin": "Wǒ xiān gěi nǐ jiè shào tā, zài rèn shi bié de péng you. Nǐ xiǎng rèn shi nǎ xiē rén?",
+        "vi": "Mình giới thiệu cô ấy cho bạn trước, rồi bạn làm quen với những người bạn khác. Bạn muốn làm quen với những ai?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "我想认识那个小孩儿。他是谁？",
+        "pinyin": "Wǒ xiǎng rèn shi nà ge xiǎo háir. Tā shì shéi?",
+        "vi": "Mình muốn làm quen với đứa trẻ kia. Cậu bé là ai vậy?"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "他是我同学的弟弟，是个男孩儿，今年八岁，很爱笑。",
+        "pinyin": "Tā shì wǒ tóng xué de dì di, shì ge nán háir, jīn nián bā suì, hěn ài xiào.",
+        "vi": "Cậu bé là em trai của bạn học mình, là một bé trai, năm nay tám tuổi, rất hay cười."
+      },
+      {
+        "speaker": "minh",
+        "zh": "那个女孩儿和老人一起在吃东西，她是谁？",
+        "pinyin": "Nà ge nǚ háir hé lǎo rén yī qǐ zài chī dōng xi, tā shì shéi?",
+        "vi": "Cô bé kia đang ăn đồ cùng một cụ già, cô bé là ai vậy?"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "她是我妹妹，老人是我爷爷。我爸爸是工人，他也来了。",
+        "pinyin": "Tā shì wǒ mèi mei, lǎo rén shì wǒ yé ye. Wǒ bà ba shì gōng rén, tā yě lái le.",
+        "vi": "Đó là em gái mình, cụ già là ông nội mình. Bố mình là công nhân, bố cũng đến rồi."
+      },
+      {
+        "speaker": "zhang-ayi",
+        "zh": "阿明，小王，你们好！小王，生日好！我也来了。",
+        "pinyin": "Ā Míng, Xiǎo Wáng, nǐ men hǎo! Xiǎo Wáng, shēng rì hǎo! Wǒ yě lái le.",
+        "vi": "A Minh, Tiểu Vương, chào hai cháu! Tiểu Vương, chúc mừng sinh nhật! Dì cũng đến rồi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "张阿姨也来了！今天认识了很多人，我真高兴。",
+        "pinyin": "Zhāng āyí yě lái le! Jīn tiān rèn shi le hěn duō rén, wǒ zhēn gāo xìng.",
+        "vi": "Dì Trương cũng đến rồi! Hôm nay mình làm quen được nhiều người, mình thật vui."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "谢谢你们！来，我们一起吃饭吧。",
+        "pinyin": "Xiè xie nǐ men! Lái, wǒ men yī qǐ chī fàn ba.",
+        "vi": "Cảm ơn mọi người! Nào, chúng ta cùng ăn cơm đi."
+      }
+    ],
+    "properNouns": ["三里屯"]
   }
 ]
