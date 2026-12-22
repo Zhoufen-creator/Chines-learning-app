@@ -12,6 +12,12 @@ interface StageSummaryProps {
   nextPartHref: string;
   /** True when saving the finished part failed. */
   completeFailed: boolean;
+  /** Texts for a part other than New Words; default New Words. */
+  labels?: {
+    partDone: string;
+    nextPart: string;
+    completeError: string;
+  };
 }
 
 export default function StageSummary({
@@ -20,9 +26,10 @@ export default function StageSummary({
   onNextStage,
   nextPartHref,
   completeFailed,
+  labels,
 }: StageSummaryProps) {
   const text = vi.pages.lesson.summary;
-  const errorText = vi.pages.lesson.completeError;
+  const errorText = labels?.completeError ?? vi.pages.lesson.completeError;
   return (
     <section
       aria-label={text.title}
@@ -54,12 +61,12 @@ export default function StageSummary({
         </button>
       ) : (
         <div className="mt-6 flex flex-col items-center gap-3">
-          <p>{text.partDone}</p>
+          <p>{labels?.partDone ?? text.partDone}</p>
           <Link
             to={nextPartHref}
             className="rounded-lg bg-slate-900 px-4 py-2 font-medium text-white"
           >
-            {text.nextPart}
+            {labels?.nextPart ?? text.nextPart}
           </Link>
         </div>
       )}

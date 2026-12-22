@@ -1,4 +1,10 @@
-import { cleanup, render, screen, waitFor } from '@testing-library/react';
+import {
+  cleanup,
+  fireEvent,
+  render,
+  screen,
+  waitFor,
+} from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { MemoryRouter, Route, Routes, useLocation } from 'react-router';
 import { afterEach, describe, expect, it } from 'vitest';
@@ -178,6 +184,16 @@ async function grade(
   await user.click(screen.getByRole('button', { name: label }));
 }
 
+/** Flips and rates the card on screen with direct clicks, for long loops. */
+async function quickGrade(label: string): Promise<void> {
+  fireEvent.click(
+    await screen.findByRole('button', {
+      name: viText.games.flashcard.flip,
+    }),
+  );
+  fireEvent.click(screen.getByRole('button', { name: label }));
+}
+
 describe('FR-2: LessonPage', () => {
   it('FR-2: shows the lesson title and the four parts in order', async () => {
     const words = makeWords(3);
@@ -205,7 +221,7 @@ describe('FR-2: LessonPage', () => {
   });
 
   it('FR-2: the other parts show a coming-soon note', async () => {
-    renderAt('/bai/h1-l01/nghe', makeContent(makeWords(3)), makeStore());
+    renderAt('/bai/h1-l01/hoi-thoai', makeContent(makeWords(3)), makeStore());
     expect(await screen.findByText(text.partComingSoon)).toBeInTheDocument();
     expect(
       screen.queryByRole('region', { name: viText.games.flashcard.title }),
@@ -355,12 +371,10 @@ describe('FR-2: LessonPage', () => {
   it('FR-2: with several stages the part is completed only after the last one', async () => {
     const words = makeWords(12);
     const store = makeStore();
-    const user = userEvent.setup();
     renderAt('/bai/h1-l01', makeContent(words), store);
 
     for (let i = 0; i < 6; i++) {
-      await shownWord(words);
-      await grade(user, grades.good);
+      await quickGrade(grades.good);
       await waitFor(() => expect(store.saved).toHaveLength(i + 1));
     }
     const summary = await screen.findByRole('region', {
@@ -369,12 +383,11 @@ describe('FR-2: LessonPage', () => {
     expect(summary).toHaveTextContent(`${text.summary.correct}6/6`);
     expect(store.puts).toHaveLength(0);
 
-    await user.click(
+    fireEvent.click(
       screen.getByRole('button', { name: text.summary.nextStage }),
     );
     for (let i = 6; i < 12; i++) {
-      await shownWord(words);
-      await grade(user, grades.good);
+      await quickGrade(grades.good);
       await waitFor(() => expect(store.saved).toHaveLength(i + 1));
     }
     await screen.findByText(text.summary.partDone);

@@ -2,6 +2,8 @@ import type { ComponentType } from 'react';
 import { vi } from '../i18n/vi';
 import type { GameCode, Question } from '../lib/session/types';
 import Flashcard from './flashcard/Flashcard';
+import ListenPick from './listen-pick/ListenPick';
+import Tone from './tone/Tone';
 import type { GameProps } from './types';
 
 /** Each registered game takes the question variant of its own code. */
@@ -12,6 +14,8 @@ type GameRegistry = {
 /** Games that exist so far; later tasks add their component here. */
 const GAMES: GameRegistry = {
   flashcard: Flashcard,
+  'listen-pick': ListenPick,
+  tone: Tone,
 };
 
 /** Renders the game that matches `question.game`. */
