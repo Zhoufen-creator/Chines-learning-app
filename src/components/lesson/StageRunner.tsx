@@ -9,6 +9,7 @@ import {
   createRng,
   flashcardMaker,
   type FlashcardQuestion,
+  type MakerContext,
 } from '../../lib/session';
 import {
   SRS_RATING,
@@ -57,11 +58,15 @@ export default function StageRunner({
 
   useEffect(() => {
     // Randomness stays inside the stage; the stage's words are fixed by the caller.
-    const rng = createRng(Date.now());
+    const context: MakerContext = {
+      words: new Map(words.map((w) => [w.id, w])),
+      rng: createRng(Date.now()),
+      knownHanzi: words.map((w) => w.hanzi),
+    };
     const questions = buildStage(
       words.map((w) => w.id),
       { flashcard: flashcardMaker },
-      rng,
+      context,
       { questionsPerWord: QUESTIONS_PER_WORD },
     );
     useSessionStore.getState().startStage(stageId, questions, words.length);

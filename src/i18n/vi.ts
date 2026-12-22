@@ -1,3 +1,11 @@
+import { build } from './games/build';
+import { fill } from './games/fill';
+import { hanviet } from './games/hanviet';
+import { listenPick } from './games/listenPick';
+import { match } from './games/match';
+import { speed } from './games/speed';
+import { tone } from './games/tone';
+
 export const vi = {
   appName: 'Học tiếng Trung',
   nav: {
@@ -83,6 +91,14 @@ export const vi = {
         easy: 'Dễ',
       },
     },
+    // Each other game keeps its strings in src/i18n/games/<name>.ts.
+    match,
+    'listen-pick': listenPick,
+    tone,
+    hanviet,
+    build,
+    fill,
+    speed,
   },
 } as const;
 

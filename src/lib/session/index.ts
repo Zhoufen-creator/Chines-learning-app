@@ -1,10 +1,14 @@
 import { GAME_CODES } from './types';
-import type { FlashcardQuestion, GameCode, QuestionBase } from './types';
+import type {
+  FlashcardQuestion,
+  GameCode,
+  MakerContext,
+  QuestionBase,
+  QuestionMaker,
+  Rng,
+} from './types';
 
 export * from './types';
-
-/** Seeded random source returning a float in [0, 1). */
-export type Rng = () => number;
 
 /** At most this many consecutive questions may share a game type. */
 export const MAX_SAME_TYPE_RUN = 9;
@@ -63,11 +67,6 @@ export function splitIntoStages<T>(items: readonly T[]): T[][] {
   return stages;
 }
 
-/** Creates one question of a given game for a word. */
-export type QuestionMaker<Q extends QuestionBase> = (
-  wordId: string,
-  id: string,
-) => Q;
 export type QuestionMakers<Q extends QuestionBase> = Partial<
   Record<GameCode, QuestionMaker<Q>>
 >;
@@ -174,15 +173,19 @@ export interface BuildStageOptions {
  * Build the question list of one stage from its word ids. Games available are
  * the keys of `makers`. Each word gets `questionsPerWord` questions, using
  * different games where possible and spreading games evenly over the stage.
- * With two or more games, no more than `maxRun` consecutive questions share a
- * game. Pure: the same words, makers and rng state give the same result.
+ * A maker may return null for a word; the slot then goes to the word's next
+ * available game (in the stage's game order), and a word is skipped only when
+ * every maker returns null for it. With two or more games, no more than
+ * `maxRun` consecutive questions share a game. Pure: the same words, makers
+ * and context (including rng state) give the same result.
  */
 export function buildStage<Q extends QuestionBase>(
   wordIds: readonly string[],
   makers: QuestionMakers<Q>,
-  rng: Rng,
+  context: MakerContext,
   options: BuildStageOptions = {},
 ): Q[] {
+  const { rng } = context;
   const perWord = Math.max(
     1,
     options.questionsPerWord ?? DEFAULT_QUESTIONS_PER_WORD,
@@ -196,10 +199,35 @@ export function buildStage<Q extends QuestionBase>(
 
   const questions: Q[] = [];
   wordIds.forEach((wordId, i) => {
-    for (let j = 0; j < perWord; j++) {
-      const game = games[(i * perWord + j) % games.length] as GameCode;
+    // Games that returned null for this word are not asked again.
+    const failed = new Set<GameCode>();
+    const used = new Set<GameCode>();
+    const tryMake = (game: GameCode, j: number): Q | null => {
       const make = makers[game] as QuestionMaker<Q>;
-      questions.push(make(wordId, `${wordId}:${game}:${j}`));
+      const made = make(wordId, `${wordId}:${game}:${j}`, context);
+      if (made === null) failed.add(game);
+      return made;
+    };
+    for (let j = 0; j < perWord; j++) {
+      const start = (i * perWord + j) % games.length;
+      const order = games.map(
+        (_, k) => games[(start + k) % games.length] as GameCode,
+      );
+      let made: Q | null = null;
+      // Prefer a game this word has not had yet, then allow repeats.
+      for (const allowRepeat of [false, true]) {
+        for (const game of order) {
+          if (failed.has(game) || (!allowRepeat && used.has(game))) continue;
+          made = tryMake(game, j);
+          if (made !== null) {
+            used.add(game);
+            break;
+          }
+        }
+        if (made !== null) break;
+      }
+      if (made === null) break; // every maker returned null for this word
+      questions.push(made);
     }
   });
   return arrange(questions, maxRun, rng);
