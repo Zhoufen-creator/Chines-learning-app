@@ -1,3 +1,4 @@
+import type { ProgressDataSet } from '../../lib/merge';
 import type { SrsCard, SrsRating } from '../../lib/srs';
 
 /** Tables that are synced to Supabase (everything except `outbox` and `meta`). */
@@ -134,4 +135,56 @@ export interface ProgressStore {
   getDeviceId(): Promise<string>;
   /** Read-only view of rows waiting to be pushed, oldest first. */
   getOutbox(): Promise<OutboxEntry[]>;
+  /** Every synced table as it is stored; no outbox and no meta. Row order is not defined. */
+  exportAll(): Promise<ProgressDataSet>;
+  /**
+   * Merges the incoming rows into the stored ones with `mergeAll`, in one
+   * transaction over all tables. Writes only rows that changed (each with one
+   * outbox entry, `updatedAt` untouched) and returns how many rows were written
+   * per table. When anything fails nothing is changed.
+   */
+  importMerge(incoming: ProgressDataSet): Promise<ImportCounts>;
+}
+
+/** Rows written per synced table by `importMerge`. */
+export type ImportCounts = Record<SyncedTable, number>;
+
+/** Outbox keys (table and primary key) of every row in the data set, table by table. */
+export function outboxKeysOf(
+  rows: ProgressDataSet,
+): { table: SyncedTable; key: string }[] {
+  return [
+    ...rows.cards.map((r) => ({ table: 'cards' as const, key: r.wordId })),
+    ...rows.reviewLogs.map((r) => ({
+      table: 'reviewLogs' as const,
+      key: r.id,
+    })),
+    ...rows.lessonProgress.map((r) => ({
+      table: 'lessonProgress' as const,
+      key: r.lessonId,
+    })),
+    ...rows.achievements.map((r) => ({
+      table: 'achievements' as const,
+      key: r.id,
+    })),
+    ...rows.records.map((r) => ({ table: 'records' as const, key: r.key })),
+    ...rows.wordReports.map((r) => ({
+      table: 'wordReports' as const,
+      key: r.id,
+    })),
+    ...rows.settings.map((r) => ({ table: 'settings' as const, key: r.key })),
+  ];
+}
+
+/** Number of rows per table. */
+export function countRows(rows: ProgressDataSet): ImportCounts {
+  return {
+    cards: rows.cards.length,
+    reviewLogs: rows.reviewLogs.length,
+    lessonProgress: rows.lessonProgress.length,
+    achievements: rows.achievements.length,
+    records: rows.records.length,
+    wordReports: rows.wordReports.length,
+    settings: rows.settings.length,
+  };
 }

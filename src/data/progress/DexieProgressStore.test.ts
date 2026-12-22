@@ -1,5 +1,6 @@
 import Dexie from 'dexie';
-import { afterEach, beforeEach, describe, expect, it } from 'vitest';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
+import { emptyProgressDataSet } from '../../lib/merge';
 import { createCard, SRS_RATING } from '../../lib/srs';
 import { DATABASE_NAME, DexieProgressStore } from './DexieProgressStore';
 import type { ReviewAnswer } from './ProgressStore';
@@ -54,6 +55,7 @@ beforeEach(() => {
 afterEach(async () => {
   stores.forEach((store) => store.close());
   await Dexie.delete(name);
+  await Dexie.delete(`${name}-separate`);
 });
 
 describe('schema', () => {
@@ -151,4 +153,71 @@ describe('persistence', () => {
   });
 });
 
-runProgressStoreContract('DexieProgressStore', (options) => open(options));
+describe('importMerge failure', () => {
+  const TABLES = [
+    'cards',
+    'reviewLogs',
+    'lessonProgress',
+    'achievements',
+    'records',
+    'wordReports',
+    'settings',
+    'outbox',
+  ];
+
+  async function snapshot(): Promise<unknown[]> {
+    return Promise.all(TABLES.map((table) => rawRows(table)));
+  }
+
+  it('leaves every table and the outbox unchanged when a write fails midway', async () => {
+    const store = open({ uuid: sequenceUuid('id') });
+    await store.saveReview(createCard('w1', NOW), ANSWER);
+    await store.unlockAchievement('a1');
+    const before = await snapshot();
+
+    // The outbox write is last, so every table has already been written.
+    const db = (
+      store as unknown as { db: { outbox: { bulkAdd: () => never } } }
+    ).db;
+    const spy = vi.spyOn(db.outbox, 'bulkAdd').mockImplementation(() => {
+      throw new Error('injected failure');
+    });
+
+    const incoming = {
+      ...emptyProgressDataSet(),
+      cards: [
+        {
+          ...createCard('w9', NOW),
+          updatedAt: '2026-04-01T00:00:00.000Z',
+        },
+      ],
+      reviewLogs: [
+        {
+          id: 'remote',
+          wordId: 'w9',
+          game: 'quiz',
+          correct: true,
+          rating: SRS_RATING.Good,
+          xp: 1,
+          at: '2026-04-01T00:00:00.000Z',
+          deviceId: 'phone',
+          updatedAt: '2026-04-01T00:00:00.000Z',
+        },
+      ],
+      settings: [
+        { key: 'dailyGoal', value: 30, updatedAt: '2026-04-01T00:00:00.000Z' },
+      ],
+    };
+    await expect(store.importMerge(incoming)).rejects.toThrow(
+      'injected failure',
+    );
+    spy.mockRestore();
+
+    expect(await snapshot()).toEqual(before);
+    expect(await store.getCard('w9')).toBeUndefined();
+  });
+});
+
+runProgressStoreContract('DexieProgressStore', ({ separate, ...options }) =>
+  open(separate ? { ...options, name: `${name}-separate` } : options),
+);

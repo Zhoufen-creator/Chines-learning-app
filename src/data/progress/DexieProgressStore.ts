@@ -1,19 +1,23 @@
 import Dexie, { type EntityTable } from 'dexie';
+import { mergeAll, type ProgressDataSet } from '../../lib/merge';
 import type { SrsCard } from '../../lib/srs';
-import type {
-  AchievementRecord,
-  CardRecord,
-  LessonProgressInput,
-  LessonProgressRecord,
-  MetaRecord,
-  OutboxEntry,
-  PersonalRecord,
-  ProgressStore,
-  ReviewAnswer,
-  ReviewLogRecord,
-  SettingRecord,
-  SyncedTable,
-  WordReportRecord,
+import {
+  countRows,
+  outboxKeysOf,
+  type AchievementRecord,
+  type CardRecord,
+  type ImportCounts,
+  type LessonProgressInput,
+  type LessonProgressRecord,
+  type MetaRecord,
+  type OutboxEntry,
+  type PersonalRecord,
+  type ProgressStore,
+  type ReviewAnswer,
+  type ReviewLogRecord,
+  type SettingRecord,
+  type SyncedTable,
+  type WordReportRecord,
 } from './ProgressStore';
 
 export const DATABASE_NAME = 'hoc-tieng-trung';
@@ -290,5 +294,80 @@ export class DexieProgressStore implements ProgressStore {
   async getOutbox(): Promise<OutboxEntry[]> {
     await this.ready;
     return this.db.outbox.orderBy('id').toArray();
+  }
+
+  private syncedTables() {
+    const { db } = this;
+    return [
+      db.cards,
+      db.reviewLogs,
+      db.lessonProgress,
+      db.achievements,
+      db.records,
+      db.wordReports,
+      db.settings,
+    ];
+  }
+
+  private readAll(): Promise<ProgressDataSet> {
+    const { db } = this;
+    return Promise.all([
+      db.cards.toArray(),
+      db.reviewLogs.toArray(),
+      db.lessonProgress.toArray(),
+      db.achievements.toArray(),
+      db.records.toArray(),
+      db.wordReports.toArray(),
+      db.settings.toArray(),
+    ]).then(
+      ([
+        cards,
+        reviewLogs,
+        lessonProgress,
+        achievements,
+        records,
+        wordReports,
+        settings,
+      ]) => ({
+        cards,
+        reviewLogs,
+        lessonProgress,
+        achievements,
+        records,
+        wordReports,
+        settings,
+      }),
+    );
+  }
+
+  async exportAll(): Promise<ProgressDataSet> {
+    await this.ready;
+    return this.db.transaction('r', this.syncedTables(), () => this.readAll());
+  }
+
+  async importMerge(incoming: ProgressDataSet): Promise<ImportCounts> {
+    await this.ready;
+    const { db } = this;
+    return db.transaction(
+      'rw',
+      [...this.syncedTables(), db.outbox],
+      async () => {
+        const local = await this.readAll();
+        const { changed } = mergeAll(local, incoming);
+        await db.cards.bulkPut(changed.cards);
+        await db.reviewLogs.bulkPut(changed.reviewLogs);
+        await db.lessonProgress.bulkPut(changed.lessonProgress);
+        await db.achievements.bulkPut(changed.achievements);
+        await db.records.bulkPut(changed.records);
+        await db.wordReports.bulkPut(changed.wordReports);
+        await db.settings.bulkPut(changed.settings);
+        await db.outbox.bulkAdd(
+          outboxKeysOf(changed).map(({ table, key }) =>
+            this.outboxEntry(table, key),
+          ),
+        );
+        return countRows(changed);
+      },
+    );
   }
 }

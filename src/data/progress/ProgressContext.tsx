@@ -6,12 +6,14 @@ import {
   useSyncExternalStore,
   type ReactNode,
 } from 'react';
+import type { ProgressDataSet } from '../../lib/merge';
 import type { SrsCard } from '../../lib/srs';
 import { DexieProgressStore } from './DexieProgressStore';
 import { MemoryProgressStore } from './MemoryProgressStore';
 import type {
   AchievementRecord,
   CardRecord,
+  ImportCounts,
   LessonProgressInput,
   LessonProgressRecord,
   OutboxEntry,
@@ -151,6 +153,14 @@ class FallbackProgressStore implements ProgressStore {
 
   async getOutbox(): Promise<OutboxEntry[]> {
     return (await this.active).getOutbox();
+  }
+
+  async exportAll(): Promise<ProgressDataSet> {
+    return (await this.active).exportAll();
+  }
+
+  async importMerge(incoming: ProgressDataSet): Promise<ImportCounts> {
+    return (await this.active).importMerge(incoming);
   }
 }
 

@@ -1,10 +1,17 @@
 import { describe, expect, it } from 'vitest';
+import { emptyProgressDataSet, type ProgressDataSet } from '../../lib/merge';
 import { createCard, SRS_RATING } from '../../lib/srs';
-import type { ProgressStore, ReviewAnswer } from './ProgressStore';
+import {
+  countRows,
+  type ProgressStore,
+  type ReviewAnswer,
+} from './ProgressStore';
 
 export interface ContractStoreOptions {
   clock: () => Date;
   uuid: () => string;
+  /** Asks for a store that shares no data with other stores of the same test. */
+  separate?: boolean;
 }
 
 export type ContractStoreFactory = (
@@ -297,6 +304,173 @@ export function runProgressStoreContract(
       });
       expect(await store.getAllLessonProgress()).toEqual([second]);
       expect(await store.getOutbox()).toHaveLength(2);
+    });
+
+    describe('backup export and merge-import', () => {
+      const incomingSet = (
+        part: Partial<ProgressDataSet> = {},
+      ): ProgressDataSet => ({ ...emptyProgressDataSet(), ...part });
+
+      const sorted = (set: ProgressDataSet): ProgressDataSet => {
+        const sort = <T>(rows: T[]): T[] =>
+          [...rows].sort((a, b) =>
+            JSON.stringify(a) < JSON.stringify(b) ? -1 : 1,
+          );
+        return {
+          cards: sort(set.cards),
+          reviewLogs: sort(set.reviewLogs),
+          lessonProgress: sort(set.lessonProgress),
+          achievements: sort(set.achievements),
+          records: sort(set.records),
+          wordReports: sort(set.wordReports),
+          settings: sort(set.settings),
+        };
+      };
+
+      const report = {
+        id: 'r1',
+        wordId: 'w1',
+        note: 'sai nghĩa',
+        at: '2026-02-01T00:00:00.000Z',
+        resolved: false,
+        updatedAt: '2026-02-01T00:00:00.000Z',
+      };
+      const setting = {
+        key: 'dailyGoal',
+        value: 50,
+        updatedAt: '2026-02-01T00:00:00.000Z',
+      };
+
+      it('exportAll of an empty store is empty and has no outbox or meta', async () => {
+        const data = await open().exportAll();
+        expect(data).toEqual(emptyProgressDataSet());
+        expect(Object.keys(data).sort()).toEqual(
+          [
+            'achievements',
+            'cards',
+            'lessonProgress',
+            'records',
+            'reviewLogs',
+            'settings',
+            'wordReports',
+          ].sort(),
+        );
+      });
+
+      it('export then import into an empty store restores identical table data', async () => {
+        const source = open();
+        await source.saveReview(createCard('w1', NOW), ANSWER);
+        await source.logAnswer('w2', ANSWER);
+        await source.unlockAchievement('streak7');
+        await source.putRecordIfBetter('speed60', 12);
+        await source.putLessonProgress({
+          lessonId: 'l1',
+          completedParts: ['a', 'b'],
+          bestQuizScore: 70,
+          completedAt: null,
+        });
+        await source.importMerge(
+          incomingSet({ wordReports: [report], settings: [setting] }),
+        );
+        const exported = await source.exportAll();
+        expect(exported.cards).toHaveLength(1);
+        expect(exported.reviewLogs).toHaveLength(2);
+        expect(exported.wordReports).toEqual([report]);
+        expect(exported.settings).toEqual([setting]);
+
+        const target = open({ uuid: sequenceUuid('other'), separate: true });
+        const counts = await target.importMerge(exported);
+        expect(counts).toEqual({
+          cards: 1,
+          reviewLogs: 2,
+          lessonProgress: 1,
+          achievements: 1,
+          records: 1,
+          wordReports: 1,
+          settings: 1,
+        });
+        expect(sorted(await target.exportAll())).toEqual(sorted(exported));
+      });
+
+      it('merges into existing data: logs from both kept, newer card kept', async () => {
+        const store = open();
+        const mine = await store.saveReview(
+          { ...createCard('w1', NOW), reps: 2 },
+          ANSWER,
+        );
+        const oldCard = {
+          ...createCard('w1', NOW),
+          reps: 9,
+          updatedAt: '2026-01-01T00:00:00.000Z',
+        };
+        const otherLog = {
+          id: 'remote-log',
+          wordId: 'w1',
+          game: 'quiz',
+          correct: false,
+          rating: SRS_RATING.Again,
+          xp: 0,
+          at: '2026-01-01T00:00:00.000Z',
+          deviceId: 'phone',
+          updatedAt: '2026-01-01T00:00:00.000Z',
+        };
+
+        const counts = await store.importMerge(
+          incomingSet({ cards: [oldCard], reviewLogs: [otherLog] }),
+        );
+
+        expect(counts.cards).toBe(0);
+        expect(counts.reviewLogs).toBe(1);
+        expect(await store.getCard('w1')).toEqual(mine.card);
+        const logs = await store.getReviewLogs();
+        expect(logs.map((l) => l.id).sort()).toEqual(
+          ['id-2', 'remote-log'].sort(),
+        );
+        expect(logs).toContainEqual(otherLog);
+      });
+
+      it('takes a newer incoming card as it is, without changing updatedAt', async () => {
+        const store = open();
+        await store.saveReview(createCard('w1', NOW), ANSWER);
+        const newer = {
+          ...createCard('w1', NOW),
+          reps: 7,
+          updatedAt: '2026-04-01T00:00:00.000Z',
+        };
+        await store.importMerge(incomingSet({ cards: [newer] }));
+        expect(await store.getCard('w1')).toEqual(newer);
+      });
+
+      it('adds outbox entries only for rows that changed', async () => {
+        const store = open();
+        await store.saveReview(createCard('w1', NOW), ANSWER);
+        const before = await store.getOutbox();
+
+        const same = await store.exportAll();
+        const noChange = await store.importMerge(same);
+        expect(noChange).toEqual(countRows(emptyProgressDataSet()));
+        expect(await store.getOutbox()).toEqual(before);
+
+        const counts = await store.importMerge(
+          incomingSet({
+            cards: same.cards,
+            reviewLogs: same.reviewLogs,
+            settings: [setting],
+            wordReports: [report],
+          }),
+        );
+        expect(counts.settings).toBe(1);
+        expect(counts.wordReports).toBe(1);
+        expect(counts.cards + counts.reviewLogs).toBe(0);
+        const outbox = await store.getOutbox();
+        expect(
+          outbox.slice(before.length).map(({ table, key }) => ({ table, key })),
+        ).toEqual([
+          { table: 'wordReports', key: 'r1' },
+          { table: 'settings', key: 'dailyGoal' },
+        ]);
+        expect(outbox).toHaveLength(before.length + 2);
+      });
     });
   });
 }

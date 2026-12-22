@@ -1,15 +1,21 @@
+import { mergeAll, type ProgressDataSet } from '../../lib/merge';
 import type { SrsCard } from '../../lib/srs';
-import type {
-  AchievementRecord,
-  CardRecord,
-  LessonProgressInput,
-  LessonProgressRecord,
-  OutboxEntry,
-  PersonalRecord,
-  ProgressStore,
-  ReviewAnswer,
-  ReviewLogRecord,
-  SyncedTable,
+import {
+  countRows,
+  outboxKeysOf,
+  type AchievementRecord,
+  type CardRecord,
+  type ImportCounts,
+  type LessonProgressInput,
+  type LessonProgressRecord,
+  type OutboxEntry,
+  type PersonalRecord,
+  type ProgressStore,
+  type ReviewAnswer,
+  type ReviewLogRecord,
+  type SettingRecord,
+  type SyncedTable,
+  type WordReportRecord,
 } from './ProgressStore';
 
 export interface MemoryProgressStoreOptions {
@@ -32,6 +38,8 @@ export class MemoryProgressStore implements ProgressStore {
   protected readonly lessonProgress = new Map<string, LessonProgressRecord>();
   protected readonly achievements = new Map<string, AchievementRecord>();
   protected readonly records = new Map<string, PersonalRecord>();
+  protected readonly wordReports = new Map<string, WordReportRecord>();
+  protected readonly settings = new Map<string, SettingRecord>();
   private readonly outbox: OutboxEntry[] = [];
   private nextOutboxId = 1;
   private readonly clock: () => Date;
@@ -228,5 +236,38 @@ export class MemoryProgressStore implements ProgressStore {
 
   async getOutbox(): Promise<OutboxEntry[]> {
     return this.outbox.map((entry) => ({ ...entry }));
+  }
+
+  async exportAll(): Promise<ProgressDataSet> {
+    return structuredClone(this.snapshot());
+  }
+
+  private snapshot(): ProgressDataSet {
+    return {
+      cards: [...this.cards.values()],
+      reviewLogs: [...this.reviewLogs.values()],
+      lessonProgress: [...this.lessonProgress.values()],
+      achievements: [...this.achievements.values()],
+      records: [...this.records.values()],
+      wordReports: [...this.wordReports.values()],
+      settings: [...this.settings.values()],
+    };
+  }
+
+  async importMerge(incoming: ProgressDataSet): Promise<ImportCounts> {
+    // Everything that can fail runs first, on copies; the writes below cannot throw.
+    const { changed } = mergeAll(this.snapshot(), structuredClone(incoming));
+    const keys = outboxKeysOf(changed);
+    for (const row of changed.cards) this.cards.set(row.wordId, row);
+    for (const row of changed.reviewLogs) this.reviewLogs.set(row.id, row);
+    for (const row of changed.lessonProgress) {
+      this.lessonProgress.set(row.lessonId, row);
+    }
+    for (const row of changed.achievements) this.achievements.set(row.id, row);
+    for (const row of changed.records) this.records.set(row.key, row);
+    for (const row of changed.wordReports) this.wordReports.set(row.id, row);
+    for (const row of changed.settings) this.settings.set(row.key, row);
+    for (const { table, key } of keys) this.addOutbox(table, key);
+    return countRows(changed);
   }
 }
