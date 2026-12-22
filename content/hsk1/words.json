@@ -7381,5 +7381,320 @@
       "vi": "Lạnh quá, mình không muốn dậy."
     },
     "reviewed": false
+  },
+  {
+    "id": "h1-0443",
+    "hanzi": "有名",
+    "pinyin": "yǒu míng",
+    "tones": [3, 2],
+    "hanViet": "hữu danh",
+    "meaningVi": ["nổi tiếng"],
+    "pos": "Adj",
+    "level": 1,
+    "example": {
+      "zh": "这个地方很有名。",
+      "pinyin": "Zhè ge dì fang hěn yǒu míng.",
+      "vi": "Nơi này rất nổi tiếng."
+    },
+    "mnemonic": "有 (có) + 名 (tên): có tên tuổi, tức là nổi tiếng.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0129",
+    "hanzi": "国家",
+    "pinyin": "guó jiā",
+    "tones": [2, 1],
+    "hanViet": "quốc gia",
+    "meaningVi": ["quốc gia", "đất nước"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "你的国家大不大？",
+      "pinyin": "Nǐ de guó jiā dà bu dà?",
+      "vi": "Đất nước của bạn có lớn không?"
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0130",
+    "hanzi": "国外",
+    "pinyin": "guó wài",
+    "tones": [2, 4],
+    "hanViet": "quốc ngoại",
+    "meaningVi": ["nước ngoài", "ngoài nước"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "他在国外学习汉语。",
+      "pinyin": "Tā zài guó wài xué xí Hàn yǔ.",
+      "vi": "Anh ấy học tiếng Hán ở nước ngoài."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0369",
+    "hanzi": "外国",
+    "pinyin": "wài guó",
+    "tones": [4, 2],
+    "hanViet": "ngoại quốc",
+    "meaningVi": ["nước ngoài", "ngoại quốc"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我有很多外国朋友。",
+      "pinyin": "Wǒ yǒu hěn duō wài guó péng you.",
+      "vi": "Mình có rất nhiều bạn nước ngoài."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0370",
+    "hanzi": "外语",
+    "pinyin": "wài yǔ",
+    "tones": [4, 3],
+    "hanViet": "ngoại ngữ",
+    "meaningVi": ["ngoại ngữ"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "你会说外语吗？",
+      "pinyin": "Nǐ huì shuō wài yǔ ma?",
+      "vi": "Bạn có biết nói ngoại ngữ không?"
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0194",
+    "hanzi": "看到",
+    "pinyin": "kàn dào",
+    "tones": [4, 4],
+    "hanViet": "khán đáo",
+    "meaningVi": ["nhìn thấy", "trông thấy"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我看到你的书了。",
+      "pinyin": "Wǒ kàn dào nǐ de shū le.",
+      "vi": "Mình thấy sách của bạn rồi."
+    },
+    "mnemonic": "到 đứng sau động từ báo kết quả: nhìn mà thấy được.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0195",
+    "hanzi": "看见",
+    "pinyin": "kàn jiàn",
+    "tones": [4, 4],
+    "hanViet": "khán kiến",
+    "meaningVi": ["nhìn thấy", "trông thấy"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "你看见我的手机了吗？",
+      "pinyin": "Nǐ kàn jiàn wǒ de shǒu jī le ma?",
+      "vi": "Bạn có thấy điện thoại của mình không?"
+    },
+    "mnemonic": "见 là thấy: 看 (nhìn) + 见 (thấy) nghĩa là nhìn mà thấy.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0362",
+    "hanzi": "听到",
+    "pinyin": "tīng dào",
+    "tones": [1, 4],
+    "hanViet": "thính đáo",
+    "meaningVi": ["nghe thấy"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我听到有人叫我。",
+      "pinyin": "Wǒ tīng dào yǒu rén jiào wǒ.",
+      "vi": "Mình nghe thấy có người gọi mình."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0363",
+    "hanzi": "听见",
+    "pinyin": "tīng jiàn",
+    "tones": [1, 4],
+    "hanViet": "thính kiến",
+    "meaningVi": ["nghe thấy"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我没听见你说什么。",
+      "pinyin": "Wǒ méi tīng jiàn nǐ shuō shén me.",
+      "vi": "Mình không nghe thấy bạn nói gì."
+    },
+    "mnemonic": "听 (nghe) + 见 (thấy): nghe mà thấy được, tức là nghe rõ.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0173",
+    "hanzi": "见",
+    "pinyin": "jiàn",
+    "tones": [4],
+    "hanViet": "kiến",
+    "meaningVi": ["gặp", "thấy"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我想见我的老师。",
+      "pinyin": "Wǒ xiǎng jiàn wǒ de lǎo shī.",
+      "vi": "Mình muốn gặp thầy giáo của mình."
+    },
+    "mnemonic": "见 là con mắt đứng trên đôi chân người: mắt nhìn thấy, rồi gặp nhau.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0174",
+    "hanzi": "见面",
+    "pinyin": "jiàn miàn",
+    "tones": [4, 4],
+    "hanViet": "kiến diện",
+    "meaningVi": ["gặp mặt", "gặp nhau"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我们明天在学校见面。",
+      "pinyin": "Wǒ men míng tiān zài xué xiào jiàn miàn.",
+      "vi": "Ngày mai chúng ta gặp nhau ở trường."
+    },
+    "mnemonic": "见 (gặp) + 面 (mặt): gặp mặt.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0476",
+    "hanzi": "中",
+    "pinyin": "zhōng",
+    "tones": [1],
+    "hanViet": "trung",
+    "meaningVi": ["giữa", "trong (số)"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "这三个人中，我最喜欢他。",
+      "pinyin": "Zhè sān ge rén zhōng, wǒ zuì xǐ huan tā.",
+      "vi": "Trong ba người này, mình thích anh ấy nhất."
+    },
+    "mnemonic": "中 là một nét thẳng xuyên qua giữa ô vuông: ở chính giữa.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0075",
+    "hanzi": "第",
+    "pinyin": "dì",
+    "tones": [4],
+    "hanViet": "đệ",
+    "meaningVi": ["thứ (số thứ tự)"],
+    "pos": "Prefix",
+    "level": 1,
+    "example": {
+      "zh": "今天是我在北京的第一天。",
+      "pinyin": "Jīn tiān shì wǒ zài Běi jīng de dì yī tiān.",
+      "vi": "Hôm nay là ngày đầu tiên của mình ở Bắc Kinh."
+    },
+    "mnemonic": "第 có bộ 竹 (tre): ngày xưa người ta dùng thẻ tre để đánh số thứ tự.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0431",
+    "hanzi": "一半",
+    "pinyin": "yī bàn",
+    "tones": [1, 4],
+    "hanViet": "nhất bán",
+    "meaningVi": ["một nửa"],
+    "pos": "Num",
+    "level": 1,
+    "example": {
+      "zh": "这个包子我吃一半，你吃一半。",
+      "pinyin": "Zhè ge bāo zi wǒ chī yī bàn, nǐ chī yī bàn.",
+      "vi": "Cái bánh bao này mình ăn một nửa, bạn ăn một nửa."
+    },
+    "mnemonic": "一 (một) + 半 (nửa): một nửa.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0436",
+    "hanzi": "一边",
+    "pinyin": "yī biān",
+    "tones": [1, 1],
+    "hanViet": "nhất biên",
+    "meaningVi": ["một bên", "vừa... vừa..."],
+    "pos": "N/Adv",
+    "level": 1,
+    "example": {
+      "zh": "她一边吃饭，一边看电视。",
+      "pinyin": "Tā yī biān chī fàn, yī biān kàn diàn shì.",
+      "vi": "Cô ấy vừa ăn cơm vừa xem ti vi."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0434",
+    "hanzi": "一下儿",
+    "pinyin": "yī xiàr",
+    "tones": [1, 4],
+    "hanViet": "nhất hạ nhi",
+    "meaningVi": ["một chút", "một lát"],
+    "level": 1,
+    "example": {
+      "zh": "请你帮我一下儿。",
+      "pinyin": "Qǐng nǐ bāng wǒ yī xiàr.",
+      "vi": "Nhờ bạn giúp mình một chút."
+    },
+    "mnemonic": "一下儿 đặt sau động từ để nói làm nhẹ nhàng, ngắn: 看一下儿 là xem một chút.",
+    "reviewed": false,
+    "pos": "M"
+  },
+  {
+    "id": "h1-0175",
+    "hanzi": "教",
+    "pinyin": "jiāo",
+    "tones": [1],
+    "hanViet": "giáo",
+    "meaningVi": ["dạy"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "老师教我们汉语。",
+      "pinyin": "Lǎo shī jiāo wǒ men Hàn yǔ.",
+      "vi": "Thầy giáo dạy chúng mình tiếng Hán."
+    },
+    "mnemonic": "教 có bộ 攵 (tay cầm gậy): thầy cầm roi dạy học trò.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0475",
+    "hanzi": "知识",
+    "pinyin": "zhī shi",
+    "tones": [1, 0],
+    "hanViet": "tri thức",
+    "meaningVi": ["kiến thức", "tri thức"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "书里有很多知识。",
+      "pinyin": "Shū lǐ yǒu hěn duō zhī shi.",
+      "vi": "Trong sách có rất nhiều kiến thức."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0065",
+    "hanzi": "得到",
+    "pinyin": "dé dào",
+    "tones": [2, 4],
+    "hanViet": "đắc đáo",
+    "meaningVi": ["được", "nhận được"],
+    "level": 1,
+    "example": {
+      "zh": "我得到了一本新书。",
+      "pinyin": "Wǒ dé dào le yī běn xīn shū.",
+      "vi": "Mình nhận được một quyển sách mới."
+    },
+    "reviewed": false,
+    "pos": "V"
   }
 ]

@@ -770,5 +770,40 @@
       "别 + động từ nghĩa là đừng; thêm 了 để bảo ngừng việc đang làm: 别睡了, 别生气. 别人 nghĩa là người khác.",
       "要 + động từ nói điều cần làm: 你要请假. 医生说 + mệnh đề dùng để thuật lại lời bác sĩ: 医生说我要休息三天."
     ]
+  },
+  {
+    "id": "h1-l22",
+    "level": 1,
+    "order": 22,
+    "title": "Cố Cung và những điều mới",
+    "topic": "Du lịch và tham quan",
+    "mapStop": "故宫",
+    "wordIds": [
+      "h1-0443",
+      "h1-0129",
+      "h1-0130",
+      "h1-0369",
+      "h1-0370",
+      "h1-0194",
+      "h1-0195",
+      "h1-0362",
+      "h1-0363",
+      "h1-0173",
+      "h1-0174",
+      "h1-0476",
+      "h1-0075",
+      "h1-0431",
+      "h1-0436",
+      "h1-0434",
+      "h1-0175",
+      "h1-0475",
+      "h1-0065"
+    ],
+    "dialogueId": "h1-d22",
+    "grammarNotes": [
+      "看到 / 看见 / 听到 / 听见: 到 và 见 đứng sau động từ báo kết quả, nghĩa là nhìn thấy, nghe thấy: 我看到很多外国人, 我听见他们说外语.",
+      "一边……一边……: vừa làm việc này vừa làm việc kia: 我一边听，一边写. 一下儿 đặt sau động từ để nói nhẹ nhàng: 休息一下儿.",
+      "第 + số chỉ thứ tự: 第一次. 教 + người + nội dung: 我教你们一些新知识. 一半 nghĩa là một nửa: 我们先看一半."
+    ]
   }
 ]

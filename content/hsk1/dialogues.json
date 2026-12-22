@@ -1831,5 +1831,98 @@
       }
     ],
     "properNouns": ["协和", "李"]
+  },
+  {
+    "id": "h1-d22",
+    "episode": 22,
+    "title": "Cố Cung và những điều mới",
+    "characters": ["minh", "xiaowang", "li-laoshi"],
+    "lines": [
+      {
+        "speaker": "xiaowang",
+        "zh": "阿明，你的病好了吗？今天我们再去一次故宫，好吗？上次很多地方我们没看到。",
+        "pinyin": "Ā Míng, nǐ de bìng hǎo le ma? Jīn tiān wǒ men zài qù yī cì Gù gōng, hǎo ma? Shàng cì hěn duō dì fang wǒ men méi kàn dào.",
+        "vi": "A Minh, bệnh của bạn đỡ chưa? Hôm nay chúng ta đi Cố Cung thêm một lần nữa nhé? Lần trước có nhiều chỗ chúng ta chưa xem được."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我好多了。在家休息了三天，今天真想出来玩儿。",
+        "pinyin": "Wǒ hǎo duō le. Zài jiā xiū xi le sān tiān, jīn tiān zhēn xiǎng chū lái wánr.",
+        "vi": "Mình đỡ nhiều rồi. Nghỉ ở nhà ba ngày, hôm nay mình thật sự muốn ra ngoài chơi."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "故宫是很有名的地方，很多人从国外来这儿看。",
+        "pinyin": "Gù gōng shì hěn yǒu míng de dì fang, hěn duō rén cóng guó wài lái zhèr kàn.",
+        "vi": "Cố Cung là nơi rất nổi tiếng, nhiều người từ nước ngoài đến đây tham quan."
+      },
+      {
+        "speaker": "minh",
+        "zh": "你看，那边有很多外国人！我听见他们在说外语。",
+        "pinyin": "Nǐ kàn, nà biān yǒu hěn duō wài guó rén! Wǒ tīng jiàn tā men zài shuō wài yǔ.",
+        "vi": "Bạn xem, bên kia có rất nhiều người nước ngoài! Mình nghe thấy họ đang nói ngoại ngữ."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "阿明，你看！那个人是李老师吗？",
+        "pinyin": "Ā Míng, nǐ kàn! Nà ge rén shì Lǐ lǎo shī ma?",
+        "vi": "A Minh, bạn nhìn kìa! Người kia có phải thầy Lý không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "真的是李老师！李老师，您好！我们在这儿见面了！",
+        "pinyin": "Zhēn de shì Lǐ lǎo shī! Lǐ lǎo shī, nín hǎo! Wǒ men zài zhèr jiàn miàn le!",
+        "vi": "Đúng là thầy Lý thật! Thầy Lý, chào thầy! Chúng ta gặp nhau ở đây rồi!"
+      },
+      {
+        "speaker": "li-laoshi",
+        "zh": "阿明，小王，你们好。阿明，你的病好了吗？",
+        "pinyin": "Ā Míng, Xiǎo Wáng, nǐ men hǎo. Ā Míng, nǐ de bìng hǎo le ma?",
+        "vi": "A Minh, Tiểu Vương, chào hai em. A Minh, bệnh của em đỡ chưa?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "好了，谢谢您。我现在不累了，明天也能去学校了。",
+        "pinyin": "Hǎo le, xiè xie nín. Wǒ xiàn zài bù lèi le, míng tiān yě néng qù xué xiào le.",
+        "vi": "Em khỏe rồi, cảm ơn thầy. Bây giờ em không mệt nữa, ngày mai cũng đi học được rồi."
+      },
+      {
+        "speaker": "li-laoshi",
+        "zh": "好。故宫在北京中间，很大，也很有名。今天我想教你们一些新知识。",
+        "pinyin": "Hǎo. Gù gōng zài Běi jīng zhōng jiān, hěn dà, yě hěn yǒu míng. Jīn tiān wǒ xiǎng jiāo nǐ men yī xiē xīn zhī shi.",
+        "vi": "Tốt. Cố Cung nằm ở giữa Bắc Kinh, rất rộng và cũng rất nổi tiếng. Hôm nay thầy muốn dạy các em một vài kiến thức mới."
+      },
+      {
+        "speaker": "minh",
+        "zh": "太好了！我一边听，一边写。",
+        "pinyin": "Tài hǎo le! Wǒ yī biān tīng, yī biān xiě.",
+        "vi": "Tuyệt quá! Em vừa nghe vừa viết."
+      },
+      {
+        "speaker": "li-laoshi",
+        "zh": "你们看到前边的大门了吗？第一次来的人都要先在这儿看一看。",
+        "pinyin": "Nǐ men kàn dào qián biān de dà mén le ma? Dì yī cì lái de rén dōu yào xiān zài zhèr kàn yī kàn.",
+        "vi": "Các em có thấy cái cổng lớn phía trước không? Người đến lần đầu đều phải đứng ở đây xem trước."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我看到了。门口有很多人在用手机看地图。",
+        "pinyin": "Wǒ kàn dào le. Mén kǒu yǒu hěn duō rén zài yòng shǒu jī kàn dì tú.",
+        "vi": "Em thấy rồi. Ở cổng có rất nhiều người đang dùng điện thoại xem bản đồ."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "这儿真大！我们先看一半，休息一下儿再看，好不好？",
+        "pinyin": "Zhèr zhēn dà! Wǒ men xiān kàn yī bàn, xiū xi yī xiàr zài kàn, hǎo bu hǎo?",
+        "vi": "Ở đây rộng thật! Chúng ta xem một nửa trước, nghỉ một lát rồi xem tiếp, được không?"
+      },
+      {
+        "speaker": "li-laoshi",
+        "zh": "好！我们走吧。今天你们会得到很多新知识。",
+        "pinyin": "Hǎo! Wǒ men zǒu ba. Jīn tiān nǐ men huì dé dào hěn duō xīn zhī shi.",
+        "vi": "Được! Chúng ta đi thôi. Hôm nay các em sẽ nhận được rất nhiều kiến thức mới."
+      }
+    ],
+    "properNouns": ["故宫", "李"]
   }
 ]
