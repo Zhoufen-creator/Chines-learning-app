@@ -3681,5 +3681,426 @@
     },
     "emoji": "📺",
     "reviewed": false
+  },
+  {
+    "id": "h1-0046",
+    "hanzi": "吃",
+    "pinyin": "chī",
+    "tones": [1],
+    "hanViet": "ngật",
+    "meaningVi": ["ăn"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我早上吃面包。",
+      "pinyin": "Wǒ zǎo shang chī miàn bāo.",
+      "vi": "Buổi sáng tôi ăn bánh mì."
+    },
+    "mnemonic": "Bộ 口 (miệng) bên trái: việc đưa đồ vào miệng là ăn.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0047",
+    "hanzi": "吃饭",
+    "pinyin": "chī fàn",
+    "tones": [1, 4],
+    "hanViet": "ngật phạn",
+    "meaningVi": ["ăn cơm", "dùng bữa"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我们去学校吃饭吧。",
+      "pinyin": "Wǒ men qù xué xiào chī fàn ba.",
+      "vi": "Chúng ta đến trường ăn cơm đi."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0099",
+    "hanzi": "饭",
+    "pinyin": "fàn",
+    "tones": [4],
+    "hanViet": "phạn",
+    "meaningVi": ["cơm", "bữa ăn"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我爱吃妈妈的饭。",
+      "pinyin": "Wǒ ài chī mā ma de fàn.",
+      "vi": "Tôi thích ăn cơm mẹ nấu."
+    },
+    "emoji": "🍚",
+    "mnemonic": "Bộ 饣 (thực, đồ ăn) bên trái: chỉ cơm và các món ăn.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0458",
+    "hanzi": "早饭",
+    "pinyin": "zǎo fàn",
+    "tones": [3, 4],
+    "hanViet": "tảo phạn",
+    "meaningVi": ["bữa sáng", "cơm sáng"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "你早上吃早饭吗？",
+      "pinyin": "Nǐ zǎo shang chī zǎo fàn ma?",
+      "vi": "Buổi sáng bạn có ăn sáng không?"
+    },
+    "mnemonic": "早 (sớm) + 饭 (cơm): bữa cơm buổi sớm.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0383",
+    "hanzi": "午饭",
+    "pinyin": "wǔ fàn",
+    "tones": [3, 4],
+    "hanViet": "ngọ phạn",
+    "meaningVi": ["bữa trưa", "cơm trưa"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "中午我在学校吃午饭。",
+      "pinyin": "Zhōng wǔ wǒ zài xué xiào chī wǔ fàn.",
+      "vi": "Buổi trưa tôi ăn trưa ở trường."
+    },
+    "mnemonic": "午 (ngọ, giữa trưa) + 饭 (cơm): bữa cơm giữa ngày.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0373",
+    "hanzi": "晚饭",
+    "pinyin": "wǎn fàn",
+    "tones": [3, 4],
+    "hanViet": "vãn phạn",
+    "meaningVi": ["bữa tối", "cơm tối"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "今天晚饭有肉。",
+      "pinyin": "Jīn tiān wǎn fàn yǒu ròu.",
+      "vi": "Hôm nay bữa tối có thịt."
+    },
+    "mnemonic": "晚 (muộn) + 饭 (cơm): bữa cơm lúc trời tối.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0242",
+    "hanzi": "米饭",
+    "pinyin": "mǐ fàn",
+    "tones": [3, 4],
+    "hanViet": "mễ phạn",
+    "meaningVi": ["cơm", "cơm trắng"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我喜欢吃米饭。",
+      "pinyin": "Wǒ xǐ huan chī mǐ fàn.",
+      "vi": "Tôi thích ăn cơm."
+    },
+    "emoji": "🍚",
+    "mnemonic": "米 (mễ) là hạt gạo, 饭 là cơm: gạo nấu chín thành cơm.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0244",
+    "hanzi": "面条儿",
+    "pinyin": "miàn tiáor",
+    "tones": [4, 2],
+    "hanViet": "diện điều nhi",
+    "meaningVi": ["mì sợi", "mì"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "他中午爱吃面条儿。",
+      "pinyin": "Tā zhōng wǔ ài chī miàn tiáor.",
+      "vi": "Buổi trưa anh ấy thích ăn mì."
+    },
+    "emoji": "🍜",
+    "mnemonic": "面 là bột mì, 条 là sợi dài: những sợi bột mì chính là mì sợi.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0243",
+    "hanzi": "面包",
+    "pinyin": "miàn bāo",
+    "tones": [4, 1],
+    "hanViet": "diện bao",
+    "meaningVi": ["bánh mì"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我早饭吃面包和鸡蛋。",
+      "pinyin": "Wǒ zǎo fàn chī miàn bāo hé jī dàn.",
+      "vi": "Bữa sáng tôi ăn bánh mì và trứng."
+    },
+    "emoji": "🍞",
+    "mnemonic": "面 (bột mì) + 包 (bọc, gói): bột mì nướng thành ổ bánh.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0016",
+    "hanzi": "包子",
+    "pinyin": "bāo zi",
+    "tones": [1, 0],
+    "hanViet": "bao tử",
+    "meaningVi": ["bánh bao"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "这个包子很好吃。",
+      "pinyin": "Zhè ge bāo zi hěn hǎo chī.",
+      "vi": "Cái bánh bao này rất ngon."
+    },
+    "emoji": "🥟",
+    "mnemonic": "包 (bọc lại) + 子: món bột bọc nhân bên trong là bánh bao.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0164",
+    "hanzi": "鸡蛋",
+    "pinyin": "jī dàn",
+    "tones": [1, 4],
+    "hanViet": "kê đản",
+    "meaningVi": ["trứng gà", "trứng"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我早上吃两个鸡蛋。",
+      "pinyin": "Wǒ zǎo shang chī liǎng gè jī dàn.",
+      "vi": "Buổi sáng tôi ăn hai quả trứng."
+    },
+    "emoji": "🥚",
+    "mnemonic": "鸡 (gà) + 蛋 (trứng): trứng của con gà.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0275",
+    "hanzi": "牛奶",
+    "pinyin": "niú nǎi",
+    "tones": [2, 3],
+    "hanViet": "ngưu nãi",
+    "meaningVi": ["sữa bò", "sữa"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我早上喝牛奶。",
+      "pinyin": "Wǒ zǎo shang hē niú nǎi.",
+      "vi": "Buổi sáng tôi uống sữa."
+    },
+    "emoji": "🥛",
+    "mnemonic": "牛 (bò) + 奶 (sữa): sữa của con bò.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0259",
+    "hanzi": "奶",
+    "pinyin": "nǎi",
+    "tones": [3],
+    "hanViet": "nãi",
+    "meaningVi": ["sữa", "bú sữa"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "孩子喝奶。",
+      "pinyin": "Hái zi hē nǎi.",
+      "vi": "Em bé uống sữa."
+    },
+    "mnemonic": "Bộ 女 (phụ nữ) bên trái: sữa mẹ cho con. Trong 奶奶 cũng đọc nǎi, nghĩa là bà.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0310",
+    "hanzi": "肉",
+    "pinyin": "ròu",
+    "tones": [4],
+    "hanViet": "nhục",
+    "meaningVi": ["thịt"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "爸爸爱吃肉。",
+      "pinyin": "Bà ba ài chī ròu.",
+      "vi": "Bố thích ăn thịt."
+    },
+    "emoji": "🥩",
+    "mnemonic": "Hình miếng thịt có các thớ vân bên trong.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0035",
+    "hanzi": "菜",
+    "pinyin": "cài",
+    "tones": [4],
+    "hanViet": "thái",
+    "meaningVi": ["rau", "món ăn"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "这个菜真好吃！",
+      "pinyin": "Zhè ge cài zhēn hǎo chī!",
+      "vi": "Món này ngon thật!"
+    },
+    "emoji": "🥬",
+    "mnemonic": "Bộ 艹 (cỏ, cây) ở trên: rau là loài cây cỏ ăn được. Cũng chỉ món ăn nói chung.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0346",
+    "hanzi": "水果",
+    "pinyin": "shuǐ guǒ",
+    "tones": [3, 3],
+    "hanViet": "thủy quả",
+    "meaningVi": ["hoa quả", "trái cây"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我喜欢吃水果。",
+      "pinyin": "Wǒ xǐ huan chī shuǐ guǒ.",
+      "vi": "Tôi thích ăn hoa quả."
+    },
+    "emoji": "🍎",
+    "mnemonic": "水 (nước) + 果 (quả): quả mọng nước.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0144",
+    "hanzi": "喝",
+    "pinyin": "hē",
+    "tones": [1],
+    "hanViet": "hát",
+    "meaningVi": ["uống"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "你想喝什么？",
+      "pinyin": "Nǐ xiǎng hē shén me?",
+      "vi": "Bạn muốn uống gì?"
+    },
+    "mnemonic": "Bộ 口 (miệng): uống là việc dùng miệng.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0036",
+    "hanzi": "茶",
+    "pinyin": "chá",
+    "tones": [2],
+    "hanViet": "trà",
+    "meaningVi": ["trà"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我喝茶，不喝牛奶。",
+      "pinyin": "Wǒ hē chá, bù hē niú nǎi.",
+      "vi": "Tôi uống trà, không uống sữa."
+    },
+    "emoji": "🍵",
+    "mnemonic": "Bộ 艹 (cỏ) ở trên, 人 ở giữa, 木 (cây) ở dưới: lá cây cỏ pha thành trà.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0345",
+    "hanzi": "水",
+    "pinyin": "shuǐ",
+    "tones": [3],
+    "hanViet": "thủy",
+    "meaningVi": ["nước"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我很渴，要喝水。",
+      "pinyin": "Wǒ hěn kě, yào hē shuǐ.",
+      "vi": "Tôi rất khát, cần uống nước."
+    },
+    "emoji": "💧",
+    "mnemonic": "Hình dòng nước chảy với những giọt nước hai bên.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0017",
+    "hanzi": "杯",
+    "pinyin": "bēi",
+    "tones": [1],
+    "hanViet": "bôi",
+    "meaningVi": ["cốc", "ly"],
+    "pos": "M",
+    "level": 1,
+    "example": {
+      "zh": "我要一杯茶。",
+      "pinyin": "Wǒ yào yī bēi chá.",
+      "vi": "Tôi muốn một tách trà."
+    },
+    "emoji": "🥤",
+    "mnemonic": "Bộ 木 (gỗ): cốc ngày xưa làm bằng gỗ. Dùng làm lượng từ: 一杯茶.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0018",
+    "hanzi": "杯子",
+    "pinyin": "bēi zi",
+    "tones": [1, 0],
+    "hanViet": "bôi tử",
+    "meaningVi": ["cái cốc", "cái ly"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "这个杯子很大。",
+      "pinyin": "Zhè ge bēi zi hěn dà.",
+      "vi": "Cái cốc này rất to."
+    },
+    "emoji": "🥛",
+    "mnemonic": "杯 (cốc) + 子 (hậu tố danh từ): vật dùng để đựng nước uống.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0139",
+    "hanzi": "好吃",
+    "pinyin": "hǎo chī",
+    "tones": [3, 1],
+    "hanViet": "hảo ngật",
+    "meaningVi": ["ngon"],
+    "pos": "Adj",
+    "level": 1,
+    "example": {
+      "zh": "这个包子真好吃！",
+      "pinyin": "Zhè ge bāo zi zhēn hǎo chī!",
+      "vi": "Cái bánh bao này ngon thật!"
+    },
+    "mnemonic": "好 (tốt) + 吃 (ăn): ăn vào thấy tốt, tức là ngon.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0096",
+    "hanzi": "饿",
+    "pinyin": "è",
+    "tones": [4],
+    "hanViet": "ngạ",
+    "meaningVi": ["đói"],
+    "pos": "Adj/V",
+    "level": 1,
+    "example": {
+      "zh": "我很饿，想吃饭。",
+      "pinyin": "Wǒ hěn è, xiǎng chī fàn.",
+      "vi": "Tôi rất đói, muốn ăn cơm."
+    },
+    "mnemonic": "Bộ 饣 (thực, đồ ăn) + 我: bụng tôi đang thiếu đồ ăn nên đói.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0198",
+    "hanzi": "渴",
+    "pinyin": "kě",
+    "tones": [3],
+    "hanViet": "khát",
+    "meaningVi": ["khát"],
+    "pos": "Adj",
+    "level": 1,
+    "example": {
+      "zh": "我很渴，想喝水。",
+      "pinyin": "Wǒ hěn kě, xiǎng hē shuǐ.",
+      "vi": "Tôi rất khát, muốn uống nước."
+    },
+    "mnemonic": "Bộ 氵 (nước) bên trái: cổ họng thiếu nước nên khát.",
+    "reviewed": false
   }
 ]

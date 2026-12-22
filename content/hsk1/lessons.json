@@ -378,5 +378,45 @@
       "好 đứng trước động từ tạo tính từ: 好看 (đẹp, hay để xem), 好听 (nghe hay), 好玩儿 (vui). Hỏi bằng 吗: 你唱歌好听吗？ Phủ định thêm 不: 不好听.",
       "Nêu lần lượt các việc theo thời gian, không cần từ nối: 我们上午跑，下午打球，晚上看电影. 想 + 去 + nơi chốn: 我想去奥林匹克公园. 没 + động từ nghĩa là chưa/không: 没开玩笑."
     ]
+  },
+  {
+    "id": "h1-l11",
+    "level": 1,
+    "order": 11,
+    "title": "Bữa sáng ở ngõ nhỏ",
+    "topic": "Ăn uống",
+    "mapStop": "南锣鼓巷",
+    "wordIds": [
+      "h1-0046",
+      "h1-0047",
+      "h1-0099",
+      "h1-0458",
+      "h1-0383",
+      "h1-0373",
+      "h1-0242",
+      "h1-0244",
+      "h1-0243",
+      "h1-0016",
+      "h1-0164",
+      "h1-0275",
+      "h1-0259",
+      "h1-0310",
+      "h1-0035",
+      "h1-0346",
+      "h1-0144",
+      "h1-0036",
+      "h1-0345",
+      "h1-0017",
+      "h1-0018",
+      "h1-0139",
+      "h1-0096",
+      "h1-0198"
+    ],
+    "dialogueId": "h1-d11",
+    "grammarNotes": [
+      "吃 và 喝 đứng trước tân ngữ: 吃包子, 喝茶. Gọi món bằng 要 + số + lượng từ + danh từ: 我要两个包子, 我要一杯茶. Hỏi số lượng bằng 几: 你要几个？",
+      "很 + tính từ chỉ trạng thái: 我很饿, 我很渴. 好 + 吃 tạo tính từ 好吃 (ngon). Hỏi lại cùng câu bằng 呢: 你呢？ Hỏi có hay không bằng 吗: 你喝牛奶吗？",
+      "也 (cũng) và 都 (đều) đứng trước động từ: 我也喜欢吃鸡蛋, 我都喜欢. 不要 + tính từ nghĩa là đừng quá…: 不要太快. 太好了 nghĩa là tuyệt quá."
+    ]
   }
 ]

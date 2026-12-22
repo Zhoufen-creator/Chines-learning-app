@@ -880,5 +880,98 @@
       }
     ],
     "properNouns": ["奥林匹克公园"]
+  },
+  {
+    "id": "h1-d11",
+    "episode": 11,
+    "title": "Bữa sáng ở ngõ nhỏ",
+    "characters": ["minh", "xiaowang"],
+    "lines": [
+      {
+        "speaker": "xiaowang",
+        "zh": "阿明，早上好！你饿吗？",
+        "pinyin": "Ā Míng, zǎo shang hǎo! Nǐ è ma?",
+        "vi": "A Minh, chào buổi sáng! Bạn đói không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "我很饿！我们去哪儿吃早饭？",
+        "pinyin": "Wǒ hěn è! Wǒ men qù nǎr chī zǎo fàn?",
+        "vi": "Mình đói lắm! Chúng mình đi đâu ăn sáng?"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "我们去南锣鼓巷吧。南锣鼓巷有包子，也有面条儿。",
+        "pinyin": "Wǒ men qù Nán luó gǔ xiàng ba. Nán luó gǔ xiàng yǒu bāo zi, yě yǒu miàn tiáor.",
+        "vi": "Chúng mình đến ngõ Nam La Cổ Hạng đi. Ở đó có bánh bao, cũng có mì."
+      },
+      {
+        "speaker": "minh",
+        "zh": "太好了！我喜欢吃包子，也喜欢吃鸡蛋。",
+        "pinyin": "Tài hǎo le! Wǒ xǐ huan chī bāo zi, yě xǐ huan chī jī dàn.",
+        "vi": "Tuyệt quá! Mình thích ăn bánh bao, cũng thích ăn trứng."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "你看，这个包子真大！你要几个？",
+        "pinyin": "Nǐ kàn, zhè ge bāo zi zhēn dà! Nǐ yào jǐ gè?",
+        "vi": "Bạn xem, cái bánh bao này to thật! Bạn muốn mấy cái?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "我要两个包子，一个鸡蛋。你呢？",
+        "pinyin": "Wǒ yào liǎng gè bāo zi, yī gè jī dàn. Nǐ ne?",
+        "vi": "Mình lấy hai cái bánh bao, một quả trứng. Còn bạn?"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "我要面条儿，也要一杯牛奶。你喝牛奶吗？",
+        "pinyin": "Wǒ yào miàn tiáor, yě yào yī bēi niú nǎi. Nǐ hē niú nǎi ma?",
+        "vi": "Mình lấy mì, và một cốc sữa. Bạn uống sữa không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "我不喝牛奶，我想喝茶。这个杯子真大！我很渴。",
+        "pinyin": "Wǒ bù hē niú nǎi, wǒ xiǎng hē chá. Zhè ge bēi zi zhēn dà! Wǒ hěn kě.",
+        "vi": "Mình không uống sữa, mình muốn uống trà. Cái cốc này to thật! Mình khát lắm."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "好，一杯茶。你要水果吗？我要一杯水。",
+        "pinyin": "Hǎo, yī bēi chá. Nǐ yào shuǐ guǒ ma? Wǒ yào yī bēi shuǐ.",
+        "vi": "Được, một cốc trà. Bạn lấy hoa quả không? Mình lấy một cốc nước."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我要。水果好吃，包子也好吃！这个包子有肉，我最喜欢。",
+        "pinyin": "Wǒ yào. Shuǐ guǒ hǎo chī, bāo zi yě hǎo chī! Zhè ge bāo zi yǒu ròu, wǒ zuì xǐ huan.",
+        "vi": "Mình lấy. Hoa quả ngon, bánh bao cũng ngon! Cái bánh bao này có thịt, mình thích nhất."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "中午我们在学校吃午饭，有米饭和菜。",
+        "pinyin": "Zhōng wǔ wǒ men zài xué xiào chī wǔ fàn, yǒu mǐ fàn hé cài.",
+        "vi": "Buổi trưa chúng mình ăn trưa ở trường, có cơm và rau."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好！早饭、午饭、晚饭，我都喜欢！",
+        "pinyin": "Hǎo! Zǎo fàn, wǔ fàn, wǎn fàn, wǒ dōu xǐ huan!",
+        "vi": "Được! Bữa sáng, bữa trưa, bữa tối, mình đều thích!"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "你慢一点吃，不要太快！",
+        "pinyin": "Nǐ màn yī diǎn chī, bù yào tài kuài!",
+        "vi": "Bạn ăn chậm một chút, đừng nhanh quá!"
+      },
+      {
+        "speaker": "minh",
+        "zh": "好吃！今天的早饭真好吃！",
+        "pinyin": "Hǎo chī! Jīn tiān de zǎo fàn zhēn hǎo chī!",
+        "vi": "Ngon quá! Bữa sáng hôm nay ngon thật!"
+      }
+    ],
+    "properNouns": ["南锣鼓巷"]
   }
 ]
