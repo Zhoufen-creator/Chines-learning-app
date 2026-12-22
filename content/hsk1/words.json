@@ -7052,9 +7052,9 @@
     "pos": "N/V",
     "level": 1,
     "example": {
-      "zh": "他有病，今天不能上课。",
-      "pinyin": "Tā yǒu bìng, jīn tiān bù néng shàng kè.",
-      "vi": "Anh ấy bị bệnh, hôm nay không thể đi học."
+      "zh": "我的病好了，明天能上课。",
+      "pinyin": "Wǒ de bìng hǎo le, míng tiān néng shàng kè.",
+      "vi": "Bệnh của mình khỏi rồi, ngày mai có thể đi học."
     },
     "mnemonic": "病 có bộ 疒 (bệnh tật) bên ngoài: chữ về chuyện đau ốm.",
     "reviewed": false

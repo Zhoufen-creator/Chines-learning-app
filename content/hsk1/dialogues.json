@@ -1797,7 +1797,7 @@
         "speaker": "minh",
         "zh": "医生看过了。他说我要在家休息三天，不能去学校。",
         "pinyin": "Yī shēng kàn guo le. Tā shuō wǒ yào zài jiā xiū xi sān tiān, bù néng qù xué xiào.",
-        "vi": "Bác sĩ khám xong rồi. Ông ấy nói mình cần nghỉ ngơi ở nhà ba ngày, không thể đến trường."
+        "vi": "Bác sĩ khám xong rồi. Bác sĩ nói mình cần nghỉ ngơi ở nhà ba ngày, không thể đến trường."
       },
       {
         "speaker": "xiaowang",
@@ -1830,7 +1830,7 @@
         "vi": "Bạn ngủ đi. Mình đi mua cơm cho bạn, dậy thì rửa tay trước, rồi hãy ăn."
       }
     ],
-    "properNouns": ["协和", "李"]
+    "properNouns": ["协和"]
   },
   {
     "id": "h1-d22",
@@ -1872,7 +1872,7 @@
         "speaker": "minh",
         "zh": "真的是李老师！李老师，您好！我们在这儿见面了！",
         "pinyin": "Zhēn de shì Lǐ lǎo shī! Lǐ lǎo shī, nín hǎo! Wǒ men zài zhèr jiàn miàn le!",
-        "vi": "Đúng là thầy Lý thật! Thầy Lý, chào thầy! Chúng ta gặp nhau ở đây rồi!"
+        "vi": "Đúng là thầy Lý thật! Em chào thầy ạ! Không ngờ gặp thầy ở đây!"
       },
       {
         "speaker": "li-laoshi",
@@ -1923,7 +1923,7 @@
         "vi": "Được! Chúng ta đi thôi. Hôm nay các em sẽ nhận được rất nhiều kiến thức mới."
       }
     ],
-    "properNouns": ["故宫", "李"]
+    "properNouns": ["故宫"]
   },
   {
     "id": "h1-d23",
@@ -1945,9 +1945,9 @@
       },
       {
         "speaker": "xiaowang",
-        "zh": "不太难。明天早上八点，我跟你一起去。",
-        "pinyin": "Bù tài nán. Míng tiān zǎo shang bā diǎn, wǒ gēn nǐ yī qǐ qù.",
-        "vi": "Không khó lắm. Tám giờ sáng mai, mình đi cùng bạn."
+        "zh": "不太难。明天早上八点上班，我跟你一起去。",
+        "pinyin": "Bù tài nán. Míng tiān zǎo shang bā diǎn shàng bān, wǒ gēn nǐ yī qǐ qù.",
+        "vi": "Không khó lắm. Tám giờ sáng mai vào làm, mình đi cùng bạn."
       },
       {
         "speaker": "minh",
@@ -1987,15 +1987,15 @@
       },
       {
         "speaker": "minh",
-        "zh": "找到了！不过我做错事了：我说明天八点开会，不对，是九点。",
-        "pinyin": "Zhǎo dào le! Bù guò wǒ zuò cuò shì le: wǒ shuō míng tiān bā diǎn kāi huì, bù duì, shì jiǔ diǎn.",
-        "vi": "Tìm thấy rồi! Nhưng mình làm sai việc rồi: mình nói ngày mai tám giờ họp, không đúng, là chín giờ."
+        "zh": "找到了！你看，我写错了：明天八点开会，不对，是九点。",
+        "pinyin": "Zhǎo dào le! Nǐ kàn, wǒ xiě cuò le: míng tiān bā diǎn kāi huì, bù duì, shì jiǔ diǎn.",
+        "vi": "Tìm thấy rồi! Bạn xem, mình ghi sai rồi: ngày mai tám giờ họp, không đúng, là chín giờ."
       },
       {
         "speaker": "xiaowang",
-        "zh": "没什么，我哥哥告诉他了。",
-        "pinyin": "Méi shén me, wǒ gē ge gào su tā le.",
-        "vi": "Không có gì, anh trai mình đã nói với người ấy rồi."
+        "zh": "没什么，我来写：明天九点开会。",
+        "pinyin": "Méi shén me, wǒ lái xiě: míng tiān jiǔ diǎn kāi huì.",
+        "vi": "Không có gì, để mình viết lại: ngày mai chín giờ họp."
       },
       {
         "speaker": "minh",
@@ -2028,7 +2028,7 @@
         "speaker": "xiaowang",
         "zh": "阿明，下个星期我们要考试了。你准备好了吗？",
         "pinyin": "Ā Míng, xià ge xīng qī wǒ men yào kǎo shì le. Nǐ zhǔn bèi hǎo le ma?",
-        "vi": "Minh, tuần sau chúng ta sắp thi rồi. Bạn chuẩn bị xong chưa?"
+        "vi": "A Minh, tuần sau chúng ta sắp thi rồi. Bạn chuẩn bị xong chưa?"
       },
       {
         "speaker": "minh",
@@ -2115,7 +2115,7 @@
         "speaker": "xiaowang",
         "zh": "阿明，我们到机场了！你的飞机几点飞？",
         "pinyin": "Ā Míng, wǒ men dào jī chǎng le! Nǐ de fēi jī jǐ diǎn fēi?",
-        "vi": "Minh, chúng ta đến sân bay rồi! Máy bay của bạn mấy giờ bay?"
+        "vi": "A Minh, chúng ta đến sân bay rồi! Máy bay của bạn mấy giờ bay?"
       },
       {
         "speaker": "minh",
@@ -2127,37 +2127,37 @@
         "speaker": "li-laoshi",
         "zh": "阿明，你在北京学了很多汉语，你的汉语很好。到了上海，也要常常说汉语。",
         "pinyin": "Ā Míng, nǐ zài Běi jīng xué le hěn duō Hàn yǔ, nǐ de Hàn yǔ hěn hǎo. Dào le Shàng hǎi, yě yào cháng cháng shuō Hàn yǔ.",
-        "vi": "Minh, bạn đã học được rất nhiều tiếng Trung ở Bắc Kinh, tiếng Trung của bạn rất tốt. Đến Thượng Hải cũng phải thường xuyên nói tiếng Trung."
+        "vi": "A Minh, em đã học được rất nhiều tiếng Trung ở Bắc Kinh, tiếng Trung của em rất tốt. Đến Thượng Hải em cũng phải thường xuyên nói tiếng Trung."
       },
       {
         "speaker": "minh",
         "zh": "好的，李老师。您教我的汉语，我都记得。",
         "pinyin": "Hǎo de, Lǐ lǎo shī. Nín jiāo wǒ de Hàn yǔ, wǒ dōu jì de.",
-        "vi": "Vâng ạ, thầy Lý. Tiếng Trung thầy dạy mình, mình đều nhớ."
+        "vi": "Vâng ạ, thầy Lý. Tiếng Trung thầy dạy em, em đều nhớ."
       },
       {
         "speaker": "zhang-ayi",
         "zh": "阿明，这些水果给你，在飞机上吃吧。",
         "pinyin": "Ā Míng, zhè xiē shuǐ guǒ gěi nǐ, zài fēi jī shàng chī ba.",
-        "vi": "Minh, chỗ trái cây này cho cháu, ăn trên máy bay nhé."
+        "vi": "A Minh, chỗ trái cây này cho cháu, ăn trên máy bay nhé."
       },
       {
         "speaker": "minh",
         "zh": "谢谢张阿姨！我不会忘记您的商店，也不会忘记北京。",
-        "pinyin": "Xiè xie Zhāng ā yí! Wǒ bú huì wàng jì nín de shāng diàn, yě bú huì wàng jì Běi jīng.",
+        "pinyin": "Xiè xie Zhāng ā yí! Wǒ bù huì wàng jì nín de shāng diàn, yě bù huì wàng jì Běi jīng.",
         "vi": "Cháu cảm ơn dì Trương! Cháu sẽ không quên tiệm của dì, cũng sẽ không quên Bắc Kinh."
       },
       {
         "speaker": "xiaowang",
-        "zh": "对了，你的书在地上！别忘了。",
-        "pinyin": "Duì le, nǐ de shū zài dì shàng! Bié wàng le.",
-        "vi": "À này, sách của bạn ở dưới đất kìa! Đừng quên."
+        "zh": "对了，你的机票在地上！别忘了。",
+        "pinyin": "Duì le, nǐ de jī piào zài dì shàng! Bié wàng le.",
+        "vi": "À này, vé máy bay của bạn rơi dưới đất kìa! Đừng quên."
       },
       {
         "speaker": "minh",
-        "zh": "谢谢！还有，这本书是你的，我还你。",
-        "pinyin": "Xiè xie! Hái yǒu, zhè běn shū shì nǐ de, wǒ huán nǐ.",
-        "vi": "Cảm ơn! Với lại, quyển sách này là của bạn, mình trả bạn."
+        "zh": "谢谢！还有，这本书是你的，我今天还你。",
+        "pinyin": "Xiè xie! Hái yǒu, zhè běn shū shì nǐ de, wǒ jīn tiān huán nǐ.",
+        "vi": "Cảm ơn! Với lại, quyển sách này là của bạn, hôm nay mình trả lại."
       },
       {
         "speaker": "xiaowang",
@@ -2175,7 +2175,7 @@
         "speaker": "li-laoshi",
         "zh": "好了，时间到了，快去吧。一会儿你就要上飞机了。",
         "pinyin": "Hǎo le, shí jiān dào le, kuài qù ba. Yī huìr nǐ jiù yào shàng fēi jī le.",
-        "vi": "Thôi nào, đến giờ rồi, đi nhanh đi. Lát nữa bạn phải lên máy bay rồi."
+        "vi": "Thôi nào, đến giờ rồi, em đi nhanh đi. Lát nữa em phải lên máy bay rồi."
       },
       {
         "speaker": "minh",
@@ -2187,7 +2187,7 @@
         "speaker": "xiaowang",
         "zh": "再见，阿明！到了上海，别忘了给我们打电话。",
         "pinyin": "Zài jiàn, Ā Míng! Dào le Shàng hǎi, bié wàng le gěi wǒ men dǎ diàn huà.",
-        "vi": "Tạm biệt Minh! Đến Thượng Hải đừng quên gọi điện cho bọn mình."
+        "vi": "Tạm biệt A Minh! Đến Thượng Hải đừng quên gọi điện cho bọn mình."
       }
     ],
     "properNouns": ["大兴国际机场", "北京", "上海", "故宫", "长城"]
