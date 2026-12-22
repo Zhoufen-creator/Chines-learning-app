@@ -2104,5 +2104,92 @@
       }
     ],
     "properNouns": ["五道口"]
+  },
+  {
+    "id": "h1-d25",
+    "episode": 25,
+    "title": "Tạm biệt Bắc Kinh",
+    "characters": ["minh", "xiaowang", "li-laoshi", "zhang-ayi"],
+    "lines": [
+      {
+        "speaker": "xiaowang",
+        "zh": "阿明，我们到机场了！你的飞机几点飞？",
+        "pinyin": "Ā Míng, wǒ men dào jī chǎng le! Nǐ de fēi jī jǐ diǎn fēi?",
+        "vi": "Minh, chúng ta đến sân bay rồi! Máy bay của bạn mấy giờ bay?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "下午三点。你们都来送我，我很高兴。",
+        "pinyin": "Xià wǔ sān diǎn. Nǐ men dōu lái sòng wǒ, wǒ hěn gāo xìng.",
+        "vi": "Ba giờ chiều. Mọi người đều đến tiễn mình, mình rất vui."
+      },
+      {
+        "speaker": "li-laoshi",
+        "zh": "阿明，你在北京学了很多汉语，你的汉语很好。到了上海，也要常常说汉语。",
+        "pinyin": "Ā Míng, nǐ zài Běi jīng xué le hěn duō Hàn yǔ, nǐ de Hàn yǔ hěn hǎo. Dào le Shàng hǎi, yě yào cháng cháng shuō Hàn yǔ.",
+        "vi": "Minh, bạn đã học được rất nhiều tiếng Trung ở Bắc Kinh, tiếng Trung của bạn rất tốt. Đến Thượng Hải cũng phải thường xuyên nói tiếng Trung."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好的，李老师。您教我的汉语，我都记得。",
+        "pinyin": "Hǎo de, Lǐ lǎo shī. Nín jiāo wǒ de Hàn yǔ, wǒ dōu jì de.",
+        "vi": "Vâng ạ, thầy Lý. Tiếng Trung thầy dạy mình, mình đều nhớ."
+      },
+      {
+        "speaker": "zhang-ayi",
+        "zh": "阿明，这些水果给你，在飞机上吃吧。",
+        "pinyin": "Ā Míng, zhè xiē shuǐ guǒ gěi nǐ, zài fēi jī shàng chī ba.",
+        "vi": "Minh, chỗ trái cây này cho cháu, ăn trên máy bay nhé."
+      },
+      {
+        "speaker": "minh",
+        "zh": "谢谢张阿姨！我不会忘记您的商店，也不会忘记北京。",
+        "pinyin": "Xiè xie Zhāng ā yí! Wǒ bú huì wàng jì nín de shāng diàn, yě bú huì wàng jì Běi jīng.",
+        "vi": "Cháu cảm ơn dì Trương! Cháu sẽ không quên tiệm của dì, cũng sẽ không quên Bắc Kinh."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "对了，你的书在地上！别忘了。",
+        "pinyin": "Duì le, nǐ de shū zài dì shàng! Bié wàng le.",
+        "vi": "À này, sách của bạn ở dưới đất kìa! Đừng quên."
+      },
+      {
+        "speaker": "minh",
+        "zh": "谢谢！还有，这本书是你的，我还你。",
+        "pinyin": "Xiè xie! Hái yǒu, zhè běn shū shì nǐ de, wǒ huán nǐ.",
+        "vi": "Cảm ơn! Với lại, quyển sách này là của bạn, mình trả bạn."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "好。你马上要走了，我们在北京等你回来。",
+        "pinyin": "Hǎo. Nǐ mǎ shàng yào zǒu le, wǒ men zài Běi jīng děng nǐ huí lái.",
+        "vi": "Ừ. Bạn sắp đi rồi, bọn mình ở Bắc Kinh đợi bạn quay lại."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我会回来的。到时候，我们再去故宫和长城吧。",
+        "pinyin": "Wǒ huì huí lái de. Dào shí hou, wǒ men zài qù Gù gōng hé Cháng chéng ba.",
+        "vi": "Mình sẽ quay lại. Đến lúc đó, chúng ta lại đi Cố Cung và Vạn Lý Trường Thành nhé."
+      },
+      {
+        "speaker": "li-laoshi",
+        "zh": "好了，时间到了，快去吧。一会儿你就要上飞机了。",
+        "pinyin": "Hǎo le, shí jiān dào le, kuài qù ba. Yī huìr nǐ jiù yào shàng fēi jī le.",
+        "vi": "Thôi nào, đến giờ rồi, đi nhanh đi. Lát nữa bạn phải lên máy bay rồi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "再见，李老师！再见，张阿姨！再见，小王！",
+        "pinyin": "Zài jiàn, Lǐ lǎo shī! Zài jiàn, Zhāng ā yí! Zài jiàn, Xiǎo Wáng!",
+        "vi": "Tạm biệt thầy Lý! Tạm biệt dì Trương! Tạm biệt Tiểu Vương!"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "再见，阿明！到了上海，别忘了给我们打电话。",
+        "pinyin": "Zài jiàn, Ā Míng! Dào le Shàng hǎi, bié wàng le gěi wǒ men dǎ diàn huà.",
+        "vi": "Tạm biệt Minh! Đến Thượng Hải đừng quên gọi điện cho bọn mình."
+      }
+    ],
+    "properNouns": ["大兴国际机场", "北京", "上海", "故宫", "长城"]
   }
 ]

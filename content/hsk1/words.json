@@ -8187,5 +8187,262 @@
     },
     "mnemonic": "页 vốn là hình cái đầu, nay chỉ trang giấy: lật trang là lật \"mặt\" của sách.",
     "reviewed": false
+  },
+  {
+    "id": "h1-0107",
+    "hanzi": "飞机",
+    "pinyin": "fēi jī",
+    "tones": [1, 1],
+    "hanViet": "phi cơ",
+    "meaningVi": ["máy bay"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "飞机很大。",
+      "pinyin": "Fēi jī hěn dà.",
+      "vi": "Máy bay rất lớn."
+    },
+    "emoji": "✈️",
+    "mnemonic": "飞 là hình chim vỗ cánh, 机 là máy: cái máy biết bay chính là máy bay.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0162",
+    "hanzi": "机场",
+    "pinyin": "jī chǎng",
+    "tones": [1, 3],
+    "hanViet": "cơ trường",
+    "meaningVi": ["sân bay"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我们在机场等他。",
+      "pinyin": "Wǒ men zài jī chǎng děng tā.",
+      "vi": "Chúng tôi chờ anh ấy ở sân bay."
+    },
+    "mnemonic": "机 (máy bay) + 场 (bãi đất rộng): bãi đất cho máy bay lên xuống.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0163",
+    "hanzi": "机票",
+    "pinyin": "jī piào",
+    "tones": [1, 4],
+    "hanViet": "cơ phiếu",
+    "meaningVi": ["vé máy bay"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我的机票在这儿，你看。",
+      "pinyin": "Wǒ de jī piào zài zhèr, nǐ kàn.",
+      "vi": "Vé máy bay của tôi ở đây, bạn xem."
+    },
+    "emoji": "🎫",
+    "mnemonic": "机 (máy bay) + 票 (vé): tấm vé để lên máy bay.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0106",
+    "hanzi": "飞",
+    "pinyin": "fēi",
+    "tones": [1],
+    "hanViet": "phi",
+    "meaningVi": ["bay"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "飞机在天上飞。",
+      "pinyin": "Fēi jī zài tiān shàng fēi.",
+      "vi": "Máy bay bay trên trời."
+    },
+    "mnemonic": "飞 giống đôi cánh đang vỗ: bay lên trời.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0153",
+    "hanzi": "还",
+    "pinyin": "huán",
+    "tones": [2],
+    "hanViet": "hoàn",
+    "meaningVi": ["trả lại", "hoàn lại"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "这本书我明天还你。",
+      "pinyin": "Zhè běn shū wǒ míng tiān huán nǐ.",
+      "vi": "Quyển sách này mai tôi trả bạn."
+    },
+    "mnemonic": "还 có bộ 辶 (đi): mượn đồ thì phải đi trả lại. Đọc huán là trả, đọc hái là vẫn còn.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0069",
+    "hanzi": "地",
+    "pinyin": "dì",
+    "tones": [4],
+    "hanViet": "địa",
+    "meaningVi": ["đất", "mặt đất"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "书在地上。",
+      "pinyin": "Shū zài dì shàng.",
+      "vi": "Sách ở trên mặt đất."
+    },
+    "mnemonic": "地 có bộ 土 (đất) bên trái: chữ này chỉ mặt đất.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0352",
+    "hanzi": "送",
+    "pinyin": "sòng",
+    "tones": [4],
+    "hanViet": "tống",
+    "meaningVi": ["tiễn", "đưa", "tặng"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我去机场送朋友。",
+      "pinyin": "Wǒ qù jī chǎng sòng péng you.",
+      "vi": "Tôi ra sân bay tiễn bạn."
+    },
+    "mnemonic": "Bộ 辶 (đi) trong 送: đi cùng người ta một đoạn đường để tiễn.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0068",
+    "hanzi": "等",
+    "pinyin": "děng",
+    "tones": [3],
+    "hanViet": "đẳng",
+    "meaningVi": ["đợi", "chờ"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "请你在这儿等我。",
+      "pinyin": "Qǐng nǐ zài zhèr děng wǒ.",
+      "vi": "Mời bạn đợi tôi ở đây."
+    },
+    "mnemonic": "等 có bộ 竹 (tre) và 寺 (chùa): ngồi chờ lâu như người ngồi dưới mái tre bên chùa.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0226",
+    "hanzi": "马上",
+    "pinyin": "mǎ shàng",
+    "tones": [3, 4],
+    "hanViet": "mã thượng",
+    "meaningVi": ["ngay lập tức", "sắp"],
+    "pos": "Adv",
+    "level": 1,
+    "example": {
+      "zh": "你等一下，我马上来。",
+      "pinyin": "Nǐ děng yī xià, wǒ mǎ shàng lái.",
+      "vi": "Bạn đợi chút, tôi đến ngay."
+    },
+    "mnemonic": "马 (ngựa) + 上 (lên): vừa leo lên lưng ngựa là đi ngay, tức là lập tức.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0159",
+    "hanzi": "回去",
+    "pinyin": "huí qù",
+    "tones": [2, 4],
+    "hanViet": "hồi khứ",
+    "meaningVi": ["về (đi về)", "quay về"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "太晚了，我们回去吧。",
+      "pinyin": "Tài wǎn le, wǒ men huí qù ba.",
+      "vi": "Muộn quá rồi, chúng ta về thôi."
+    },
+    "mnemonic": "回 (về) + 去 (đi): đi về phía nơi mình xuất phát.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0158",
+    "hanzi": "回来",
+    "pinyin": "huí lái",
+    "tones": [2, 2],
+    "hanViet": "hồi lai",
+    "meaningVi": ["quay lại", "trở về"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "他明天回来。",
+      "pinyin": "Tā míng tiān huí lái.",
+      "vi": "Mai anh ấy trở về."
+    },
+    "mnemonic": "回 (về) + 来 (đến): quay lại chỗ người nói đang đứng.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0377",
+    "hanzi": "忘",
+    "pinyin": "wàng",
+    "tones": [4],
+    "hanViet": "vong",
+    "meaningVi": ["quên"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我忘了他的名字。",
+      "pinyin": "Wǒ wàng le tā de míng zi.",
+      "vi": "Tôi quên tên anh ấy rồi."
+    },
+    "mnemonic": "忘 = 亡 (mất) + 心 (tim): thứ mất khỏi lòng thì bị quên.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0378",
+    "hanzi": "忘记",
+    "pinyin": "wàng jì",
+    "tones": [4, 4],
+    "hanViet": "vong ký",
+    "meaningVi": ["quên", "quên mất"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "别忘记你的机票。",
+      "pinyin": "Bié wàng jì nǐ de jī piào.",
+      "vi": "Đừng quên vé máy bay của bạn."
+    },
+    "mnemonic": "忘 (quên) + 记 (nhớ): không còn ghi nhớ nữa, tức là quên mất.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0167",
+    "hanzi": "记得",
+    "pinyin": "jì de",
+    "tones": [4, 0],
+    "hanViet": "ký đắc",
+    "meaningVi": ["nhớ", "còn nhớ"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "你还记得我吗？",
+      "pinyin": "Nǐ hái jì de wǒ ma?",
+      "vi": "Bạn còn nhớ tôi không?"
+    },
+    "mnemonic": "记 (ghi nhớ) + 得 (được): ghi nhớ được, tức là còn nhớ.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0432",
+    "hanzi": "一会儿",
+    "pinyin": "yī huìr",
+    "tones": [1, 4],
+    "hanViet": "nhất hội nhi",
+    "meaningVi": ["một lát", "một chốc"],
+    "pos": "Adv",
+    "level": 1,
+    "example": {
+      "zh": "我一会儿就回来。",
+      "pinyin": "Wǒ yī huìr jiù huí lái.",
+      "vi": "Một lát nữa tôi sẽ quay lại."
+    },
+    "mnemonic": "一 (một) + 会 (lúc, dịp) + 儿: khoảng thời gian rất ngắn.",
+    "reviewed": false
   }
 ]

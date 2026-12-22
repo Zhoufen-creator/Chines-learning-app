@@ -867,5 +867,36 @@
       "记住 / 准备好 / 听到: động từ + 住, 好, 到 báo kết quả của hành động: 我记住了 (đã nhớ chắc), 你准备好了吗 (đã chuẩn bị xong chưa), 我没听到 (chưa nghe thấy). 再 + động từ + 一次 nghĩa là làm thêm một lần nữa: 再读一次.",
       "去电影院看电影吧: đi đến nơi rồi làm việc gì: 去 + nơi + động từ; 吧 cuối câu để rủ rê hoặc đề nghị: 我们去电影院看电影吧."
     ]
+  },
+  {
+    "id": "h1-l25",
+    "level": 1,
+    "order": 25,
+    "title": "Tạm biệt Bắc Kinh",
+    "topic": "Chia tay và lên đường",
+    "mapStop": "大兴国际机场",
+    "wordIds": [
+      "h1-0107",
+      "h1-0162",
+      "h1-0163",
+      "h1-0106",
+      "h1-0153",
+      "h1-0069",
+      "h1-0352",
+      "h1-0068",
+      "h1-0226",
+      "h1-0159",
+      "h1-0158",
+      "h1-0377",
+      "h1-0378",
+      "h1-0167",
+      "h1-0432"
+    ],
+    "dialogueId": "h1-d25",
+    "grammarNotes": [
+      "记得 / 忘记 / 别忘了: 记得 là còn nhớ, 忘记 và 忘 là quên; lời dặn thường là 别忘记 + tân ngữ hoặc 别忘了: 别忘记你的机票. Phủ định của 记得 là 不记得.",
+      "回来 / 回去: 回来 là quay về phía người nói, 回去 là quay về phía xa người nói: 我一定会回来的, 我们回去吧. 一会儿 là một lát, 马上 là ngay lập tức: 你等一会儿, 我马上来.",
+      "还 đọc huán nghĩa là trả lại, khác với 还 đọc hái nghĩa là vẫn, còn: 这本书是你的, 我还你. 送 + người nghĩa là tiễn ai đó: 我们去机场送你."
+    ]
   }
 ]
