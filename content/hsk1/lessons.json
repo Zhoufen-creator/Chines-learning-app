@@ -836,5 +836,36 @@
       "来到 / 回到 / 找到: 到 sau động từ báo kết quả đã đến nơi hoặc đã tìm được: 我们来到国贸了, 我找到手机了.",
       "没事儿 / 没什么: đáp lại lời xin lỗi hoặc lời hỏi thăm với nghĩa không sao, không có gì: 没事儿, 没什么. 最后 nghĩa là cuối cùng: 最后我们回到学校."
     ]
+  },
+  {
+    "id": "h1-l24",
+    "level": 1,
+    "order": 24,
+    "title": "Kỳ thi và buổi chiếu phim",
+    "topic": "Thi cử và giải trí",
+    "mapStop": "五道口",
+    "wordIds": [
+      "h1-0197",
+      "h1-0196",
+      "h1-0364",
+      "h1-0166",
+      "h1-0168",
+      "h1-0307",
+      "h1-0066",
+      "h1-0151",
+      "h1-0350",
+      "h1-0486",
+      "h1-0087",
+      "h1-0088",
+      "h1-0083",
+      "h1-0489",
+      "h1-0426"
+    ],
+    "dialogueId": "h1-d24",
+    "grammarNotes": [
+      "认真地听 / 地: 地 (de) đặt sau tính từ để làm trạng ngữ, đứng trước động từ: 她认真地听, 他认真地写字. Động từ 说话 đã chứa tân ngữ nên không thêm tân ngữ nữa: 别说话.",
+      "记住 / 准备好 / 听到: động từ + 住, 好, 到 báo kết quả của hành động: 我记住了 (đã nhớ chắc), 你准备好了吗 (đã chuẩn bị xong chưa), 我没听到 (chưa nghe thấy). 再 + động từ + 一次 nghĩa là làm thêm một lần nữa: 再读一次.",
+      "去电影院看电影吧: đi đến nơi rồi làm việc gì: 去 + nơi + động từ; 吧 cuối câu để rủ rê hoặc đề nghị: 我们去电影院看电影吧."
+    ]
   }
 ]

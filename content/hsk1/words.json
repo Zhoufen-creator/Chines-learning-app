@@ -7940,5 +7940,252 @@
     },
     "mnemonic": "回 là hình vòng xoáy trong vòng: đi một vòng rồi quay về.",
     "reviewed": false
+  },
+  {
+    "id": "h1-0197",
+    "hanzi": "考试",
+    "pinyin": "kǎo shì",
+    "tones": [3, 4],
+    "hanViet": "khảo thí",
+    "meaningVi": ["thi", "kỳ thi"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "明天我们有考试。",
+      "pinyin": "Míng tiān wǒ men yǒu kǎo shì.",
+      "vi": "Ngày mai chúng mình có kỳ thi."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0196",
+    "hanzi": "考",
+    "pinyin": "kǎo",
+    "tones": [3],
+    "hanViet": "khảo",
+    "meaningVi": ["thi", "kiểm tra"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我们明天考汉语。",
+      "pinyin": "Wǒ men míng tiān kǎo Hàn yǔ.",
+      "vi": "Ngày mai chúng mình thi tiếng Trung."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0364",
+    "hanzi": "听写",
+    "pinyin": "tīng xiě",
+    "tones": [1, 3],
+    "hanViet": "thính tả",
+    "meaningVi": ["nghe viết", "chính tả"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "今天上课，我们听写汉字。",
+      "pinyin": "Jīn tiān shàng kè, wǒ men tīng xiě Hàn zì.",
+      "vi": "Hôm nay trong giờ học, chúng mình nghe viết chữ Hán."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0166",
+    "hanzi": "记",
+    "pinyin": "jì",
+    "tones": [4],
+    "hanViet": "ký",
+    "meaningVi": ["nhớ", "ghi nhớ"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我记不住这个字。",
+      "pinyin": "Wǒ jì bu zhù zhè ge zì.",
+      "vi": "Mình không nhớ nổi chữ này."
+    },
+    "mnemonic": "记 gồm bộ 讠 (lời nói) và 己 (bản thân): tự nhắc lời cho mình để ghi nhớ.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0168",
+    "hanzi": "记住",
+    "pinyin": "jì zhù",
+    "tones": [4, 4],
+    "hanViet": "ký trú",
+    "meaningVi": ["nhớ kỹ", "nhớ được"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "你记住我的电话了吗？",
+      "pinyin": "Nǐ jì zhù wǒ de diàn huà le ma?",
+      "vi": "Bạn nhớ số điện thoại của mình chưa?"
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0307",
+    "hanzi": "认真",
+    "pinyin": "rèn zhēn",
+    "tones": [4, 1],
+    "hanViet": "nhận chân",
+    "meaningVi": ["chăm chú", "nghiêm túc"],
+    "pos": "Adj",
+    "level": 1,
+    "example": {
+      "zh": "他学习很认真。",
+      "pinyin": "Tā xué xí hěn rèn zhēn.",
+      "vi": "Anh ấy học rất chăm chú."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0066",
+    "hanzi": "地",
+    "pinyin": "de",
+    "tones": [0],
+    "hanViet": "địa",
+    "meaningVi": ["(trợ từ đặt sau trạng ngữ, trước động từ)"],
+    "pos": "Aux",
+    "level": 1,
+    "example": {
+      "zh": "她认真地听老师说话。",
+      "pinyin": "Tā rèn zhēn de tīng lǎo shī shuō huà.",
+      "vi": "Cô ấy chăm chú nghe thầy cô nói."
+    },
+    "mnemonic": "Chữ 地 đọc de ở đây nối trạng ngữ với động từ: \"chăm chú + de + nghe\". Cũng là chữ trong 地方, 地图.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0151",
+    "hanzi": "话",
+    "pinyin": "huà",
+    "tones": [4],
+    "hanViet": "thoại",
+    "meaningVi": ["lời nói", "câu chuyện"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "老师的话我记住了。",
+      "pinyin": "Lǎo shī de huà wǒ jì zhù le.",
+      "vi": "Lời thầy cô nói mình nhớ rồi."
+    },
+    "mnemonic": "话 gồm bộ 讠 (lời nói) và 舌 (cái lưỡi): lời nói thốt ra từ lưỡi.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0350",
+    "hanzi": "说话",
+    "pinyin": "shuō huà",
+    "tones": [1, 4],
+    "hanViet": "thuyết thoại",
+    "meaningVi": ["nói chuyện", "nói"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "上课的时候别说话。",
+      "pinyin": "Shàng kè de shí hou bié shuō huà.",
+      "vi": "Lúc đang học đừng nói chuyện."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0486",
+    "hanzi": "准备",
+    "pinyin": "zhǔn bèi",
+    "tones": [3, 4],
+    "hanViet": "chuẩn bị",
+    "meaningVi": ["chuẩn bị"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我在准备明天的课。",
+      "pinyin": "Wǒ zài zhǔn bèi míng tiān de kè.",
+      "vi": "Mình đang chuẩn bị bài cho ngày mai."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0087",
+    "hanzi": "动",
+    "pinyin": "dòng",
+    "tones": [4],
+    "hanViet": "động",
+    "meaningVi": ["động đậy", "di chuyển"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "别动，我在写字。",
+      "pinyin": "Bié dòng, wǒ zài xiě zì.",
+      "vi": "Đừng cử động, mình đang viết chữ."
+    },
+    "mnemonic": "动 gồm 云 và 力: có sức lực (力) thì mới cử động được.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0088",
+    "hanzi": "动作",
+    "pinyin": "dòng zuò",
+    "tones": [4, 4],
+    "hanViet": "động tác",
+    "meaningVi": ["động tác", "hành động"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "他的动作很快。",
+      "pinyin": "Tā de dòng zuò hěn kuài.",
+      "vi": "Động tác của anh ấy rất nhanh."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0083",
+    "hanzi": "电影院",
+    "pinyin": "diàn yǐng yuàn",
+    "tones": [4, 3, 4],
+    "hanViet": "điện ảnh viện",
+    "meaningVi": ["rạp chiếu phim"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我们在电影院看电影。",
+      "pinyin": "Wǒ men zài diàn yǐng yuàn kàn diàn yǐng.",
+      "vi": "Chúng mình xem phim ở rạp chiếu phim."
+    },
+    "emoji": "🎬",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0489",
+    "hanzi": "子",
+    "pinyin": "zi",
+    "tones": [0],
+    "hanViet": "tử",
+    "meaningVi": ["(hậu tố danh từ, đọc nhẹ)", "con"],
+    "pos": "Suffix",
+    "level": 1,
+    "example": {
+      "zh": "桌子上有一本书。",
+      "pinyin": "Zhuō zi shàng yǒu yī běn shū.",
+      "vi": "Trên bàn có một quyển sách."
+    },
+    "mnemonic": "子 vốn là hình đứa trẻ giang tay: nghĩa gốc là \"con\", về sau thành hậu tố như 桌子, 本子.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0426",
+    "hanzi": "页",
+    "pinyin": "yè",
+    "tones": [4],
+    "hanViet": "hiệt",
+    "meaningVi": ["trang (sách)"],
+    "pos": "M",
+    "level": 1,
+    "example": {
+      "zh": "请看第三页。",
+      "pinyin": "Qǐng kàn dì sān yè.",
+      "vi": "Mời xem trang thứ ba."
+    },
+    "mnemonic": "页 vốn là hình cái đầu, nay chỉ trang giấy: lật trang là lật \"mặt\" của sách.",
+    "reviewed": false
   }
 ]

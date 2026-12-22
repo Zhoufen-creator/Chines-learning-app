@@ -2017,5 +2017,92 @@
       }
     ],
     "properNouns": ["国贸"]
+  },
+  {
+    "id": "h1-d24",
+    "episode": 24,
+    "title": "Kỳ thi và buổi chiếu phim",
+    "characters": ["minh", "xiaowang"],
+    "lines": [
+      {
+        "speaker": "xiaowang",
+        "zh": "阿明，下个星期我们要考试了。你准备好了吗？",
+        "pinyin": "Ā Míng, xià ge xīng qī wǒ men yào kǎo shì le. Nǐ zhǔn bèi hǎo le ma?",
+        "vi": "Minh, tuần sau chúng ta sắp thi rồi. Bạn chuẩn bị xong chưa?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "还没有。前几天我去工作，没有时间学习。听写很难，汉字我常常写错。",
+        "pinyin": "Hái méi yǒu. Qián jǐ tiān wǒ qù gōng zuò, méi yǒu shí jiān xué xí. Tīng xiě hěn nán, Hàn zì wǒ cháng cháng xiě cuò.",
+        "vi": "Chưa. Mấy hôm trước mình đi làm nên không có thời gian học. Nghe viết rất khó, chữ Hán mình hay viết sai."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "那我们今天晚上去五道口的图书馆，一起准备吧。",
+        "pinyin": "Nà wǒ men jīn tiān wǎn shang qù Wǔ dào kǒu de tú shū guǎn, yī qǐ zhǔn bèi ba.",
+        "vi": "Vậy tối nay chúng ta đến thư viện ở Ngũ Đạo Khẩu, cùng chuẩn bị nhé."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好。我先记住这一页的汉字，你读，我写，好不好？",
+        "pinyin": "Hǎo. Wǒ xiān jì zhù zhè yī yè de Hàn zì, nǐ dú, wǒ xiě, hǎo bu hǎo?",
+        "vi": "Được. Mình nhớ trước các chữ Hán ở trang này, bạn đọc, mình viết, được không?"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "好。你要认真地听，别看书。",
+        "pinyin": "Hǎo. Nǐ yào rèn zhēn de tīng, bié kàn shū.",
+        "vi": "Được. Bạn phải chăm chú nghe, đừng nhìn sách."
+      },
+      {
+        "speaker": "minh",
+        "zh": "这个字我没听到，请你再读一次。",
+        "pinyin": "Zhè ge zì wǒ méi tīng dào, qǐng nǐ zài dú yī cì.",
+        "vi": "Chữ này mình không nghe thấy, nhờ bạn đọc lại một lần nữa."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "好，这次你听到了吗？",
+        "pinyin": "Hǎo, zhè cì nǐ tīng dào le ma?",
+        "vi": "Được, lần này bạn nghe thấy chưa?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "听到了，我写对了！这些汉字我都记住了。",
+        "pinyin": "Tīng dào le, wǒ xiě duì le! Zhè xiē Hàn zì wǒ dōu jì zhù le.",
+        "vi": "Nghe thấy rồi, mình viết đúng rồi! Những chữ Hán này mình đều nhớ rồi."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "你今天很认真。休息一下，我们去电影院看电影吧？",
+        "pinyin": "Nǐ jīn tiān hěn rèn zhēn. Xiū xi yī xià, wǒ men qù diàn yǐng yuàn kàn diàn yǐng ba?",
+        "vi": "Hôm nay bạn rất chăm chú. Nghỉ một chút, chúng ta đi rạp xem phim nhé?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "看什么电影？我想看动作电影。",
+        "pinyin": "Kàn shén me diàn yǐng? Wǒ xiǎng kàn dòng zuò diàn yǐng.",
+        "vi": "Xem phim gì? Mình muốn xem phim hành động."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "好！那个电影的动作非常好看，我也很想看。",
+        "pinyin": "Hǎo! Nà ge diàn yǐng de dòng zuò fēi cháng hǎo kàn, wǒ yě hěn xiǎng kàn.",
+        "vi": "Được chứ! Các pha hành động của phim đó rất hay, mình cũng rất muốn xem."
+      },
+      {
+        "speaker": "minh",
+        "zh": "太好了！今天谢谢你帮我，电影票我来买。",
+        "pinyin": "Tài hǎo le! Jīn tiān xiè xie nǐ bāng wǒ, diàn yǐng piào wǒ lái mǎi.",
+        "vi": "Tuyệt quá! Hôm nay cảm ơn bạn đã giúp mình, vé phim để mình mua."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "不客气。走吧，我们快一点儿！",
+        "pinyin": "Bù kè qi. Zǒu ba, wǒ men kuài yī diǎnr!",
+        "vi": "Đừng khách sáo. Đi thôi, chúng ta nhanh một chút!"
+      }
+    ],
+    "properNouns": ["五道口"]
   }
 ]
