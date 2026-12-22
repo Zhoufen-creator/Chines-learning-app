@@ -1,4 +1,9 @@
-import { expect, type APIRequestContext, type Page } from '@playwright/test';
+import {
+  expect,
+  type APIRequestContext,
+  type Locator,
+  type Page,
+} from '@playwright/test';
 import { vi } from '../../../src/i18n/vi';
 import { getSpokenUtterances } from './speechMock';
 
@@ -36,6 +41,10 @@ const listenPickText = vi.games['listen-pick'];
 const toneText = vi.games.tone;
 const fillText = vi.games.fill;
 const buildText = vi.games.build;
+const matchText = vi.games.match;
+const hanvietText = vi.games.hanviet;
+const flashcardText = vi.games.flashcard;
+const feedbackText = vi.gameCommon.feedback;
 
 let contentCache: Promise<ContentFile> | null = null;
 
@@ -257,11 +266,13 @@ function orderPieces(
  * Puts the pieces of the build question on screen in the right order: finds
  * the original sentence in the content by its Vietnamese meaning, drops its
  * punctuation and clicks the bank pieces so that they spell it. Does not press
- * "Kiểm tra".
+ * "Kiểm tra". With `wrong` the pieces are placed in an order that spells a
+ * different text.
  */
 export async function placeBuildPieces(
   page: Page,
   sentences: readonly ContentSentence[],
+  options: { wrong?: boolean } = {},
 ): Promise<void> {
   const section = page.getByRole('region', { name: buildText.title });
   const bank = section.getByRole('group', { name: buildText.bankLabel });
@@ -274,13 +285,26 @@ export async function placeBuildPieces(
   );
 
   let order: number[] | null = null;
+  let target = '';
   for (const sentence of sentences) {
     if (sentence.vi !== meaning) continue;
-    order = orderPieces(pieces, sentence.zh.replace(PUNCTUATION_OR_SPACE, ''));
+    target = sentence.zh.replace(PUNCTUATION_OR_SPACE, '');
+    order = orderPieces(pieces, target);
     if (order !== null) break;
   }
   if (order === null) {
     throw new Error(`No content sentence is spelled by ${pieces.join(' ')}`);
+  }
+  if (options.wrong === true) {
+    const spell = (o: readonly number[]): string =>
+      o.map((i) => pieces[i] as string).join('');
+    const reversed = [...order].reverse();
+    const rotated = [...order.slice(1), ...order.slice(0, 1)];
+    const other = [reversed, rotated].find((o) => spell(o) !== target);
+    if (other === undefined) {
+      throw new Error(`Cannot misplace the pieces of "${target}"`);
+    }
+    order = other;
   }
 
   for (const [position, index] of order.entries()) {
@@ -293,4 +317,210 @@ export async function placeBuildPieces(
   }
 }
 
-export { buildText, fillText, listenPickText, toneText };
+/**
+ * Plays the match question on screen. Every hanzi is paired with the first
+ * meaning of its word. With `withMistakes` it first makes wrong pairs (waiting
+ * for each to clear) that together touch every word, so the round counts as
+ * wrong; the round is then finished with the right pairs.
+ */
+export async function solveMatch(
+  page: Page,
+  words: ReadonlyMap<string, ContentWord>,
+  options: { withMistakes?: boolean } = {},
+): Promise<void> {
+  const section = page.getByRole('region', {
+    name: matchText.title,
+    exact: true,
+  });
+  const lefts = section
+    .getByRole('group', { name: matchText.hanziColumn, exact: true })
+    .getByRole('button');
+  const rights = section
+    .getByRole('group', { name: matchText.meaningColumn, exact: true })
+    .getByRole('button');
+  const hanzi = await lefts.locator('span[lang="zh-Hans"]').allTextContents();
+  const meanings = (await rights.allTextContents()).map((m) => m.trim());
+  const count = hanzi.length;
+  expect(count).toBeGreaterThanOrEqual(2);
+  expect(meanings).toHaveLength(count);
+
+  const rightOf = hanzi.map((h) => {
+    const meaning = words.get(h)?.meaningVi[0];
+    if (meaning === undefined) throw new Error(`${h} is not a lesson word`);
+    const index = meanings.indexOf(meaning.trim());
+    if (index < 0) {
+      throw new Error(`No meaning button "${meaning}" for ${h}`);
+    }
+    return index;
+  });
+
+  if (options.withMistakes === true) {
+    // Left a with the meaning of word a+1: even lefts and odd rights are all
+    // touched, so every word of the round has a wrong attempt.
+    for (let a = 0; a < count; a += 2) {
+      const right = rights.nth(rightOf[(a + 1) % count] as number);
+      await lefts.nth(a).click();
+      await right.click();
+      await expect(right).toContainText(matchText.wrongLabel);
+      await expect(right).toHaveAttribute('aria-pressed', 'false');
+      await expect(lefts.nth(a)).toHaveAttribute('aria-pressed', 'false');
+    }
+  }
+
+  for (let i = 0; i < count; i++) {
+    await lefts.nth(i).click();
+    await rights.nth(rightOf[i] as number).click();
+    // The last pair ends the round, which may leave the screen at once.
+    if (i < count - 1) {
+      await expect(lefts.nth(i)).toHaveAttribute('aria-disabled', 'true');
+    }
+  }
+}
+
+/**
+ * Key that picks the right choice of the Hán Việt question on screen: the
+ * position (1-4) of the choice whose text is the first meaning of the word.
+ */
+export async function hanvietAnswerKey(
+  page: Page,
+  words: ReadonlyMap<string, ContentWord>,
+): Promise<string> {
+  const section = page.getByRole('region', {
+    name: hanvietText.title,
+    exact: true,
+  });
+  const hanzi = (
+    (await section.locator('span[lang="zh-Hans"]').textContent()) ?? ''
+  ).trim();
+  const meaning = words.get(hanzi)?.meaningVi[0];
+  if (meaning === undefined) {
+    throw new Error(`${hanzi} is not a word of the lesson`);
+  }
+  const choices = (
+    await section
+      .getByRole('group', { name: hanvietText.choicesLabel, exact: true })
+      .getByRole('button')
+      .allTextContents()
+  ).map((c) => c.trim().replace(/^\d/, '').trim());
+  const index = choices.indexOf(meaning.trim());
+  if (index < 0) {
+    throw new Error(
+      `Meaning "${meaning}" of ${hanzi} is not among ${choices.join(', ')}`,
+    );
+  }
+  return String(index + 1);
+}
+
+/** A game the dispatcher below can recognise and answer. */
+export type GameName =
+  'flashcard' | 'match' | 'hanviet' | 'fill' | 'build' | 'listen-pick' | 'tone';
+
+/** What `answerCurrentQuestion` needs to know about the content. */
+export interface AnswerContext {
+  /** Words of the lesson, keyed by hanzi. */
+  words: ReadonlyMap<string, ContentWord>;
+  /** Sentences the fill and build questions quote. */
+  sentences: readonly ContentSentence[];
+  /** Utterances heard so far; updated as listening questions are answered. */
+  spoken: { count: number };
+}
+
+/** Another key than `key`, to answer on purpose with a wrong choice. */
+function otherKey(key: string): string {
+  return key === '1' ? '2' : '1';
+}
+
+/**
+ * Detects which game is on screen, answers it right (or wrong) and, for the
+ * games with a feedback bar, checks the feedback and continues. Flashcards are
+ * graded Nhớ (or Quên) and match is played to its end. Returns the game.
+ */
+export async function answerCurrentQuestion(
+  page: Page,
+  context: AnswerContext,
+  mode: 'right' | 'wrong' = 'right',
+): Promise<GameName> {
+  const region = (name: string): Locator =>
+    page.getByRole('region', { name, exact: true });
+  const flip = page.getByRole('button', { name: flashcardText.flip });
+  const games: [GameName, Locator][] = [
+    ['flashcard', flip],
+    ['match', region(matchText.title)],
+    ['hanviet', region(hanvietText.title)],
+    ['fill', region(fillText.title)],
+    ['build', region(buildText.title)],
+    ['listen-pick', region(listenPickText.title)],
+    ['tone', region(toneText.title)],
+  ];
+  await expect(
+    games.map(([, locator]) => locator).reduce((a, b) => a.or(b)),
+  ).toBeVisible();
+  let game: GameName | null = null;
+  for (const [name, locator] of games) {
+    if (await locator.isVisible()) {
+      game = name;
+      break;
+    }
+  }
+  if (game === null) throw new Error('No game is on screen');
+  const right = mode === 'right';
+
+  if (game === 'flashcard') {
+    const grade = page.getByRole('button', {
+      name: right ? flashcardText.grades.good : flashcardText.grades.again,
+      exact: true,
+    });
+    await page.keyboard.press('Space');
+    await expect(grade).toBeVisible();
+    await page.keyboard.press(right ? '3' : '1');
+    return game;
+  }
+  if (game === 'match') {
+    await solveMatch(page, context.words, { withMistakes: !right });
+    return game;
+  }
+
+  if (game === 'hanviet') {
+    const key = await hanvietAnswerKey(page, context.words);
+    await page.keyboard.press(right ? key : otherKey(key));
+  } else if (game === 'fill') {
+    const key = await fillAnswerKey(page, context.sentences);
+    await page.keyboard.press(right ? key : otherKey(key));
+  } else if (game === 'build') {
+    await placeBuildPieces(page, context.sentences, { wrong: !right });
+    await region(buildText.title)
+      .getByRole('button', { name: buildText.check })
+      .click();
+  } else {
+    // Listening games speak the word as soon as the question appears.
+    const heard = await waitForNewUtterance(page, context.spoken.count);
+    context.spoken.count = heard.count;
+    const key =
+      game === 'listen-pick'
+        ? await listenPickAnswerKey(page, heard.text)
+        : await toneAnswerKey(page, heard.text, context.words);
+    await page.keyboard.press(right ? key : otherKey(key));
+  }
+
+  await expect(
+    page.getByRole('button', { name: feedbackText.continue }),
+  ).toBeVisible();
+  await expect(
+    page.getByText(right ? feedbackText.correct : feedbackText.incorrect, {
+      exact: true,
+    }),
+  ).toBeVisible();
+  context.spoken.count = (await getSpokenUtterances(page)).length;
+  await page.keyboard.press('Enter');
+  return game;
+}
+
+export {
+  buildText,
+  fillText,
+  flashcardText,
+  hanvietText,
+  listenPickText,
+  matchText,
+  toneText,
+};
