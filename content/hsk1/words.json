@@ -4443,5 +4443,332 @@
       "vi": "Ngày mai tôi đi, được không?"
     },
     "reviewed": false
+  },
+  {
+    "id": "h1-0340",
+    "hanzi": "手机",
+    "pinyin": "shǒu jī",
+    "tones": [3, 1],
+    "hanViet": "thủ cơ",
+    "meaningVi": ["điện thoại di động", "di động"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我的手机很新。",
+      "pinyin": "Wǒ de shǒu jī hěn xīn.",
+      "vi": "Điện thoại của tôi rất mới."
+    },
+    "emoji": "📱",
+    "mnemonic": "手 (tay) + 机 (máy): cái máy cầm trong tay là điện thoại di động.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0078",
+    "hanzi": "电话",
+    "pinyin": "diàn huà",
+    "tones": [4, 4],
+    "hanViet": "điện thoại",
+    "meaningVi": ["điện thoại", "cuộc gọi"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "你的电话在哪儿？",
+      "pinyin": "Nǐ de diàn huà zài nǎr?",
+      "vi": "Điện thoại của bạn ở đâu?"
+    },
+    "emoji": "☎️",
+    "mnemonic": "电 (điện) + 话 (lời nói): lời nói đi qua điện là điện thoại.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0058",
+    "hanzi": "打电话",
+    "pinyin": "dǎ diàn huà",
+    "tones": [3, 4, 4],
+    "hanViet": "đả điện thoại",
+    "meaningVi": ["gọi điện thoại", "gọi điện"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我想给妈妈打电话。",
+      "pinyin": "Wǒ xiǎng gěi mā ma dǎ diàn huà.",
+      "vi": "Tôi muốn gọi điện cho mẹ."
+    },
+    "mnemonic": "打电话 là \"đánh\" điện thoại: dùng 给 + người để nói gọi cho ai, như 给妈妈打电话.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0079",
+    "hanzi": "电脑",
+    "pinyin": "diàn nǎo",
+    "tones": [4, 3],
+    "hanViet": "điện não",
+    "meaningVi": ["máy tính", "máy vi tính"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我的电脑不快。",
+      "pinyin": "Wǒ de diàn nǎo bú kuài.",
+      "vi": "Máy tính của tôi không nhanh."
+    },
+    "emoji": "💻",
+    "mnemonic": "电 (điện) + 脑 (não): bộ não chạy bằng điện là máy tính.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0081",
+    "hanzi": "电视机",
+    "pinyin": "diàn shì jī",
+    "tones": [4, 4, 1],
+    "hanViet": "điện thị cơ",
+    "meaningVi": ["ti vi", "máy truyền hình"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "家里有一个电视机。",
+      "pinyin": "Jiā li yǒu yī gè diàn shì jī.",
+      "vi": "Trong nhà có một cái ti vi."
+    },
+    "emoji": "📺",
+    "mnemonic": "电 (điện) + 视 (nhìn) + 机 (máy): cái máy chạy điện để nhìn là ti vi.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0077",
+    "hanzi": "电",
+    "pinyin": "diàn",
+    "tones": [4],
+    "hanViet": "điện",
+    "meaningVi": ["điện", "có điện, pin"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "手机没电了。",
+      "pinyin": "Shǒu jī méi diàn le.",
+      "vi": "Điện thoại hết pin rồi."
+    },
+    "mnemonic": "电 có bộ 雨 (mưa) ở trên: tia chớp xẹt ra khi trời mưa, tức là điện.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0440",
+    "hanzi": "用",
+    "pinyin": "yòng",
+    "tones": [4],
+    "hanViet": "dụng",
+    "meaningVi": ["dùng", "sử dụng"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我用手机看书。",
+      "pinyin": "Wǒ yòng shǒu jī kàn shū.",
+      "vi": "Tôi dùng điện thoại để đọc sách."
+    },
+    "mnemonic": "用 giống một cái thùng có các nét ngang: có thể mang ra dùng, đọc là \"dụng\" như trong \"sử dụng\".",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0446",
+    "hanzi": "有用",
+    "pinyin": "yǒu yòng",
+    "tones": [3, 4],
+    "hanViet": "hữu dụng",
+    "meaningVi": ["hữu ích", "có ích"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "这个本子很有用。",
+      "pinyin": "Zhè ge běn zi hěn yǒu yòng.",
+      "vi": "Quyển vở này rất hữu ích."
+    },
+    "mnemonic": "有 (có) + 用 (dùng): có thể dùng được thì là hữu dụng.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0033",
+    "hanzi": "不用",
+    "pinyin": "bù yòng",
+    "tones": [4, 4],
+    "hanViet": "bất dụng",
+    "meaningVi": ["không cần", "khỏi phải"],
+    "pos": "Adv",
+    "level": 1,
+    "example": {
+      "zh": "你不用买，我有。",
+      "pinyin": "Nǐ bú yòng mǎi, wǒ yǒu.",
+      "vi": "Bạn không cần mua, tôi có rồi."
+    },
+    "mnemonic": "不 (không) + 用 (dùng): không phải dùng đến, tức là không cần.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0059",
+    "hanzi": "打开",
+    "pinyin": "dǎ kāi",
+    "tones": [3, 1],
+    "hanViet": "đả khai",
+    "meaningVi": ["mở ra", "bật lên"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我打开电视看电影。",
+      "pinyin": "Wǒ dǎ kāi diàn shì kàn diàn yǐng.",
+      "vi": "Tôi bật ti vi xem phim."
+    },
+    "mnemonic": "打 (làm) + 开 (mở): làm cho mở ra. 开 là bổ ngữ kết quả cho biết đã mở.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0188",
+    "hanzi": "开",
+    "pinyin": "kāi",
+    "tones": [1],
+    "hanViet": "khai",
+    "meaningVi": ["mở", "bật", "lái (xe)"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我想开电视。",
+      "pinyin": "Wǒ xiǎng kāi diàn shì.",
+      "vi": "Tôi muốn bật ti vi."
+    },
+    "mnemonic": "开 là cánh cửa 门 được hai tay đẩy ra: mở ra.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0125",
+    "hanzi": "关",
+    "pinyin": "guān",
+    "tones": [1],
+    "hanViet": "quan",
+    "meaningVi": ["đóng", "tắt"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我关电视了。",
+      "pinyin": "Wǒ guān diàn shì le.",
+      "vi": "Tôi tắt ti vi rồi."
+    },
+    "mnemonic": "关 là then cài chắn cánh cửa: đóng lại. Đọc \"quan\" như trong \"hải quan\".",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0126",
+    "hanzi": "关上",
+    "pinyin": "guān shang",
+    "tones": [1, 0],
+    "hanViet": "quan thượng",
+    "meaningVi": ["đóng lại", "đóng vào"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "你关上电脑吧。",
+      "pinyin": "Nǐ guān shang diàn nǎo ba.",
+      "vi": "Bạn tắt máy tính đi."
+    },
+    "mnemonic": "关 (đóng) + 上 (lên, vào): đóng cho khít lại.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0249",
+    "hanzi": "拿",
+    "pinyin": "ná",
+    "tones": [2],
+    "hanViet": "nã",
+    "meaningVi": ["cầm", "lấy", "mang"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我拿一个杯子。",
+      "pinyin": "Wǒ ná yī gè bēi zi.",
+      "vi": "Tôi lấy một cái cốc."
+    },
+    "mnemonic": "拿 có bộ 手 (tay) ở dưới: dùng tay cầm lấy vật.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0103",
+    "hanzi": "放",
+    "pinyin": "fàng",
+    "tones": [4],
+    "hanViet": "phóng",
+    "meaningVi": ["đặt", "để", "thả"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "手机放在家里。",
+      "pinyin": "Shǒu jī fàng zài jiā li.",
+      "vi": "Điện thoại để ở nhà."
+    },
+    "mnemonic": "放 có bộ 攵 (tay cầm roi): buông tay ra, thả và đặt vật xuống.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0013",
+    "hanzi": "帮",
+    "pinyin": "bāng",
+    "tones": [1],
+    "hanViet": "bang",
+    "meaningVi": ["giúp", "giúp đỡ"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我帮你买。",
+      "pinyin": "Wǒ bāng nǐ mǎi.",
+      "vi": "Tôi mua giúp bạn."
+    },
+    "mnemonic": "帮 có 巾 (tấm vải) ở dưới: nhiều người cùng nâng đỡ nhau là giúp.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0014",
+    "hanzi": "帮忙",
+    "pinyin": "bāng máng",
+    "tones": [1, 2],
+    "hanViet": "bang mang",
+    "meaningVi": ["giúp đỡ", "giúp một tay"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "他很忙，我想帮忙。",
+      "pinyin": "Tā hěn máng, wǒ xiǎng bāng máng.",
+      "vi": "Anh ấy rất bận, tôi muốn giúp một tay."
+    },
+    "mnemonic": "帮忙 là giúp lúc người ta 忙 (bận): 帮 (giúp) + 忙 (bận).",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0117",
+    "hanzi": "告诉",
+    "pinyin": "gào su",
+    "tones": [4, 0],
+    "hanViet": "cáo tố",
+    "meaningVi": ["nói cho biết", "bảo"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我告诉爸爸，明天我回家。",
+      "pinyin": "Wǒ gào su bà ba, míng tiān wǒ huí jiā.",
+      "vi": "Tôi nói với bố là ngày mai tôi về nhà."
+    },
+    "mnemonic": "告 (báo) + 诉 (kể): kể cho người khác biết. Cả hai chữ đều có bộ 讠 hoặc liên quan lời nói.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0056",
+    "hanzi": "打",
+    "pinyin": "dǎ",
+    "tones": [3],
+    "hanViet": "đả",
+    "meaningVi": ["đánh", "gọi (điện)", "chơi (bóng)"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "他们在打球。",
+      "pinyin": "Tā men zài dǎ qiú.",
+      "vi": "Họ đang chơi bóng."
+    },
+    "mnemonic": "打 có bộ 扌 (tay): dùng tay đánh, đập.",
+    "reviewed": false
   }
 ]

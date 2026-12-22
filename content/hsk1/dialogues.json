@@ -1066,5 +1066,92 @@
       }
     ],
     "properNouns": ["王府井"]
+  },
+  {
+    "id": "h1-d13",
+    "episode": 13,
+    "title": "Điện thoại mới",
+    "characters": ["minh", "xiaowang"],
+    "lines": [
+      {
+        "speaker": "xiaowang",
+        "zh": "阿明，这是中关村。手机、电脑、电视机都很多。",
+        "pinyin": "Ā Míng, zhè shì Zhōng guān cūn. Shǒu jī, diàn nǎo, diàn shì jī dōu hěn duō.",
+        "vi": "A Minh, đây là Trung Quan Thôn. Điện thoại, máy tính, ti vi đều rất nhiều."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我的手机很老了，常常没电。我想买一个新的。",
+        "pinyin": "Wǒ de shǒu jī hěn lǎo le, cháng cháng méi diàn. Wǒ xiǎng mǎi yī gè xīn de.",
+        "vi": "Điện thoại của mình cũ lắm rồi, hay hết pin. Mình muốn mua một cái mới."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "我帮你看看。这个很好用，也不太贵。",
+        "pinyin": "Wǒ bāng nǐ kàn kan. Zhè ge hěn hǎo yòng, yě bú tài guì.",
+        "vi": "Mình giúp bạn xem. Cái này rất dễ dùng, cũng không đắt lắm."
+      },
+      {
+        "speaker": "minh",
+        "zh": "给我看看，好吗？",
+        "pinyin": "Gěi wǒ kàn kan, hǎo ma?",
+        "vi": "Cho mình xem thử, được không?"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "好，你拿这个。看，打开很快。",
+        "pinyin": "Hǎo, nǐ ná zhè ge. Kàn, dǎ kāi hěn kuài.",
+        "vi": "Được, bạn cầm cái này. Nhìn này, bật lên rất nhanh."
+      },
+      {
+        "speaker": "minh",
+        "zh": "真的！我要这个手机。你告诉我怎么用，好吗？",
+        "pinyin": "Zhēn de! Wǒ yào zhè ge shǒu jī. Nǐ gào su wǒ zěn me yòng, hǎo ma?",
+        "vi": "Thật đấy! Mình lấy cái điện thoại này. Bạn chỉ mình cách dùng nhé?"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "不难。我打开给你看。你看，打电话用这个。",
+        "pinyin": "Bù nán. Wǒ dǎ kāi gěi nǐ kàn. Nǐ kàn, dǎ diàn huà yòng zhè ge.",
+        "vi": "Không khó đâu. Mình bật lên cho bạn xem. Nhìn này, gọi điện thì dùng cái này."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我明白了！我也想买一个电脑。",
+        "pinyin": "Wǒ míng bai le! Wǒ yě xiǎng mǎi yī gè diàn nǎo.",
+        "vi": "Mình hiểu rồi! Mình cũng muốn mua một cái máy tính."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "你是学生，不用买太贵的。这个电脑不大，很有用。",
+        "pinyin": "Nǐ shì xué sheng, bú yòng mǎi tài guì de. Zhè ge diàn nǎo bú dà, hěn yǒu yòng.",
+        "vi": "Bạn là sinh viên, không cần mua cái quá đắt. Cái máy tính này không to, rất hữu ích."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好，我买这个。现在我想给妈妈打电话。",
+        "pinyin": "Hǎo, wǒ mǎi zhè ge. Xiàn zài wǒ xiǎng gěi mā ma dǎ diàn huà.",
+        "vi": "Được, mình mua cái này. Bây giờ mình muốn gọi điện cho mẹ."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "好，你告诉妈妈，你有新手机了。",
+        "pinyin": "Hǎo, nǐ gào su mā ma, nǐ yǒu xīn shǒu jī le.",
+        "vi": "Được, bạn nói với mẹ là bạn có điện thoại mới rồi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "谢谢你帮忙！今天我很高兴。",
+        "pinyin": "Xiè xie nǐ bāng máng! Jīn tiān wǒ hěn gāo xìng.",
+        "vi": "Cảm ơn bạn đã giúp! Hôm nay mình vui lắm."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "不客气，我们是朋友。",
+        "pinyin": "Bú kè qi, wǒ men shì péng you.",
+        "vi": "Không có gì, chúng ta là bạn mà."
+      }
+    ],
+    "properNouns": ["中关村"]
   }
 ]

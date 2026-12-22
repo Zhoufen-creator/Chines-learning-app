@@ -454,5 +454,40 @@
       "太 + tính từ + 了 diễn tả mức quá: 太贵了！ Hỏi có hay không bằng 有……吗: 有别的吗？ Hỏi ý kiến bằng 行吗: 这个十八块，行吗？ Trả lời 行 nghĩa là được.",
       "给 + người + vật nghĩa là đưa cho ai: 给您一百块. 找 + người + tiền nghĩa là thối tiền cho ai: 我找你八十二块. 想买 + một + lượng từ + danh từ: 我想买一个新钱包."
     ]
+  },
+  {
+    "id": "h1-l13",
+    "level": 1,
+    "order": 13,
+    "title": "Điện thoại mới",
+    "topic": "Đồ điện và nhờ giúp đỡ",
+    "mapStop": "中关村",
+    "wordIds": [
+      "h1-0340",
+      "h1-0078",
+      "h1-0058",
+      "h1-0079",
+      "h1-0081",
+      "h1-0077",
+      "h1-0440",
+      "h1-0446",
+      "h1-0033",
+      "h1-0059",
+      "h1-0188",
+      "h1-0125",
+      "h1-0126",
+      "h1-0249",
+      "h1-0103",
+      "h1-0013",
+      "h1-0014",
+      "h1-0117",
+      "h1-0056"
+    ],
+    "dialogueId": "h1-d13",
+    "grammarNotes": [
+      "给 + người + 打电话 nghĩa là gọi điện cho ai: 我给妈妈打电话. 帮 + người + động từ nghĩa là giúp ai làm gì: 我帮你看看. Hỏi nhờ vả bằng 好吗: 给我看看，好吗？",
+      "不用 + động từ nghĩa là không cần làm gì: 你不用买太贵的. Động từ lặp lại 看看 nghĩa là xem thử một chút. 打开 và 关上 là động từ + bổ ngữ kết quả: mở ra, đóng lại.",
+      "告诉 + người + nội dung nghĩa là nói cho ai biết: 你告诉妈妈，你有新手机了. 了 cuối câu báo sự thay đổi hoặc việc đã xảy ra: 我的手机很老了, 我明白了."
+    ]
   }
 ]
