@@ -1,0 +1,171 @@
+import { useCallback, useEffect, useRef, useState } from 'react';
+import { vi } from '../../i18n/vi';
+import type { FlashcardQuestion } from '../../lib/session/types';
+import { SRS_RATING, type SrsRating } from '../../lib/srs';
+import type { GameProps } from '../types';
+
+const t = vi.games.flashcard;
+
+interface GradeOption {
+  readonly key: string;
+  readonly rating: SrsRating;
+  readonly label: string;
+}
+
+const GRADES: readonly GradeOption[] = [
+  { key: '1', rating: SRS_RATING.Again, label: t.grades.again },
+  { key: '2', rating: SRS_RATING.Hard, label: t.grades.hard },
+  { key: '3', rating: SRS_RATING.Good, label: t.grades.good },
+  { key: '4', rating: SRS_RATING.Easy, label: t.grades.easy },
+];
+
+function isTypingTarget(target: EventTarget | null): boolean {
+  if (!(target instanceof HTMLElement)) return false;
+  const tag = target.tagName;
+  return (
+    tag === 'INPUT' ||
+    tag === 'TEXTAREA' ||
+    tag === 'SELECT' ||
+    target.isContentEditable
+  );
+}
+
+function FlashcardCard({
+  word,
+  onAnswer,
+}: GameProps<FlashcardQuestion>): React.JSX.Element {
+  const [flipped, setFlipped] = useState(false);
+  // Ref so a fast double input cannot grade the same card twice.
+  const answered = useRef(false);
+  const onAnswerRef = useRef(onAnswer);
+  useEffect(() => {
+    onAnswerRef.current = onAnswer;
+  }, [onAnswer]);
+
+  const grade = useCallback((rating: SrsRating) => {
+    if (answered.current) return;
+    answered.current = true;
+    onAnswerRef.current({
+      correct: rating !== SRS_RATING.Again,
+      rating,
+    });
+  }, []);
+
+  useEffect(() => {
+    function onKeyDown(event: KeyboardEvent): void {
+      if (event.repeat || event.defaultPrevented) return;
+      if (event.ctrlKey || event.metaKey || event.altKey) return;
+      if (isTypingTarget(event.target)) return;
+
+      if (!flipped) {
+        if (event.key === ' ' || event.key === 'Enter') {
+          event.preventDefault();
+          setFlipped(true);
+        }
+        return;
+      }
+      const option = GRADES.find((g) => g.key === event.key);
+      if (option) {
+        event.preventDefault();
+        grade(option.rating);
+      }
+    }
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [flipped, grade]);
+
+  return (
+    <section
+      aria-label={t.title}
+      className="mx-auto flex max-w-md flex-col gap-4 rounded-2xl border border-slate-200 bg-white p-6 text-center shadow-sm"
+    >
+      <div className="flex flex-col items-center gap-2">
+        {word.emoji ? (
+          <span className="text-5xl" aria-hidden="true">
+            {word.emoji}
+          </span>
+        ) : null}
+        <p lang="zh-Hans" className="text-6xl font-semibold">
+          {word.hanzi}
+        </p>
+      </div>
+
+      <div aria-live="polite" className="flex flex-col gap-3 text-left">
+        {flipped ? (
+          <dl className="flex flex-col gap-2">
+            <div>
+              <dt className="text-sm text-slate-500">{t.pinyinLabel}</dt>
+              <dd className="text-2xl">{word.pinyin}</dd>
+            </div>
+            {word.hanViet ? (
+              <div>
+                <dt className="text-sm text-slate-500">{t.hanVietLabel}</dt>
+                <dd>{word.hanViet}</dd>
+              </div>
+            ) : null}
+            <div>
+              <dt className="text-sm text-slate-500">{t.meaningLabel}</dt>
+              <dd>{word.meaningVi.join('; ')}</dd>
+            </div>
+            <div>
+              <dt className="text-sm text-slate-500">{t.exampleLabel}</dt>
+              <dd>
+                <span lang="zh-Hans" className="block text-lg">
+                  {word.example.zh}
+                </span>
+                <span className="block text-sm">{word.example.pinyin}</span>
+                <span className="block text-sm text-slate-600">
+                  {word.example.vi}
+                </span>
+              </dd>
+            </div>
+            {word.mnemonic ? (
+              <div>
+                <dt className="text-sm text-slate-500">{t.mnemonicLabel}</dt>
+                <dd>{word.mnemonic}</dd>
+              </div>
+            ) : null}
+          </dl>
+        ) : null}
+      </div>
+
+      {flipped ? (
+        <div
+          role="group"
+          aria-label={t.gradeGroupLabel}
+          className="grid grid-cols-4 gap-2"
+        >
+          {GRADES.map((option) => (
+            <button
+              key={option.key}
+              type="button"
+              onClick={() => grade(option.rating)}
+              className="rounded-lg border border-slate-300 px-2 py-2 font-medium hover:bg-slate-100"
+            >
+              {option.label}
+            </button>
+          ))}
+          <p className="col-span-4 text-xs text-slate-500">{t.gradeHint}</p>
+        </div>
+      ) : (
+        <div className="flex flex-col items-center gap-2">
+          <button
+            type="button"
+            onClick={() => setFlipped(true)}
+            className="rounded-lg bg-slate-900 px-4 py-2 font-medium text-white"
+          >
+            {t.flip}
+          </button>
+          <p className="text-xs text-slate-500">{t.flipHint}</p>
+        </div>
+      )}
+    </section>
+  );
+}
+
+/** Self-graded flashcard; state resets whenever the question changes. */
+export default function Flashcard(
+  props: GameProps<FlashcardQuestion>,
+): React.JSX.Element {
+  return <FlashcardCard key={props.question.id} {...props} />;
+}
