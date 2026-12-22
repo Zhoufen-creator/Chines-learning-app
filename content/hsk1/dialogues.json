@@ -1153,5 +1153,86 @@
       }
     ],
     "properNouns": ["中关村"]
+  },
+  {
+    "id": "h1-d14",
+    "episode": 14,
+    "title": "Bữa tối ở nhà hàng",
+    "characters": ["minh", "xiaowang", "zhang-ayi"],
+    "lines": [
+      {
+        "speaker": "minh",
+        "zh": "小王，今天晚上我请你吃饭。我们去前门大街的饭店，好吗？",
+        "pinyin": "Xiǎo Wáng, jīn tiān wǎn shang wǒ qǐng nǐ chī fàn. Wǒ men qù Qián mén dà jiē de fàn diàn, hǎo ma?",
+        "vi": "Tiểu Vương, tối nay mình mời bạn ăn cơm. Chúng mình đến nhà hàng ở phố Tiền Môn nhé?"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "好！谢谢你。你买了新手机，还请我吃饭！",
+        "pinyin": "Hǎo! Xiè xie nǐ. Nǐ mǎi le xīn shǒu jī, hái qǐng wǒ chī fàn!",
+        "vi": "Được! Cảm ơn bạn. Bạn mua điện thoại mới, còn mời mình ăn cơm nữa!"
+      },
+      {
+        "speaker": "minh",
+        "zh": "我们进去吧。你看，张阿姨也在饭店！",
+        "pinyin": "Wǒ men jìn qù ba. Nǐ kàn, Zhāng āyí yě zài fàn diàn!",
+        "vi": "Chúng mình vào trong đi. Bạn nhìn kìa, dì Trương cũng ở nhà hàng này!"
+      },
+      {
+        "speaker": "zhang-ayi",
+        "zh": "阿明，小王，你们好！请坐。你们能跟我一起吃饭吗？",
+        "pinyin": "Ā Míng, Xiǎo Wáng, nǐ men hǎo! Qǐng zuò. Nǐ men néng gēn wǒ yī qǐ chī fàn ma?",
+        "vi": "A Minh, Tiểu Vương, chào hai cháu! Mời ngồi. Hai cháu ăn cơm cùng dì được không?"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "好，谢谢张阿姨。我们坐下吧。",
+        "pinyin": "Hǎo, xiè xie Zhāng āyí. Wǒ men zuò xia ba.",
+        "vi": "Được ạ, cảm ơn dì Trương. Chúng ta ngồi xuống đi."
+      },
+      {
+        "speaker": "zhang-ayi",
+        "zh": "这个饭店的菜很好吃。你们想吃什么？",
+        "pinyin": "Zhè ge fàn diàn de cài hěn hǎo chī. Nǐ men xiǎng chī shén me?",
+        "vi": "Món ở nhà hàng này rất ngon. Hai cháu muốn ăn gì?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "我不知道。张阿姨，这个饭店还有什么菜？",
+        "pinyin": "Wǒ bù zhī dào. Zhāng āyí, zhè ge fàn diàn hái yǒu shén me cài?",
+        "vi": "Cháu không biết. Dì Trương, nhà hàng này còn món gì ạ?"
+      },
+      {
+        "speaker": "zhang-ayi",
+        "zh": "有肉，有鸡蛋，还有面条儿。你们要米饭还是面条儿？",
+        "pinyin": "Yǒu ròu, yǒu jī dàn, hái yǒu miàn tiáor. Nǐ men yào mǐ fàn hái shi miàn tiáor?",
+        "vi": "Có thịt, có trứng, còn có mì nữa. Hai cháu lấy cơm hay mì?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "我要米饭和肉。小王，你呢？",
+        "pinyin": "Wǒ yào mǐ fàn hé ròu. Xiǎo Wáng, nǐ ne?",
+        "vi": "Cháu lấy cơm và thịt. Tiểu Vương, còn bạn?"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "我吃面条儿，再要一个鸡蛋。",
+        "pinyin": "Wǒ chī miàn tiáor, zài yào yī gè jī dàn.",
+        "vi": "Mình ăn mì, lấy thêm một quả trứng."
+      },
+      {
+        "speaker": "zhang-ayi",
+        "zh": "好。你们先坐，我就去叫小姐。",
+        "pinyin": "Hǎo. Nǐ men xiān zuò, wǒ jiù qù jiào xiǎo jiě.",
+        "vi": "Được. Hai cháu cứ ngồi trước, dì đi gọi cô phục vụ ngay."
+      },
+      {
+        "speaker": "minh",
+        "zh": "谢谢您！今天我们三个人一起吃饭，真好！",
+        "pinyin": "Xiè xie nín! Jīn tiān wǒ men sān gè rén yī qǐ chī fàn, zhēn hǎo!",
+        "vi": "Cảm ơn dì! Hôm nay ba người chúng ta cùng ăn cơm, thật vui!"
+      }
+    ],
+    "properNouns": ["前门大街"]
   }
 ]

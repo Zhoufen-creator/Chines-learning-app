@@ -489,5 +489,43 @@
       "不用 + động từ nghĩa là không cần làm gì: 你不用买太贵的. Động từ lặp lại 看看 nghĩa là xem thử một chút. 打开 và 关上 là động từ + bổ ngữ kết quả: mở ra, đóng lại.",
       "告诉 + người + nội dung nghĩa là nói cho ai biết: 你告诉妈妈，你有新手机了. 了 cuối câu báo sự thay đổi hoặc việc đã xảy ra: 我的手机很老了, 我明白了."
     ]
+  },
+  {
+    "id": "h1-l14",
+    "level": 1,
+    "order": 14,
+    "title": "Bữa tối ở nhà hàng",
+    "topic": "Nhà hàng",
+    "mapStop": "前门大街",
+    "wordIds": [
+      "h1-0100",
+      "h1-0403",
+      "h1-0398",
+      "h1-0296",
+      "h1-0300",
+      "h1-0298",
+      "h1-0498",
+      "h1-0499",
+      "h1-0182",
+      "h1-0183",
+      "h1-0184",
+      "h1-0133",
+      "h1-0134",
+      "h1-0438",
+      "h1-0433",
+      "h1-0270",
+      "h1-0160",
+      "h1-0186",
+      "h1-0132",
+      "h1-0122",
+      "h1-0453",
+      "h1-0397"
+    ],
+    "dialogueId": "h1-d14",
+    "grammarNotes": [
+      "请 + người + động từ nghĩa là mời ai làm gì: 我请你吃饭. 能 + động từ hỏi xem có thể hoặc được phép không: 你们能跟我一起吃饭吗？ 跟 + người + 一起 + động từ nghĩa là cùng ai làm gì.",
+      "还是 dùng để hỏi chọn một trong hai: 你们要米饭还是面条儿？ 还有 nghĩa là còn có, 还 nghĩa là còn, thêm nữa: 这个饭店还有什么菜？ 你买了新手机，还请我吃饭！",
+      "先 + động từ nghĩa là làm trước: 你们先坐. 就 đặt trước động từ nghĩa là làm ngay: 我就去叫小姐. 再 + động từ nghĩa là làm thêm, làm lại: 再要一个鸡蛋. 请坐 là câu mời lịch sự, 坐下 là ngồi xuống."
+    ]
   }
 ]

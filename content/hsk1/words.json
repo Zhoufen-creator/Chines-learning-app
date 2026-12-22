@@ -4770,5 +4770,369 @@
     },
     "mnemonic": "打 có bộ 扌 (tay): dùng tay đánh, đập.",
     "reviewed": false
+  },
+  {
+    "id": "h1-0100",
+    "hanzi": "饭店",
+    "pinyin": "fàn diàn",
+    "tones": [4, 4],
+    "hanViet": "phạn điếm",
+    "meaningVi": ["nhà hàng", "quán cơm"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我们晚上去饭店吃饭。",
+      "pinyin": "Wǒ men wǎn shang qù fàn diàn chī fàn.",
+      "vi": "Buổi tối chúng tôi đi nhà hàng ăn cơm."
+    },
+    "emoji": "🍽️",
+    "mnemonic": "饭 (cơm) + 店 (tiệm): tiệm bán cơm là nhà hàng.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0403",
+    "hanzi": "小姐",
+    "pinyin": "xiǎo jiě",
+    "tones": [3, 3],
+    "hanViet": "tiểu thư",
+    "meaningVi": ["cô", "cô gái", "tiểu thư"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "小姐，请问你叫什么名字？",
+      "pinyin": "Xiǎo jiě, qǐng wèn nǐ jiào shén me míng zi?",
+      "vi": "Thưa cô, xin hỏi cô tên là gì?"
+    },
+    "mnemonic": "小 (nhỏ, trẻ) + 姐 (chị, bộ 女): cách gọi lịch sự một cô gái trẻ.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0398",
+    "hanzi": "先生",
+    "pinyin": "xiān sheng",
+    "tones": [1, 0],
+    "hanViet": "tiên sinh",
+    "meaningVi": ["ông", "ngài", "thầy"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "他是我们的先生。",
+      "pinyin": "Tā shì wǒ men de xiān sheng.",
+      "vi": "Ông ấy là thầy của chúng tôi."
+    },
+    "mnemonic": "先 (trước) + 生 (sinh ra): người sinh ra trước, người đi trước nên được kính trọng.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0296",
+    "hanzi": "请",
+    "pinyin": "qǐng",
+    "tones": [3],
+    "hanViet": "thỉnh",
+    "meaningVi": ["mời", "xin", "làm ơn"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "请你喝茶。",
+      "pinyin": "Qǐng nǐ hē chá.",
+      "vi": "Mời bạn uống trà."
+    },
+    "mnemonic": "请 có bộ 讠 (lời nói) + 青: dùng lời nhã nhặn để mời.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0300",
+    "hanzi": "请坐",
+    "pinyin": "qǐng zuò",
+    "tones": [3, 4],
+    "hanViet": "thỉnh tọa",
+    "meaningVi": ["mời ngồi"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "老师，请坐。",
+      "pinyin": "Lǎo shī, qǐng zuò.",
+      "vi": "Thưa thầy, mời thầy ngồi."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0298",
+    "hanzi": "请进",
+    "pinyin": "qǐng jìn",
+    "tones": [3, 4],
+    "hanViet": "thỉnh tiến",
+    "meaningVi": ["mời vào"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "张阿姨，请进。",
+      "pinyin": "Zhāng āyí, qǐng jìn.",
+      "vi": "Dì Trương, mời dì vào."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0498",
+    "hanzi": "坐",
+    "pinyin": "zuò",
+    "tones": [4],
+    "hanViet": "tọa",
+    "meaningVi": ["ngồi"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "爸爸坐在家里看电视。",
+      "pinyin": "Bà ba zuò zài jiā li kàn diàn shì.",
+      "vi": "Bố ngồi ở nhà xem ti vi."
+    },
+    "mnemonic": "坐 là hai người 人人 ngồi trên đất 土: ngồi xuống.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0499",
+    "hanzi": "坐下",
+    "pinyin": "zuò xia",
+    "tones": [4, 0],
+    "hanViet": "tọa hạ",
+    "meaningVi": ["ngồi xuống"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "请坐下，喝一杯茶。",
+      "pinyin": "Qǐng zuò xia, hē yī bēi chá.",
+      "vi": "Mời ngồi xuống, uống một tách trà."
+    },
+    "mnemonic": "坐 (ngồi) + 下 (xuống): 下 là bổ ngữ chỉ hướng đi xuống.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0182",
+    "hanzi": "进",
+    "pinyin": "jìn",
+    "tones": [4],
+    "hanViet": "tiến",
+    "meaningVi": ["vào", "tiến vào"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "老师进学校了。",
+      "pinyin": "Lǎo shī jìn xué xiào le.",
+      "vi": "Thầy giáo đã vào trường rồi."
+    },
+    "mnemonic": "进 có bộ 辶 (bước đi): bước đi vào trong.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0183",
+    "hanzi": "进来",
+    "pinyin": "jìn lái",
+    "tones": [4, 2],
+    "hanViet": "tiến lai",
+    "meaningVi": ["vào đây", "đi vào (về phía người nói)"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "你进来看看，好吗？",
+      "pinyin": "Nǐ jìn lái kàn kan, hǎo ma?",
+      "vi": "Bạn vào đây xem thử, được không?"
+    },
+    "mnemonic": "进 (vào) + 来 (đến): vào về phía người nói.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0184",
+    "hanzi": "进去",
+    "pinyin": "jìn qù",
+    "tones": [4, 4],
+    "hanViet": "tiến khứ",
+    "meaningVi": ["đi vào (xa người nói)", "vào trong"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我们进去吃饭吧。",
+      "pinyin": "Wǒ men jìn qù chī fàn ba.",
+      "vi": "Chúng mình vào trong ăn cơm đi."
+    },
+    "mnemonic": "进 (vào) + 去 (đi): vào bên trong, rời xa người nói.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0133",
+    "hanzi": "还是",
+    "pinyin": "hái shi",
+    "tones": [2, 0],
+    "hanViet": "hoàn thị",
+    "meaningVi": ["hay là", "hoặc là"],
+    "pos": "Adv/Conj",
+    "level": 1,
+    "example": {
+      "zh": "你喝茶还是喝水？",
+      "pinyin": "Nǐ hē chá hái shi hē shuǐ?",
+      "vi": "Bạn uống trà hay uống nước?"
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0134",
+    "hanzi": "还有",
+    "pinyin": "hái yǒu",
+    "tones": [2, 3],
+    "hanViet": "hoàn hữu",
+    "meaningVi": ["còn có", "có thêm"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我有书，还有两个本子。",
+      "pinyin": "Wǒ yǒu shū, hái yǒu liǎng gè běn zi.",
+      "vi": "Tôi có sách, còn có hai quyển vở."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0438",
+    "hanzi": "一起",
+    "pinyin": "yī qǐ",
+    "tones": [1, 3],
+    "hanViet": "nhất khởi",
+    "meaningVi": ["cùng nhau", "cùng"],
+    "pos": "Adv/N",
+    "level": 1,
+    "example": {
+      "zh": "我和朋友一起去学校。",
+      "pinyin": "Wǒ hé péng you yī qǐ qù xué xiào.",
+      "vi": "Tôi cùng bạn đi đến trường."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0433",
+    "hanzi": "一块儿",
+    "pinyin": "yī kuàir",
+    "tones": [1, 4],
+    "hanViet": "nhất khối nhi",
+    "meaningVi": ["cùng nhau", "một chỗ"],
+    "pos": "N/Adv",
+    "level": 1,
+    "example": {
+      "zh": "我们一块儿吃饭吧。",
+      "pinyin": "Wǒ men yī kuàir chī fàn ba.",
+      "vi": "Chúng mình cùng ăn cơm đi."
+    },
+    "mnemonic": "一块儿 giống 一起 nhưng thường dùng trong khẩu ngữ phương Bắc; có âm 儿 cuối.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0270",
+    "hanzi": "能",
+    "pinyin": "néng",
+    "tones": [2],
+    "hanViet": "năng",
+    "meaningVi": ["có thể", "được"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "你今天能来吗？",
+      "pinyin": "Nǐ jīn tiān néng lái ma?",
+      "vi": "Hôm nay bạn đến được không?"
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0160",
+    "hanzi": "会",
+    "pinyin": "huì",
+    "tones": [4],
+    "hanViet": "hội",
+    "meaningVi": ["biết (do học)", "sẽ"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "他会说汉语。",
+      "pinyin": "Tā huì shuō Hàn yǔ.",
+      "vi": "Anh ấy biết nói tiếng Trung."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0186",
+    "hanzi": "就",
+    "pinyin": "jiù",
+    "tones": [4],
+    "hanViet": "tựu",
+    "meaningVi": ["liền", "ngay", "thì"],
+    "pos": "Adv",
+    "level": 1,
+    "example": {
+      "zh": "我吃了饭就去学校。",
+      "pinyin": "Wǒ chī le fàn jiù qù xué xiào.",
+      "vi": "Tôi ăn cơm xong là đi đến trường ngay."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0132",
+    "hanzi": "还",
+    "pinyin": "hái",
+    "tones": [2],
+    "hanViet": "hoàn",
+    "meaningVi": ["còn", "vẫn", "còn nữa"],
+    "pos": "Adv",
+    "level": 1,
+    "example": {
+      "zh": "我今天还想看电影。",
+      "pinyin": "Wǒ jīn tiān hái xiǎng kàn diàn yǐng.",
+      "vi": "Hôm nay tôi còn muốn xem phim nữa."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0122",
+    "hanzi": "跟",
+    "pinyin": "gēn",
+    "tones": [1],
+    "hanViet": "cân",
+    "meaningVi": ["với", "cùng", "theo"],
+    "pos": "Prep/Conj/V",
+    "level": 1,
+    "example": {
+      "zh": "我跟朋友去北京。",
+      "pinyin": "Wǒ gēn péng you qù Běi jīng.",
+      "vi": "Tôi đi Bắc Kinh cùng bạn."
+    },
+    "mnemonic": "跟 có bộ 足 (chân): chân bước theo sau, nghĩa là đi theo, cùng với.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0453",
+    "hanzi": "再",
+    "pinyin": "zài",
+    "tones": [4],
+    "hanViet": "tái",
+    "meaningVi": ["lại", "lần nữa"],
+    "pos": "Adv",
+    "level": 1,
+    "example": {
+      "zh": "明天我再给你打电话。",
+      "pinyin": "Míng tiān wǒ zài gěi nǐ dǎ diàn huà.",
+      "vi": "Ngày mai mình sẽ gọi điện cho bạn lần nữa."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0397",
+    "hanzi": "先",
+    "pinyin": "xiān",
+    "tones": [1],
+    "hanViet": "tiên",
+    "meaningVi": ["trước", "trước tiên"],
+    "pos": "Adv",
+    "level": 1,
+    "example": {
+      "zh": "你先坐，我去拿茶。",
+      "pinyin": "Nǐ xiān zuò, wǒ qù ná chá.",
+      "vi": "Bạn ngồi trước đi, mình đi lấy trà."
+    },
+    "reviewed": false
   }
 ]
