@@ -1,5 +1,6 @@
 import { Navigate, Route, Routes } from 'react-router';
 import AppShell from './components/AppShell';
+import SettingsSync from './components/SettingsSync';
 import DictionaryPage from './pages/DictionaryPage';
 import JourneyPage from './pages/JourneyPage';
 import LessonPage from './pages/LessonPage';
@@ -11,6 +12,7 @@ import TodayPage from './pages/TodayPage';
 export default function App() {
   return (
     <AppShell>
+      <SettingsSync />
       <Routes>
         <Route path="/" element={<TodayPage />} />
         <Route

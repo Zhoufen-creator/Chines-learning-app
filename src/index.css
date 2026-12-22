@@ -1,5 +1,8 @@
 @import 'tailwindcss';
 
+/* Dark mode follows the theme setting (the `dark` class on <html>), not the OS directly. */
+@custom-variant dark (&:where(.dark, .dark *));
+
 /* Tone colours (PROJECT_SPEC 5.5): tones 1-4 plus grey for the neutral tone. */
 :root {
   --tone-0: #6b7280;
@@ -9,12 +12,17 @@
   --tone-4: #7e22ce;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --tone-0: #9ca3af;
-    --tone-1: #f87171;
-    --tone-2: #4ade80;
-    --tone-3: #60a5fa;
-    --tone-4: #c084fc;
-  }
+:root.dark {
+  --tone-0: #9ca3af;
+  --tone-1: #f87171;
+  --tone-2: #4ade80;
+  --tone-3: #60a5fa;
+  --tone-4: #c084fc;
+}
+
+/* Base colours so overscroll and unstyled areas match; screens are styled in M9. */
+html.dark {
+  color-scheme: dark;
+  background-color: #0f172a;
+  color: #f1f5f9;
 }

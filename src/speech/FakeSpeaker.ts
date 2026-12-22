@@ -3,6 +3,8 @@ import type { Speaker, SpeechRate } from './Speaker';
 export interface SpokenCall {
   text: string;
   rate: SpeechRate;
+  /** Only present when the call passed a factor. */
+  rateFactor?: number;
 }
 
 /** Test double: records what was spoken and never touches the browser. */
@@ -15,8 +17,14 @@ export class FakeSpeaker implements Speaker {
     this.hasVoice = options.hasVoice ?? true;
   }
 
-  speak(text: string, rate: SpeechRate = 'normal'): Promise<void> {
-    this.spoken.push({ text, rate });
+  speak(
+    text: string,
+    rate: SpeechRate = 'normal',
+    rateFactor?: number,
+  ): Promise<void> {
+    this.spoken.push(
+      rateFactor === undefined ? { text, rate } : { text, rate, rateFactor },
+    );
     return Promise.resolve();
   }
 

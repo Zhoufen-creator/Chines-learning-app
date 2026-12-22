@@ -31,7 +31,9 @@ describe('SpeakerContext', () => {
         <Probe />
       </SpeakerProvider>,
     );
-    expect(seen).toBe(fake);
+    expect(seen).not.toBeInstanceOf(NullSpeaker);
+    void seen?.speak('你好');
+    expect(fake.spoken).toEqual([{ text: '你好', rate: 'normal' }]);
     expect(screen.getByText('checking')).toBeInTheDocument();
     expect(await screen.findByText('true')).toBeInTheDocument();
   });

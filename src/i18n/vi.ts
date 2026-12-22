@@ -252,7 +252,32 @@ export const vi = {
       badgeUnlocked: 'Đã mở ngày {date}',
       badgeLocked: 'Chưa mở',
     },
-    settings: { title: 'Cài đặt', comingSoon: 'Phần cài đặt sẽ sớm ra mắt.' },
+    settings: {
+      title: 'Cài đặt',
+      preferences: {
+        title: 'Tùy chọn',
+        dailyGoal: 'Mục tiêu ngày',
+        dailyGoalUnit: '{xp} XP',
+        toneColors: 'Màu thanh điệu',
+        toneColorsHint: 'Tô màu pinyin theo thanh điệu.',
+        showPinyin: 'Hiện pinyin mặc định',
+        showPinyinHint: 'Hiện pinyin dưới chữ Hán khi mở thẻ và hội thoại.',
+        speechRate: 'Tốc độ đọc',
+        speechRateOptions: {
+          slow: 'Chậm',
+          normal: 'Thường',
+          fast: 'Nhanh',
+        },
+        soundEffects: 'Âm thanh hiệu ứng',
+        soundEffectsHint: 'Tiếng đúng, sai và hoàn thành.',
+        theme: 'Giao diện',
+        themeOptions: {
+          light: 'Sáng',
+          dark: 'Tối',
+          system: 'Theo máy',
+        },
+      },
+    },
   },
   /** Badge names by badge id (see src/lib/rewards/badges.ts). */
   badges: {

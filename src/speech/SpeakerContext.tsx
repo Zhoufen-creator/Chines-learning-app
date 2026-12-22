@@ -3,11 +3,13 @@ import {
   createContext,
   useContext,
   useEffect,
+  useMemo,
   useState,
   type ReactNode,
 } from 'react';
+import { useSettingsStore } from '../state/settingsStore';
 import { NullSpeaker } from './NullSpeaker';
-import type { Speaker } from './Speaker';
+import { SPEECH_RATE_FACTOR, type Speaker, type SpeechRate } from './Speaker';
 import { WebSpeechSpeaker } from './WebSpeechSpeaker';
 
 const SHARED_NULL_SPEAKER = new NullSpeaker();
@@ -27,9 +29,28 @@ interface SpeakerProviderProps {
   children: ReactNode;
 }
 
+/**
+ * Passes the speech-rate setting as a factor on every call. The factor is read
+ * when speaking, so changing the setting needs no new speaker. Factor 1 is not
+ * passed at all, so the "normal" setting behaves exactly as before.
+ */
+function withRateSetting(inner: Speaker): Speaker {
+  return {
+    speak: (text: string, rate?: SpeechRate) => {
+      const factor = SPEECH_RATE_FACTOR[useSettingsStore.getState().speechRate];
+      return factor === 1
+        ? inner.speak(text, rate)
+        : inner.speak(text, rate, factor);
+    },
+    cancel: () => inner.cancel(),
+    hasChineseVoice: () => inner.hasChineseVoice(),
+  };
+}
+
 export function SpeakerProvider({ speaker, children }: SpeakerProviderProps) {
   const [fallback] = useState(() => (speaker ? null : createDefaultSpeaker()));
-  const value = speaker ?? fallback;
+  const base = speaker ?? fallback;
+  const value = useMemo(() => (base ? withRateSetting(base) : null), [base]);
   return (
     <SpeakerContext.Provider value={value}>{children}</SpeakerContext.Provider>
   );

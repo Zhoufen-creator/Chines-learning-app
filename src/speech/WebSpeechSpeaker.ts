@@ -1,6 +1,6 @@
 import {
   SPEECH_LANG,
-  SPEECH_RATE_VALUE,
+  resolveSpeechRate,
   type Speaker,
   type SpeechRate,
 } from './Speaker';
@@ -22,7 +22,11 @@ export class WebSpeechSpeaker implements Speaker {
     private readonly voiceTimeoutMs: number = DEFAULT_VOICE_TIMEOUT_MS,
   ) {}
 
-  speak(text: string, rate: SpeechRate = 'normal'): Promise<void> {
+  speak(
+    text: string,
+    rate: SpeechRate = 'normal',
+    rateFactor = 1,
+  ): Promise<void> {
     return new Promise<void>((resolve) => {
       const done = (): void => {
         this.pending.delete(done);
@@ -34,7 +38,7 @@ export class WebSpeechSpeaker implements Speaker {
       try {
         const utterance = new SpeechSynthesisUtterance(text);
         utterance.lang = SPEECH_LANG;
-        utterance.rate = SPEECH_RATE_VALUE[rate];
+        utterance.rate = resolveSpeechRate(rate, rateFactor);
         const voice = this.synth.getVoices().find(isChineseVoice);
         if (voice) utterance.voice = voice;
         utterance.onend = done;

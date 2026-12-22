@@ -38,10 +38,10 @@ export default function AppShell({ children }: { children: ReactNode }) {
   const { pathname } = useLocation();
   const persistent = usePersistence();
   return (
-    <div className="min-h-screen bg-slate-50 text-slate-900 lg:flex">
+    <div className="min-h-screen bg-slate-50 text-slate-900 lg:flex dark:bg-slate-900 dark:text-slate-100">
       <nav
         aria-label={vi.nav.ariaLabel}
-        className="fixed inset-x-0 bottom-0 z-10 border-t border-slate-200 bg-white lg:inset-y-0 lg:right-auto lg:w-56 lg:border-t-0 lg:border-r"
+        className="fixed inset-x-0 bottom-0 z-10 border-t border-slate-200 bg-white dark:border-slate-700 dark:bg-slate-800 lg:inset-y-0 lg:right-auto lg:w-56 lg:border-t-0 lg:border-r"
       >
         <ul className="flex lg:h-full lg:flex-col lg:gap-1 lg:p-3">
           {NAV_ITEMS.map((item) => {
@@ -53,8 +53,8 @@ export default function AppShell({ children }: { children: ReactNode }) {
                   aria-current={active ? 'page' : undefined}
                   className={`block px-1 py-3 text-center text-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-600 lg:rounded-md lg:px-3 lg:text-left lg:text-base ${
                     active
-                      ? 'bg-red-50 font-bold text-red-700'
-                      : 'text-slate-700 hover:bg-slate-100'
+                      ? 'bg-red-50 font-bold text-red-700 dark:bg-red-950 dark:text-red-300'
+                      : 'text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-700'
                   }`}
                 >
                   {item.label}
