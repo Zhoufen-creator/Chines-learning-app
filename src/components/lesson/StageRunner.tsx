@@ -66,6 +66,12 @@ interface StageRunnerProps {
   questionsPerWord?: number;
   /** The lesson's dialogue, for games that quote it. */
   dialogue?: Dialogue;
+  /** Ready-made questions, asked as given; the makers and per-word count are then not used. */
+  questions?: readonly Question[];
+  /** Ask a wrong answer again at the end of the stage (default true); a quiz turns it off. */
+  requeueWrong?: boolean;
+  /** Called with the first-seen result of each saved answer, before the stage finishes. */
+  onAnswered?: (question: Question, correct: boolean) => void;
   /** Label before the number of questions left; default "Thẻ còn lại". */
   remainingLabel?: string;
   onFinish: (result: StageResult) => void;
@@ -80,6 +86,9 @@ export default function StageRunner({
   makers = DEFAULT_MAKERS,
   questionsPerWord = DEFAULT_QUESTIONS_PER_WORD,
   dialogue,
+  questions: fixedQuestions,
+  requeueWrong = true,
+  onAnswered,
   remainingLabel,
   onFinish,
 }: StageRunnerProps) {
@@ -91,16 +100,30 @@ export default function StageRunner({
   /** XP of the saved answers of the running stage. */
   const xpRef = useRef(0);
   const onFinishRef = useRef(onFinish);
+  const onAnsweredRef = useRef(onAnswered);
   useEffect(() => {
     onFinishRef.current = onFinish;
-  }, [onFinish]);
+    onAnsweredRef.current = onAnswered;
+  }, [onFinish, onAnswered]);
 
   // The stage is built once per stage id and words; the other inputs are read
   // from here so a caller passing fresh objects does not rebuild it.
-  const buildRef = useRef({ extraWords, makers, questionsPerWord, dialogue });
+  const buildRef = useRef({
+    extraWords,
+    makers,
+    questionsPerWord,
+    dialogue,
+    fixedQuestions,
+  });
   useEffect(() => {
-    buildRef.current = { extraWords, makers, questionsPerWord, dialogue };
-  }, [extraWords, makers, questionsPerWord, dialogue]);
+    buildRef.current = {
+      extraWords,
+      makers,
+      questionsPerWord,
+      dialogue,
+      fixedQuestions,
+    };
+  }, [extraWords, makers, questionsPerWord, dialogue, fixedQuestions]);
 
   useEffect(() => {
     const build = buildRef.current;
@@ -112,12 +135,14 @@ export default function StageRunner({
       knownHanzi: pool.map((w) => w.hanzi),
       ...(build.dialogue ? { dialogue: build.dialogue } : {}),
     };
-    const questions = buildStage(
-      words.map((w) => w.id),
-      build.makers,
-      context,
-      { questionsPerWord: build.questionsPerWord },
-    );
+    const questions =
+      build.fixedQuestions ??
+      buildStage(
+        words.map((w) => w.id),
+        build.makers,
+        context,
+        { questionsPerWord: build.questionsPerWord },
+      );
     xpRef.current = 0;
     useSessionStore.getState().startStage(stageId, questions, words.length);
     return () => useSessionStore.getState().reset();
@@ -157,7 +182,8 @@ export default function StageRunner({
     const session = useSessionStore.getState();
     if (session.stageId !== stageId) return;
     xpRef.current += xp;
-    session.completeAnswer(stageId, correct);
+    onAnsweredRef.current?.(question, correct);
+    session.completeAnswer(stageId, correct, requeueWrong);
     const after = useSessionStore.getState();
     if (after.finished) {
       onFinishRef.current({

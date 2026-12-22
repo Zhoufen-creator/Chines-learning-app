@@ -36,8 +36,15 @@ export interface SessionState {
   /** Marks a write as started; false when one is already pending or no card is shown. */
   beginSave: (stageId: string) => boolean;
   failSave: (stageId: string) => void;
-  /** Records a saved answer and moves on; a wrong answer is re-queued at the end and resets the combo. */
-  completeAnswer: (stageId: string, correct: boolean) => void;
+  /**
+   * Records a saved answer and moves on; a wrong answer resets the combo and,
+   * unless `requeue` is false, is re-queued at the end.
+   */
+  completeAnswer: (
+    stageId: string,
+    correct: boolean,
+    requeue?: boolean,
+  ) => void;
   reset: () => void;
 }
 
@@ -84,12 +91,13 @@ export const useSessionStore = create<SessionState>()((set, get) => ({
     }));
   },
 
-  completeAnswer: (stageId, correct) => {
+  completeAnswer: (stageId, correct, requeue = true) => {
     const state = get();
     const [current, ...rest] = state.queue;
     if (state.stageId !== stageId || current === undefined) return;
     const asked = [...state.asked, current];
-    const queue = correct ? rest : requeueMissed(rest, current, asked);
+    const queue =
+      correct || !requeue ? rest : requeueMissed(rest, current, asked);
     const missed =
       correct || state.missedWordIds.includes(current.wordId)
         ? state.missedWordIds

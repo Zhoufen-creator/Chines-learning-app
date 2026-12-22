@@ -220,9 +220,12 @@ describe('FR-2: LessonPage', () => {
     expect(screen.queryByRole('navigation')).not.toBeInTheDocument();
   });
 
-  it('FR-2: the other parts show a coming-soon note', async () => {
+  it('FR-7: the Kiểm tra part shows the quiz start screen', async () => {
     renderAt('/bai/h1-l01/kiem-tra', makeContent(makeWords(3)), makeStore());
-    expect(await screen.findByText(text.partComingSoon)).toBeInTheDocument();
+    expect(
+      await screen.findByRole('button', { name: text.quiz.start }),
+    ).toBeInTheDocument();
+    expect(screen.getByText(text.quiz.noScore)).toBeInTheDocument();
     expect(
       screen.queryByRole('region', { name: viText.games.flashcard.title }),
     ).not.toBeInTheDocument();
@@ -231,7 +234,9 @@ describe('FR-2: LessonPage', () => {
   it('FR-2: the Hội thoại part shows the load error when the lesson has no dialogue', async () => {
     renderAt('/bai/h1-l01/hoi-thoai', makeContent(makeWords(3)), makeStore());
     expect(await screen.findByRole('alert')).toHaveTextContent(text.loadError);
-    expect(screen.queryByText(text.partComingSoon)).not.toBeInTheDocument();
+    expect(
+      screen.queryByRole('button', { name: text.quiz.start }),
+    ).not.toBeInTheDocument();
   });
 
   it('FR-2: an unknown part goes back to the lesson and an unknown lesson shows a message', async () => {

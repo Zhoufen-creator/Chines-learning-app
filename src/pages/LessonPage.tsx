@@ -3,6 +3,7 @@ import { Link, Navigate, useParams } from 'react-router';
 import DialoguePart from '../components/lesson/DialoguePart';
 import ListeningPart from '../components/lesson/ListeningPart';
 import NewWordsPart from '../components/lesson/NewWordsPart';
+import QuizPart from '../components/lesson/QuizPart';
 import { useContent } from '../data/content/ContentContext';
 import type { Lesson } from '../data/schema';
 import { vi } from '../i18n/vi';
@@ -132,7 +133,7 @@ function LessonBody({ lessonId, part }: { lessonId: string; part: PartSlug }) {
       ) : part === 'hoi-thoai' ? (
         <DialoguePart key={lesson.id} lesson={lesson} />
       ) : (
-        <p className="mt-4 text-slate-600">{text.partComingSoon}</p>
+        <QuizPart key={lesson.id} lesson={lesson} />
       )}
     </>
   );
