@@ -5,6 +5,7 @@ import './index.css';
 import App from './App';
 import { ContentProvider } from './data/content/ContentContext';
 import { ProgressProvider } from './data/progress/ProgressContext';
+import { SpeakerProvider } from './speech/SpeakerContext';
 
 const container = document.getElementById('root');
 if (!container) {
@@ -16,7 +17,9 @@ createRoot(container).render(
     <BrowserRouter>
       <ContentProvider>
         <ProgressProvider>
-          <App />
+          <SpeakerProvider>
+            <App />
+          </SpeakerProvider>
         </ProgressProvider>
       </ContentProvider>
     </BrowserRouter>
