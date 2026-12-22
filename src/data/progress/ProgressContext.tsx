@@ -10,10 +10,12 @@ import type { SrsCard } from '../../lib/srs';
 import { DexieProgressStore } from './DexieProgressStore';
 import { MemoryProgressStore } from './MemoryProgressStore';
 import type {
+  AchievementRecord,
   CardRecord,
   LessonProgressInput,
   LessonProgressRecord,
   OutboxEntry,
+  PersonalRecord,
   ProgressStore,
   ReviewAnswer,
   ReviewLogRecord,
@@ -90,6 +92,41 @@ class FallbackProgressStore implements ProgressStore {
     answer: ReviewAnswer,
   ): Promise<{ card: CardRecord; log: ReviewLogRecord }> {
     return (await this.active).saveReview(card, answer);
+  }
+
+  async getAllCards(): Promise<CardRecord[]> {
+    return (await this.active).getAllCards();
+  }
+
+  async getReviewLogs(): Promise<ReviewLogRecord[]> {
+    return (await this.active).getReviewLogs();
+  }
+
+  async getReviewLogsSince(since: string): Promise<ReviewLogRecord[]> {
+    return (await this.active).getReviewLogsSince(since);
+  }
+
+  async logAnswer(
+    wordId: string,
+    answer: ReviewAnswer,
+  ): Promise<ReviewLogRecord> {
+    return (await this.active).logAnswer(wordId, answer);
+  }
+
+  async getAchievements(): Promise<AchievementRecord[]> {
+    return (await this.active).getAchievements();
+  }
+
+  async unlockAchievement(id: string): Promise<AchievementRecord> {
+    return (await this.active).unlockAchievement(id);
+  }
+
+  async getRecord(key: string): Promise<PersonalRecord | undefined> {
+    return (await this.active).getRecord(key);
+  }
+
+  async putRecordIfBetter(key: string, value: number): Promise<PersonalRecord> {
+    return (await this.active).putRecordIfBetter(key, value);
   }
 
   async getLessonProgress(

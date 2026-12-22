@@ -1,9 +1,11 @@
 import type { SrsCard } from '../../lib/srs';
 import type {
+  AchievementRecord,
   CardRecord,
   LessonProgressInput,
   LessonProgressRecord,
   OutboxEntry,
+  PersonalRecord,
   ProgressStore,
   ReviewAnswer,
   ReviewLogRecord,
@@ -28,6 +30,8 @@ export class MemoryProgressStore implements ProgressStore {
   protected readonly cards = new Map<string, CardRecord>();
   protected readonly reviewLogs = new Map<string, ReviewLogRecord>();
   protected readonly lessonProgress = new Map<string, LessonProgressRecord>();
+  protected readonly achievements = new Map<string, AchievementRecord>();
+  protected readonly records = new Map<string, PersonalRecord>();
   private readonly outbox: OutboxEntry[] = [];
   private nextOutboxId = 1;
   private readonly clock: () => Date;
@@ -111,6 +115,84 @@ export class MemoryProgressStore implements ProgressStore {
     this.addOutbox('cards', cardRecord.wordId);
     this.addOutbox('reviewLogs', log.id);
     return { card: { ...cardRecord }, log: { ...log } };
+  }
+
+  async getAllCards(): Promise<CardRecord[]> {
+    return [...this.cards.values()].map((card) => ({ ...card }));
+  }
+
+  private sortedLogs(): ReviewLogRecord[] {
+    return [...this.reviewLogs.values()]
+      .sort(
+        (a, b) =>
+          (a.at < b.at ? -1 : a.at > b.at ? 1 : 0) ||
+          (a.id < b.id ? -1 : a.id > b.id ? 1 : 0),
+      )
+      .map((log) => ({ ...log }));
+  }
+
+  async getReviewLogs(): Promise<ReviewLogRecord[]> {
+    return this.sortedLogs();
+  }
+
+  async getReviewLogsSince(since: string): Promise<ReviewLogRecord[]> {
+    return this.sortedLogs().filter((log) => log.at >= since);
+  }
+
+  async logAnswer(
+    wordId: string,
+    answer: ReviewAnswer,
+  ): Promise<ReviewLogRecord> {
+    const updatedAt = this.now();
+    const log: ReviewLogRecord = {
+      id: this.uuid(),
+      wordId,
+      game: answer.game,
+      correct: answer.correct,
+      rating: answer.rating,
+      xp: answer.xp,
+      at: updatedAt,
+      deviceId: this.deviceId,
+      updatedAt,
+    };
+    if (this.reviewLogs.has(log.id)) {
+      throw new Error(`Review log ${log.id} already exists`);
+    }
+    this.reviewLogs.set(log.id, log);
+    this.addOutbox('reviewLogs', log.id);
+    return { ...log };
+  }
+
+  async getAchievements(): Promise<AchievementRecord[]> {
+    return [...this.achievements.values()].map((record) => ({ ...record }));
+  }
+
+  async unlockAchievement(id: string): Promise<AchievementRecord> {
+    const existing = this.achievements.get(id);
+    if (existing) {
+      return { ...existing };
+    }
+    const updatedAt = this.now();
+    const record: AchievementRecord = { id, unlockedAt: updatedAt, updatedAt };
+    this.achievements.set(id, record);
+    this.addOutbox('achievements', id);
+    return { ...record };
+  }
+
+  async getRecord(key: string): Promise<PersonalRecord | undefined> {
+    const record = this.records.get(key);
+    return record ? { ...record } : undefined;
+  }
+
+  async putRecordIfBetter(key: string, value: number): Promise<PersonalRecord> {
+    const existing = this.records.get(key);
+    if (existing && existing.value >= value) {
+      return { ...existing };
+    }
+    const record: PersonalRecord = { key, value, updatedAt: this.now() };
+    this.records.set(key, record);
+    this.addOutbox('records', key);
+    return { ...record };
   }
 
   async getLessonProgress(

@@ -156,6 +156,101 @@ export class DexieProgressStore implements ProgressStore {
     return { card: cardRecord, log };
   }
 
+  async getAllCards(): Promise<CardRecord[]> {
+    await this.ready;
+    return this.db.cards.toArray();
+  }
+
+  async getReviewLogs(): Promise<ReviewLogRecord[]> {
+    await this.ready;
+    return this.db.reviewLogs.orderBy('at').toArray();
+  }
+
+  async getReviewLogsSince(since: string): Promise<ReviewLogRecord[]> {
+    await this.ready;
+    return this.db.reviewLogs.where('at').aboveOrEqual(since).toArray();
+  }
+
+  async logAnswer(
+    wordId: string,
+    answer: ReviewAnswer,
+  ): Promise<ReviewLogRecord> {
+    const deviceId = await this.ready;
+    const updatedAt = this.now();
+    const log: ReviewLogRecord = {
+      id: this.uuid(),
+      wordId,
+      game: answer.game,
+      correct: answer.correct,
+      rating: answer.rating,
+      xp: answer.xp,
+      at: updatedAt,
+      deviceId,
+      updatedAt,
+    };
+    await this.db.transaction(
+      'rw',
+      [this.db.reviewLogs, this.db.outbox],
+      async () => {
+        await this.db.reviewLogs.add(log);
+        await this.db.outbox.add(this.outboxEntry('reviewLogs', log.id));
+      },
+    );
+    return log;
+  }
+
+  async getAchievements(): Promise<AchievementRecord[]> {
+    await this.ready;
+    return this.db.achievements.toArray();
+  }
+
+  async unlockAchievement(id: string): Promise<AchievementRecord> {
+    await this.ready;
+    const updatedAt = this.now();
+    return this.db.transaction(
+      'rw',
+      [this.db.achievements, this.db.outbox],
+      async () => {
+        const existing = await this.db.achievements.get(id);
+        if (existing) {
+          return existing;
+        }
+        const record: AchievementRecord = {
+          id,
+          unlockedAt: updatedAt,
+          updatedAt,
+        };
+        await this.db.achievements.add(record);
+        await this.db.outbox.add(this.outboxEntry('achievements', id));
+        return record;
+      },
+    );
+  }
+
+  async getRecord(key: string): Promise<PersonalRecord | undefined> {
+    await this.ready;
+    return this.db.records.get(key);
+  }
+
+  async putRecordIfBetter(key: string, value: number): Promise<PersonalRecord> {
+    await this.ready;
+    const updatedAt = this.now();
+    return this.db.transaction(
+      'rw',
+      [this.db.records, this.db.outbox],
+      async () => {
+        const existing = await this.db.records.get(key);
+        if (existing && existing.value >= value) {
+          return existing;
+        }
+        const record: PersonalRecord = { key, value, updatedAt };
+        await this.db.records.put(record);
+        await this.db.outbox.add(this.outboxEntry('records', key));
+        return record;
+      },
+    );
+  }
+
   async getLessonProgress(
     lessonId: string,
   ): Promise<LessonProgressRecord | undefined> {

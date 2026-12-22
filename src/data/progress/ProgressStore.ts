@@ -103,6 +103,29 @@ export interface ProgressStore {
     card: SrsCard,
     answer: ReviewAnswer,
   ): Promise<{ card: CardRecord; log: ReviewLogRecord }>;
+  /** Every card, in no particular order. */
+  getAllCards(): Promise<CardRecord[]>;
+  /** Every review log, oldest `at` first. */
+  getReviewLogs(): Promise<ReviewLogRecord[]>;
+  /** Review logs with `at` at or after the given ISO time, oldest first. */
+  getReviewLogsSince(since: string): Promise<ReviewLogRecord[]>;
+  /**
+   * Adds a review log and one outbox entry without touching any card
+   * (used by speed items, which do not feed the SRS).
+   */
+  logAnswer(wordId: string, answer: ReviewAnswer): Promise<ReviewLogRecord>;
+  getAchievements(): Promise<AchievementRecord[]>;
+  /**
+   * Unlocks the achievement. When it already exists the earlier `unlockedAt`
+   * is kept, nothing is written and no outbox entry is added.
+   */
+  unlockAchievement(id: string): Promise<AchievementRecord>;
+  getRecord(key: string): Promise<PersonalRecord | undefined>;
+  /**
+   * Stores the value only when it is higher than the saved one (or none is
+   * saved); otherwise nothing is written. Returns the record now stored.
+   */
+  putRecordIfBetter(key: string, value: number): Promise<PersonalRecord>;
   getLessonProgress(
     lessonId: string,
   ): Promise<LessonProgressRecord | undefined>;
