@@ -1,0 +1,140 @@
+{
+  "app": "hoc-tieng-trung",
+  "schemaVersion": 1,
+  "exportedAt": "2026-03-01T10:00:00.000Z",
+  "data": {
+    "cards": [
+      {
+        "wordId": "h1-0001",
+        "due": "2026-03-04T08:30:00.000Z",
+        "stability": 4.93,
+        "difficulty": 5.31,
+        "scheduledDays": 5,
+        "learningSteps": 0,
+        "reps": 3,
+        "lapses": 0,
+        "state": 2,
+        "lastReview": "2026-02-27T08:30:00.000Z",
+        "updatedAt": "2026-02-27T08:30:00.000Z"
+      },
+      {
+        "wordId": "h1-0002",
+        "due": "2026-03-01T09:10:00.000Z",
+        "stability": 1.2,
+        "difficulty": 6.8,
+        "scheduledDays": 0,
+        "learningSteps": 1,
+        "reps": 1,
+        "lapses": 0,
+        "state": 1,
+        "lastReview": "2026-03-01T09:00:00.000Z",
+        "updatedAt": "2026-03-01T09:00:00.000Z"
+      },
+      {
+        "wordId": "h1-0003",
+        "due": "2026-03-02T03:00:00.000Z",
+        "stability": 2.4,
+        "difficulty": 7.1,
+        "scheduledDays": 2,
+        "learningSteps": 0,
+        "reps": 4,
+        "lapses": 1,
+        "state": 2,
+        "lastReview": "2026-02-28T03:00:00.000Z",
+        "updatedAt": "2026-02-28T03:00:00.000Z"
+      }
+    ],
+    "reviewLogs": [
+      {
+        "id": "a1c2e3f4-0001-4b6a-8c11-000000000001",
+        "wordId": "h1-0001",
+        "game": "flashcard",
+        "correct": true,
+        "rating": 3,
+        "xp": 10,
+        "at": "2026-02-27T08:30:00.000Z",
+        "deviceId": "3f6c1b8e-2a4d-4c59-9b0e-7d1a5e2c8f41",
+        "updatedAt": "2026-02-27T08:30:00.000Z"
+      },
+      {
+        "id": "a1c2e3f4-0002-4b6a-8c11-000000000002",
+        "wordId": "h1-0002",
+        "game": "quiz",
+        "correct": false,
+        "rating": 1,
+        "xp": 0,
+        "at": "2026-03-01T09:00:00.000Z",
+        "deviceId": "3f6c1b8e-2a4d-4c59-9b0e-7d1a5e2c8f41",
+        "updatedAt": "2026-03-01T09:00:00.000Z"
+      },
+      {
+        "id": "a1c2e3f4-0003-4b6a-8c11-000000000003",
+        "wordId": "h1-0003",
+        "game": "match",
+        "correct": true,
+        "rating": 4,
+        "xp": 15,
+        "at": "2026-02-28T03:00:00.000Z",
+        "deviceId": "3f6c1b8e-2a4d-4c59-9b0e-7d1a5e2c8f41",
+        "updatedAt": "2026-02-28T03:00:00.000Z"
+      }
+    ],
+    "lessonProgress": [
+      {
+        "lessonId": "h1-l01",
+        "completedParts": ["words", "dialogue", "quiz"],
+        "bestQuizScore": 90,
+        "completedAt": "2026-02-27T09:00:00.000Z",
+        "updatedAt": "2026-02-27T09:00:00.000Z"
+      },
+      {
+        "lessonId": "h1-l02",
+        "completedParts": ["words"],
+        "bestQuizScore": null,
+        "completedAt": null,
+        "updatedAt": "2026-03-01T09:05:00.000Z"
+      }
+    ],
+    "achievements": [
+      {
+        "id": "first-lesson",
+        "unlockedAt": "2026-02-27T09:00:00.000Z",
+        "updatedAt": "2026-02-27T09:00:00.000Z"
+      },
+      {
+        "id": "streak-7",
+        "unlockedAt": "2026-03-01T09:00:00.000Z",
+        "updatedAt": "2026-03-01T09:00:00.000Z"
+      }
+    ],
+    "records": [
+      {
+        "key": "speed60",
+        "value": 18,
+        "updatedAt": "2026-02-28T03:10:00.000Z"
+      }
+    ],
+    "wordReports": [
+      {
+        "id": "b7d4f2a1-0001-4e2b-9a33-000000000001",
+        "wordId": "h1-0003",
+        "note": "Nghĩa chưa rõ",
+        "at": "2026-02-28T03:05:00.000Z",
+        "resolved": false,
+        "updatedAt": "2026-02-28T03:05:00.000Z"
+      }
+    ],
+    "settings": [
+      {
+        "key": "dailyGoal",
+        "value": 50,
+        "updatedAt": "2026-02-27T08:00:00.000Z"
+      },
+      {
+        "key": "showPinyin",
+        "value": true,
+        "updatedAt": "2026-02-27T08:00:00.000Z"
+      }
+    ]
+  }
+}
