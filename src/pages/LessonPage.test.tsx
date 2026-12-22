@@ -4,6 +4,7 @@ import { MemoryRouter, Route, Routes, useLocation } from 'react-router';
 import { afterEach, describe, expect, it } from 'vitest';
 import { ContentProvider } from '../data/content/ContentContext';
 import type { ContentRepository } from '../data/content/ContentRepository';
+import { MemoryProgressStore } from '../data/progress/MemoryProgressStore';
 import { ProgressProvider } from '../data/progress/ProgressContext';
 import type {
   CardRecord,
@@ -11,6 +12,7 @@ import type {
   LessonProgressRecord,
   ProgressStore,
   ReviewAnswer,
+  ReviewLogRecord,
 } from '../data/progress/ProgressStore';
 import type { Lesson, Word } from '../data/schema';
 import { vi as viText } from '../i18n/vi';
@@ -69,67 +71,48 @@ function makeContent(words: Word[]): ContentRepository {
   };
 }
 
-interface FakeStore extends ProgressStore {
-  saved: { card: SrsCard; answer: ReviewAnswer }[];
-  puts: LessonProgressInput[];
-  cards: Map<string, CardRecord>;
+/** In-memory store that records calls and can delay or fail saveReview. */
+class FakeStore extends MemoryProgressStore {
+  saved: { card: SrsCard; answer: ReviewAnswer }[] = [];
+  puts: LessonProgressInput[] = [];
   /** Next saveReview calls reject while this is above zero. */
-  failSaves: number;
+  failSaves = 0;
   /** When set, saveReview waits for this promise before resolving. */
-  gate: Promise<void> | null;
+  gate: Promise<void> | null = null;
+
+  get cardCount(): number {
+    return this.cards.size;
+  }
+
+  override async saveReview(
+    card: SrsCard,
+    answer: ReviewAnswer,
+  ): Promise<{ card: CardRecord; log: ReviewLogRecord }> {
+    this.saved.push({ card, answer });
+    if (this.gate) await this.gate;
+    if (this.failSaves > 0) {
+      this.failSaves -= 1;
+      throw new Error('storage');
+    }
+    return super.saveReview(card, answer);
+  }
+
+  override async putLessonProgress(
+    input: LessonProgressInput,
+  ): Promise<LessonProgressRecord> {
+    this.puts.push(input);
+    return super.putLessonProgress(input);
+  }
 }
 
 function makeStore(
   initial: { cards?: CardRecord[]; lessonProgress?: LessonProgressRecord } = {},
 ): FakeStore {
-  const store: FakeStore = {
-    saved: [],
-    puts: [],
-    cards: new Map((initial.cards ?? []).map((c) => [c.wordId, c])),
-    failSaves: 0,
-    gate: null,
-    getCard: async (id) => store.cards.get(id),
-    getCards: async (ids) =>
-      ids.flatMap((id) => {
-        const card = store.cards.get(id);
-        return card ? [card] : [];
-      }),
-    getDueCards: async () => [],
-    saveReview: async (card, answer) => {
-      store.saved.push({ card, answer });
-      if (store.gate) await store.gate;
-      if (store.failSaves > 0) {
-        store.failSaves -= 1;
-        throw new Error('storage');
-      }
-      const record: CardRecord = { ...card, updatedAt: '2026-01-01T00:00:00Z' };
-      store.cards.set(card.wordId, record);
-      return {
-        card: record,
-        log: {
-          id: `log-${store.saved.length}`,
-          wordId: card.wordId,
-          game: answer.game,
-          correct: answer.correct,
-          rating: answer.rating,
-          xp: answer.xp,
-          at: '2026-01-01T00:00:00Z',
-          deviceId: 'device',
-          updatedAt: '2026-01-01T00:00:00Z',
-        },
-      };
-    },
-    getLessonProgress: async () => initial.lessonProgress,
-    getAllLessonProgress: async () =>
-      initial.lessonProgress ? [initial.lessonProgress] : [],
-    putLessonProgress: async (input) => {
-      store.puts.push(input);
-      return { ...input, updatedAt: '2026-01-01T00:00:00Z' };
-    },
-    getDeviceId: async () => 'device',
-    getOutbox: async () => [],
-  };
-  return store;
+  return new FakeStore({
+    clock: () => new Date('2026-01-01T00:00:00Z'),
+    cards: initial.cards,
+    lessonProgress: initial.lessonProgress ? [initial.lessonProgress] : [],
+  });
 }
 
 function cardFor(wordId: string): CardRecord {
@@ -287,7 +270,7 @@ describe('FR-2: LessonPage', () => {
     await user.keyboard('3');
     await user.keyboard('4');
     release();
-    await waitFor(() => expect(store.cards.size).toBe(1));
+    await waitFor(() => expect(store.cardCount).toBe(1));
     expect(store.saved).toHaveLength(1);
   });
 
@@ -460,10 +443,10 @@ describe('FR-2: LessonPage', () => {
     expect(await screen.findByRole('alert')).toHaveTextContent(text.saveError);
     expect(await shownWord(words)).toBe(first);
     expect(screen.getByText(`${text.cardsLeft}: 2`)).toBeInTheDocument();
-    expect(store.cards.size).toBe(0);
+    expect(store.cardCount).toBe(0);
 
     await grade(user, grades.good);
-    await waitFor(() => expect(store.cards.size).toBe(1));
+    await waitFor(() => expect(store.cardCount).toBe(1));
     expect(store.saved).toHaveLength(2);
     expect(screen.queryByRole('alert')).not.toBeInTheDocument();
   });

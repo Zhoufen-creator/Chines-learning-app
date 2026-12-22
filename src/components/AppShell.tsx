@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react';
 import { Link, useLocation } from 'react-router';
+import { usePersistence } from '../data/progress/ProgressContext';
 import { vi } from '../i18n/vi';
 
 interface NavItem {
@@ -7,12 +8,19 @@ interface NavItem {
   to: string;
   /** Path prefix under which the link counts as active. */
   matchPrefix: string;
+  /** Further prefixes that also count, e.g. lesson pages under Journey. */
+  alsoMatch?: readonly string[];
   exact?: boolean;
 }
 
 const NAV_ITEMS: readonly NavItem[] = [
   { label: vi.nav.today, to: '/', matchPrefix: '/', exact: true },
-  { label: vi.nav.journey, to: '/hanh-trinh/1', matchPrefix: '/hanh-trinh' },
+  {
+    label: vi.nav.journey,
+    to: '/hanh-trinh/1',
+    matchPrefix: '/hanh-trinh',
+    alsoMatch: ['/bai'],
+  },
   { label: vi.nav.review, to: '/on-tap', matchPrefix: '/on-tap' },
   { label: vi.nav.dictionary, to: '/tu-dien', matchPrefix: '/tu-dien' },
   { label: vi.nav.progress, to: '/tien-do', matchPrefix: '/tien-do' },
@@ -21,13 +29,14 @@ const NAV_ITEMS: readonly NavItem[] = [
 
 function isActive(item: NavItem, pathname: string): boolean {
   if (item.exact) return pathname === item.matchPrefix;
-  return (
-    pathname === item.matchPrefix || pathname.startsWith(`${item.matchPrefix}/`)
+  return [item.matchPrefix, ...(item.alsoMatch ?? [])].some(
+    (prefix) => pathname === prefix || pathname.startsWith(`${prefix}/`),
   );
 }
 
 export default function AppShell({ children }: { children: ReactNode }) {
   const { pathname } = useLocation();
+  const persistent = usePersistence();
   return (
     <div className="min-h-screen bg-slate-50 text-slate-900 lg:flex">
       <nav
@@ -55,7 +64,17 @@ export default function AppShell({ children }: { children: ReactNode }) {
           })}
         </ul>
       </nav>
-      <main className="flex-1 p-4 pb-20 lg:ml-56 lg:p-8">{children}</main>
+      <main className="flex-1 p-4 pb-20 lg:ml-56 lg:p-8">
+        {persistent ? null : (
+          <p
+            role="status"
+            className="mb-4 rounded-md border border-amber-300 bg-amber-50 px-3 py-2 text-sm text-amber-900"
+          >
+            {vi.shell.notSaved}
+          </p>
+        )}
+        {children}
+      </main>
     </div>
   );
 }

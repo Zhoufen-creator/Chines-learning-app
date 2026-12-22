@@ -17,6 +17,10 @@ export const vi = {
     progress: 'Tiến độ',
     settings: 'Cài đặt',
   },
+  shell: {
+    notSaved:
+      'Tiến độ chưa được lưu trên thiết bị này. Bạn vẫn học được, nhưng tiến độ sẽ mất khi đóng trang.',
+  },
   pages: {
     today: { title: 'Hôm nay', comingSoon: 'Trang này sẽ sớm ra mắt.' },
     journey: {

@@ -1,26 +1,158 @@
 /* eslint-disable react-refresh/only-export-components */
-import { createContext, useContext, useState, type ReactNode } from 'react';
+import {
+  createContext,
+  useContext,
+  useState,
+  useSyncExternalStore,
+  type ReactNode,
+} from 'react';
+import type { SrsCard } from '../../lib/srs';
 import { DexieProgressStore } from './DexieProgressStore';
-import type { ProgressStore } from './ProgressStore';
+import { MemoryProgressStore } from './MemoryProgressStore';
+import type {
+  CardRecord,
+  LessonProgressInput,
+  LessonProgressRecord,
+  OutboxEntry,
+  ProgressStore,
+  ReviewAnswer,
+  ReviewLogRecord,
+} from './ProgressStore';
 
 const ProgressContext = createContext<ProgressStore | null>(null);
+/** Whether progress is saved on this device; true when there is no provider. */
+const PersistenceContext = createContext<boolean>(true);
 
-interface ProgressProviderProps {
-  /** Override for tests; defaults to a Dexie-backed store created once. */
-  store?: ProgressStore;
-  children: ReactNode;
+/** Opens the IndexedDB store; throws when IndexedDB does not exist. */
+function openDexieStore(): ProgressStore {
+  if (typeof indexedDB === 'undefined') {
+    throw new Error('IndexedDB is not available');
+  }
+  return new DexieProgressStore();
 }
 
 /**
- * Creating the store never opens IndexedDB eagerly in a way that blocks
- * rendering: failures surface as rejected store calls, not as render errors.
+ * Uses the primary store once it opens. When it cannot be created or opened,
+ * every call goes to an in-memory store instead, so pages keep working for the
+ * session. Errors after a successful open still reach the caller.
  */
-export function ProgressProvider({ store, children }: ProgressProviderProps) {
-  const [fallback] = useState(() => (store ? null : new DexieProgressStore()));
+class FallbackProgressStore implements ProgressStore {
+  private persistent = true;
+  private readonly listeners = new Set<() => void>();
+  private readonly active: Promise<ProgressStore>;
+
+  constructor(open: () => ProgressStore) {
+    let primary: ProgressStore | null;
+    try {
+      primary = open();
+    } catch {
+      primary = null;
+    }
+    if (primary === null) {
+      this.persistent = false;
+      this.active = Promise.resolve(new MemoryProgressStore());
+      return;
+    }
+    const opened = primary;
+    this.active = opened.getDeviceId().then(
+      () => opened,
+      () => {
+        this.persistent = false;
+        this.listeners.forEach((listener) => listener());
+        return new MemoryProgressStore();
+      },
+    );
+  }
+
+  readonly subscribe = (listener: () => void): (() => void) => {
+    this.listeners.add(listener);
+    return () => {
+      this.listeners.delete(listener);
+    };
+  };
+
+  readonly isPersistent = (): boolean => this.persistent;
+
+  async getCard(wordId: string): Promise<CardRecord | undefined> {
+    return (await this.active).getCard(wordId);
+  }
+
+  async getCards(wordIds: readonly string[]): Promise<CardRecord[]> {
+    return (await this.active).getCards(wordIds);
+  }
+
+  async getDueCards(now: Date): Promise<CardRecord[]> {
+    return (await this.active).getDueCards(now);
+  }
+
+  async saveReview(
+    card: SrsCard,
+    answer: ReviewAnswer,
+  ): Promise<{ card: CardRecord; log: ReviewLogRecord }> {
+    return (await this.active).saveReview(card, answer);
+  }
+
+  async getLessonProgress(
+    lessonId: string,
+  ): Promise<LessonProgressRecord | undefined> {
+    return (await this.active).getLessonProgress(lessonId);
+  }
+
+  async getAllLessonProgress(): Promise<LessonProgressRecord[]> {
+    return (await this.active).getAllLessonProgress();
+  }
+
+  async putLessonProgress(
+    input: LessonProgressInput,
+  ): Promise<LessonProgressRecord> {
+    return (await this.active).putLessonProgress(input);
+  }
+
+  async getDeviceId(): Promise<string> {
+    return (await this.active).getDeviceId();
+  }
+
+  async getOutbox(): Promise<OutboxEntry[]> {
+    return (await this.active).getOutbox();
+  }
+}
+
+interface ProgressProviderProps {
+  /** Override for tests; skips the IndexedDB store and the memory fallback. */
+  store?: ProgressStore;
+  /** Whether `store` saves to the device; only read together with `store`. */
+  persistent?: boolean;
+  /** Opens the primary store; defaults to Dexie. Tests use it to simulate failure. */
+  open?: () => ProgressStore;
+  children: ReactNode;
+}
+
+const NEVER_SUBSCRIBED = (): (() => void) => () => undefined;
+
+/**
+ * Creating the store never blocks rendering: when IndexedDB is missing or
+ * fails to open, calls are served by a MemoryProgressStore and
+ * `usePersistence()` turns false.
+ */
+export function ProgressProvider({
+  store,
+  persistent = true,
+  open = openDexieStore,
+  children,
+}: ProgressProviderProps) {
+  const [fallback] = useState(() =>
+    store ? null : new FallbackProgressStore(open),
+  );
+  const livePersistent = useSyncExternalStore(
+    fallback ? fallback.subscribe : NEVER_SUBSCRIBED,
+    fallback ? fallback.isPersistent : () => persistent,
+  );
   const value = store ?? fallback;
   return (
     <ProgressContext.Provider value={value}>
-      {children}
+      <PersistenceContext.Provider value={livePersistent}>
+        {children}
+      </PersistenceContext.Provider>
     </ProgressContext.Provider>
   );
 }
@@ -31,4 +163,9 @@ export function useProgress(): ProgressStore {
     throw new Error('useProgress must be used inside a ProgressProvider');
   }
   return store;
+}
+
+/** True when progress is saved on this device; false while using memory only. */
+export function usePersistence(): boolean {
+  return useContext(PersistenceContext);
 }

@@ -6,6 +6,7 @@ import type {
   ContentRepository,
   LevelBundle,
 } from '../data/content/ContentRepository';
+import { MemoryProgressStore } from '../data/progress/MemoryProgressStore';
 import { ProgressProvider } from '../data/progress/ProgressContext';
 import type {
   CardRecord,
@@ -62,18 +63,13 @@ function makeStore(
   cards: CardRecord[] = [],
   fail = false,
 ): ProgressStore {
-  const reject = () => Promise.reject(new Error('storage'));
-  return {
-    getCard: async () => undefined,
-    getCards: fail ? reject : async () => cards,
-    getDueCards: async () => [],
-    saveReview: reject,
-    getLessonProgress: async () => undefined,
-    getAllLessonProgress: fail ? reject : async () => records,
-    putLessonProgress: reject,
-    getDeviceId: async () => 'device',
-    getOutbox: async () => [],
-  };
+  const store = new MemoryProgressStore({ cards, lessonProgress: records });
+  if (fail) {
+    const reject = () => Promise.reject(new Error('storage'));
+    store.getCards = reject;
+    store.getAllLessonProgress = reject;
+  }
+  return store;
 }
 
 function lessonRecord(

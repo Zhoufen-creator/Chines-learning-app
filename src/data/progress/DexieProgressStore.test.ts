@@ -3,6 +3,7 @@ import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import { createCard, SRS_RATING } from '../../lib/srs';
 import { DATABASE_NAME, DexieProgressStore } from './DexieProgressStore';
 import type { ReviewAnswer } from './ProgressStore';
+import { runProgressStoreContract } from './progressStoreContract';
 
 const NOW = new Date('2026-03-01T08:00:00.000Z');
 const ANSWER: ReviewAnswer = {
@@ -113,36 +114,8 @@ describe('meta', () => {
   });
 });
 
-describe('saveReview', () => {
-  it('stores the card and a review log with one outbox entry each', async () => {
-    const store = open({ uuid: sequenceUuid('id') });
-    const card = createCard('w1', NOW);
-    const { card: saved, log } = await store.saveReview(card, ANSWER);
-
-    expect(saved).toEqual({ ...card, updatedAt: NOW.toISOString() });
-    expect(log).toEqual({
-      id: 'id-2',
-      wordId: 'w1',
-      game: 'flashcard',
-      correct: true,
-      rating: 3,
-      xp: 10,
-      at: NOW.toISOString(),
-      deviceId: 'id-1',
-      updatedAt: NOW.toISOString(),
-    });
-    expect(await rawRows('reviewLogs')).toEqual([log]);
-    expect(await store.getCard('w1')).toEqual(saved);
-
-    const outbox = await store.getOutbox();
-    expect(outbox.map(({ table, key }) => ({ table, key }))).toEqual([
-      { table: 'cards', key: 'w1' },
-      { table: 'reviewLogs', key: 'id-2' },
-    ]);
-    expect(typeof outbox[0].id).toBe('number');
-  });
-
-  it('leaves everything unchanged when the review log write fails', async () => {
+describe('persistence', () => {
+  it('leaves database tables unchanged when the review log write fails', async () => {
     // First uuid is the deviceId, then every log gets the same id.
     let n = 0;
     const store = open({ uuid: () => (n++ === 0 ? 'device' : 'dup') });
@@ -151,12 +124,6 @@ describe('saveReview', () => {
     const logsBefore = await rawRows('reviewLogs');
     const outboxBefore = await rawRows('outbox');
 
-    const changed = {
-      ...createCard('w1', NOW),
-      reps: 5,
-      due: '2030-01-01T00:00:00.000Z',
-    };
-    await expect(store.saveReview(changed, ANSWER)).rejects.toThrow();
     await expect(
       store.saveReview(createCard('w2', NOW), ANSWER),
     ).rejects.toThrow();
@@ -164,6 +131,12 @@ describe('saveReview', () => {
     expect(await rawRows('cards')).toEqual(cardsBefore);
     expect(await rawRows('reviewLogs')).toEqual(logsBefore);
     expect(await rawRows('outbox')).toEqual(outboxBefore);
+  });
+
+  it('writes the review log row to the reviewLogs table', async () => {
+    const store = open({ uuid: sequenceUuid('id') });
+    const { log } = await store.saveReview(createCard('w1', NOW), ANSWER);
+    expect(await rawRows('reviewLogs')).toEqual([log]);
   });
 
   it('reads a saved card back equal from a new store instance', async () => {
@@ -178,47 +151,4 @@ describe('saveReview', () => {
   });
 });
 
-describe('getDueCards', () => {
-  it('returns only cards due at or before now, sorted by due', async () => {
-    const store = open();
-    const at = (iso: string, wordId: string) => ({
-      ...createCard(wordId, NOW),
-      due: iso,
-    });
-    await store.saveReview(at('2026-03-01T07:00:00.000Z', 'late'), ANSWER);
-    await store.saveReview(at('2026-02-01T00:00:00.000Z', 'early'), ANSWER);
-    await store.saveReview(at('2026-03-01T08:00:00.000Z', 'exact'), ANSWER);
-    await store.saveReview(at('2026-03-01T08:00:00.001Z', 'future'), ANSWER);
-
-    const due = await store.getDueCards(NOW);
-    expect(due.map((c) => c.wordId)).toEqual(['early', 'late', 'exact']);
-  });
-});
-
-describe('lesson progress', () => {
-  it('round-trips and adds an outbox entry', async () => {
-    const store = open({ clock: () => new Date('2026-03-02T09:00:00.000Z') });
-    expect(await store.getLessonProgress('hsk1-l01')).toBeUndefined();
-
-    const saved = await store.putLessonProgress({
-      lessonId: 'hsk1-l01',
-      completedParts: ['learn', 'practice'],
-      bestQuizScore: 80,
-      completedAt: '2026-03-02T08:59:00.000Z',
-    });
-
-    expect(saved.updatedAt).toBe('2026-03-02T09:00:00.000Z');
-    expect(await store.getLessonProgress('hsk1-l01')).toEqual(saved);
-    expect(await store.getAllLessonProgress()).toEqual([saved]);
-    expect(saved).toMatchObject({
-      completedParts: ['learn', 'practice'],
-      bestQuizScore: 80,
-      completedAt: '2026-03-02T08:59:00.000Z',
-    });
-
-    const outbox = await store.getOutbox();
-    expect(outbox.map(({ table, key }) => ({ table, key }))).toEqual([
-      { table: 'lessonProgress', key: 'hsk1-l01' },
-    ]);
-  });
-});
+runProgressStoreContract('DexieProgressStore', (options) => open(options));

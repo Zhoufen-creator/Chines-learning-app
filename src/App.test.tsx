@@ -1,12 +1,22 @@
-import { cleanup, render, screen, within } from '@testing-library/react';
+import {
+  cleanup,
+  render,
+  screen,
+  waitFor,
+  within,
+} from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
+import { useEffect, useState } from 'react';
 import { MemoryRouter } from 'react-router';
 import { afterEach, describe, expect, it } from 'vitest';
 import App from './App';
 import { ContentProvider } from './data/content/ContentContext';
 import type { ContentRepository } from './data/content/ContentRepository';
 import { ProgressProvider } from './data/progress/ProgressContext';
+import { MemoryProgressStore } from './data/progress/MemoryProgressStore';
+import { usePersistence, useProgress } from './data/progress/ProgressContext';
 import type { ProgressStore } from './data/progress/ProgressStore';
+import { createCard, SRS_RATING } from './lib/srs';
 import { vi as viText } from './i18n/vi';
 
 // Fakes so pages that read content/progress render without fetch or IndexedDB.
@@ -20,23 +30,13 @@ const content: ContentRepository = {
   getSearchIndex: async () => [],
 };
 
-const progress: ProgressStore = {
-  getCard: async () => undefined,
-  getCards: async () => [],
-  getDueCards: async () => [],
-  saveReview: () => Promise.reject(new Error('not used')),
-  getLessonProgress: async () => undefined,
-  getAllLessonProgress: async () => [],
-  putLessonProgress: () => Promise.reject(new Error('not used')),
-  getDeviceId: async () => 'device',
-  getOutbox: async () => [],
-};
+const progress = new MemoryProgressStore();
 
-function renderAt(path: string) {
+function renderAt(path: string, persistent = true) {
   return render(
     <MemoryRouter initialEntries={[path]}>
       <ContentProvider repository={content}>
-        <ProgressProvider store={progress}>
+        <ProgressProvider store={progress} persistent={persistent}>
           <App />
         </ProgressProvider>
       </ContentProvider>
@@ -138,5 +138,89 @@ describe('App shell', () => {
         screen.getByRole('link', { name: item.label }),
       );
     }
+  });
+});
+
+describe('Journey nav item on lesson pages', () => {
+  it('M2: /bai/h1-l01 marks only the Hành trình link as current', () => {
+    renderAt('/bai/h1-l01');
+    const nav = screen.getByRole('navigation');
+    const current = within(nav)
+      .getAllByRole('link')
+      .filter((l) => l.getAttribute('aria-current') === 'page');
+    expect(current).toHaveLength(1);
+    expect(current[0]).toHaveTextContent('Hành trình');
+    expect(screen.getAllByRole('navigation')).toHaveLength(1);
+  });
+});
+
+describe('Not-saved notice', () => {
+  it('M3: is hidden while progress is saved on the device', () => {
+    renderAt('/');
+    expect(screen.queryByRole('status')).not.toBeInTheDocument();
+  });
+
+  it('M3: shows inside main without adding a nav landmark when not persistent', () => {
+    renderAt('/', false);
+    const notice = screen.getByRole('status');
+    expect(notice).toHaveTextContent(viText.shell.notSaved);
+    expect(screen.getByRole('main')).toContainElement(notice);
+    expect(screen.getAllByRole('navigation')).toHaveLength(1);
+  });
+});
+
+describe('ProgressProvider fallback', () => {
+  function Probe() {
+    const store = useProgress();
+    const persistent = usePersistence();
+    const [wordId, setWordId] = useState('none');
+    useEffect(() => {
+      const now = new Date('2026-03-01T08:00:00.000Z');
+      void store
+        .saveReview(createCard('w1', now), {
+          game: 'flashcard',
+          correct: true,
+          rating: SRS_RATING.Good,
+          xp: 1,
+        })
+        .then(() => store.getCard('w1'))
+        .then((card) => setWordId(card?.wordId ?? 'missing'));
+    }, [store]);
+    return (
+      <p data-testid="probe">{`${persistent ? 'saved' : 'memory'}:${wordId}`}</p>
+    );
+  }
+
+  function renderProbe(open?: () => ProgressStore) {
+    return render(
+      <ProgressProvider open={open}>
+        <Probe />
+      </ProgressProvider>,
+    );
+  }
+
+  it('M3: keeps working in memory when the IndexedDB store cannot open', async () => {
+    const broken = new MemoryProgressStore();
+    broken.getDeviceId = () => Promise.reject(new Error('blocked'));
+    renderProbe(() => broken);
+    await waitFor(() =>
+      expect(screen.getByTestId('probe')).toHaveTextContent('memory:w1'),
+    );
+  });
+
+  it('M3: keeps working in memory when the store cannot be created', async () => {
+    renderProbe(() => {
+      throw new Error('no IndexedDB');
+    });
+    await waitFor(() =>
+      expect(screen.getByTestId('probe')).toHaveTextContent('memory:w1'),
+    );
+  });
+
+  it('M3: reports persistent when the IndexedDB store opens', async () => {
+    renderProbe();
+    await waitFor(() =>
+      expect(screen.getByTestId('probe')).toHaveTextContent('saved:w1'),
+    );
   });
 });
