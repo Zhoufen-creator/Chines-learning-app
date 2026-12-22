@@ -58,10 +58,16 @@ export interface WordReportRecord extends Timestamped {
   resolved: boolean;
 }
 
+/** JSON-safe value of one setting; matches the backup schema. */
+export type SettingValue = string | number | boolean;
+
 export interface SettingRecord extends Timestamped {
   key: string;
-  value: string | number | boolean;
+  value: SettingValue;
 }
+
+/** Prefix of device-only settings in `meta`, so they never collide with `deviceId` and friends. */
+export const LOCAL_SETTING_PREFIX = 'local:';
 
 /** A row waiting to be pushed to Supabase. Device-only, not synced itself. */
 export interface OutboxEntry {
@@ -72,10 +78,13 @@ export interface OutboxEntry {
   key: string;
 }
 
-/** Device-only key/value: `schemaVersion`, `deviceId`, later `lastPulledAt` and `userId`. */
+/**
+ * Device-only key/value: `schemaVersion`, `deviceId`, later `lastPulledAt` and
+ * `userId`, plus device-only settings under the `local:` key prefix.
+ */
 export interface MetaRecord {
   key: string;
-  value: string | number;
+  value: SettingValue;
 }
 
 /** What the player did on one question; the store adds id, deviceId, at and updatedAt. */
@@ -132,6 +141,24 @@ export interface ProgressStore {
   ): Promise<LessonProgressRecord | undefined>;
   getAllLessonProgress(): Promise<LessonProgressRecord[]>;
   putLessonProgress(input: LessonProgressInput): Promise<LessonProgressRecord>;
+  /** Every synced setting, in no particular order. */
+  getSettings(): Promise<SettingRecord[]>;
+  /** Writes (or replaces) a synced setting with a new `updatedAt` and one outbox entry. */
+  putSetting(key: string, value: SettingValue): Promise<SettingRecord>;
+  /** Device-only setting (such as speech rate) from `meta`; never synced or exported. */
+  getLocalSetting(key: string): Promise<SettingValue | undefined>;
+  /** Stores a device-only setting in `meta` under `local:<key>`; adds no outbox entry. */
+  putLocalSetting(key: string, value: SettingValue): Promise<void>;
+  /** Creates an unresolved report (UUID id, `at` = now) with one outbox entry. */
+  addWordReport(wordId: string, note: string): Promise<WordReportRecord>;
+  /** Every report, newest `at` first. */
+  getWordReports(): Promise<WordReportRecord[]>;
+  /**
+   * Marks the report resolved with a new `updatedAt` and one outbox entry.
+   * An unknown id, or a report that is already resolved, changes nothing
+   * (no outbox entry) and resolves to the stored report, or `undefined`.
+   */
+  resolveWordReport(id: string): Promise<WordReportRecord | undefined>;
   getDeviceId(): Promise<string>;
   /** Read-only view of rows waiting to be pushed, oldest first. */
   getOutbox(): Promise<OutboxEntry[]>;

@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest';
+import { createBackup, parseBackup } from '../../lib/backup';
 import { emptyProgressDataSet, type ProgressDataSet } from '../../lib/merge';
 import { createCard, SRS_RATING } from '../../lib/srs';
 import {
@@ -304,6 +305,141 @@ export function runProgressStoreContract(
       });
       expect(await store.getAllLessonProgress()).toEqual([second]);
       expect(await store.getOutbox()).toHaveLength(2);
+    });
+
+    describe('settings', () => {
+      it('putSetting then getSettings returns the value with updatedAt and one outbox entry', async () => {
+        const store = open({
+          clock: () => new Date('2026-03-04T09:00:00.000Z'),
+        });
+        expect(await store.getSettings()).toEqual([]);
+
+        const saved = await store.putSetting('dailyGoal', 30);
+        expect(saved).toEqual({
+          key: 'dailyGoal',
+          value: 30,
+          updatedAt: '2026-03-04T09:00:00.000Z',
+        });
+        expect(await store.getSettings()).toEqual([saved]);
+        const outbox = await store.getOutbox();
+        expect(outbox.map(({ table, key }) => ({ table, key }))).toEqual([
+          { table: 'settings', key: 'dailyGoal' },
+        ]);
+      });
+
+      it('putSetting replaces the value and adds another outbox entry', async () => {
+        const store = open();
+        await store.putSetting('theme', 'light');
+        const second = await store.putSetting('theme', 'dark');
+        await store.putSetting('sound', true);
+        const all = await store.getSettings();
+        expect(all).toHaveLength(2);
+        expect(all).toContainEqual(second);
+        expect(await store.getOutbox()).toHaveLength(3);
+      });
+
+      it('putLocalSetting stores a device-only value: no outbox entry, not exported', async () => {
+        const store = open();
+        expect(await store.getLocalSetting('speechRate')).toBeUndefined();
+
+        await store.putLocalSetting('speechRate', 0.8);
+        expect(await store.getLocalSetting('speechRate')).toBe(0.8);
+        await store.putLocalSetting('speechRate', 1);
+        expect(await store.getLocalSetting('speechRate')).toBe(1);
+
+        expect(await store.getOutbox()).toEqual([]);
+        expect(await store.getSettings()).toEqual([]);
+        expect(await store.exportAll()).toEqual(emptyProgressDataSet());
+        expect(await store.getDeviceId()).toBe('id-1');
+      });
+
+      it('local settings and synced settings with the same key do not mix', async () => {
+        const store = open();
+        await store.putSetting('speechRate', 5);
+        await store.putLocalSetting('speechRate', 0.5);
+        expect(await store.getLocalSetting('speechRate')).toBe(0.5);
+        expect((await store.getSettings()).map((s) => s.value)).toEqual([5]);
+      });
+
+      it('an exported setting and word report pass backup validation', async () => {
+        const store = open();
+        await store.putSetting('dailyGoal', 30);
+        await store.putSetting('sound', false);
+        await store.addWordReport('w1', 'sai nghĩa');
+        await store.putLocalSetting('speechRate', 0.8);
+
+        const data = await store.exportAll();
+        const parsed = parseBackup(JSON.stringify(createBackup(data, NOW)));
+        expect(parsed.ok).toBe(true);
+        if (parsed.ok) {
+          expect(parsed.file.data.settings).toHaveLength(2);
+          expect(parsed.file.data.wordReports).toHaveLength(1);
+          expect(JSON.stringify(parsed.file)).not.toContain('speechRate');
+        }
+      });
+    });
+
+    describe('word reports', () => {
+      it('addWordReport creates an unresolved report with one outbox entry', async () => {
+        const store = open();
+        expect(await store.getWordReports()).toEqual([]);
+
+        const report = await store.addWordReport('w1', 'sai pinyin');
+        expect(report).toEqual({
+          id: 'id-2',
+          wordId: 'w1',
+          note: 'sai pinyin',
+          at: NOW.toISOString(),
+          resolved: false,
+          updatedAt: NOW.toISOString(),
+        });
+        expect(await store.getWordReports()).toEqual([report]);
+        const outbox = await store.getOutbox();
+        expect(outbox.map(({ table, key }) => ({ table, key }))).toEqual([
+          { table: 'wordReports', key: 'id-2' },
+        ]);
+      });
+
+      it('resolveWordReport sets resolved with a new updatedAt and one outbox entry', async () => {
+        let now = new Date('2026-03-01T08:00:00.000Z');
+        const store = open({ clock: () => now });
+        const created = await store.addWordReport('w1', 'note');
+
+        now = new Date('2026-03-02T08:00:00.000Z');
+        const resolved = await store.resolveWordReport(created.id);
+        expect(resolved).toEqual({
+          ...created,
+          resolved: true,
+          updatedAt: '2026-03-02T08:00:00.000Z',
+        });
+        expect(await store.getWordReports()).toEqual([resolved]);
+        expect(await store.getOutbox()).toHaveLength(2);
+
+        // Already resolved: nothing changes.
+        now = new Date('2026-03-03T08:00:00.000Z');
+        expect(await store.resolveWordReport(created.id)).toEqual(resolved);
+        expect(await store.getWordReports()).toEqual([resolved]);
+        expect(await store.getOutbox()).toHaveLength(2);
+      });
+
+      it('resolveWordReport on an unknown id is a no-op without an outbox entry', async () => {
+        const store = open();
+        expect(await store.resolveWordReport('nope')).toBeUndefined();
+        expect(await store.getWordReports()).toEqual([]);
+        expect(await store.getOutbox()).toEqual([]);
+      });
+
+      it('getWordReports returns the newest first', async () => {
+        let now = new Date('2026-03-02T08:00:00.000Z');
+        const store = open({ clock: () => now });
+        const middle = await store.addWordReport('w1', 'middle');
+        now = new Date('2026-03-03T08:00:00.000Z');
+        const newest = await store.addWordReport('w2', 'newest');
+        now = new Date('2026-03-01T08:00:00.000Z');
+        const oldest = await store.addWordReport('w3', 'oldest');
+
+        expect(await store.getWordReports()).toEqual([newest, middle, oldest]);
+      });
     });
 
     describe('backup export and merge-import', () => {

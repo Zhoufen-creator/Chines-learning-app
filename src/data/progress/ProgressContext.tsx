@@ -21,6 +21,9 @@ import type {
   ProgressStore,
   ReviewAnswer,
   ReviewLogRecord,
+  SettingRecord,
+  SettingValue,
+  WordReportRecord,
 } from './ProgressStore';
 
 const ProgressContext = createContext<ProgressStore | null>(null);
@@ -145,6 +148,34 @@ class FallbackProgressStore implements ProgressStore {
     input: LessonProgressInput,
   ): Promise<LessonProgressRecord> {
     return (await this.active).putLessonProgress(input);
+  }
+
+  async getSettings(): Promise<SettingRecord[]> {
+    return (await this.active).getSettings();
+  }
+
+  async putSetting(key: string, value: SettingValue): Promise<SettingRecord> {
+    return (await this.active).putSetting(key, value);
+  }
+
+  async getLocalSetting(key: string): Promise<SettingValue | undefined> {
+    return (await this.active).getLocalSetting(key);
+  }
+
+  async putLocalSetting(key: string, value: SettingValue): Promise<void> {
+    return (await this.active).putLocalSetting(key, value);
+  }
+
+  async addWordReport(wordId: string, note: string): Promise<WordReportRecord> {
+    return (await this.active).addWordReport(wordId, note);
+  }
+
+  async getWordReports(): Promise<WordReportRecord[]> {
+    return (await this.active).getWordReports();
+  }
+
+  async resolveWordReport(id: string): Promise<WordReportRecord | undefined> {
+    return (await this.active).resolveWordReport(id);
   }
 
   async getDeviceId(): Promise<string> {

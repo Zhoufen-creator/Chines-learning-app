@@ -2,8 +2,10 @@ import Dexie, { type EntityTable } from 'dexie';
 import { mergeAll, type ProgressDataSet } from '../../lib/merge';
 import type { SrsCard } from '../../lib/srs';
 import {
+  LOCAL_SETTING_PREFIX,
   countRows,
   outboxKeysOf,
+  type SettingValue,
   type AchievementRecord,
   type CardRecord,
   type ImportCounts,
@@ -289,6 +291,90 @@ export class DexieProgressStore implements ProgressStore {
       },
     );
     return record;
+  }
+
+  async getSettings(): Promise<SettingRecord[]> {
+    await this.ready;
+    return this.db.settings.toArray();
+  }
+
+  async putSetting(key: string, value: SettingValue): Promise<SettingRecord> {
+    await this.ready;
+    const record: SettingRecord = { key, value, updatedAt: this.now() };
+    await this.db.transaction(
+      'rw',
+      [this.db.settings, this.db.outbox],
+      async () => {
+        await this.db.settings.put(record);
+        await this.db.outbox.add(this.outboxEntry('settings', key));
+      },
+    );
+    return record;
+  }
+
+  async getLocalSetting(key: string): Promise<SettingValue | undefined> {
+    await this.ready;
+    return (await this.db.meta.get(LOCAL_SETTING_PREFIX + key))?.value;
+  }
+
+  async putLocalSetting(key: string, value: SettingValue): Promise<void> {
+    await this.ready;
+    await this.db.meta.put({ key: LOCAL_SETTING_PREFIX + key, value });
+  }
+
+  async addWordReport(wordId: string, note: string): Promise<WordReportRecord> {
+    await this.ready;
+    const at = this.now();
+    const record: WordReportRecord = {
+      id: this.uuid(),
+      wordId,
+      note,
+      at,
+      resolved: false,
+      updatedAt: at,
+    };
+    await this.db.transaction(
+      'rw',
+      [this.db.wordReports, this.db.outbox],
+      async () => {
+        await this.db.wordReports.add(record);
+        await this.db.outbox.add(this.outboxEntry('wordReports', record.id));
+      },
+    );
+    return record;
+  }
+
+  async getWordReports(): Promise<WordReportRecord[]> {
+    await this.ready;
+    const all = await this.db.wordReports.toArray();
+    return all.sort(
+      (a, b) =>
+        (a.at < b.at ? 1 : a.at > b.at ? -1 : 0) ||
+        (a.id < b.id ? 1 : a.id > b.id ? -1 : 0),
+    );
+  }
+
+  async resolveWordReport(id: string): Promise<WordReportRecord | undefined> {
+    await this.ready;
+    const updatedAt = this.now();
+    return this.db.transaction(
+      'rw',
+      [this.db.wordReports, this.db.outbox],
+      async () => {
+        const existing = await this.db.wordReports.get(id);
+        if (!existing || existing.resolved) {
+          return existing;
+        }
+        const record: WordReportRecord = {
+          ...existing,
+          resolved: true,
+          updatedAt,
+        };
+        await this.db.wordReports.put(record);
+        await this.db.outbox.add(this.outboxEntry('wordReports', id));
+        return record;
+      },
+    );
   }
 
   async getOutbox(): Promise<OutboxEntry[]> {

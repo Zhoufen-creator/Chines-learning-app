@@ -3,6 +3,7 @@ import type { SrsCard } from '../../lib/srs';
 import {
   countRows,
   outboxKeysOf,
+  type SettingValue,
   type AchievementRecord,
   type CardRecord,
   type ImportCounts,
@@ -40,6 +41,8 @@ export class MemoryProgressStore implements ProgressStore {
   protected readonly records = new Map<string, PersonalRecord>();
   protected readonly wordReports = new Map<string, WordReportRecord>();
   protected readonly settings = new Map<string, SettingRecord>();
+  /** Device-only settings; the counterpart of `local:` rows in Dexie `meta`. */
+  private readonly localSettings = new Map<string, SettingValue>();
   private readonly outbox: OutboxEntry[] = [];
   private nextOutboxId = 1;
   private readonly clock: () => Date;
@@ -232,6 +235,68 @@ export class MemoryProgressStore implements ProgressStore {
     this.lessonProgress.set(record.lessonId, record);
     this.addOutbox('lessonProgress', record.lessonId);
     return { ...record, completedParts: [...record.completedParts] };
+  }
+
+  async getSettings(): Promise<SettingRecord[]> {
+    return [...this.settings.values()].map((record) => ({ ...record }));
+  }
+
+  async putSetting(key: string, value: SettingValue): Promise<SettingRecord> {
+    const record: SettingRecord = { key, value, updatedAt: this.now() };
+    this.settings.set(key, record);
+    this.addOutbox('settings', key);
+    return { ...record };
+  }
+
+  async getLocalSetting(key: string): Promise<SettingValue | undefined> {
+    return this.localSettings.get(key);
+  }
+
+  async putLocalSetting(key: string, value: SettingValue): Promise<void> {
+    this.localSettings.set(key, value);
+  }
+
+  async addWordReport(wordId: string, note: string): Promise<WordReportRecord> {
+    const at = this.now();
+    const record: WordReportRecord = {
+      id: this.uuid(),
+      wordId,
+      note,
+      at,
+      resolved: false,
+      updatedAt: at,
+    };
+    if (this.wordReports.has(record.id)) {
+      throw new Error(`Word report ${record.id} already exists`);
+    }
+    this.wordReports.set(record.id, record);
+    this.addOutbox('wordReports', record.id);
+    return { ...record };
+  }
+
+  async getWordReports(): Promise<WordReportRecord[]> {
+    return [...this.wordReports.values()]
+      .sort(
+        (a, b) =>
+          (a.at < b.at ? 1 : a.at > b.at ? -1 : 0) ||
+          (a.id < b.id ? 1 : a.id > b.id ? -1 : 0),
+      )
+      .map((record) => ({ ...record }));
+  }
+
+  async resolveWordReport(id: string): Promise<WordReportRecord | undefined> {
+    const existing = this.wordReports.get(id);
+    if (!existing || existing.resolved) {
+      return existing ? { ...existing } : undefined;
+    }
+    const record: WordReportRecord = {
+      ...existing,
+      resolved: true,
+      updatedAt: this.now(),
+    };
+    this.wordReports.set(id, record);
+    this.addOutbox('wordReports', id);
+    return { ...record };
   }
 
   async getOutbox(): Promise<OutboxEntry[]> {
