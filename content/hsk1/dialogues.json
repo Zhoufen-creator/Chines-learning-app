@@ -973,5 +973,98 @@
       }
     ],
     "properNouns": ["南锣鼓巷"]
+  },
+  {
+    "id": "h1-d12",
+    "episode": 12,
+    "title": "Tiệm của dì Trương",
+    "characters": ["minh", "xiaowang", "zhang-ayi"],
+    "lines": [
+      {
+        "speaker": "xiaowang",
+        "zh": "阿明，今天不上课。我们去王府井，好吗？",
+        "pinyin": "Ā Míng, jīn tiān bù shàng kè. Wǒ men qù Wáng fǔ jǐng, hǎo ma?",
+        "vi": "A Minh, hôm nay không có lớp. Chúng mình đến Vương Phủ Tỉnh, được không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "好！我想买一些东西。我的钱包不好看，我想买新的。",
+        "pinyin": "Hǎo! Wǒ xiǎng mǎi yī xiē dōng xi. Wǒ de qián bāo bù hǎo kàn, wǒ xiǎng mǎi xīn de.",
+        "vi": "Được! Mình muốn mua ít đồ. Ví của mình không đẹp, mình muốn mua cái mới."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "我们去张阿姨的商店吧。她的东西很多。",
+        "pinyin": "Wǒ men qù Zhāng āyí de shāng diàn ba. Tā de dōng xi hěn duō.",
+        "vi": "Chúng mình đến tiệm của dì Trương đi. Đồ của dì có nhiều lắm."
+      },
+      {
+        "speaker": "zhang-ayi",
+        "zh": "小王，阿明，你们好！你们想买什么？",
+        "pinyin": "Xiǎo Wáng, Ā Míng, nǐ men hǎo! Nǐ men xiǎng mǎi shén me?",
+        "vi": "Tiểu Vương, A Minh, chào hai cháu! Các cháu muốn mua gì?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "张阿姨好！我想买一个新钱包。这个多少钱？",
+        "pinyin": "Zhāng āyí hǎo! Wǒ xiǎng mǎi yī gè xīn qián bāo. Zhè ge duō shao qián?",
+        "vi": "Chào dì Trương! Cháu muốn mua một cái ví mới. Cái này bao nhiêu tiền ạ?"
+      },
+      {
+        "speaker": "zhang-ayi",
+        "zh": "二十八块五毛。",
+        "pinyin": "Èr shí bā kuài wǔ máo.",
+        "vi": "Hai mươi tám đồng rưỡi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "太贵了！有别的吗？",
+        "pinyin": "Tài guì le! Yǒu bié de ma?",
+        "vi": "Đắt quá! Có cái khác không ạ?"
+      },
+      {
+        "speaker": "zhang-ayi",
+        "zh": "有。这个十八块，行吗？",
+        "pinyin": "Yǒu. Zhè ge shí bā kuài, xíng ma?",
+        "vi": "Có. Cái này mười tám đồng, được không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "行，我要这个。给您一百块。",
+        "pinyin": "Xíng, wǒ yào zhè ge. Gěi nín yī bǎi kuài.",
+        "vi": "Được ạ, cháu lấy cái này. Cháu đưa dì một trăm đồng."
+      },
+      {
+        "speaker": "zhang-ayi",
+        "zh": "好，我找你八十二块。",
+        "pinyin": "Hǎo, wǒ zhǎo nǐ bā shí èr kuài.",
+        "vi": "Được, dì thối cho cháu tám mươi hai đồng."
+      },
+      {
+        "speaker": "minh",
+        "zh": "谢谢！",
+        "pinyin": "Xiè xie!",
+        "vi": "Cảm ơn dì!"
+      },
+      {
+        "speaker": "zhang-ayi",
+        "zh": "不客气，再见！",
+        "pinyin": "Bú kè qi, zài jiàn!",
+        "vi": "Không có gì, tạm biệt!"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "你的新钱包真好看！我们去商场吧。",
+        "pinyin": "Nǐ de xīn qián bāo zhēn hǎo kàn! Wǒ men qù shāng chǎng ba.",
+        "vi": "Ví mới của bạn đẹp thật! Chúng mình đến trung tâm thương mại đi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好！今天我很高兴！",
+        "pinyin": "Hǎo! Jīn tiān wǒ hěn gāo xìng!",
+        "vi": "Được! Hôm nay mình vui lắm!"
+      }
+    ],
+    "properNouns": ["王府井"]
   }
 ]

@@ -418,5 +418,41 @@
       "很 + tính từ chỉ trạng thái: 我很饿, 我很渴. 好 + 吃 tạo tính từ 好吃 (ngon). Hỏi lại cùng câu bằng 呢: 你呢？ Hỏi có hay không bằng 吗: 你喝牛奶吗？",
       "也 (cũng) và 都 (đều) đứng trước động từ: 我也喜欢吃鸡蛋, 我都喜欢. 不要 + tính từ nghĩa là đừng quá…: 不要太快. 太好了 nghĩa là tuyệt quá."
     ]
+  },
+  {
+    "id": "h1-l12",
+    "level": 1,
+    "order": 12,
+    "title": "Tiệm của dì Trương",
+    "topic": "Mua sắm",
+    "mapStop": "王府井",
+    "wordIds": [
+      "h1-0228",
+      "h1-0294",
+      "h1-0203",
+      "h1-0231",
+      "h1-0450",
+      "h1-0127",
+      "h1-0295",
+      "h1-0086",
+      "h1-0121",
+      "h1-0314",
+      "h1-0313",
+      "h1-0462",
+      "h1-0026",
+      "h1-0439",
+      "h1-0437",
+      "h1-0445",
+      "h1-0442",
+      "h1-0015",
+      "h1-0030",
+      "h1-0416"
+    ],
+    "dialogueId": "h1-d12",
+    "grammarNotes": [
+      "Hỏi giá bằng 多少钱: 这个多少钱？ Đơn vị tiền: 块 (đồng) và 毛 (hào), 10 毛 = 1 块. Nói giá: 二十八块五毛. Trong văn viết dùng 元.",
+      "太 + tính từ + 了 diễn tả mức quá: 太贵了！ Hỏi có hay không bằng 有……吗: 有别的吗？ Hỏi ý kiến bằng 行吗: 这个十八块，行吗？ Trả lời 行 nghĩa là được.",
+      "给 + người + vật nghĩa là đưa cho ai: 给您一百块. 找 + người + tiền nghĩa là thối tiền cho ai: 我找你八十二块. 想买 + một + lượng từ + danh từ: 我想买一个新钱包."
+    ]
   }
 ]

@@ -4102,5 +4102,346 @@
     },
     "mnemonic": "Bộ 氵 (nước) bên trái: cổ họng thiếu nước nên khát.",
     "reviewed": false
+  },
+  {
+    "id": "h1-0228",
+    "hanzi": "买",
+    "pinyin": "mǎi",
+    "tones": [3],
+    "hanViet": "mãi",
+    "meaningVi": ["mua"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我想买一个书包。",
+      "pinyin": "Wǒ xiǎng mǎi yī gè shū bāo.",
+      "vi": "Tôi muốn mua một cái cặp sách."
+    },
+    "mnemonic": "买 có 乛 phía trên như người đang đưa tay gom hàng về: mua là gom đồ về tay mình.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0294",
+    "hanzi": "钱",
+    "pinyin": "qián",
+    "tones": [2],
+    "hanViet": "tiền",
+    "meaningVi": ["tiền"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我没有钱，不买书。",
+      "pinyin": "Wǒ méi yǒu qián, bù mǎi shū.",
+      "vi": "Tôi không có tiền, không mua sách."
+    },
+    "emoji": "💰",
+    "mnemonic": "Bộ 钅 (kim loại): tiền ngày xưa đúc bằng kim loại.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0203",
+    "hanzi": "块",
+    "pinyin": "kuài",
+    "tones": [4],
+    "hanViet": "khối",
+    "meaningVi": ["đồng (đơn vị tiền)", "cục, miếng"],
+    "pos": "N/M",
+    "level": 1,
+    "example": {
+      "zh": "这个书包五十块。",
+      "pinyin": "Zhè ge shū bāo wǔ shí kuài.",
+      "vi": "Cái cặp sách này năm mươi đồng."
+    },
+    "mnemonic": "Khi nói giá, 块 là \"đồng\" như \"đồng\" trong tiếng Việt, tương đương 元.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0231",
+    "hanzi": "毛",
+    "pinyin": "máo",
+    "tones": [2],
+    "hanViet": "mao",
+    "meaningVi": ["hào (một phần mười đồng)"],
+    "pos": "M",
+    "level": 1,
+    "example": {
+      "zh": "这个本子三块五毛。",
+      "pinyin": "Zhè ge běn zi sān kuài wǔ máo.",
+      "vi": "Quyển vở này ba đồng rưỡi (ba đồng năm hào)."
+    },
+    "mnemonic": "Nhớ: 毛 (mao) là hào, 10 毛 = 1 块.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0450",
+    "hanzi": "元",
+    "pinyin": "yuán",
+    "tones": [2],
+    "hanViet": "nguyên",
+    "meaningVi": ["đồng (đơn vị tiền, dùng trong văn viết)"],
+    "pos": "M",
+    "level": 1,
+    "example": {
+      "zh": "这本书十八元。",
+      "pinyin": "Zhè běn shū shí bā yuán.",
+      "vi": "Quyển sách này mười tám đồng."
+    },
+    "mnemonic": "元 thường thấy trên bảng giá và hóa đơn, nói chuyện hằng ngày thì dùng 块.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0127",
+    "hanzi": "贵",
+    "pinyin": "guì",
+    "tones": [4],
+    "hanViet": "quý",
+    "meaningVi": ["đắt", "quý"],
+    "pos": "Adj",
+    "level": 1,
+    "example": {
+      "zh": "这个太贵了！",
+      "pinyin": "Zhè ge tài guì le!",
+      "vi": "Cái này đắt quá!"
+    },
+    "mnemonic": "贵 có 贝 (vỏ sò, tiền xưa) bên dưới: thứ gì nhiều tiền là đắt, là quý.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0295",
+    "hanzi": "钱包",
+    "pinyin": "qián bāo",
+    "tones": [2, 1],
+    "hanViet": "tiền bao",
+    "meaningVi": ["ví tiền"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我的钱包在家。",
+      "pinyin": "Wǒ de qián bāo zài jiā.",
+      "vi": "Ví tiền của tôi ở nhà."
+    },
+    "emoji": "👛",
+    "mnemonic": "钱 (tiền) + 包 (túi bọc): cái túi đựng tiền là ví.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0086",
+    "hanzi": "东西",
+    "pinyin": "dōng xi",
+    "tones": [1, 0],
+    "hanViet": "đông tây",
+    "meaningVi": ["đồ vật", "đồ đạc"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "你想买什么东西？",
+      "pinyin": "Nǐ xiǎng mǎi shén me dōng xi?",
+      "vi": "Bạn muốn mua đồ gì?"
+    },
+    "mnemonic": "东 (đông) + 西 (tây): đồ từ đông sang tây, đủ mọi thứ, nghĩa là đồ vật.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0121",
+    "hanzi": "给",
+    "pinyin": "gěi",
+    "tones": [3],
+    "hanViet": "cấp",
+    "meaningVi": ["cho", "đưa cho"],
+    "pos": "V/Prep",
+    "level": 1,
+    "example": {
+      "zh": "他给我一个包子。",
+      "pinyin": "Tā gěi wǒ yī gè bāo zi.",
+      "vi": "Anh ấy cho tôi một cái bánh bao."
+    },
+    "mnemonic": "给 = 纟 (sợi chỉ) + 合: nối sợi chỉ sang cho người khác, nghĩa là đưa cho.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0314",
+    "hanzi": "商店",
+    "pinyin": "shāng diàn",
+    "tones": [1, 4],
+    "hanViet": "thương điếm",
+    "meaningVi": ["cửa hàng", "tiệm"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "学校有一个商店。",
+      "pinyin": "Xué xiào yǒu yī gè shāng diàn.",
+      "vi": "Trường học có một cửa hàng."
+    },
+    "emoji": "🏪",
+    "mnemonic": "商 (buôn bán) + 店 (tiệm): nơi buôn bán nhỏ là cửa hàng.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0313",
+    "hanzi": "商场",
+    "pinyin": "shāng chǎng",
+    "tones": [1, 3],
+    "hanViet": "thương trường",
+    "meaningVi": ["trung tâm thương mại", "siêu thị lớn"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "这个商场很大。",
+      "pinyin": "Zhè ge shāng chǎng hěn dà.",
+      "vi": "Trung tâm thương mại này rất lớn."
+    },
+    "emoji": "🏬",
+    "mnemonic": "商 (buôn bán) + 场 (bãi rộng): nơi buôn bán rộng lớn là trung tâm thương mại.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0462",
+    "hanzi": "找",
+    "pinyin": "zhǎo",
+    "tones": [3],
+    "hanViet": "trảo",
+    "meaningVi": ["tìm", "thối tiền"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "你找什么？",
+      "pinyin": "Nǐ zhǎo shén me?",
+      "vi": "Bạn tìm gì thế?"
+    },
+    "mnemonic": "找 = 扌 (tay) + 戈: đưa tay ra lục tìm. Ở tiệm, 找 còn là thối lại tiền.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0026",
+    "hanzi": "别的",
+    "pinyin": "bié de",
+    "tones": [2, 0],
+    "hanViet": "biệt đích",
+    "meaningVi": ["cái khác", "thứ khác"],
+    "pos": "Pron",
+    "level": 1,
+    "example": {
+      "zh": "这个太贵了，我要别的。",
+      "pinyin": "Zhè ge tài guì le, wǒ yào bié de.",
+      "vi": "Cái này đắt quá, mình lấy cái khác."
+    },
+    "mnemonic": "别 (khác, riêng biệt) + 的: thứ khác, cái khác.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0439",
+    "hanzi": "一些",
+    "pinyin": "yī xiē",
+    "tones": [1, 1],
+    "hanViet": "nhất ta",
+    "meaningVi": ["một ít", "một vài"],
+    "pos": "M",
+    "level": 1,
+    "example": {
+      "zh": "我想买一些水果。",
+      "pinyin": "Wǒ xiǎng mǎi yī xiē shuǐ guǒ.",
+      "vi": "Tôi muốn mua một ít hoa quả."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0437",
+    "hanzi": "一点儿",
+    "pinyin": "yī diǎnr",
+    "tones": [1, 3],
+    "hanViet": "nhất điểm",
+    "meaningVi": ["một chút", "một ít"],
+    "pos": "M",
+    "level": 1,
+    "example": {
+      "zh": "我想喝一点儿茶。",
+      "pinyin": "Wǒ xiǎng hē yī diǎnr chá.",
+      "vi": "Tôi muốn uống một chút trà."
+    },
+    "mnemonic": "一 (một) + 点 (chấm nhỏ): một chấm nhỏ, tức là một chút.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0445",
+    "hanzi": "有些",
+    "pinyin": "yǒu xiē",
+    "tones": [3, 1],
+    "hanViet": "hữu ta",
+    "meaningVi": ["một số", "có chút"],
+    "pos": "Pron",
+    "level": 1,
+    "example": {
+      "zh": "有些人喜欢喝茶。",
+      "pinyin": "Yǒu xiē rén xǐ huan hē chá.",
+      "vi": "Có một số người thích uống trà."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0442",
+    "hanzi": "有的",
+    "pinyin": "yǒu de",
+    "tones": [3, 0],
+    "hanViet": "hữu đích",
+    "meaningVi": ["có cái", "một số cái"],
+    "pos": "Pron",
+    "level": 1,
+    "example": {
+      "zh": "有的书很好看。",
+      "pinyin": "Yǒu de shū hěn hǎo kàn.",
+      "vi": "Có quyển sách rất hay."
+    },
+    "mnemonic": "有的……有的…… nghĩa là \"có cái…, có cái…\" để chia một nhóm làm hai.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0015",
+    "hanzi": "包",
+    "pinyin": "bāo",
+    "tones": [1],
+    "hanViet": "bao",
+    "meaningVi": ["túi, cặp", "gói, bọc"],
+    "pos": "N/M/V",
+    "level": 1,
+    "example": {
+      "zh": "我的包很重。",
+      "pinyin": "Wǒ de bāo hěn zhòng.",
+      "vi": "Cái túi của tôi rất nặng."
+    },
+    "emoji": "👜",
+    "mnemonic": "包 là người cuộn mình ôm lấy vật bên trong: bọc lại, thành cái túi.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0030",
+    "hanzi": "不大",
+    "pinyin": "bù dà",
+    "tones": [4, 4],
+    "hanViet": "bất đại",
+    "meaningVi": ["không lớn", "không to"],
+    "pos": "Phrase",
+    "level": 1,
+    "example": {
+      "zh": "这个杯子不大。",
+      "pinyin": "Zhè ge bēi zi bù dà.",
+      "vi": "Cái cốc này không to."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0416",
+    "hanzi": "行",
+    "pinyin": "xíng",
+    "tones": [2],
+    "hanViet": "hành",
+    "meaningVi": ["được", "ổn"],
+    "pos": "V/Adj",
+    "level": 1,
+    "example": {
+      "zh": "我明天去，行吗？",
+      "pinyin": "Wǒ míng tiān qù, xíng ma?",
+      "vi": "Ngày mai tôi đi, được không?"
+    },
+    "reviewed": false
   }
 ]
