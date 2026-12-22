@@ -593,7 +593,7 @@
     ],
     "dialogueId": "h1-d16",
     "grammarNotes": [
-      "Danh từ phương vị: 前边, 后边, 上边, 下边, 里边, 外边(bỏ 边 thành 前, 后, 上, 下, 里, 外 khi đứng sau danh từ: 桌子上, 书包里). Cấu trúc: 地点 + 在 + người/vật + 前边/后边: 书店在鼓楼后边. 旁边 là bên cạnh, 中间 là ở giữa: 书店在大商店和小商店中间.",
+      "Danh từ phương vị: 前边, 后边, 上边, 下边, 里边, 外边(bỏ 边 thành 前, 后, 上, 下, 里, 外 khi đứng sau danh từ: 桌子上, 书包里). Cấu trúc: người/vật + 在 + địa điểm + 前边/后边: 书店在鼓楼后边. 旁边 là bên cạnh, 中间 là ở giữa: 书店在大商店和小商店中间.",
       "这里, 这儿, 这边 chỉ chỗ gần; 那里, 那儿, 那边 chỉ chỗ xa; 哪里, 哪儿 dùng để hỏi ở đâu. 儿 là âm uốn lưỡi của tiếng Bắc Kinh: 我在这儿. Hỏi đường: 请问，书店在哪儿？",
       "就 đặt trước 在 để nhấn mạnh đúng chỗ đó: 书店就在商店旁边, 我就在那儿. 不要 + động từ là đừng làm gì: 手机不要放在书包里边."
     ]
@@ -632,7 +632,7 @@
     "dialogueId": "h1-d17",
     "grammarNotes": [
       "Phương hướng: 东 (đông), 南 (nam), 西 (tây), 北 (bắc); thêm 边 để chỉ phía: 东边, 北边. Trên bản đồ: 上北下南, 左西右东. Hỏi chọn một trong hai bằng 还是: 故宫在北边还是南边？",
-      "左边 là bên trái, 右边 là bên phải. 走 + 的 + 马路 chỉ con đường nào: 在路口，我们要走左边的马路. 走路 là đi bộ: 我们走路去吧。",
+      "左边 là bên trái, 右边 là bên phải. Từ chỉ phương vị + 的 + 路/马路 chỉ con đường nào: 走左边的马路 là đi con đường bên trái; 在路口，我们要走右边的马路. 走路 là đi bộ: 我们走路去吧。",
       "Hỏi xa hay gần bằng dạng chính phản 远不远？ Trả lời: 不远 hoặc 不太远 (không xa lắm). 地方 và 地点 đều là nơi chốn, 地点 thường dùng cho địa điểm cụ thể: 时间和地点。"
     ]
   },
@@ -665,9 +665,9 @@
     ],
     "dialogueId": "h1-d18",
     "grammarNotes": [
-      "从 + nơi chốn + động từ chỉ nơi bắt đầu: 我们从这里坐火车去天津. 到 là đến: 到了天津，我们下车. 次 là lượng từ chỉ lần: 这一次, 下次 (lần sau), 上次 (lần trước).",
+      "从 + nơi chốn + động từ, chỉ điểm xuất phát: 我们从这里坐火车去天津. 到 là đến: 到了天津，我们下车. 次 là lượng từ chỉ lần: 这一次, 下次 (lần sau), 上次 (lần trước).",
       "Gọi tên các hành động với xe: 上车 (lên xe), 下车 (xuống xe), 打车 (bắt taxi), 开车 (lái xe). 坐 dùng cho phương tiện: 坐火车, 坐汽车. 车上 là trên xe, 车站 là nhà ga, bến xe.",
-      "So sánh bằng 比: 坐火车比坐汽车快. Hỏi gợi ý bằng 好不好？ ở cuối câu: 我们再坐火车去玩儿，好不好？ 票 là vé; 车票 là vé xe, vé tàu; 门票 là vé vào cửa."
+      "So sánh hơn bằng 比 (A 比 B + tính từ): 坐火车比坐汽车快. Hỏi gợi ý bằng 好不好？ ở cuối câu: 我们再坐火车去玩儿，好不好？ 票 là vé; 车票 là vé xe, vé tàu; 门票 là vé vào cửa."
     ]
   },
   {
@@ -699,7 +699,7 @@
     "grammarNotes": [
       "过 đi qua một nơi: 过了路口，就到房子了. 住 là ở, trọ: 我们住在山下. Lượng từ 间 dùng cho nhà và phòng: 一间小房子.",
       "Phương vị với 楼: 楼上 (trên lầu), 楼下 (dưới lầu); 山上 (trên núi), 山下 (dưới núi). 门口 là chỗ cửa ra vào: 我在门口打电话.",
-      "出 + 来 / 去 chỉ hướng ra ngoài: 出来 là ra phía người nói, 出去 là ra ngoài xa người nói. 上楼来 / 上去 là lên lầu. 好不好？ ở cuối câu để hỏi ý kiến."
+      "Trên Trường Thành, 长城的楼 là các tòa tháp canh. 出 + 来 / 去 chỉ hướng ra ngoài: 出来 là ra phía người nói, 出去 là ra ngoài xa người nói. 上楼来 / 上去 là lên lầu. 好不好？ ở cuối câu để hỏi ý kiến."
     ]
   },
   {
@@ -732,7 +732,7 @@
     "grammarNotes": [
       "Nói về thời tiết: 天气很好, 风很大, 要下雨了. Dùng 很 trước tính từ: 我身上很冷. 要……了 nghĩa là sắp: 要下雨了.",
       "正, 正在 và 着 đều chỉ việc đang diễn ra: 我正在看花, 我们正走着, 雨就来了. 着 đứng sau động từ để chỉ trạng thái kéo dài: 穿着不冷了.",
-      "试 là thử; 试一下 là thử một chút: 你试一下这件衣服. 穿 là mặc: 你穿的衣服太少了. 是……的 nhấn mạnh trạng thái: 我的衣服是干的."
+      "试 là thử; 试一下 là thử một chút: 你试一下这件衣服. 穿 là mặc: 你穿的衣服太少了. 是 + tính từ + 的 nêu rõ trạng thái: 我的衣服是干的 (quần áo của mình khô)."
     ]
   }
 ]

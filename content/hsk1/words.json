@@ -5797,7 +5797,7 @@
       "pinyin": "Dōng, xī, nán, běi, wǒ dōu zhī dào.",
       "vi": "Đông, tây, nam, bắc, tôi đều biết."
     },
-    "mnemonic": "东 giống mặt trời (日) mọc sau cây (木): mặt trời mọc ở phía đông.",
+    "mnemonic": "Chữ phồn thể 東 là mặt trời (日) mọc sau cây (木): mặt trời mọc ở phía đông.",
     "reviewed": false
   },
   {
@@ -5810,9 +5810,9 @@
     "pos": "N",
     "level": 1,
     "example": {
-      "zh": "你看，左边是东，右边是西。",
-      "pinyin": "Nǐ kàn, zuǒ bian shì dōng, yòu bian shì xī.",
-      "vi": "Bạn xem, bên trái là đông, bên phải là tây."
+      "zh": "你看，左边是西，右边是东。",
+      "pinyin": "Nǐ kàn, zuǒ bian shì xī, yòu bian shì dōng.",
+      "vi": "Bạn xem, bên trái là tây, bên phải là đông."
     },
     "mnemonic": "Chim về tổ lúc hoàng hôn, mặt trời lặn ở phía tây.",
     "reviewed": false
@@ -5929,9 +5929,9 @@
     "pos": "N",
     "level": 1,
     "example": {
-      "zh": "你的书包在左，我的书包在右。",
-      "pinyin": "Nǐ de shū bāo zài zuǒ, wǒ de shū bāo zài yòu.",
-      "vi": "Cặp của bạn ở bên trái, cặp của tôi ở bên phải."
+      "zh": "过马路，先看左，再看右。",
+      "pinyin": "Guò mǎ lù, xiān kàn zuǒ, zài kàn yòu.",
+      "vi": "Qua đường, nhìn bên trái trước rồi nhìn bên phải."
     },
     "mnemonic": "左 có 工 (thợ): tay trái cầm dụng cụ giúp việc.",
     "reviewed": false
@@ -5946,9 +5946,9 @@
     "pos": "N",
     "level": 1,
     "example": {
-      "zh": "老师在我的右，小王在我的左。",
-      "pinyin": "Lǎo shī zài wǒ de yòu, Xiǎo Wáng zài wǒ de zuǒ.",
-      "vi": "Thầy ở bên phải tôi, Tiểu Vương ở bên trái tôi."
+      "zh": "我用右手写字。",
+      "pinyin": "Wǒ yòng yòu shǒu xiě zì.",
+      "vi": "Tôi viết chữ bằng tay phải."
     },
     "mnemonic": "右 có 口 (miệng): tay phải cầm đũa đưa lên miệng.",
     "reviewed": false
@@ -6156,7 +6156,7 @@
       "pinyin": "Xué xiào bù yuǎn, zǒu lù hěn kuài.",
       "vi": "Trường không xa, đi bộ rất nhanh."
     },
-    "mnemonic": "远 có bộ 辶 (đi) : đi mãi mới tới là xa.",
+    "mnemonic": "远 có bộ 辶 (đi): đi mãi mới tới là xa.",
     "reviewed": false
   },
   {
@@ -6169,9 +6169,9 @@
     "pos": "N",
     "level": 1,
     "example": {
-      "zh": "我家有一个车。",
-      "pinyin": "Wǒ jiā yǒu yī gè chē.",
-      "vi": "Nhà tôi có một chiếc xe."
+      "zh": "我家的车很大。",
+      "pinyin": "Wǒ jiā de chē hěn dà.",
+      "vi": "Xe nhà tôi rất to."
     },
     "emoji": "🚗",
     "mnemonic": "车 giống chiếc xe nhìn từ trên xuống: ở giữa là thân xe, hai bên là bánh xe.",
@@ -6363,7 +6363,7 @@
     "level": 1,
     "example": {
       "zh": "这个地方的门票很贵。",
-      "pinyin": "Zhè gè dì fang de mén piào hěn guì.",
+      "pinyin": "Zhè ge dì fang de mén piào hěn guì.",
       "vi": "Vé vào cửa ở nơi này rất đắt."
     },
     "emoji": "🎟️",
@@ -6483,7 +6483,7 @@
     "level": 1,
     "example": {
       "zh": "你看，那个门很大。",
-      "pinyin": "Nǐ kàn, nà gè mén hěn dà.",
+      "pinyin": "Nǐ kàn, nà ge mén hěn dà.",
       "vi": "Bạn nhìn, cái cổng kia rất lớn."
     },
     "emoji": "🚪",
@@ -6588,7 +6588,7 @@
     "level": 1,
     "example": {
       "zh": "这个房间很干净。",
-      "pinyin": "Zhè gè fáng jiān hěn gān jìng.",
+      "pinyin": "Zhè ge fáng jiān hěn gān jìng.",
       "vi": "Căn phòng này rất sạch."
     },
     "mnemonic": "房 (nhà) + 间 (khoảng giữa): các khoảng ngăn trong nhà là phòng.",
@@ -6708,7 +6708,7 @@
     "level": 1,
     "example": {
       "zh": "过了这个路口，就是我的学校。",
-      "pinyin": "Guò le zhè gè lù kǒu, jiù shì wǒ de xué xiào.",
+      "pinyin": "Guò le zhè ge lù kǒu, jiù shì wǒ de xué xiào.",
       "vi": "Qua ngã tư này là đến trường của tôi."
     },
     "mnemonic": "过 có bộ 辶 (đi) bên trái: đi và vượt qua một chỗ.",
@@ -6899,7 +6899,7 @@
     "example": {
       "zh": "我的衣服是干的。",
       "pinyin": "Wǒ de yī fu shì gān de.",
-      "vi": "Quần áo của tôi là khô."
+      "vi": "Quần áo của tôi khô ráo."
     },
     "mnemonic": "Hán Việt \"can\" như trong \"can táo\" (khô ráo).",
     "reviewed": false
@@ -6914,9 +6914,9 @@
     "pos": "Adv",
     "level": 1,
     "example": {
-      "zh": "他正看书。",
-      "pinyin": "Tā zhèng kàn shū.",
-      "vi": "Anh ấy đang đọc sách."
+      "zh": "他正看书呢。",
+      "pinyin": "Tā zhèng kàn shū ne.",
+      "vi": "Anh ấy đang đọc sách đấy."
     },
     "mnemonic": "正 là \"chính\", đúng ngay lúc đó: dùng trước động từ để nói việc đang diễn ra.",
     "reviewed": false
@@ -6932,7 +6932,7 @@
     "level": 1,
     "example": {
       "zh": "妈妈正在做饭。",
-      "pinyin": "Māma zhèng zài zuò fàn.",
+      "pinyin": "Mā ma zhèng zài zuò fàn.",
       "vi": "Mẹ đang nấu cơm."
     },
     "mnemonic": "正 (đúng lúc) + 在 (ở): đang ở trong lúc làm việc gì.",
@@ -7019,7 +7019,7 @@
     "example": {
       "zh": "她的衣服是白的。",
       "pinyin": "Tā de yī fu shì bái de.",
-      "vi": "Quần áo của cô ấy là màu trắng."
+      "vi": "Quần áo của cô ấy màu trắng."
     },
     "mnemonic": "白 giống 日 (mặt trời) thêm một nét nhỏ trên đầu: ánh sáng trắng.",
     "reviewed": false

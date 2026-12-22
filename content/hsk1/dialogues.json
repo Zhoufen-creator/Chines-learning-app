@@ -1337,7 +1337,7 @@
       {
         "speaker": "minh",
         "zh": "李老师，您好！您也在这儿！我一个人来玩儿，现在不知道这里是哪里。",
-        "pinyin": "Lǐ lǎoshī, nín hǎo! Nín yě zài zhèr! Wǒ yī gè rén lái wánr, xiàn zài bù zhī dào zhè lǐ shì nǎ lǐ.",
+        "pinyin": "Lǐ lǎo shī, nín hǎo! Nín yě zài zhèr! Wǒ yī gè rén lái wánr, xiàn zài bù zhī dào zhè lǐ shì nǎ lǐ.",
         "vi": "Thầy Lý, chào thầy! Thầy cũng ở đây ạ! Em đi chơi một mình, bây giờ không biết đây là đâu."
       },
       {
@@ -1385,7 +1385,7 @@
       {
         "speaker": "minh",
         "zh": "小王，我在鼓楼这边。李老师说书店在鼓楼后边，商店旁边。",
-        "pinyin": "Xiǎo Wáng, wǒ zài Gǔ lóu zhè biān. Lǐ lǎoshī shuō shū diàn zài Gǔ lóu hòu bian, shāng diàn páng biān.",
+        "pinyin": "Xiǎo Wáng, wǒ zài Gǔ lóu zhè biān. Lǐ lǎo shī shuō shū diàn zài Gǔ lóu hòu bian, shāng diàn páng biān.",
         "vi": "Tiểu Vương, mình đang ở bên này Cổ Lâu. Thầy Lý nói hiệu sách ở phía sau Cổ Lâu, cạnh cửa hàng."
       },
       {
@@ -1397,7 +1397,7 @@
       {
         "speaker": "minh",
         "zh": "好，我现在就去。李老师，谢谢您！",
-        "pinyin": "Hǎo, wǒ xiàn zài jiù qù. Lǐ lǎoshī, xiè xie nín!",
+        "pinyin": "Hǎo, wǒ xiàn zài jiù qù. Lǐ lǎo shī, xiè xie nín!",
         "vi": "Được, mình đi ngay. Thầy Lý, cảm ơn thầy!"
       },
       {
@@ -1430,7 +1430,7 @@
       {
         "speaker": "minh",
         "zh": "这个地方真大，人也很多！我们现在在地图上的哪个地点？",
-        "pinyin": "Zhè gè dì fang zhēn dà, rén yě hěn duō! Wǒ men xiàn zài zài dì tú shang de nǎ gè dì diǎn?",
+        "pinyin": "Zhè ge dì fang zhēn dà, rén yě hěn duō! Wǒ men xiàn zài zài dì tú shang de nǎ gè dì diǎn?",
         "vi": "Nơi này rộng thật, người cũng rất đông! Bây giờ chúng ta ở địa điểm nào trên bản đồ?"
       },
       {
@@ -1483,9 +1483,9 @@
       },
       {
         "speaker": "xiaowang",
-        "zh": "好，明天我们再去书店，我帮你买。",
-        "pinyin": "Hǎo, míng tiān wǒ men zài qù shū diàn, wǒ bāng nǐ mǎi.",
-        "vi": "Được, mai chúng ta lại đến hiệu sách, mình giúp bạn mua."
+        "zh": "好，回家的时候我们去书店，我帮你买。",
+        "pinyin": "Hǎo, huí jiā de shí hou wǒ men qù shū diàn, wǒ bāng nǐ mǎi.",
+        "vi": "Được, lúc về nhà chúng ta ghé hiệu sách, mình giúp bạn mua."
       },
       {
         "speaker": "minh",
@@ -1511,13 +1511,13 @@
       {
         "speaker": "minh",
         "zh": "昨天走路去故宫，今天坐火车去天津，真高兴！这个车站真大，人也很多，我们先买车票吧。",
-        "pinyin": "Zuó tiān zǒu lù qù Gù gōng, jīn tiān zuò huǒ chē qù Tiān jīn, zhēn gāo xìng! Zhè gè chē zhàn zhēn dà, rén yě hěn duō, wǒ men xiān mǎi chē piào ba.",
+        "pinyin": "Zuó tiān zǒu lù qù Gù gōng, jīn tiān zuò huǒ chē qù Tiān jīn, zhēn gāo xìng! Zhè ge chē zhàn zhēn dà, rén yě hěn duō, wǒ men xiān mǎi chē piào ba.",
         "vi": "Hôm qua đi bộ đến Cố Cung, hôm nay đi tàu hỏa đến Thiên Tân, vui thật! Ga này rộng thật, người cũng rất đông, chúng ta mua vé trước đi."
       },
       {
         "speaker": "xiaowang",
         "zh": "好，你在这儿坐一下，我去买票。",
-        "pinyin": "Hǎo, nǐ zài zhè ér zuò yī xià, wǒ qù mǎi piào.",
+        "pinyin": "Hǎo, nǐ zài zhèr zuò yī xià, wǒ qù mǎi piào.",
         "vi": "Được, bạn ngồi ở đây một lát, mình đi mua vé."
       },
       {
@@ -1540,9 +1540,9 @@
       },
       {
         "speaker": "xiaowang",
-        "zh": "不远，坐一个小时就到。坐火车比坐汽车快，路上也不累。",
-        "pinyin": "Bù yuǎn, zuò yī gè xiǎo shí jiù dào. Zuò huǒ chē bǐ zuò qì chē kuài, lù shang yě bù lèi.",
-        "vi": "Không xa, ngồi một tiếng là đến. Đi tàu hỏa nhanh hơn đi ô tô, trên đường cũng không mệt."
+        "zh": "不远，不用坐几个小时，坐半个小时就到。坐火车比坐汽车快，路上也不累。",
+        "pinyin": "Bù yuǎn, bù yòng zuò jǐ gè xiǎo shí, zuò bàn gè xiǎo shí jiù dào. Zuò huǒ chē bǐ zuò qì chē kuài, lù shang yě bù lèi.",
+        "vi": "Không xa, không cần ngồi mấy tiếng, ngồi nửa tiếng là đến. Đi tàu hỏa nhanh hơn đi ô tô, trên đường cũng không mệt."
       },
       {
         "speaker": "minh",
@@ -1621,9 +1621,9 @@
       },
       {
         "speaker": "xiaowang",
-        "zh": "有。楼上是我们的房间，楼下是吃饭的地方，床也很干净。",
-        "pinyin": "Yǒu. Lóu shàng shì wǒ men de fáng jiān, lóu xià shì chī fàn de dì fang, chuáng yě hěn gān jìng.",
-        "vi": "Có. Trên lầu là phòng của chúng ta, dưới lầu là chỗ ăn cơm, giường cũng rất sạch."
+        "zh": "有。楼上是我们的房间，里边有床，楼下是吃饭的地方。",
+        "pinyin": "Yǒu. Lóu shàng shì wǒ men de fáng jiān, lǐ bian yǒu chuáng, lóu xià shì chī fàn de dì fang.",
+        "vi": "Có. Trên lầu là phòng của chúng ta, trong phòng có giường, dưới lầu là chỗ ăn cơm."
       },
       {
         "speaker": "minh",
@@ -1633,9 +1633,9 @@
       },
       {
         "speaker": "xiaowang",
-        "zh": "是房子的人。你先去楼上看房间，我在门口跟他说一下。",
-        "pinyin": "Shì fáng zi de rén. Nǐ xiān qù lóu shàng kàn fáng jiān, wǒ zài mén kǒu gēn tā shuō yī xià.",
-        "vi": "Là người của căn nhà. Bạn lên lầu xem phòng trước đi, mình nói với anh ấy một lát ở cửa."
+        "zh": "是住在这儿的人。你先去楼上看房间，我在门口跟他说一下。",
+        "pinyin": "Shì zhù zài zhèr de rén. Nǐ xiān qù lóu shàng kàn fáng jiān, wǒ zài mén kǒu gēn tā shuō yī xià.",
+        "vi": "Là người sống ở đây. Bạn lên lầu xem phòng trước đi, mình nói với anh ấy một lát ở cửa."
       },
       {
         "speaker": "minh",
@@ -1672,9 +1672,9 @@
     "lines": [
       {
         "speaker": "xiaowang",
-        "zh": "阿明，我们到颐和园了！今天天气很好，花也很多。",
-        "pinyin": "Ā Míng, wǒ men dào Yí hé yuán le! Jīn tiān tiān qì hěn hǎo, huā yě hěn duō.",
-        "vi": "A Minh, chúng ta đến Di Hòa Viên rồi! Hôm nay thời tiết rất đẹp, hoa cũng rất nhiều."
+        "zh": "阿明，昨天我们在长城，今天到颐和园了！今天天气很好，花也很多。",
+        "pinyin": "Ā Míng, zuó tiān wǒ men zài Cháng chéng, jīn tiān dào Yí hé yuán le! Jīn tiān tiān qì hěn hǎo, huā yě hěn duō.",
+        "vi": "A Minh, hôm qua chúng ta ở Trường Thành, hôm nay đã đến Di Hòa Viên rồi! Hôm nay thời tiết rất đẹp, hoa cũng rất nhiều."
       },
       {
         "speaker": "minh",
@@ -1716,19 +1716,19 @@
         "speaker": "minh",
         "zh": "你的衣服干不干？我的衣服是干的。",
         "pinyin": "Nǐ de yī fu gān bù gān? Wǒ de yī fu shì gān de.",
-        "vi": "Quần áo của bạn có khô không? Quần áo của mình là khô."
+        "vi": "Quần áo của bạn có khô không? Quần áo của mình khô."
       },
       {
         "speaker": "xiaowang",
-        "zh": "我的也是干的。你看，地上都是雨，雨下大了。",
-        "pinyin": "Wǒ de yě shì gān de. Nǐ kàn, dì shang dōu shì yǔ, yǔ xià dà le.",
-        "vi": "Của mình cũng khô. Bạn nhìn kìa, dưới đất đều là nước mưa, mưa lớn rồi."
+        "zh": "我的也是干的。你看，地上都是水，雨下大了。",
+        "pinyin": "Wǒ de yě shì gān de. Nǐ kàn, dì shang dōu shì shuǐ, yǔ xià dà le.",
+        "vi": "Của mình cũng khô. Bạn nhìn kìa, dưới đất toàn là nước, mưa lớn rồi."
       },
       {
         "speaker": "minh",
-        "zh": "天气也冷了。不过我穿着你的衣服，身上很热。",
-        "pinyin": "Tiān qì yě lěng le. Bù guò wǒ chuān zhe nǐ de yī fu, shēn shang hěn rè.",
-        "vi": "Trời cũng lạnh rồi. Có điều mình đang mặc áo của bạn, trên người rất nóng."
+        "zh": "天气也冷了。不过我穿着你的衣服，身上不冷也不热。",
+        "pinyin": "Tiān qì yě lěng le. Bù guò wǒ chuān zhe nǐ de yī fu, shēn shang bù lěng yě bù rè.",
+        "vi": "Trời cũng lạnh rồi. Có điều mình đang mặc áo của bạn, trên người không lạnh cũng không nóng."
       },
       {
         "speaker": "xiaowang",
@@ -1743,6 +1743,6 @@
         "vi": "Đúng vậy. Di Hòa Viên lúc mưa, mình cũng rất thích."
       }
     ],
-    "properNouns": ["颐和园"]
+    "properNouns": ["颐和园", "长城"]
   }
 ]
