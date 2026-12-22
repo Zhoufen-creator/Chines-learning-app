@@ -2,6 +2,7 @@ import { Navigate, Route, Routes } from 'react-router';
 import AppShell from './components/AppShell';
 import DictionaryPage from './pages/DictionaryPage';
 import JourneyPage from './pages/JourneyPage';
+import LessonPage from './pages/LessonPage';
 import ProgressPage from './pages/ProgressPage';
 import ReviewPage from './pages/ReviewPage';
 import SettingsPage from './pages/SettingsPage';
@@ -17,6 +18,7 @@ export default function App() {
           element={<Navigate to="/hanh-trinh/1" replace />}
         />
         <Route path="/hanh-trinh/:level" element={<JourneyPage />} />
+        <Route path="/bai/:lessonId/:part?" element={<LessonPage />} />
         <Route path="/on-tap" element={<ReviewPage />} />
         <Route path="/tu-dien" element={<DictionaryPage />} />
         <Route path="/tien-do" element={<ProgressPage />} />

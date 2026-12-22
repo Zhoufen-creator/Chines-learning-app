@@ -1,0 +1,68 @@
+import { Link } from 'react-router';
+import { vi } from '../../i18n/vi';
+
+interface StageSummaryProps {
+  /** Words studied in the stage. */
+  studied: number;
+  /** Words never graded Quên in the stage. */
+  correct: number;
+  /** Set when another stage follows; the button starts it. */
+  onNextStage: (() => void) | null;
+  /** Where to go after the last stage (the next lesson part). */
+  nextPartHref: string;
+  /** True when saving the finished part failed. */
+  completeFailed: boolean;
+}
+
+export default function StageSummary({
+  studied,
+  correct,
+  onNextStage,
+  nextPartHref,
+  completeFailed,
+}: StageSummaryProps) {
+  const text = vi.pages.lesson.summary;
+  const errorText = vi.pages.lesson.completeError;
+  return (
+    <section
+      aria-label={text.title}
+      className="mx-auto max-w-md rounded-2xl border border-slate-200 bg-white p-6 text-center shadow-sm"
+    >
+      <h2 className="text-xl font-semibold">{text.title}</h2>
+      <dl className="mt-4 grid grid-cols-2 gap-3">
+        <div>
+          <dt className="text-sm text-slate-500">{text.studied}</dt>
+          <dd className="text-3xl font-semibold">{studied}</dd>
+        </div>
+        <div>
+          <dt className="text-sm text-slate-500">{text.correct}</dt>
+          <dd className="text-3xl font-semibold">{`${correct}/${studied}`}</dd>
+        </div>
+      </dl>
+      {completeFailed ? (
+        <p role="alert" className="mt-4 text-red-700">
+          {errorText}
+        </p>
+      ) : null}
+      {onNextStage !== null ? (
+        <button
+          type="button"
+          onClick={onNextStage}
+          className="mt-6 rounded-lg bg-slate-900 px-4 py-2 font-medium text-white"
+        >
+          {text.nextStage}
+        </button>
+      ) : (
+        <div className="mt-6 flex flex-col items-center gap-3">
+          <p>{text.partDone}</p>
+          <Link
+            to={nextPartHref}
+            className="rounded-lg bg-slate-900 px-4 py-2 font-medium text-white"
+          >
+            {text.nextPart}
+          </Link>
+        </div>
+      )}
+    </section>
+  );
+}
