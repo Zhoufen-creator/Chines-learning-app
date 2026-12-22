@@ -1744,5 +1744,92 @@
       }
     ],
     "properNouns": ["颐和园", "长城"]
+  },
+  {
+    "id": "h1-d21",
+    "episode": 21,
+    "title": "Minh bị ốm",
+    "characters": ["minh", "xiaowang"],
+    "lines": [
+      {
+        "speaker": "xiaowang",
+        "zh": "阿明，八点了，你怎么还不起来？",
+        "pinyin": "Ā Míng, bā diǎn le, nǐ zěn me hái bù qǐ lái?",
+        "vi": "A Minh, tám giờ rồi, sao bạn còn chưa dậy?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "我觉得身体不好，我是不是生病了？",
+        "pinyin": "Wǒ jué de shēn tǐ bù hǎo, wǒ shì bu shì shēng bìng le?",
+        "vi": "Mình cảm thấy người không khỏe, có phải mình bị ốm rồi không?"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "昨天下雨，你穿的衣服太少了。别睡了，我们去医院看病吧。",
+        "pinyin": "Zuó tiān xià yǔ, nǐ chuān de yī fu tài shǎo le. Bié shuì le, wǒ men qù yī yuàn kàn bìng ba.",
+        "vi": "Hôm qua trời mưa, quần áo bạn mặc ít quá. Đừng ngủ nữa, chúng ta đến bệnh viện khám đi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好，我这就起来。我先去一下洗手间。",
+        "pinyin": "Hǎo, wǒ zhè jiù qǐ lái. Wǒ xiān qù yī xià xǐ shǒu jiān.",
+        "vi": "Được, mình dậy ngay đây. Mình đi nhà vệ sinh một chút trước."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "快一点儿。我们去协和医院，那儿的医生很好。",
+        "pinyin": "Kuài yī diǎnr. Wǒ men qù Xié hé yī yuàn, nàr de yī shēng hěn hǎo.",
+        "vi": "Nhanh một chút. Chúng ta đến bệnh viện Hiệp Hòa, bác sĩ ở đó rất giỏi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "医院里病人真多！",
+        "pinyin": "Yī yuàn lǐ bìng rén zhēn duō!",
+        "vi": "Trong bệnh viện nhiều bệnh nhân thật!"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "别人都在这儿坐着，我们也坐一下。你的手很热，来，喝一口水。",
+        "pinyin": "Bié rén dōu zài zhèr zuò zhe, wǒ men yě zuò yī xià. Nǐ de shǒu hěn rè, lái, hē yī kǒu shuǐ.",
+        "vi": "Người khác đều đang ngồi ở đây, chúng ta cũng ngồi một lát. Tay bạn nóng lắm, nào, uống một ngụm nước."
+      },
+      {
+        "speaker": "minh",
+        "zh": "医生看过了。他说我要在家休息三天，不能去学校。",
+        "pinyin": "Yī shēng kàn guo le. Tā shuō wǒ yào zài jiā xiū xi sān tiān, bù néng qù xué xiào.",
+        "vi": "Bác sĩ khám xong rồi. Ông ấy nói mình cần nghỉ ngơi ở nhà ba ngày, không thể đến trường."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "那你要请假。我去给李老师打电话。",
+        "pinyin": "Nà nǐ yào qǐng jià. Wǒ qù gěi Lǐ lǎo shī dǎ diàn huà.",
+        "vi": "Vậy bạn phải xin nghỉ. Mình đi gọi điện cho thầy Lý."
+      },
+      {
+        "speaker": "minh",
+        "zh": "李老师会不会生气？",
+        "pinyin": "Lǐ lǎo shī huì bu huì shēng qì?",
+        "vi": "Thầy Lý có giận không nhỉ?"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "不会。你生病了，别想太多。",
+        "pinyin": "Bù huì. Nǐ shēng bìng le, bié xiǎng tài duō.",
+        "vi": "Không đâu. Bạn bị ốm mà, đừng nghĩ nhiều."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好。我想在床上睡一下。",
+        "pinyin": "Hǎo. Wǒ xiǎng zài chuáng shang shuì yī xià.",
+        "vi": "Được. Mình muốn ngủ một lát trên giường."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "你睡吧。我去给你买米饭，你起来先洗手，再吃。",
+        "pinyin": "Nǐ shuì ba. Wǒ qù gěi nǐ mǎi mǐ fàn, nǐ qǐ lái xiān xǐ shǒu, zài chī.",
+        "vi": "Bạn ngủ đi. Mình đi mua cơm cho bạn, dậy thì rửa tay trước, rồi hãy ăn."
+      }
+    ],
+    "properNouns": ["协和", "李"]
   }
 ]

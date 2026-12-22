@@ -734,5 +734,41 @@
       "正, 正在 và 着 đều chỉ việc đang diễn ra: 我正在看花, 我们正走着, 雨就来了. 着 đứng sau động từ để chỉ trạng thái kéo dài: 穿着不冷了.",
       "试 là thử; 试一下 là thử một chút: 你试一下这件衣服. 穿 là mặc: 你穿的衣服太少了. 是 + tính từ + 的 nêu rõ trạng thái: 我的衣服是干的 (quần áo của mình khô)."
     ]
+  },
+  {
+    "id": "h1-l21",
+    "level": 1,
+    "order": 21,
+    "title": "Minh bị ốm",
+    "topic": "Sức khỏe",
+    "mapStop": "北京协和医院",
+    "wordIds": [
+      "h1-0028",
+      "h1-0029",
+      "h1-0329",
+      "h1-0193",
+      "h1-0429",
+      "h1-0430",
+      "h1-0327",
+      "h1-0339",
+      "h1-0202",
+      "h1-0386",
+      "h1-0387",
+      "h1-0297",
+      "h1-0187",
+      "h1-0025",
+      "h1-0027",
+      "h1-0330",
+      "h1-0417",
+      "h1-0347",
+      "h1-0287",
+      "h1-0289"
+    ],
+    "dialogueId": "h1-d21",
+    "grammarNotes": [
+      "觉得 đi trước một mệnh đề để nói cảm nhận: 我觉得身体不好. Hỏi xác nhận bằng 是不是: 我是不是生病了？",
+      "别 + động từ nghĩa là đừng; thêm 了 để bảo ngừng việc đang làm: 别睡了, 别生气. 别人 nghĩa là người khác.",
+      "要 + động từ nói điều cần làm: 你要请假. 医生说 + mệnh đề dùng để thuật lại lời bác sĩ: 医生说我要休息三天."
+    ]
   }
 ]

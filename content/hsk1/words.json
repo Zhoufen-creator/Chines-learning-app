@@ -7041,5 +7041,345 @@
     "emoji": "🌸",
     "mnemonic": "花 có bộ 艹 (cỏ cây) ở trên: chữ về cây cỏ nở hoa.",
     "reviewed": false
+  },
+  {
+    "id": "h1-0028",
+    "hanzi": "病",
+    "pinyin": "bìng",
+    "tones": [4],
+    "hanViet": "bệnh",
+    "meaningVi": ["bệnh", "ốm"],
+    "pos": "N/V",
+    "level": 1,
+    "example": {
+      "zh": "他有病，今天不能上课。",
+      "pinyin": "Tā yǒu bìng, jīn tiān bù néng shàng kè.",
+      "vi": "Anh ấy bị bệnh, hôm nay không thể đi học."
+    },
+    "mnemonic": "病 có bộ 疒 (bệnh tật) bên ngoài: chữ về chuyện đau ốm.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0029",
+    "hanzi": "病人",
+    "pinyin": "bìng rén",
+    "tones": [4, 2],
+    "hanViet": "bệnh nhân",
+    "meaningVi": ["người bệnh", "bệnh nhân"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "医院里有很多病人。",
+      "pinyin": "Yī yuàn lǐ yǒu hěn duō bìng rén.",
+      "vi": "Trong bệnh viện có rất nhiều bệnh nhân."
+    },
+    "mnemonic": "病 (bệnh) + 人 (người) = người đang bệnh.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0329",
+    "hanzi": "生病",
+    "pinyin": "shēng bìng",
+    "tones": [1, 4],
+    "hanViet": "sinh bệnh",
+    "meaningVi": ["bị ốm", "đổ bệnh"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我妹妹生病了，今天不去学校。",
+      "pinyin": "Wǒ mèi mei shēng bìng le, jīn tiān bù qù xué xiào.",
+      "vi": "Em gái mình bị ốm, hôm nay không đến trường."
+    },
+    "mnemonic": "生 (sinh ra) + 病 (bệnh) = bệnh sinh ra trong người, tức là bị ốm.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0193",
+    "hanzi": "看病",
+    "pinyin": "kàn bìng",
+    "tones": [4, 4],
+    "hanViet": "khán bệnh",
+    "meaningVi": ["đi khám bệnh", "khám bệnh"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "爸爸今天去医院看病。",
+      "pinyin": "Bà ba jīn tiān qù yī yuàn kàn bìng.",
+      "vi": "Hôm nay bố đến bệnh viện khám bệnh."
+    },
+    "mnemonic": "看 (xem) + 病 (bệnh) = xem bệnh, tức là đi khám.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0429",
+    "hanzi": "医生",
+    "pinyin": "yī shēng",
+    "tones": [1, 1],
+    "hanViet": "y sinh",
+    "meaningVi": ["bác sĩ"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "她是医生，在医院工作。",
+      "pinyin": "Tā shì yī shēng, zài yī yuàn gōng zuò.",
+      "vi": "Cô ấy là bác sĩ, làm việc ở bệnh viện."
+    },
+    "emoji": "👨‍⚕️",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0430",
+    "hanzi": "医院",
+    "pinyin": "yī yuàn",
+    "tones": [1, 4],
+    "hanViet": "y viện",
+    "meaningVi": ["bệnh viện"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "医院里很干净。",
+      "pinyin": "Yī yuàn lǐ hěn gān jìng.",
+      "vi": "Trong bệnh viện rất sạch sẽ."
+    },
+    "emoji": "🏥",
+    "mnemonic": "医 (chữa bệnh) + 院 (viện, khuôn viên) = nơi chữa bệnh.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0327",
+    "hanzi": "身体",
+    "pinyin": "shēn tǐ",
+    "tones": [1, 3],
+    "hanViet": "thân thể",
+    "meaningVi": ["cơ thể", "sức khỏe"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "你的身体好不好？",
+      "pinyin": "Nǐ de shēn tǐ hǎo bù hǎo?",
+      "vi": "Sức khỏe của bạn có tốt không?"
+    },
+    "mnemonic": "身 là hình người đang mang bầu, nghĩa gốc là thân mình; 体 có bộ 亻 (người).",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0339",
+    "hanzi": "手",
+    "pinyin": "shǒu",
+    "tones": [3],
+    "hanViet": "thủ",
+    "meaningVi": ["tay", "bàn tay"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我的手很冷。",
+      "pinyin": "Wǒ de shǒu hěn lěng.",
+      "vi": "Tay mình rất lạnh."
+    },
+    "emoji": "✋",
+    "mnemonic": "手 giống bàn tay xòe ra với các ngón.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0202",
+    "hanzi": "口",
+    "pinyin": "kǒu",
+    "tones": [3],
+    "hanViet": "khẩu",
+    "meaningVi": ["miệng", "nhân khẩu (lượng từ cho người trong nhà)"],
+    "pos": "M/N",
+    "level": 1,
+    "example": {
+      "zh": "小王家有五口人。",
+      "pinyin": "Xiǎo Wáng jiā yǒu wǔ kǒu rén.",
+      "vi": "Nhà Tiểu Vương có năm người."
+    },
+    "emoji": "👄",
+    "mnemonic": "口 là hình cái miệng đang mở.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0386",
+    "hanzi": "洗",
+    "pinyin": "xǐ",
+    "tones": [3],
+    "hanViet": "tẩy",
+    "meaningVi": ["giặt", "rửa"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我在洗衣服。",
+      "pinyin": "Wǒ zài xǐ yī fu.",
+      "vi": "Mình đang giặt quần áo."
+    },
+    "mnemonic": "洗 có bộ 氵 (nước): rửa bằng nước.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0387",
+    "hanzi": "洗手间",
+    "pinyin": "xǐ shǒu jiān",
+    "tones": [3, 3, 1],
+    "hanViet": "tẩy thủ gian",
+    "meaningVi": ["nhà vệ sinh", "phòng rửa tay"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "请问，洗手间在哪儿？",
+      "pinyin": "Qǐng wèn, xǐ shǒu jiān zài nǎr?",
+      "vi": "Xin hỏi, nhà vệ sinh ở đâu?"
+    },
+    "emoji": "🚻",
+    "mnemonic": "洗 (rửa) + 手 (tay) + 间 (phòng) = phòng để rửa tay.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0297",
+    "hanzi": "请假",
+    "pinyin": "qǐng jià",
+    "tones": [3, 4],
+    "hanViet": "thỉnh giả",
+    "meaningVi": ["xin nghỉ"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我想请假一天。",
+      "pinyin": "Wǒ xiǎng qǐng jià yī tiān.",
+      "vi": "Mình muốn xin nghỉ một ngày."
+    },
+    "mnemonic": "请 (xin) + 假 (kỳ nghỉ) = xin nghỉ phép.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0187",
+    "hanzi": "觉得",
+    "pinyin": "jué de",
+    "tones": [2, 0],
+    "hanViet": "giác đắc",
+    "meaningVi": ["cảm thấy", "nghĩ rằng"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我觉得今天很冷。",
+      "pinyin": "Wǒ jué de jīn tiān hěn lěng.",
+      "vi": "Mình cảm thấy hôm nay rất lạnh."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0025",
+    "hanzi": "别",
+    "pinyin": "bié",
+    "tones": [2],
+    "hanViet": "biệt",
+    "meaningVi": ["đừng"],
+    "pos": "Adv",
+    "level": 1,
+    "example": {
+      "zh": "别说话，他在睡觉。",
+      "pinyin": "Bié shuō huà, tā zài shuì jiào.",
+      "vi": "Đừng nói chuyện, anh ấy đang ngủ."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0027",
+    "hanzi": "别人",
+    "pinyin": "bié rén",
+    "tones": [2, 2],
+    "hanViet": "biệt nhân",
+    "meaningVi": ["người khác"],
+    "pos": "Pron",
+    "level": 1,
+    "example": {
+      "zh": "别人都在学习，你也来吧。",
+      "pinyin": "Bié rén dōu zài xué xí, nǐ yě lái ba.",
+      "vi": "Người khác đều đang học, bạn cũng đến đi."
+    },
+    "mnemonic": "别 (khác) + 人 (người) = người khác.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0330",
+    "hanzi": "生气",
+    "pinyin": "shēng qì",
+    "tones": [1, 4],
+    "hanViet": "sinh khí",
+    "meaningVi": ["tức giận", "giận"],
+    "pos": "V/Adj",
+    "level": 1,
+    "example": {
+      "zh": "妈妈不生气了。",
+      "pinyin": "Mā ma bù shēng qì le.",
+      "vi": "Mẹ không giận nữa rồi."
+    },
+    "mnemonic": "生 (sinh ra) + 气 (khí) = trong người nổi lên cơn giận.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0417",
+    "hanzi": "休息",
+    "pinyin": "xiū xi",
+    "tones": [1, 0],
+    "hanViet": "hưu tức",
+    "meaningVi": ["nghỉ ngơi"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我们坐下休息一下吧。",
+      "pinyin": "Wǒ men zuò xià xiū xi yī xià ba.",
+      "vi": "Chúng ta ngồi xuống nghỉ một lát đi."
+    },
+    "mnemonic": "休 là người (亻) dựa vào cây (木) để nghỉ.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0347",
+    "hanzi": "睡",
+    "pinyin": "shuì",
+    "tones": [4],
+    "hanViet": "thụy",
+    "meaningVi": ["ngủ"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "他在床上睡。",
+      "pinyin": "Tā zài chuáng shang shuì.",
+      "vi": "Anh ấy đang ngủ trên giường."
+    },
+    "mnemonic": "睡 có bộ 目 (mắt): nhắm mắt lại để ngủ.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0287",
+    "hanzi": "起",
+    "pinyin": "qǐ",
+    "tones": [3],
+    "hanViet": "khởi",
+    "meaningVi": ["dậy", "nổi lên"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我早上六点起床。",
+      "pinyin": "Wǒ zǎo shang liù diǎn qǐ chuáng.",
+      "vi": "Sáng mình dậy lúc sáu giờ."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0289",
+    "hanzi": "起来",
+    "pinyin": "qǐ lái",
+    "tones": [3, 2],
+    "hanViet": "khởi lai",
+    "meaningVi": ["đứng dậy", "dậy", "bắt đầu (sau động từ)"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "太冷了，我不想起来。",
+      "pinyin": "Tài lěng le, wǒ bù xiǎng qǐ lái.",
+      "vi": "Lạnh quá, mình không muốn dậy."
+    },
+    "reviewed": false
   }
 ]
