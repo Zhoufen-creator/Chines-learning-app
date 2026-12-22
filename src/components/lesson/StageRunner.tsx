@@ -1,15 +1,16 @@
 import { useEffect, useRef } from 'react';
 import { useProgress } from '../../data/progress/ProgressContext';
-import type { Word } from '../../data/schema';
-import Flashcard from '../../games/flashcard/Flashcard';
+import type { Dialogue, Word } from '../../data/schema';
+import GameView from '../../games/GameView';
 import type { AnswerResult } from '../../games/types';
 import { vi } from '../../i18n/vi';
 import {
   buildStage,
   createRng,
   flashcardMaker,
-  type FlashcardQuestion,
   type MakerContext,
+  type Question,
+  type QuestionMakers,
 } from '../../lib/session';
 import {
   SRS_RATING,
@@ -20,8 +21,10 @@ import {
 } from '../../lib/srs';
 import { useSessionStore } from '../../state/sessionStore';
 
-/** One flashcard per word; a word graded Quên comes back at the end. */
-const QUESTIONS_PER_WORD = 1;
+/** Flashcards only, one per word; a word graded Quên comes back at the end. */
+const DEFAULT_MAKERS: QuestionMakers<Question> = { flashcard: flashcardMaker };
+const DEFAULT_QUESTIONS_PER_WORD = 1;
+const NO_WORDS: readonly Word[] = [];
 
 export interface StageResult {
   /** Distinct words in the stage. */
@@ -37,18 +40,34 @@ interface StageRunnerProps {
   words: readonly Word[];
   /** Existing cards by word id; a card here is rated instead of creating a new one. */
   cards: ReadonlyMap<string, SrsCard>;
+  /** Extra words games may draw on (distractors, match pairs); default none. */
+  extraWords?: readonly Word[];
+  /** Question makers of the games to use; default flashcard only. */
+  makers?: QuestionMakers<Question>;
+  /** Questions per word (default 1). */
+  questionsPerWord?: number;
+  /** The lesson's dialogue, for games that quote it. */
+  dialogue?: Dialogue;
+  /** Label before the number of questions left; default "Thẻ còn lại". */
+  remainingLabel?: string;
   onFinish: (result: StageResult) => void;
 }
 
-/** Runs the flashcards of one stage and saves every answer before moving on. */
+/** Runs the questions of one stage and saves every answer before moving on. */
 export default function StageRunner({
   stageId,
   words,
   cards,
+  extraWords = NO_WORDS,
+  makers = DEFAULT_MAKERS,
+  questionsPerWord = DEFAULT_QUESTIONS_PER_WORD,
+  dialogue,
+  remainingLabel,
   onFinish,
 }: StageRunnerProps) {
   const progress = useProgress();
   const text = vi.pages.lesson;
+  const label = remainingLabel ?? text.cardsLeft;
   const stage = useSessionStore();
   const cardsRef = useRef<Map<string, SrsCard>>(new Map(cards));
   const onFinishRef = useRef(onFinish);
@@ -56,25 +75,35 @@ export default function StageRunner({
     onFinishRef.current = onFinish;
   }, [onFinish]);
 
+  // The stage is built once per stage id and words; the other inputs are read
+  // from here so a caller passing fresh objects does not rebuild it.
+  const buildRef = useRef({ extraWords, makers, questionsPerWord, dialogue });
   useEffect(() => {
+    buildRef.current = { extraWords, makers, questionsPerWord, dialogue };
+  }, [extraWords, makers, questionsPerWord, dialogue]);
+
+  useEffect(() => {
+    const build = buildRef.current;
     // Randomness stays inside the stage; the stage's words are fixed by the caller.
+    const pool = [...words, ...build.extraWords];
     const context: MakerContext = {
-      words: new Map(words.map((w) => [w.id, w])),
+      words: new Map(pool.map((w) => [w.id, w])),
       rng: createRng(Date.now()),
-      knownHanzi: words.map((w) => w.hanzi),
+      knownHanzi: pool.map((w) => w.hanzi),
+      ...(build.dialogue ? { dialogue: build.dialogue } : {}),
     };
     const questions = buildStage(
       words.map((w) => w.id),
-      { flashcard: flashcardMaker },
+      build.makers,
       context,
-      { questionsPerWord: QUESTIONS_PER_WORD },
+      { questionsPerWord: build.questionsPerWord },
     );
     useSessionStore.getState().startStage(stageId, questions, words.length);
     return () => useSessionStore.getState().reset();
   }, [stageId, words]);
 
   async function handleAnswer(
-    question: FlashcardQuestion,
+    question: Question,
     result: AnswerResult,
   ): Promise<void> {
     const store = useSessionStore.getState();
@@ -115,23 +144,25 @@ export default function StageRunner({
   const word =
     question === undefined
       ? undefined
-      : words.find((w) => w.id === question.wordId);
+      : (words.find((w) => w.id === question.wordId) ??
+        extraWords.find((w) => w.id === question.wordId));
   if (question === undefined || word === undefined) return null;
 
   return (
     <div>
       <p role="status" className="mb-3 text-sm text-slate-600">
-        {`${text.cardsLeft}: ${stage.queue.length}`}
+        {`${label}: ${stage.queue.length}`}
       </p>
       {stage.saveFailed ? (
         <p role="alert" className="mb-3 text-red-700">
           {text.saveError}
         </p>
       ) : null}
-      <Flashcard
+      <GameView
         key={`${question.id}:${stage.step}`}
         question={question}
         word={word}
+        extraWords={extraWords}
         onAnswer={(result) => {
           void handleAnswer(question, result);
         }}

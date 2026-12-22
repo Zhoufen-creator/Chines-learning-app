@@ -1,5 +1,5 @@
 import { create } from 'zustand';
-import { requeueMissed, type FlashcardQuestion } from '../lib/session';
+import { requeueMissed, type Question } from '../lib/session';
 
 /**
  * Ephemeral UI state of the stage that is currently being played. Nothing
@@ -10,13 +10,15 @@ export interface SessionState {
   /** Identifies the running stage; null when no stage is running. */
   stageId: string | null;
   /** Questions still to ask; the first one is on screen. */
-  queue: readonly FlashcardQuestion[];
+  queue: readonly Question[];
   /** Questions already answered, oldest first (used to cap same-game runs). */
-  asked: readonly FlashcardQuestion[];
+  asked: readonly Question[];
   /** Number of distinct words in the stage. */
   totalWords: number;
   /** Word ids graded Quên at least once in this stage. */
   missedWordIds: readonly string[];
+  /** Consecutive correct answers in this stage; 0 after a wrong one. */
+  combo: number;
   /** True while an answer is being written to the store. */
   saving: boolean;
   /** True after the last write failed; the card stays on screen. */
@@ -28,13 +30,13 @@ export interface SessionState {
 
   startStage: (
     stageId: string,
-    questions: readonly FlashcardQuestion[],
+    questions: readonly Question[],
     totalWords: number,
   ) => void;
   /** Marks a write as started; false when one is already pending or no card is shown. */
   beginSave: (stageId: string) => boolean;
   failSave: (stageId: string) => void;
-  /** Records a saved answer and moves on; a wrong answer is re-queued at the end. */
+  /** Records a saved answer and moves on; a wrong answer is re-queued at the end and resets the combo. */
   completeAnswer: (stageId: string, correct: boolean) => void;
   reset: () => void;
 }
@@ -45,6 +47,7 @@ const INITIAL = {
   asked: [],
   totalWords: 0,
   missedWordIds: [],
+  combo: 0,
   saving: false,
   saveFailed: false,
   step: 0,
@@ -95,6 +98,7 @@ export const useSessionStore = create<SessionState>()((set, get) => ({
       queue,
       asked,
       missedWordIds: missed,
+      combo: correct ? state.combo + 1 : 0,
       saving: false,
       saveFailed: false,
       step: state.step + 1,

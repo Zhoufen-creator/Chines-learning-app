@@ -76,6 +76,16 @@ export const vi = {
     progress: { title: 'Tiến độ', comingSoon: 'Phần tiến độ sẽ sớm ra mắt.' },
     settings: { title: 'Cài đặt', comingSoon: 'Phần cài đặt sẽ sớm ra mắt.' },
   },
+  /** Strings shared by every game except the flashcard. */
+  gameCommon: {
+    feedback: {
+      correct: 'Đúng rồi',
+      incorrect: 'Chưa đúng',
+      correctAnswerLabel: 'Đáp án đúng',
+      continue: 'Tiếp tục',
+    },
+    unavailable: 'Trò chơi này chưa sẵn sàng.',
+  },
   games: {
     flashcard: {
       title: 'Thẻ từ',
