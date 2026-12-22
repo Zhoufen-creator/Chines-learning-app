@@ -1663,5 +1663,86 @@
       }
     ],
     "properNouns": ["长城", "天津"]
+  },
+  {
+    "id": "h1-d20",
+    "episode": 20,
+    "title": "Trời nổi gió ở Di Hòa Viên",
+    "characters": ["minh", "xiaowang"],
+    "lines": [
+      {
+        "speaker": "xiaowang",
+        "zh": "阿明，我们到颐和园了！今天天气很好，花也很多。",
+        "pinyin": "Ā Míng, wǒ men dào Yí hé yuán le! Jīn tiān tiān qì hěn hǎo, huā yě hěn duō.",
+        "vi": "A Minh, chúng ta đến Di Hòa Viên rồi! Hôm nay thời tiết rất đẹp, hoa cũng rất nhiều."
+      },
+      {
+        "speaker": "minh",
+        "zh": "真好看！不过风很大，我身上很冷。",
+        "pinyin": "Zhēn hǎo kàn! Bù guò fēng hěn dà, wǒ shēn shang hěn lěng.",
+        "vi": "Đẹp thật! Có điều gió rất lớn, trên người mình rất lạnh."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "你穿的衣服太少了。我这儿有白衣服，你试一下，好不好？",
+        "pinyin": "Nǐ chuān de yī fu tài shǎo le. Wǒ zhèr yǒu bái yī fu, nǐ shì yī xià, hǎo bù hǎo?",
+        "vi": "Quần áo bạn mặc ít quá. Mình có áo trắng ở đây, bạn thử một chút, được không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "好，我试一下。穿着不冷了，谢谢你！",
+        "pinyin": "Hǎo, wǒ shì yī xià. Chuān zhe bù lěng le, xiè xie nǐ!",
+        "vi": "Được, mình thử. Mặc vào là không lạnh nữa rồi, cảm ơn bạn!"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "不客气。你看天上，要下雨了。",
+        "pinyin": "Bù kè qi. Nǐ kàn tiān shang, yào xià yǔ le.",
+        "vi": "Không có gì. Bạn nhìn trên trời kìa, sắp mưa rồi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "真的下雨了！我们正走着，雨就来了。",
+        "pinyin": "Zhēn de xià yǔ le! Wǒ men zhèng zǒu zhe, yǔ jiù lái le.",
+        "vi": "Mưa thật rồi! Chúng ta đang đi thì mưa đến."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "快，去那个楼里坐一下！",
+        "pinyin": "Kuài, qù nà ge lóu lǐ zuò yī xià!",
+        "vi": "Mau, vào tòa nhà kia ngồi một lát!"
+      },
+      {
+        "speaker": "minh",
+        "zh": "你的衣服干不干？我的衣服是干的。",
+        "pinyin": "Nǐ de yī fu gān bù gān? Wǒ de yī fu shì gān de.",
+        "vi": "Quần áo của bạn có khô không? Quần áo của mình là khô."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "我的也是干的。你看，地上都是雨，雨下大了。",
+        "pinyin": "Wǒ de yě shì gān de. Nǐ kàn, dì shang dōu shì yǔ, yǔ xià dà le.",
+        "vi": "Của mình cũng khô. Bạn nhìn kìa, dưới đất đều là nước mưa, mưa lớn rồi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "天气也冷了。不过我穿着你的衣服，身上很热。",
+        "pinyin": "Tiān qì yě lěng le. Bù guò wǒ chuān zhe nǐ de yī fu, shēn shang hěn rè.",
+        "vi": "Trời cũng lạnh rồi. Có điều mình đang mặc áo của bạn, trên người rất nóng."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "太好了。你看，我正在看雨里的花，白花真好看！",
+        "pinyin": "Tài hǎo le. Nǐ kàn, wǒ zhèng zài kàn yǔ lǐ de huā, bái huā zhēn hǎo kàn!",
+        "vi": "Tốt quá. Bạn xem này, mình đang ngắm hoa trong mưa, hoa trắng đẹp thật!"
+      },
+      {
+        "speaker": "minh",
+        "zh": "是的。下雨的颐和园，我也很喜欢。",
+        "pinyin": "Shì de. Xià yǔ de Yí hé yuán, wǒ yě hěn xǐ huan.",
+        "vi": "Đúng vậy. Di Hòa Viên lúc mưa, mình cũng rất thích."
+      }
+    ],
+    "properNouns": ["颐和园"]
   }
 ]

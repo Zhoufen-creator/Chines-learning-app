@@ -6749,5 +6749,297 @@
     "emoji": "🌳",
     "mnemonic": "树 có bộ 木 (cây) bên trái: chữ về cây cối.",
     "reviewed": false
+  },
+  {
+    "id": "h1-0360",
+    "hanzi": "天气",
+    "pinyin": "tiān qì",
+    "tones": [1, 4],
+    "hanViet": "thiên khí",
+    "meaningVi": ["thời tiết"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "今天天气很好。",
+      "pinyin": "Jīn tiān tiān qì hěn hǎo.",
+      "vi": "Hôm nay thời tiết rất đẹp."
+    },
+    "mnemonic": "天 (trời) + 气 (khí): khí trời, tức là thời tiết.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0212",
+    "hanzi": "冷",
+    "pinyin": "lěng",
+    "tones": [3],
+    "hanViet": "lãnh",
+    "meaningVi": ["lạnh", "rét"],
+    "pos": "Adj",
+    "level": 1,
+    "example": {
+      "zh": "今天很冷。",
+      "pinyin": "Jīn tiān hěn lěng.",
+      "vi": "Hôm nay rất lạnh."
+    },
+    "mnemonic": "冷 có bộ 冫 (băng): lạnh như băng.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0304",
+    "hanzi": "热",
+    "pinyin": "rè",
+    "tones": [4],
+    "hanViet": "nhiệt",
+    "meaningVi": ["nóng", "làm nóng"],
+    "pos": "Adj/V",
+    "level": 1,
+    "example": {
+      "zh": "房间里很热。",
+      "pinyin": "Fáng jiān lǐ hěn rè.",
+      "vi": "Trong phòng rất nóng."
+    },
+    "mnemonic": "热 có bộ 灬 (lửa) ở dưới: có lửa thì nóng.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0110",
+    "hanzi": "风",
+    "pinyin": "fēng",
+    "tones": [1],
+    "hanViet": "phong",
+    "meaningVi": ["gió"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "山上的风很大。",
+      "pinyin": "Shān shang de fēng hěn dà.",
+      "vi": "Gió trên núi rất lớn."
+    },
+    "emoji": "💨",
+    "mnemonic": "Hán Việt \"phong\" như trong \"cuồng phong\", \"phong ba\".",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0449",
+    "hanzi": "雨",
+    "pinyin": "yǔ",
+    "tones": [3],
+    "hanViet": "vũ",
+    "meaningVi": ["mưa"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "今天有雨。",
+      "pinyin": "Jīn tiān yǒu yǔ.",
+      "vi": "Hôm nay có mưa."
+    },
+    "emoji": "🌧️",
+    "mnemonic": "雨 có những chấm nhỏ như hạt mưa rơi dưới một nét ngang là mây.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0396",
+    "hanzi": "下雨",
+    "pinyin": "xià yǔ",
+    "tones": [4, 3],
+    "hanViet": "hạ vũ",
+    "meaningVi": ["mưa", "trời mưa"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "明天会下雨吗？",
+      "pinyin": "Míng tiān huì xià yǔ ma?",
+      "vi": "Ngày mai trời có mưa không?"
+    },
+    "mnemonic": "下 (xuống) + 雨 (mưa): mưa rơi xuống.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0072",
+    "hanzi": "地上",
+    "pinyin": "dì shang",
+    "tones": [4, 0],
+    "hanViet": "địa thượng",
+    "meaningVi": ["trên mặt đất", "dưới đất"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "地上有很多花。",
+      "pinyin": "Dì shang yǒu hěn duō huā.",
+      "vi": "Trên mặt đất có rất nhiều hoa."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0326",
+    "hanzi": "身上",
+    "pinyin": "shēn shang",
+    "tones": [1, 0],
+    "hanViet": "thân thượng",
+    "meaningVi": ["trên người"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "他身上有很多钱。",
+      "pinyin": "Tā shēn shang yǒu hěn duō qián.",
+      "vi": "Trên người anh ấy có rất nhiều tiền."
+    },
+    "mnemonic": "身 (thân người) + 上 (trên): trên người.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0111",
+    "hanzi": "干",
+    "pinyin": "gān",
+    "tones": [1],
+    "hanViet": "can",
+    "meaningVi": ["khô", "ráo"],
+    "pos": "Adj",
+    "level": 1,
+    "example": {
+      "zh": "我的衣服是干的。",
+      "pinyin": "Wǒ de yī fu shì gān de.",
+      "vi": "Quần áo của tôi là khô."
+    },
+    "mnemonic": "Hán Việt \"can\" như trong \"can táo\" (khô ráo).",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0472",
+    "hanzi": "正",
+    "pinyin": "zhèng",
+    "tones": [4],
+    "hanViet": "chính",
+    "meaningVi": ["đang", "vừa đúng lúc"],
+    "pos": "Adv",
+    "level": 1,
+    "example": {
+      "zh": "他正看书。",
+      "pinyin": "Tā zhèng kàn shū.",
+      "vi": "Anh ấy đang đọc sách."
+    },
+    "mnemonic": "正 là \"chính\", đúng ngay lúc đó: dùng trước động từ để nói việc đang diễn ra.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0473",
+    "hanzi": "正在",
+    "pinyin": "zhèng zài",
+    "tones": [4, 4],
+    "hanViet": "chính tại",
+    "meaningVi": ["đang"],
+    "pos": "Adv",
+    "level": 1,
+    "example": {
+      "zh": "妈妈正在做饭。",
+      "pinyin": "Māma zhèng zài zuò fàn.",
+      "vi": "Mẹ đang nấu cơm."
+    },
+    "mnemonic": "正 (đúng lúc) + 在 (ở): đang ở trong lúc làm việc gì.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0469",
+    "hanzi": "着",
+    "pinyin": "zhe",
+    "tones": [0],
+    "hanViet": "trước",
+    "meaningVi": ["đang (trợ từ chỉ trạng thái kéo dài)"],
+    "pos": "Aux",
+    "level": 1,
+    "example": {
+      "zh": "门开着。",
+      "pinyin": "Mén kāi zhe.",
+      "vi": "Cửa đang mở."
+    },
+    "mnemonic": "着 đặt sau động từ để nói trạng thái đang kéo dài, như \"đang mở\", \"đang mặc\".",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0051",
+    "hanzi": "穿",
+    "pinyin": "chuān",
+    "tones": [1],
+    "hanViet": "xuyên",
+    "meaningVi": ["mặc"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "他穿白衣服。",
+      "pinyin": "Tā chuān bái yī fu.",
+      "vi": "Anh ấy mặc quần áo trắng."
+    },
+    "mnemonic": "穿 có bộ 穴 (cái hang) trên đầu: chui qua cái hang, nghĩa gốc là xỏ qua, từ đó là mặc.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0428",
+    "hanzi": "衣服",
+    "pinyin": "yī fu",
+    "tones": [1, 0],
+    "hanViet": "y phục",
+    "meaningVi": ["quần áo"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "他的衣服很好看。",
+      "pinyin": "Tā de yī fu hěn hǎo kàn.",
+      "vi": "Quần áo của anh ấy rất đẹp."
+    },
+    "emoji": "👕",
+    "mnemonic": "衣 là hình chiếc áo, 服 là mặc: y phục là quần áo.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0336",
+    "hanzi": "试",
+    "pinyin": "shì",
+    "tones": [4],
+    "hanViet": "thí",
+    "meaningVi": ["thử"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我试一下，好吗？",
+      "pinyin": "Wǒ shì yī xià, hǎo ma?",
+      "vi": "Tôi thử một chút, được không?"
+    },
+    "mnemonic": "试 có bộ 讠 (lời nói): thử nói, thử làm.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0006",
+    "hanzi": "白",
+    "pinyin": "bái",
+    "tones": [2],
+    "hanViet": "bạch",
+    "meaningVi": ["trắng"],
+    "pos": "Adj",
+    "level": 1,
+    "example": {
+      "zh": "她的衣服是白的。",
+      "pinyin": "Tā de yī fu shì bái de.",
+      "vi": "Quần áo của cô ấy là màu trắng."
+    },
+    "mnemonic": "白 giống 日 (mặt trời) thêm một nét nhỏ trên đầu: ánh sáng trắng.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0150",
+    "hanzi": "花",
+    "pinyin": "huā",
+    "tones": [1],
+    "hanViet": "hoa",
+    "meaningVi": ["hoa"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "山上有很多花。",
+      "pinyin": "Shān shang yǒu hěn duō huā.",
+      "vi": "Trên núi có rất nhiều hoa."
+    },
+    "emoji": "🌸",
+    "mnemonic": "花 có bộ 艹 (cỏ cây) ở trên: chữ về cây cỏ nở hoa.",
+    "reviewed": false
   }
 ]

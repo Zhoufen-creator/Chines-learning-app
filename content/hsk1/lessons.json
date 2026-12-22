@@ -701,5 +701,38 @@
       "Phương vị với 楼: 楼上 (trên lầu), 楼下 (dưới lầu); 山上 (trên núi), 山下 (dưới núi). 门口 là chỗ cửa ra vào: 我在门口打电话.",
       "出 + 来 / 去 chỉ hướng ra ngoài: 出来 là ra phía người nói, 出去 là ra ngoài xa người nói. 上楼来 / 上去 là lên lầu. 好不好？ ở cuối câu để hỏi ý kiến."
     ]
+  },
+  {
+    "id": "h1-l20",
+    "level": 1,
+    "order": 20,
+    "title": "Trời nổi gió",
+    "topic": "Thời tiết và quần áo",
+    "mapStop": "颐和园",
+    "wordIds": [
+      "h1-0360",
+      "h1-0212",
+      "h1-0304",
+      "h1-0110",
+      "h1-0449",
+      "h1-0396",
+      "h1-0072",
+      "h1-0326",
+      "h1-0111",
+      "h1-0472",
+      "h1-0473",
+      "h1-0469",
+      "h1-0051",
+      "h1-0428",
+      "h1-0336",
+      "h1-0006",
+      "h1-0150"
+    ],
+    "dialogueId": "h1-d20",
+    "grammarNotes": [
+      "Nói về thời tiết: 天气很好, 风很大, 要下雨了. Dùng 很 trước tính từ: 我身上很冷. 要……了 nghĩa là sắp: 要下雨了.",
+      "正, 正在 và 着 đều chỉ việc đang diễn ra: 我正在看花, 我们正走着, 雨就来了. 着 đứng sau động từ để chỉ trạng thái kéo dài: 穿着不冷了.",
+      "试 là thử; 试一下 là thử một chút: 你试一下这件衣服. 穿 là mặc: 你穿的衣服太少了. 是……的 nhấn mạnh trạng thái: 我的衣服是干的."
+    ]
   }
 ]
