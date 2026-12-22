@@ -30,6 +30,7 @@ const listening = text.listening;
 const pickText = viText.games['listen-pick'];
 const toneText = viText.games.tone;
 const flashText = viText.games.flashcard;
+const hanvietText = viText.games.hanviet;
 
 function makeWord(n: number): Word {
   return {
@@ -140,6 +141,17 @@ async function playStage(
       seen.push('tone');
       // Every fixture word is tone 1, the first choice.
       press('1');
+    } else if (screen.queryByLabelText(hanvietText.title)) {
+      seen.push('hanviet');
+      const region = screen.getByLabelText(hanvietText.title);
+      const hanzi = region.querySelector('[lang="zh-Hans"]')?.textContent ?? '';
+      const meaning = `nghĩa ${(hanzi.codePointAt(0) ?? 0) - 0x4e00}`;
+      const choices = Array.from(region.querySelectorAll('button'));
+      const index = choices.findIndex(
+        (b) => b.lastElementChild?.textContent === meaning,
+      );
+      expect(index).toBeGreaterThanOrEqual(0);
+      press(String(index + 1));
     } else {
       expect(screen.getByLabelText(flashText.title)).toBeInTheDocument();
       seen.push('flashcard');
@@ -188,7 +200,7 @@ describe('FR-2 FR-5: ListeningPart', () => {
     ).toHaveTextContent(listening.partDone);
   });
 
-  it('FR-15: without a voice the notice is shown, the stages use flashcards and finishing completes the part', async () => {
+  it('FR-15: without a voice the notice is shown, the stages use flashcards and Hán Việt questions and finishing completes the part', async () => {
     const speaker = new FakeSpeaker({ hasVoice: false });
     const store = makeStore();
     renderPart(makeWords(4), store, speaker);
@@ -200,13 +212,39 @@ describe('FR-2 FR-5: ListeningPart', () => {
     ).toHaveTextContent(listening.voiceNotice.body);
 
     const seen = await playStage(speaker, 4, text.cardsLeft);
-    expect(new Set(seen)).toEqual(new Set(['flashcard']));
+    expect(new Set(seen)).toEqual(new Set(['flashcard', 'hanviet']));
 
     expect(
       await screen.findByRole('region', { name: text.summary.title }),
     ).toHaveTextContent(listening.partDone);
     await waitFor(() => expect(store.puts).toHaveLength(1));
     expect(store.puts[0]?.completedParts).toEqual(['nghe:0', 'nghe']);
+  });
+
+  it('shows the stage XP and a newly earned badge in the summary', async () => {
+    const store = makeStore({
+      lessonId: 'h1-l01',
+      completedParts: [],
+      bestQuizScore: null,
+      completedAt: '2026-01-02T00:00:00Z',
+      updatedAt: '2026-01-02T00:00:00Z',
+    });
+    renderPart(makeWords(4), store, new FakeSpeaker({ hasVoice: false }));
+    await playStage(new FakeSpeaker(), 4, text.cardsLeft);
+
+    const summary = await screen.findByRole('region', {
+      name: text.summary.title,
+    });
+    expect(summary).toHaveTextContent('+50');
+    expect(
+      await within(summary).findByText(viText.badges['first-lesson']),
+    ).toBeInTheDocument();
+    expect((await store.getAchievements()).map((a) => a.id)).toEqual([
+      'first-lesson',
+      'leg-1',
+      'leg-2',
+      'leg-3',
+    ]);
   });
 
   it('FR-2: finishing stage 1 saves nghe:0 and a reload opens stage 2', async () => {

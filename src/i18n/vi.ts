@@ -1,3 +1,4 @@
+import type { BadgeId } from '../lib/rewards/badges';
 import { build } from './games/build';
 import { fill } from './games/fill';
 import { hanviet } from './games/hanviet';
@@ -66,6 +67,8 @@ export const vi = {
         title: 'Xong chặng',
         studied: 'Từ đã học',
         correct: 'Nhớ ngay lần đầu',
+        xp: 'XP nhận được',
+        newBadges: 'Huy hiệu mới',
         nextStage: 'Chặng tiếp theo',
         partDone: 'Bạn đã xong phần Từ mới!',
         nextPart: 'Sang phần Nghe & thanh điệu',
@@ -100,6 +103,18 @@ export const vi = {
     progress: { title: 'Tiến độ', comingSoon: 'Phần tiến độ sẽ sớm ra mắt.' },
     settings: { title: 'Cài đặt', comingSoon: 'Phần cài đặt sẽ sớm ra mắt.' },
   },
+  /** Badge names by badge id (see src/lib/rewards/badges.ts). */
+  badges: {
+    'first-lesson': 'Bài học đầu tiên',
+    'leg-1': 'Xong chặng Bắc Kinh',
+    'leg-2': 'Xong chặng Thượng Hải',
+    'leg-3': 'Xong chặng Thành Đô',
+    'words-100': '100 từ đã thuộc',
+    'words-500': '500 từ đã thuộc',
+    'streak-7': '7 ngày liên tiếp',
+    'streak-30': '30 ngày liên tiếp',
+    'speed-20': 'Kỷ lục 60 giây từ 20 trở lên',
+  } satisfies Record<BadgeId, string>,
   /** Strings shared by every game except the flashcard. */
   gameCommon: {
     feedback: {

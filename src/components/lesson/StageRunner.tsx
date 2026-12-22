@@ -4,6 +4,7 @@ import type { Dialogue, Word } from '../../data/schema';
 import GameView from '../../games/GameView';
 import type { AnswerResult } from '../../games/types';
 import { vi } from '../../i18n/vi';
+import { answerXp, matchBonusXp, nextStreak } from '../../lib/rewards/xp';
 import {
   buildStage,
   createRng,
@@ -31,6 +32,23 @@ export interface StageResult {
   studied: number;
   /** Words never graded Quên in this stage. */
   correct: number;
+  /** XP earned by the answers saved in this stage. */
+  xp: number;
+}
+
+/** XP of one answer: combo-aware, plus the match bonus for a fast clean round. */
+function xpForAnswer(
+  question: Question,
+  result: AnswerResult,
+  correct: boolean,
+  streak: number,
+): number {
+  const base = answerXp(correct, streak);
+  if (question.game !== 'match' || !correct) return base;
+  const items = result.items ?? [];
+  const mistakes = items.filter((item) => !item.correct).length;
+  if (result.durationMs === undefined) return base;
+  return base + matchBonusXp(mistakes, result.durationMs);
 }
 
 interface StageRunnerProps {
@@ -70,6 +88,8 @@ export default function StageRunner({
   const label = remainingLabel ?? text.cardsLeft;
   const stage = useSessionStore();
   const cardsRef = useRef<Map<string, SrsCard>>(new Map(cards));
+  /** XP of the saved answers of the running stage. */
+  const xpRef = useRef(0);
   const onFinishRef = useRef(onFinish);
   useEffect(() => {
     onFinishRef.current = onFinish;
@@ -98,6 +118,7 @@ export default function StageRunner({
       context,
       { questionsPerWord: build.questionsPerWord },
     );
+    xpRef.current = 0;
     useSessionStore.getState().startStage(stageId, questions, words.length);
     return () => useSessionStore.getState().reset();
   }, [stageId, words]);
@@ -110,6 +131,12 @@ export default function StageRunner({
     if (!store.beginSave(stageId)) return;
     const rating = result.rating ?? ratingFromAnswer(result.correct);
     const correct = rating !== SRS_RATING.Again;
+    const xp = xpForAnswer(
+      question,
+      result,
+      correct,
+      nextStreak(store.combo, correct),
+    );
     try {
       const now = new Date();
       const base =
@@ -120,7 +147,7 @@ export default function StageRunner({
         game: question.game,
         correct,
         rating,
-        xp: 0,
+        xp,
       });
       cardsRef.current.set(question.wordId, saved.card);
     } catch {
@@ -129,12 +156,14 @@ export default function StageRunner({
     }
     const session = useSessionStore.getState();
     if (session.stageId !== stageId) return;
+    xpRef.current += xp;
     session.completeAnswer(stageId, correct);
     const after = useSessionStore.getState();
     if (after.finished) {
       onFinishRef.current({
         studied: after.totalWords,
         correct: after.totalWords - after.missedWordIds.length,
+        xp: xpRef.current,
       });
     }
   }

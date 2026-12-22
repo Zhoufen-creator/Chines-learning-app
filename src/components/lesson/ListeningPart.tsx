@@ -5,15 +5,19 @@ import { useProgress } from '../../data/progress/ProgressContext';
 import type { ProgressStore } from '../../data/progress/ProgressStore';
 import type { Lesson, Word } from '../../data/schema';
 import { vi } from '../../i18n/vi';
+import type { BadgeId } from '../../lib/rewards/badges';
 import {
+  flashcardMaker,
   splitIntoStages,
   type Question,
   type QuestionMakers,
 } from '../../lib/session';
+import { hanvietMaker } from '../../lib/session/makers/hanviet';
 import { listenPickMaker } from '../../lib/session/makers/listenPick';
 import { makeToneQuestion } from '../../lib/session/makers/tone';
 import type { SrsCard } from '../../lib/srs';
 import { useHasVoice } from '../../speech/SpeakerContext';
+import { useRewardsCheck } from '../rewards/useRewardsCheck';
 import StageRunner, { type StageResult } from './StageRunner';
 import StageSummary from './StageSummary';
 import VoiceNotice from './VoiceNotice';
@@ -26,6 +30,12 @@ const QUESTIONS_PER_WORD = 2;
 const LISTENING_MAKERS: QuestionMakers<Question> = {
   'listen-pick': listenPickMaker,
   tone: makeToneQuestion,
+};
+
+/** Without a zh-CN voice: flashcards and Hán Việt questions, none that need hearing. */
+const NO_VOICE_MAKERS: QuestionMakers<Question> = {
+  flashcard: flashcardMaker,
+  hanviet: hanvietMaker,
 };
 
 /** Saved entry of a finished stage, e.g. `nghe:0`. */
@@ -69,11 +79,13 @@ interface Summary {
   stageIndex: number;
   result: StageResult;
   completeFailed: boolean;
+  newBadges: readonly BadgeId[];
 }
 
 export default function ListeningPart({ lesson }: { lesson: Lesson }) {
   const content = useContent();
   const progress = useProgress();
+  const checkRewards = useRewardsCheck();
   const hasVoice = useHasVoice();
   const text = vi.pages.lesson;
   const listening = text.listening;
@@ -174,7 +186,8 @@ export default function ListeningPart({ lesson }: { lesson: Lesson }) {
     } catch {
       completeFailed = true;
     }
-    setSummary({ stageIndex, result, completeFailed });
+    const newBadges = await checkRewards();
+    setSummary({ stageIndex, result, completeFailed, newBadges });
     setActive(nextOpen === -1 ? null : nextOpen);
   }
 
@@ -188,6 +201,8 @@ export default function ListeningPart({ lesson }: { lesson: Lesson }) {
         <StageSummary
           studied={summary.result.studied}
           correct={summary.result.correct}
+          xp={summary.result.xp}
+          newBadges={summary.newBadges}
           onNextStage={hasNext ? () => setSummary(null) : null}
           nextPartHref={nextPartHref}
           completeFailed={summary.completeFailed}
@@ -242,7 +257,7 @@ export default function ListeningPart({ lesson }: { lesson: Lesson }) {
               questionsPerWord: QUESTIONS_PER_WORD,
               remainingLabel: listening.questionsLeft,
             }
-          : {})}
+          : { makers: NO_VOICE_MAKERS })}
         onFinish={(result) => {
           void handleFinish(stageIndex, result);
         }}

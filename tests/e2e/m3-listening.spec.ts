@@ -21,6 +21,7 @@ const LISTENING_PATH = `/bai/${LESSON_ID}/nghe`;
 const lessonText = vi.pages.lesson;
 const listening = lessonText.listening;
 const flashcardText = vi.games.flashcard;
+const hanvietText = vi.games.hanviet;
 const continueText = vi.gameCommon.feedback.continue;
 
 /** Records every request that goes to a Supabase host. */
@@ -164,11 +165,13 @@ test.describe('M3 Listening part', () => {
     expect(supabaseRequests).toEqual([]);
   });
 
-  test('FR-15: without a zh-CN voice the notice is visible and the first stage is completed with flashcards', async ({
+  test('FR-15: without a zh-CN voice the notice is visible and the first stage is completed with flashcards and Hán Việt questions', async ({
     page,
+    request,
   }) => {
     const supabaseRequests = trackSupabase(page);
     await installSpeechWithoutVoice(page);
+    const words = await loadLessonWordsByHanzi(request, LESSON_ID);
 
     await page.goto(LISTENING_PATH);
     await expect(page).toHaveURL(new RegExp(`${LISTENING_PATH}$`));
@@ -177,7 +180,9 @@ test.describe('M3 Listening part', () => {
     ).toBeVisible();
     const total = await stageTotal(page);
 
-    // Flashcards replace the games that need to hear the word.
+    // Flashcards and Hán Việt questions replace the games that need to hear the word.
+    const hanviet = page.getByRole('region', { name: hanvietText.title });
+    const next = page.getByRole('button', { name: continueText });
     const flip = page.getByRole('button', { name: flashcardText.flip });
     const good = page.getByRole('button', {
       name: flashcardText.grades.good,
@@ -188,10 +193,27 @@ test.describe('M3 Listening part', () => {
     await expect(page.getByText(`${listening.questionsLeft}:`)).toHaveCount(0);
     const stageSize = left;
     while (left > 0) {
-      await expect(flip).toBeVisible();
-      await page.keyboard.press('Space');
-      await expect(good).toBeVisible();
-      await page.keyboard.press('3');
+      await expect(flip.or(hanviet)).toBeVisible();
+      if (await hanviet.isVisible()) {
+        const hanzi = await hanviet.locator('[lang="zh-Hans"]').textContent();
+        const meaning = words.get(hanzi ?? '')?.meaningVi[0];
+        if (meaning === undefined) throw new Error(`Unknown word ${hanzi}`);
+        const choices = await hanviet
+          .getByRole('group', { name: hanvietText.choicesLabel })
+          .getByRole('button')
+          .allTextContents();
+        const index = choices.findIndex(
+          (c, i) => c.trim() === `${i + 1}${meaning}`,
+        );
+        expect(index).toBeGreaterThanOrEqual(0);
+        await page.keyboard.press(String(index + 1));
+        await expect(next).toBeVisible();
+        await page.keyboard.press('Enter');
+      } else {
+        await page.keyboard.press('Space');
+        await expect(good).toBeVisible();
+        await page.keyboard.press('3');
+      }
       await expectProgress(page, lessonText.cardsLeft, left);
       left -= 1;
     }

@@ -4,7 +4,9 @@ import type { GameCode, Question } from '../lib/session/types';
 import Build from './build/Build';
 import Fill from './fill/Fill';
 import Flashcard from './flashcard/Flashcard';
+import Hanviet from './hanviet/Hanviet';
 import ListenPick from './listen-pick/ListenPick';
+import Match from './match/Match';
 import Tone from './tone/Tone';
 import type { GameProps } from './types';
 
@@ -20,6 +22,8 @@ const GAMES: GameRegistry = {
   fill: Fill,
   'listen-pick': ListenPick,
   tone: Tone,
+  match: Match,
+  hanviet: Hanviet,
 };
 
 /** Renders the game that matches `question.game`. */

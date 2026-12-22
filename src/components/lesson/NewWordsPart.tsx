@@ -5,8 +5,10 @@ import { useProgress } from '../../data/progress/ProgressContext';
 import type { ProgressStore } from '../../data/progress/ProgressStore';
 import type { Lesson, Word } from '../../data/schema';
 import { vi } from '../../i18n/vi';
+import type { BadgeId } from '../../lib/rewards/badges';
 import { splitIntoStages } from '../../lib/session';
 import type { SrsCard } from '../../lib/srs';
+import { useRewardsCheck } from '../rewards/useRewardsCheck';
 import StageRunner, { type StageResult } from './StageRunner';
 import StageSummary from './StageSummary';
 
@@ -48,11 +50,13 @@ interface Summary {
   stageIndex: number;
   result: StageResult;
   completeFailed: boolean;
+  newBadges: readonly BadgeId[];
 }
 
 export default function NewWordsPart({ lesson }: { lesson: Lesson }) {
   const content = useContent();
   const progress = useProgress();
+  const checkRewards = useRewardsCheck();
   const text = vi.pages.lesson;
   const [state, setState] = useState<WordsState>({ kind: 'loading' });
   /** A stage is done when every one of its words has a card. */
@@ -141,7 +145,8 @@ export default function NewWordsPart({ lesson }: { lesson: Lesson }) {
         completeFailed = true;
       }
     }
-    setSummary({ stageIndex, result, completeFailed });
+    const newBadges = await checkRewards();
+    setSummary({ stageIndex, result, completeFailed, newBadges });
     setActive(nextOpen === -1 ? null : nextOpen);
   }
 
@@ -155,6 +160,8 @@ export default function NewWordsPart({ lesson }: { lesson: Lesson }) {
         <StageSummary
           studied={summary.result.studied}
           correct={summary.result.correct}
+          xp={summary.result.xp}
+          newBadges={summary.newBadges}
           onNextStage={hasNext ? () => setSummary(null) : null}
           nextPartHref={nextPartHref}
           completeFailed={summary.completeFailed}

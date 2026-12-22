@@ -11,11 +11,13 @@ import type {
   Word,
 } from '../../data/schema';
 import { vi } from '../../i18n/vi';
+import type { BadgeId } from '../../lib/rewards/badges';
 import type { Question, QuestionMakers } from '../../lib/session';
 import { makeBuildQuestion } from '../../lib/session/makers/build';
 import { fillMaker } from '../../lib/session/makers/fill';
 import type { SrsCard } from '../../lib/srs';
 import { DialogueReader } from '../dialogue/DialogueReader';
+import { useRewardsCheck } from '../rewards/useRewardsCheck';
 import StageRunner, { type StageResult } from './StageRunner';
 import StageSummary from './StageSummary';
 
@@ -78,11 +80,13 @@ type PartState =
 interface Summary {
   result: StageResult;
   completeFailed: boolean;
+  newBadges: readonly BadgeId[];
 }
 
 export default function DialoguePart({ lesson }: { lesson: Lesson }) {
   const content = useContent();
   const progress = useProgress();
+  const checkRewards = useRewardsCheck();
   const text = vi.pages.lesson;
   const part = text.dialogue;
   const [state, setState] = useState<PartState>({ kind: 'loading' });
@@ -165,7 +169,8 @@ export default function DialoguePart({ lesson }: { lesson: Lesson }) {
     } catch {
       completeFailed = true;
     }
-    setSummary({ result, completeFailed });
+    const newBadges = await checkRewards();
+    setSummary({ result, completeFailed, newBadges });
     setPractice(null);
   }
 
@@ -175,6 +180,8 @@ export default function DialoguePart({ lesson }: { lesson: Lesson }) {
         <StageSummary
           studied={summary.result.studied}
           correct={summary.result.correct}
+          xp={summary.result.xp}
+          newBadges={summary.newBadges}
           onNextStage={null}
           nextPartHref={nextPartHref}
           completeFailed={summary.completeFailed}

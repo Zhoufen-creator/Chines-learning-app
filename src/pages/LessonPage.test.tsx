@@ -266,7 +266,7 @@ describe('FR-2: LessonPage', () => {
       game: 'flashcard',
       correct: true,
       rating: SRS_RATING.Good,
-      xp: 0,
+      xp: 10,
     });
     // Still the same card while the write is pending.
     expect(await shownWord(words)).toBe(first);
