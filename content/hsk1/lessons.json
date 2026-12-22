@@ -635,5 +635,39 @@
       "左边 là bên trái, 右边 là bên phải. 走 + 的 + 马路 chỉ con đường nào: 在路口，我们要走左边的马路. 走路 là đi bộ: 我们走路去吧。",
       "Hỏi xa hay gần bằng dạng chính phản 远不远？ Trả lời: 不远 hoặc 不太远 (không xa lắm). 地方 và 地点 đều là nơi chốn, 地点 thường dùng cho địa điểm cụ thể: 时间和地点。"
     ]
+  },
+  {
+    "id": "h1-l18",
+    "level": 1,
+    "order": 18,
+    "title": "Ra ga tàu",
+    "topic": "Giao thông",
+    "mapStop": "北京南站",
+    "wordIds": [
+      "h1-0042",
+      "h1-0290",
+      "h1-0161",
+      "h1-0045",
+      "h1-0043",
+      "h1-0044",
+      "h1-0057",
+      "h1-0189",
+      "h1-0318",
+      "h1-0392",
+      "h1-0285",
+      "h1-0240",
+      "h1-0461",
+      "h1-0064",
+      "h1-0054",
+      "h1-0053",
+      "h1-0319",
+      "h1-0393"
+    ],
+    "dialogueId": "h1-d18",
+    "grammarNotes": [
+      "从 + nơi chốn + động từ chỉ nơi bắt đầu: 我们从这里坐火车去天津. 到 là đến: 到了天津，我们下车. 次 là lượng từ chỉ lần: 这一次, 下次 (lần sau), 上次 (lần trước).",
+      "Gọi tên các hành động với xe: 上车 (lên xe), 下车 (xuống xe), 打车 (bắt taxi), 开车 (lái xe). 坐 dùng cho phương tiện: 坐火车, 坐汽车. 车上 là trên xe, 车站 là nhà ga, bến xe.",
+      "So sánh bằng 比: 坐火车比坐汽车快. Hỏi gợi ý bằng 好不好？ ở cuối câu: 我们再坐火车去玩儿，好不好？ 票 là vé; 车票 là vé xe, vé tàu; 门票 là vé vào cửa."
+    ]
   }
 ]

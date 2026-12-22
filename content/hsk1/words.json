@@ -6158,5 +6158,318 @@
     },
     "mnemonic": "远 có bộ 辶 (đi) : đi mãi mới tới là xa.",
     "reviewed": false
+  },
+  {
+    "id": "h1-0042",
+    "hanzi": "车",
+    "pinyin": "chē",
+    "tones": [1],
+    "hanViet": "xa",
+    "meaningVi": ["xe"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我家有一个车。",
+      "pinyin": "Wǒ jiā yǒu yī gè chē.",
+      "vi": "Nhà tôi có một chiếc xe."
+    },
+    "emoji": "🚗",
+    "mnemonic": "车 giống chiếc xe nhìn từ trên xuống: ở giữa là thân xe, hai bên là bánh xe.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0290",
+    "hanzi": "汽车",
+    "pinyin": "qì chē",
+    "tones": [4, 1],
+    "hanViet": "khí xa",
+    "meaningVi": ["ô tô", "xe hơi"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "汽车很大，也很快。",
+      "pinyin": "Qì chē hěn dà, yě hěn kuài.",
+      "vi": "Ô tô rất to, cũng rất nhanh."
+    },
+    "emoji": "🚗",
+    "mnemonic": "汽 (hơi nước, khí) + 车 (xe): xe chạy bằng động cơ, tức là ô tô.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0161",
+    "hanzi": "火车",
+    "pinyin": "huǒ chē",
+    "tones": [3, 1],
+    "hanViet": "hỏa xa",
+    "meaningVi": ["tàu hỏa", "xe lửa"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我们坐火车去北京。",
+      "pinyin": "Wǒ men zuò huǒ chē qù Běi jīng.",
+      "vi": "Chúng tôi đi tàu hỏa đến Bắc Kinh."
+    },
+    "emoji": "🚆",
+    "mnemonic": "火 (lửa) + 车 (xe): xe chạy bằng lửa, xe lửa, tức là tàu hỏa.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0045",
+    "hanzi": "车站",
+    "pinyin": "chē zhàn",
+    "tones": [1, 4],
+    "hanViet": "xa trạm",
+    "meaningVi": ["bến xe", "ga tàu"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "车站里有很多人。",
+      "pinyin": "Chē zhàn lǐ yǒu hěn duō rén.",
+      "vi": "Trong ga có rất nhiều người."
+    },
+    "emoji": "🚉",
+    "mnemonic": "车 (xe) + 站 (trạm): nơi xe dừng lại, tức là bến xe, nhà ga.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0043",
+    "hanzi": "车票",
+    "pinyin": "chē piào",
+    "tones": [1, 4],
+    "hanViet": "xa phiếu",
+    "meaningVi": ["vé xe", "vé tàu"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "你的车票在哪儿？",
+      "pinyin": "Nǐ de chē piào zài nǎr?",
+      "vi": "Vé của bạn ở đâu?"
+    },
+    "emoji": "🎫",
+    "mnemonic": "车 (xe) + 票 (vé): tấm vé để lên xe, lên tàu.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0044",
+    "hanzi": "车上",
+    "pinyin": "chē shang",
+    "tones": [1, 0],
+    "hanViet": "xa thượng",
+    "meaningVi": ["trên xe"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "车上人不多，我们坐下吧。",
+      "pinyin": "Chē shang rén bù duō, wǒ men zuò xià ba.",
+      "vi": "Trên xe người không đông, chúng ta ngồi xuống đi."
+    },
+    "mnemonic": "车 (xe) + 上 (trên): ở trên xe.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0057",
+    "hanzi": "打车",
+    "pinyin": "dǎ chē",
+    "tones": [3, 1],
+    "hanViet": "đả xa",
+    "meaningVi": ["bắt taxi", "đi taxi"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我累了，我们打车回家吧。",
+      "pinyin": "Wǒ lèi le, wǒ men dǎ chē huí jiā ba.",
+      "vi": "Tôi mệt rồi, chúng ta bắt taxi về nhà nhé."
+    },
+    "mnemonic": "打 (đánh, vẫy) + 车 (xe): vẫy một chiếc xe, tức là bắt taxi.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0189",
+    "hanzi": "开车",
+    "pinyin": "kāi chē",
+    "tones": [1, 1],
+    "hanViet": "khai xa",
+    "meaningVi": ["lái xe"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "爸爸今天开车去学校。",
+      "pinyin": "Bà ba jīn tiān kāi chē qù xué xiào.",
+      "vi": "Bố hôm nay lái xe đến trường."
+    },
+    "mnemonic": "开 (mở, khởi động) + 车 (xe): khởi động xe và điều khiển nó, tức là lái xe.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0318",
+    "hanzi": "上车",
+    "pinyin": "shàng chē",
+    "tones": [4, 1],
+    "hanViet": "thượng xa",
+    "meaningVi": ["lên xe"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "火车来了，我们上车吧。",
+      "pinyin": "Huǒ chē lái le, wǒ men shàng chē ba.",
+      "vi": "Tàu hỏa đến rồi, chúng ta lên tàu thôi."
+    },
+    "mnemonic": "上 (lên) + 车 (xe): lên xe.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0392",
+    "hanzi": "下车",
+    "pinyin": "xià chē",
+    "tones": [4, 1],
+    "hanViet": "hạ xa",
+    "meaningVi": ["xuống xe"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我在学校下车。",
+      "pinyin": "Wǒ zài xué xiào xià chē.",
+      "vi": "Tôi xuống xe ở trường."
+    },
+    "mnemonic": "下 (xuống) + 车 (xe): xuống xe, trái nghĩa với 上车.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0285",
+    "hanzi": "票",
+    "pinyin": "piào",
+    "tones": [4],
+    "hanViet": "phiếu",
+    "meaningVi": ["vé"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我想买票，请问在哪儿买？",
+      "pinyin": "Wǒ xiǎng mǎi piào, qǐng wèn zài nǎr mǎi?",
+      "vi": "Tôi muốn mua vé, xin hỏi mua ở đâu?"
+    },
+    "emoji": "🎫",
+    "mnemonic": "票 có 覀 ở trên và 示 (bày ra) ở dưới: tờ giấy bày ra để kiểm tra, tức là cái vé.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0240",
+    "hanzi": "门票",
+    "pinyin": "mén piào",
+    "tones": [2, 4],
+    "hanViet": "môn phiếu",
+    "meaningVi": ["vé vào cửa"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "这个地方的门票很贵。",
+      "pinyin": "Zhè gè dì fang de mén piào hěn guì.",
+      "vi": "Vé vào cửa ở nơi này rất đắt."
+    },
+    "emoji": "🎟️",
+    "mnemonic": "门 (cửa) + 票 (vé): vé để đi qua cửa vào bên trong.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0461",
+    "hanzi": "站",
+    "pinyin": "zhàn",
+    "tones": [4],
+    "hanViet": "trạm",
+    "meaningVi": ["đứng", "trạm", "ga"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "车站在学校旁边。",
+      "pinyin": "Chē zhàn zài xué xiào páng biān.",
+      "vi": "Bến xe ở cạnh trường."
+    },
+    "mnemonic": "站 có 立 (đứng) bên trái và 占 (chiếm chỗ) bên phải: người đứng chiếm một chỗ để chờ, tức là đứng, rồi thành trạm, ga.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0064",
+    "hanzi": "到",
+    "pinyin": "dào",
+    "tones": [4],
+    "hanViet": "đáo",
+    "meaningVi": ["đến", "tới"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "你几点到学校？",
+      "pinyin": "Nǐ jǐ diǎn dào xué xiào?",
+      "vi": "Mấy giờ bạn đến trường?"
+    },
+    "mnemonic": "到 có 刂 (dao) bên phải, bên trái là 至 (đến): dao đã chạm tới nơi, tức là đã đến.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0054",
+    "hanzi": "从",
+    "pinyin": "cóng",
+    "tones": [2],
+    "hanViet": "tùng",
+    "meaningVi": ["từ"],
+    "pos": "Prep",
+    "level": 1,
+    "example": {
+      "zh": "我从家走路去学校。",
+      "pinyin": "Wǒ cóng jiā zǒu lù qù xué xiào.",
+      "vi": "Tôi đi bộ từ nhà đến trường."
+    },
+    "mnemonic": "从 là hai chữ 人 một người đi theo sau một người: bắt đầu từ đâu rồi đi theo, nghĩa là từ.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0053",
+    "hanzi": "次",
+    "pinyin": "cì",
+    "tones": [4],
+    "hanViet": "thứ",
+    "meaningVi": ["lần"],
+    "pos": "M",
+    "level": 1,
+    "example": {
+      "zh": "我们明天再去一次书店。",
+      "pinyin": "Wǒ men míng tiān zài qù yī cì shū diàn.",
+      "vi": "Ngày mai chúng ta lại đến hiệu sách một lần nữa."
+    },
+    "mnemonic": "次 có 冫 và 欠 (thiếu, há miệng): lần lượt từng người một đến lượt mình, nên là thứ tự, lần.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0319",
+    "hanzi": "上次",
+    "pinyin": "shàng cì",
+    "tones": [4, 4],
+    "hanViet": "thượng thứ",
+    "meaningVi": ["lần trước"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "上次我去书店，买了一个本子。",
+      "pinyin": "Shàng cì wǒ qù shū diàn, mǎi le yī gè běn zi.",
+      "vi": "Lần trước tôi đến hiệu sách, mua một quyển vở."
+    },
+    "mnemonic": "上 (trên, trước) + 次 (lần): lần ở phía trước, tức là lần trước.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0393",
+    "hanzi": "下次",
+    "pinyin": "xià cì",
+    "tones": [4, 4],
+    "hanViet": "hạ thứ",
+    "meaningVi": ["lần sau"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "下次你来我家玩儿吧。",
+      "pinyin": "Xià cì nǐ lái wǒ jiā wánr ba.",
+      "vi": "Lần sau bạn đến nhà tôi chơi nhé."
+    },
+    "mnemonic": "下 (dưới, sau) + 次 (lần): lần ở phía sau, tức là lần sau.",
+    "reviewed": false
   }
 ]

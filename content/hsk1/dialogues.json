@@ -1495,5 +1495,86 @@
       }
     ],
     "properNouns": ["天安门广场", "故宫"]
+  },
+  {
+    "id": "h1-d18",
+    "episode": 18,
+    "title": "Ra ga Bắc Kinh Nam đi tàu hỏa",
+    "characters": ["minh", "xiaowang"],
+    "lines": [
+      {
+        "speaker": "xiaowang",
+        "zh": "阿明，北京南站到了！今天我们从这里坐火车去天津玩儿。",
+        "pinyin": "Ā Míng, Běi jīng Nán zhàn dào le! Jīn tiān wǒ men cóng zhè lǐ zuò huǒ chē qù Tiān jīn wánr.",
+        "vi": "A Minh, ga Bắc Kinh Nam đến rồi! Hôm nay chúng ta đi tàu hỏa từ đây đến Thiên Tân chơi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "昨天走路去故宫，今天坐火车去天津，真高兴！这个车站真大，人也很多，我们先买车票吧。",
+        "pinyin": "Zuó tiān zǒu lù qù Gù gōng, jīn tiān zuò huǒ chē qù Tiān jīn, zhēn gāo xìng! Zhè gè chē zhàn zhēn dà, rén yě hěn duō, wǒ men xiān mǎi chē piào ba.",
+        "vi": "Hôm qua đi bộ đến Cố Cung, hôm nay đi tàu hỏa đến Thiên Tân, vui thật! Ga này rộng thật, người cũng rất đông, chúng ta mua vé trước đi."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "好，你在这儿坐一下，我去买票。",
+        "pinyin": "Hǎo, nǐ zài zhè ér zuò yī xià, wǒ qù mǎi piào.",
+        "vi": "Được, bạn ngồi ở đây một lát, mình đi mua vé."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好，我们坐上午的火车吧，下午回家。",
+        "pinyin": "Hǎo, wǒ men zuò shàng wǔ de huǒ chē ba, xià wǔ huí jiā.",
+        "vi": "Được, chúng ta đi chuyến tàu buổi sáng nhé, buổi chiều về nhà."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "买好了！火车十点走，我们坐这一次。天津的门票我也在手机上买好了。",
+        "pinyin": "Mǎi hǎo le! Huǒ chē shí diǎn zǒu, wǒ men zuò zhè yī cì. Tiān jīn de mén piào wǒ yě zài shǒu jī shang mǎi hǎo le.",
+        "vi": "Mua xong rồi! Tàu mười giờ chạy, chúng ta đi chuyến này. Vé vào cửa ở Thiên Tân mình cũng mua xong trên điện thoại rồi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "天津远不远？我们在火车上要坐几个小时？",
+        "pinyin": "Tiān jīn yuǎn bù yuǎn? Wǒ men zài huǒ chē shang yào zuò jǐ gè xiǎo shí?",
+        "vi": "Thiên Tân có xa không? Chúng ta phải ngồi mấy tiếng trên tàu?"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "不远，坐一个小时就到。坐火车比坐汽车快，路上也不累。",
+        "pinyin": "Bù yuǎn, zuò yī gè xiǎo shí jiù dào. Zuò huǒ chē bǐ zuò qì chē kuài, lù shang yě bù lèi.",
+        "vi": "Không xa, ngồi một tiếng là đến. Đi tàu hỏa nhanh hơn đi ô tô, trên đường cũng không mệt."
+      },
+      {
+        "speaker": "minh",
+        "zh": "太好了！现在几点了？我们在哪儿上车？",
+        "pinyin": "Tài hǎo le! Xiàn zài jǐ diǎn le? Wǒ men zài nǎr shàng chē?",
+        "vi": "Tuyệt quá! Bây giờ mấy giờ rồi? Chúng ta lên tàu ở đâu?"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "九点半。你看前边，我们从那边进去，在站里坐一下，就能上车。",
+        "pinyin": "Jiǔ diǎn bàn. Nǐ kàn qián bian, wǒ men cóng nà biān jìn qù, zài zhàn lǐ zuò yī xià, jiù néng shàng chē.",
+        "vi": "Chín giờ rưỡi. Bạn nhìn phía trước, chúng ta vào từ bên kia, ngồi một lát trong ga là lên tàu được."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好，车票给我吧，我拿好。",
+        "pinyin": "Hǎo, chē piào gěi wǒ ba, wǒ ná hǎo.",
+        "vi": "Được, đưa vé cho mình đi, mình cầm cho cẩn thận."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "给你。到了天津，我们在天津站下车。下次我们再坐火车去别的地方玩儿，好不好？",
+        "pinyin": "Gěi nǐ. Dào le Tiān jīn, wǒ men zài Tiān jīn zhàn xià chē. Xià cì wǒ men zài zuò huǒ chē qù bié de dì fang wánr, hǎo bù hǎo?",
+        "vi": "Đưa bạn đây. Đến Thiên Tân, chúng ta xuống tàu ở ga Thiên Tân. Lần sau chúng ta lại đi tàu hỏa đến nơi khác chơi, được không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "好！我们现在就上车吧！",
+        "pinyin": "Hǎo! Wǒ men xiàn zài jiù shàng chē ba!",
+        "vi": "Được! Bây giờ chúng ta lên tàu thôi!"
+      }
+    ],
+    "properNouns": ["北京南站", "天津", "故宫"]
   }
 ]
