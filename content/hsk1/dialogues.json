@@ -1327,5 +1327,92 @@
       }
     ],
     "properNouns": ["三里屯"]
+  },
+  {
+    "id": "h1-d16",
+    "episode": 16,
+    "title": "Lạc đường ở Cổ Lâu",
+    "characters": ["minh", "li-laoshi", "xiaowang"],
+    "lines": [
+      {
+        "speaker": "minh",
+        "zh": "李老师，您好！您也在这儿！我一个人来玩儿，现在不知道这里是哪里。",
+        "pinyin": "Lǐ lǎoshī, nín hǎo! Nín yě zài zhèr! Wǒ yī gè rén lái wánr, xiàn zài bù zhī dào zhè lǐ shì nǎ lǐ.",
+        "vi": "Thầy Lý, chào thầy! Thầy cũng ở đây ạ! Em đi chơi một mình, bây giờ không biết đây là đâu."
+      },
+      {
+        "speaker": "li-laoshi",
+        "zh": "阿明，这里是鼓楼。你要去哪儿？",
+        "pinyin": "Ā Míng, zhè lǐ shì Gǔ lóu. Nǐ yào qù nǎr?",
+        "vi": "A Minh, đây là Cổ Lâu. Em muốn đi đâu?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "我去书店找小王。他说书店在鼓楼前边，我在前边找了，没有书店。",
+        "pinyin": "Wǒ qù shū diàn zhǎo Xiǎo Wáng. Tā shuō shū diàn zài Gǔ lóu qián bian, wǒ zài qián bian zhǎo le, méi yǒu shū diàn.",
+        "vi": "Em đi hiệu sách tìm Tiểu Vương. Bạn ấy nói hiệu sách ở phía trước Cổ Lâu, em tìm ở phía trước rồi mà không có hiệu sách."
+      },
+      {
+        "speaker": "li-laoshi",
+        "zh": "书店不在前边，在鼓楼后边。你看，那边有一个大商店，书店就在商店旁边。",
+        "pinyin": "Shū diàn bù zài qián bian, zài Gǔ lóu hòu bian. Nǐ kàn, nà biān yǒu yī gè dà shāng diàn, shū diàn jiù zài shāng diàn páng biān.",
+        "vi": "Hiệu sách không ở phía trước mà ở phía sau Cổ Lâu. Em nhìn xem, bên kia có một cửa hàng lớn, hiệu sách ở ngay cạnh cửa hàng đó."
+      },
+      {
+        "speaker": "minh",
+        "zh": "在后边！谢谢您！我现在就去后边。",
+        "pinyin": "Zài hòu bian! Xiè xie nín! Wǒ xiàn zài jiù qù hòu bian.",
+        "vi": "Ở phía sau ạ! Cảm ơn thầy! Bây giờ em đi ra phía sau ngay."
+      },
+      {
+        "speaker": "li-laoshi",
+        "zh": "你的手机呢？先给小王打电话吧。",
+        "pinyin": "Nǐ de shǒu jī ne? Xiān gěi Xiǎo Wáng dǎ diàn huà ba.",
+        "vi": "Điện thoại của em đâu? Em gọi điện cho Tiểu Vương trước đi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我的手机在书包里边，我不知道小王给我打电话了。",
+        "pinyin": "Wǒ de shǒu jī zài shū bāo lǐ bian, wǒ bù zhī dào Xiǎo Wáng gěi wǒ dǎ diàn huà le.",
+        "vi": "Điện thoại của em ở trong cặp, em không biết Tiểu Vương đã gọi cho em."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "阿明，你在哪儿？我在书店外边，你怎么还没来？",
+        "pinyin": "Ā Míng, nǐ zài nǎr? Wǒ zài shū diàn wài bian, nǐ zěn me hái méi lái?",
+        "vi": "A Minh, bạn ở đâu? Mình đang ở ngoài hiệu sách, sao bạn vẫn chưa đến?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "小王，我在鼓楼这边。李老师说书店在鼓楼后边，商店旁边。",
+        "pinyin": "Xiǎo Wáng, wǒ zài Gǔ lóu zhè biān. Lǐ lǎoshī shuō shū diàn zài Gǔ lóu hòu bian, shāng diàn páng biān.",
+        "vi": "Tiểu Vương, mình đang ở bên này Cổ Lâu. Thầy Lý nói hiệu sách ở phía sau Cổ Lâu, cạnh cửa hàng."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "对，我就在那儿！书店在大商店和小商店中间，你快来吧。",
+        "pinyin": "Duì, wǒ jiù zài nàr! Shū diàn zài dà shāng diàn hé xiǎo shāng diàn zhōng jiān, nǐ kuài lái ba.",
+        "vi": "Đúng rồi, mình ở ngay đó! Hiệu sách nằm giữa cửa hàng lớn và cửa hàng nhỏ, bạn đến nhanh đi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好，我现在就去。李老师，谢谢您！",
+        "pinyin": "Hǎo, wǒ xiàn zài jiù qù. Lǐ lǎoshī, xiè xie nín!",
+        "vi": "Được, mình đi ngay. Thầy Lý, cảm ơn thầy!"
+      },
+      {
+        "speaker": "li-laoshi",
+        "zh": "不客气。你一个人玩儿，手机不要放在书包里边。去吧！",
+        "pinyin": "Bù kè qi. Nǐ yī gè rén wánr, shǒu jī bù yào fàng zài shū bāo lǐ bian. Qù ba!",
+        "vi": "Không có gì. Em chơi một mình thì đừng để điện thoại trong cặp. Đi đi!"
+      },
+      {
+        "speaker": "minh",
+        "zh": "好，我知道了。再见！",
+        "pinyin": "Hǎo, wǒ zhī dào le. Zài jiàn!",
+        "vi": "Vâng, em biết rồi. Tạm biệt thầy!"
+      }
+    ],
+    "properNouns": ["鼓楼"]
   }
 ]

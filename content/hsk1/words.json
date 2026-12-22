@@ -5430,5 +5430,357 @@
     },
     "mnemonic": "那 (kia) + 些 (những): những cái kia.",
     "reviewed": false
+  },
+  {
+    "id": "h1-0466",
+    "hanzi": "这里",
+    "pinyin": "zhè lǐ",
+    "tones": [4, 3],
+    "hanViet": "giá lý",
+    "meaningVi": ["ở đây", "chỗ này"],
+    "pos": "Pron",
+    "level": 1,
+    "example": {
+      "zh": "这里有很多人。",
+      "pinyin": "Zhè lǐ yǒu hěn duō rén.",
+      "vi": "Ở đây có rất nhiều người."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0467",
+    "hanzi": "这儿",
+    "pinyin": "zhèr",
+    "tones": [4],
+    "hanViet": "giá nhi",
+    "meaningVi": ["ở đây", "chỗ này"],
+    "pos": "Pron",
+    "level": 1,
+    "example": {
+      "zh": "我的书在这儿。",
+      "pinyin": "Wǒ de shū zài zhèr.",
+      "vi": "Sách của tôi ở đây."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0256",
+    "hanzi": "那里",
+    "pinyin": "nà lǐ",
+    "tones": [4, 3],
+    "hanViet": "na lý",
+    "meaningVi": ["ở đó", "ở kia"],
+    "pos": "Pron",
+    "level": 1,
+    "example": {
+      "zh": "你的手机在那里。",
+      "pinyin": "Nǐ de shǒu jī zài nà lǐ.",
+      "vi": "Điện thoại của bạn ở đó."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0257",
+    "hanzi": "那儿",
+    "pinyin": "nàr",
+    "tones": [4],
+    "hanViet": "na nhi",
+    "meaningVi": ["ở đó", "ở kia"],
+    "pos": "Pron",
+    "level": 1,
+    "example": {
+      "zh": "他在那儿看书。",
+      "pinyin": "Tā zài nàr kàn shū.",
+      "vi": "Anh ấy đang đọc sách ở đó."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0465",
+    "hanzi": "这边",
+    "pinyin": "zhè biān",
+    "tones": [4, 1],
+    "hanViet": "giá biên",
+    "meaningVi": ["bên này", "phía này"],
+    "pos": "Pron",
+    "level": 1,
+    "example": {
+      "zh": "请坐这边。",
+      "pinyin": "Qǐng zuò zhè biān.",
+      "vi": "Mời ngồi bên này."
+    },
+    "mnemonic": "这 (này) + 边 (bên, phía): phía bên này.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0255",
+    "hanzi": "那边",
+    "pinyin": "nà biān",
+    "tones": [4, 1],
+    "hanViet": "na biên",
+    "meaningVi": ["bên kia", "phía kia"],
+    "pos": "Pron",
+    "level": 1,
+    "example": {
+      "zh": "那边有一个商店。",
+      "pinyin": "Nà biān yǒu yī gè shāng diàn.",
+      "vi": "Bên kia có một cửa hàng."
+    },
+    "mnemonic": "那 (kia) + 边 (bên, phía): phía bên kia.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0251",
+    "hanzi": "哪里",
+    "pinyin": "nǎ lǐ",
+    "tones": [3, 3],
+    "hanViet": "na lý",
+    "meaningVi": ["ở đâu", "chỗ nào"],
+    "pos": "Pron",
+    "level": 1,
+    "example": {
+      "zh": "你的学校在哪里？",
+      "pinyin": "Nǐ de xué xiào zài nǎ lǐ?",
+      "vi": "Trường của bạn ở đâu?"
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0282",
+    "hanzi": "旁边",
+    "pinyin": "páng biān",
+    "tones": [2, 1],
+    "hanViet": "bàng biên",
+    "meaningVi": ["bên cạnh", "cạnh"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我家旁边有一个书店。",
+      "pinyin": "Wǒ jiā páng biān yǒu yī gè shū diàn.",
+      "vi": "Bên cạnh nhà tôi có một hiệu sách."
+    },
+    "mnemonic": "旁 (bên) + 边 (cạnh): ở ngay bên cạnh.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0478",
+    "hanzi": "中间",
+    "pinyin": "zhōng jiān",
+    "tones": [1, 1],
+    "hanViet": "trung gian",
+    "meaningVi": ["ở giữa", "khoảng giữa"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "书店在两个商店中间。",
+      "pinyin": "Shū diàn zài liǎng gè shāng diàn zhōng jiān.",
+      "vi": "Hiệu sách nằm giữa hai cửa hàng."
+    },
+    "mnemonic": "中 (giữa) + 间 (khoảng giữa, khe cửa): ở chính giữa.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0291",
+    "hanzi": "前",
+    "pinyin": "qián",
+    "tones": [2],
+    "hanViet": "tiền",
+    "meaningVi": ["phía trước", "trước"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "我们学校前后都有商店。",
+      "pinyin": "Wǒ men xué xiào qián hòu dōu yǒu shāng diàn.",
+      "vi": "Trước và sau trường chúng tôi đều có cửa hàng."
+    },
+    "mnemonic": "前 nghĩa là phía trước, đối với 后 là phía sau.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0147",
+    "hanzi": "后",
+    "pinyin": "hòu",
+    "tones": [4],
+    "hanViet": "hậu",
+    "meaningVi": ["phía sau", "sau"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "书店后有一个小商店。",
+      "pinyin": "Shū diàn hòu yǒu yī gè xiǎo shāng diàn.",
+      "vi": "Sau hiệu sách có một cửa hàng nhỏ."
+    },
+    "mnemonic": "后 là phía sau, đối với 前 là phía trước.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0292",
+    "hanzi": "前边",
+    "pinyin": "qián bian",
+    "tones": [2, 0],
+    "hanViet": "tiền biên",
+    "meaningVi": ["phía trước", "đằng trước"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "学校前边有一个书店。",
+      "pinyin": "Xué xiào qián bian yǒu yī gè shū diàn.",
+      "vi": "Phía trước trường có một hiệu sách."
+    },
+    "mnemonic": "前 (trước) + 边 (phía): đằng trước.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0148",
+    "hanzi": "后边",
+    "pinyin": "hòu bian",
+    "tones": [4, 0],
+    "hanViet": "hậu biên",
+    "meaningVi": ["phía sau", "đằng sau"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "他在我后边。",
+      "pinyin": "Tā zài wǒ hòu bian.",
+      "vi": "Anh ấy ở phía sau tôi."
+    },
+    "mnemonic": "后 (sau) + 边 (phía): đằng sau.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0315",
+    "hanzi": "上",
+    "pinyin": "shàng",
+    "tones": [4],
+    "hanViet": "thượng",
+    "meaningVi": ["trên", "lên"],
+    "pos": "N/V",
+    "level": 1,
+    "example": {
+      "zh": "书在桌子上。",
+      "pinyin": "Shū zài zhuō zi shàng.",
+      "vi": "Sách ở trên bàn."
+    },
+    "mnemonic": "上 có nét ngang ngắn nằm phía trên nét dài: ở bên trên.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0389",
+    "hanzi": "下",
+    "pinyin": "xià",
+    "tones": [4],
+    "hanViet": "hạ",
+    "meaningVi": ["dưới", "xuống"],
+    "pos": "N/V",
+    "level": 1,
+    "example": {
+      "zh": "书包在桌子下。",
+      "pinyin": "Shū bāo zài zhuō zi xià.",
+      "vi": "Cặp sách ở dưới bàn."
+    },
+    "mnemonic": "下 có nét ngang ngắn nằm phía dưới nét dài: ở bên dưới.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0317",
+    "hanzi": "上边",
+    "pinyin": "shàng bian",
+    "tones": [4, 0],
+    "hanViet": "thượng biên",
+    "meaningVi": ["phía trên", "bên trên"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "你的手机在书上边。",
+      "pinyin": "Nǐ de shǒu jī zài shū shàng bian.",
+      "vi": "Điện thoại của bạn ở trên cuốn sách."
+    },
+    "mnemonic": "上 (trên) + 边 (phía): phía trên.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0391",
+    "hanzi": "下边",
+    "pinyin": "xià bian",
+    "tones": [4, 0],
+    "hanViet": "hạ biên",
+    "meaningVi": ["phía dưới", "bên dưới"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "书包在桌子下边。",
+      "pinyin": "Shū bāo zài zhuō zi xià bian.",
+      "vi": "Cặp sách ở dưới bàn."
+    },
+    "mnemonic": "下 (dưới) + 边 (phía): phía dưới.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0213",
+    "hanzi": "里",
+    "pinyin": "lǐ",
+    "tones": [3],
+    "hanViet": "lý",
+    "meaningVi": ["trong", "bên trong"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "书包里有三本书。",
+      "pinyin": "Shū bāo lǐ yǒu sān běn shū.",
+      "vi": "Trong cặp sách có ba cuốn sách."
+    },
+    "mnemonic": "里 = 田 (ruộng) + 土 (đất): trong một khoảnh ruộng đất, nghĩa là bên trong.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0367",
+    "hanzi": "外",
+    "pinyin": "wài",
+    "tones": [4],
+    "hanViet": "ngoại",
+    "meaningVi": ["ngoài", "bên ngoài"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "学校里有学生，学校外有商店。",
+      "pinyin": "Xué xiào lǐ yǒu xué sheng, xué xiào wài yǒu shāng diàn.",
+      "vi": "Trong trường có học sinh, ngoài trường có cửa hàng."
+    },
+    "mnemonic": "外 là bên ngoài, đối với 里 là bên trong.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0214",
+    "hanzi": "里边",
+    "pinyin": "lǐ bian",
+    "tones": [3, 0],
+    "hanViet": "lý biên",
+    "meaningVi": ["bên trong", "phía trong"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "商店里边有很多水果。",
+      "pinyin": "Shāng diàn lǐ bian yǒu hěn duō shuǐ guǒ.",
+      "vi": "Trong cửa hàng có rất nhiều hoa quả."
+    },
+    "mnemonic": "里 (trong) + 边 (phía): phía trong.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0368",
+    "hanzi": "外边",
+    "pinyin": "wài bian",
+    "tones": [4, 0],
+    "hanViet": "ngoại biên",
+    "meaningVi": ["bên ngoài", "phía ngoài"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "他在教学楼外边打电话。",
+      "pinyin": "Tā zài jiào xué lóu wài bian dǎ diàn huà.",
+      "vi": "Anh ấy gọi điện thoại ở bên ngoài tòa nhà học."
+    },
+    "mnemonic": "外 (ngoài) + 边 (phía): phía ngoài.",
+    "reviewed": false
   }
 ]
