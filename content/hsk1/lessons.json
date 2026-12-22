@@ -805,5 +805,36 @@
       "一边……一边……: vừa làm việc này vừa làm việc kia: 我一边听，一边写. 一下儿 đặt sau động từ để nói nhẹ nhàng: 休息一下儿.",
       "第 + số chỉ thứ tự: 第一次. 教 + người + nội dung: 我教你们一些新知识. 一半 nghĩa là một nửa: 我们先看一半."
     ]
+  },
+  {
+    "id": "h1-l23",
+    "level": 1,
+    "order": 23,
+    "title": "Việc làm thêm",
+    "topic": "Công việc",
+    "mapStop": "国贸",
+    "wordIds": [
+      "h1-0124",
+      "h1-0500",
+      "h1-0316",
+      "h1-0390",
+      "h1-0190",
+      "h1-0335",
+      "h1-0235",
+      "h1-0234",
+      "h1-0113",
+      "h1-0114",
+      "h1-0463",
+      "h1-0494",
+      "h1-0156",
+      "h1-0206",
+      "h1-0154"
+    ],
+    "dialogueId": "h1-d23",
+    "grammarNotes": [
+      "上班 / 下班 / 开会: động từ gồm hai chữ, tân ngữ đã nằm trong từ nên không thêm tân ngữ nữa: 我八点上班, 五点下班. 干什么 nghĩa là làm gì: 你在干什么？",
+      "来到 / 回到 / 找到: 到 sau động từ báo kết quả đã đến nơi hoặc đã tìm được: 我们来到国贸了, 我找到手机了.",
+      "没事儿 / 没什么: đáp lại lời xin lỗi hoặc lời hỏi thăm với nghĩa không sao, không có gì: 没事儿, 没什么. 最后 nghĩa là cuối cùng: 最后我们回到学校."
+    ]
   }
 ]

@@ -7696,5 +7696,249 @@
     },
     "reviewed": false,
     "pos": "V"
+  },
+  {
+    "id": "h1-0124",
+    "hanzi": "工作",
+    "pinyin": "gōng zuò",
+    "tones": [1, 4],
+    "hanViet": "công tác",
+    "meaningVi": ["làm việc", "công việc"],
+    "pos": "V/N",
+    "level": 1,
+    "example": {
+      "zh": "我的工作很忙。",
+      "pinyin": "Wǒ de gōng zuò hěn máng.",
+      "vi": "Công việc của mình rất bận."
+    },
+    "mnemonic": "工 giống cái thước của thợ: người thợ cầm thước làm việc.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0500",
+    "hanzi": "做",
+    "pinyin": "zuò",
+    "tones": [4],
+    "hanViet": "tố",
+    "meaningVi": ["làm", "làm việc"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "你在做什么？",
+      "pinyin": "Nǐ zài zuò shén me?",
+      "vi": "Bạn đang làm gì thế?"
+    },
+    "mnemonic": "做 có bộ 亻(người) và 故: một người đang làm một việc.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0316",
+    "hanzi": "上班",
+    "pinyin": "shàng bān",
+    "tones": [4, 1],
+    "hanViet": "thượng ban",
+    "meaningVi": ["đi làm", "vào ca làm"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我爸爸八点上班。",
+      "pinyin": "Wǒ bà ba bā diǎn shàng bān.",
+      "vi": "Bố mình tám giờ đi làm."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0390",
+    "hanzi": "下班",
+    "pinyin": "xià bān",
+    "tones": [4, 1],
+    "hanViet": "hạ ban",
+    "meaningVi": ["tan làm", "hết ca"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "爸爸五点下班。",
+      "pinyin": "Bà ba wǔ diǎn xià bān.",
+      "vi": "Bố năm giờ tan làm."
+    },
+    "mnemonic": "下 (xuống) + 班 (ca làm): hết ca thì xuống, nghĩa là tan làm.",
+    "reviewed": false
+  },
+  {
+    "id": "h1-0190",
+    "hanzi": "开会",
+    "pinyin": "kāi huì",
+    "tones": [1, 4],
+    "hanViet": "khai hội",
+    "meaningVi": ["họp", "mở cuộc họp"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我们九点开会。",
+      "pinyin": "Wǒ men jiǔ diǎn kāi huì.",
+      "vi": "Chín giờ chúng tôi họp."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0335",
+    "hanzi": "事",
+    "pinyin": "shì",
+    "tones": [4],
+    "hanViet": "sự",
+    "meaningVi": ["việc", "chuyện"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "今天我有很多事。",
+      "pinyin": "Jīn tiān wǒ yǒu hěn duō shì.",
+      "vi": "Hôm nay mình có rất nhiều việc."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0235",
+    "hanzi": "没事儿",
+    "pinyin": "méi shìr",
+    "tones": [2, 4],
+    "hanViet": "một sự nhi",
+    "meaningVi": ["không sao", "không có việc gì"],
+    "pos": "Expr",
+    "level": 1,
+    "example": {
+      "zh": "对不起！——没事儿。",
+      "pinyin": "Duì bu qǐ! —— Méi shìr.",
+      "vi": "Xin lỗi! — Không sao."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0234",
+    "hanzi": "没什么",
+    "pinyin": "méi shén me",
+    "tones": [2, 2, 0],
+    "hanViet": "một thập ma",
+    "meaningVi": ["không có gì", "không sao"],
+    "pos": "Expr",
+    "level": 1,
+    "example": {
+      "zh": "你怎么了？——没什么。",
+      "pinyin": "Nǐ zěn me le? —— Méi shén me.",
+      "vi": "Bạn sao thế? — Không có gì."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0113",
+    "hanzi": "干",
+    "pinyin": "gàn",
+    "tones": [4],
+    "hanViet": "can",
+    "meaningVi": ["làm", "làm việc"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "你在这儿干什么？",
+      "pinyin": "Nǐ zài zhèr gàn shén me?",
+      "vi": "Bạn làm gì ở đây thế?"
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0114",
+    "hanzi": "干什么",
+    "pinyin": "gàn shén me",
+    "tones": [4, 2, 0],
+    "hanViet": "can thập ma",
+    "meaningVi": ["làm gì", "để làm gì"],
+    "pos": "Expr",
+    "level": 1,
+    "example": {
+      "zh": "你去商店干什么？",
+      "pinyin": "Nǐ qù shāng diàn gàn shén me?",
+      "vi": "Bạn đến cửa hàng để làm gì?"
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0463",
+    "hanzi": "找到",
+    "pinyin": "zhǎo dào",
+    "tones": [3, 4],
+    "hanViet": "trảo đáo",
+    "meaningVi": ["tìm thấy", "tìm được"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我找到我的书了。",
+      "pinyin": "Wǒ zhǎo dào wǒ de shū le.",
+      "vi": "Mình tìm thấy sách của mình rồi."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0494",
+    "hanzi": "最后",
+    "pinyin": "zuì hòu",
+    "tones": [4, 4],
+    "hanViet": "tối hậu",
+    "meaningVi": ["cuối cùng", "sau cùng"],
+    "pos": "N",
+    "level": 1,
+    "example": {
+      "zh": "最后他回家了。",
+      "pinyin": "Zuì hòu tā huí jiā le.",
+      "vi": "Cuối cùng anh ấy về nhà."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0156",
+    "hanzi": "回到",
+    "pinyin": "huí dào",
+    "tones": [2, 4],
+    "hanViet": "hồi đáo",
+    "meaningVi": ["về đến", "quay về tới"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我六点回到家。",
+      "pinyin": "Wǒ liù diǎn huí dào jiā.",
+      "vi": "Sáu giờ mình về đến nhà."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0206",
+    "hanzi": "来到",
+    "pinyin": "lái dào",
+    "tones": [2, 4],
+    "hanViet": "lai đáo",
+    "meaningVi": ["đến", "đến nơi"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "我们来到北京了。",
+      "pinyin": "Wǒ men lái dào Běi jīng le.",
+      "vi": "Chúng mình đến Bắc Kinh rồi."
+    },
+    "reviewed": false
+  },
+  {
+    "id": "h1-0154",
+    "hanzi": "回",
+    "pinyin": "huí",
+    "tones": [2],
+    "hanViet": "hồi",
+    "meaningVi": ["về", "quay lại"],
+    "pos": "V",
+    "level": 1,
+    "example": {
+      "zh": "你几点回家？",
+      "pinyin": "Nǐ jǐ diǎn huí jiā?",
+      "vi": "Mấy giờ bạn về nhà?"
+    },
+    "mnemonic": "回 là hình vòng xoáy trong vòng: đi một vòng rồi quay về.",
+    "reviewed": false
   }
 ]

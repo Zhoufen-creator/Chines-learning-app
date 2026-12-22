@@ -1924,5 +1924,98 @@
       }
     ],
     "properNouns": ["故宫", "李"]
+  },
+  {
+    "id": "h1-d23",
+    "episode": 23,
+    "title": "Việc làm thêm ở Quốc Mậu",
+    "characters": ["minh", "xiaowang"],
+    "lines": [
+      {
+        "speaker": "xiaowang",
+        "zh": "阿明，我哥哥在国贸工作，他们想找一个人做事。你想不想去工作一天？",
+        "pinyin": "Ā Míng, wǒ gē ge zài Guó mào gōng zuò, tā men xiǎng zhǎo yī ge rén zuò shì. Nǐ xiǎng bu xiǎng qù gōng zuò yī tiān?",
+        "vi": "A Minh, anh trai mình làm việc ở Quốc Mậu, họ muốn tìm một người làm việc. Bạn có muốn đi làm một ngày không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "好！我很想去。我去那儿干什么？",
+        "pinyin": "Hǎo! Wǒ hěn xiǎng qù. Wǒ qù nàr gàn shén me?",
+        "vi": "Được! Mình rất muốn đi. Mình đến đó để làm gì?"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "不太难。明天早上八点，我跟你一起去。",
+        "pinyin": "Bù tài nán. Míng tiān zǎo shang bā diǎn, wǒ gēn nǐ yī qǐ qù.",
+        "vi": "Không khó lắm. Tám giờ sáng mai, mình đi cùng bạn."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我们来到国贸了！这儿的楼真高，你哥哥在哪儿？",
+        "pinyin": "Wǒ men lái dào Guó mào le! Zhèr de lóu zhēn gāo, nǐ gē ge zài nǎr?",
+        "vi": "Chúng ta đến Quốc Mậu rồi! Các tòa nhà ở đây cao thật, anh trai bạn ở đâu?"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "在三楼。他说九点要开会，你先坐下听一听，不用做什么。",
+        "pinyin": "Zài sān lóu. Tā shuō jiǔ diǎn yào kāi huì, nǐ xiān zuò xià tīng yī tīng, bù yòng zuò shén me.",
+        "vi": "Ở tầng ba. Anh ấy nói chín giờ có họp, bạn ngồi nghe trước đã, không cần làm gì cả."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好。他们说汉语太快了，我听到一半。",
+        "pinyin": "Hǎo. Tā men shuō Hàn yǔ tài kuài le, wǒ tīng dào yī bàn.",
+        "vi": "Được. Họ nói tiếng Trung nhanh quá, mình nghe được một nửa."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "没事儿。你一边听，一边写，最后我们一起看。",
+        "pinyin": "Méi shìr. Nǐ yī biān tīng, yī biān xiě, zuì hòu wǒ men yī qǐ kàn.",
+        "vi": "Không sao. Bạn vừa nghe vừa viết, cuối cùng chúng ta cùng xem."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我的手机呢？开会的时候手机还在这儿，现在我找不到了！",
+        "pinyin": "Wǒ de shǒu jī ne? Kāi huì de shí hou shǒu jī hái zài zhèr, xiàn zài wǒ zhǎo bu dào le!",
+        "vi": "Điện thoại của mình đâu? Lúc họp điện thoại còn ở đây, bây giờ mình không tìm thấy!"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "别想太多，再找一找，看看桌子下边。",
+        "pinyin": "Bié xiǎng tài duō, zài zhǎo yī zhǎo, kàn kan zhuō zi xià bian.",
+        "vi": "Đừng nghĩ nhiều, tìm thêm một lần nữa, xem dưới bàn thử."
+      },
+      {
+        "speaker": "minh",
+        "zh": "找到了！不过我做错事了：我说明天八点开会，不对，是九点。",
+        "pinyin": "Zhǎo dào le! Bù guò wǒ zuò cuò shì le: wǒ shuō míng tiān bā diǎn kāi huì, bù duì, shì jiǔ diǎn.",
+        "vi": "Tìm thấy rồi! Nhưng mình làm sai việc rồi: mình nói ngày mai tám giờ họp, không đúng, là chín giờ."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "没什么，我哥哥告诉他了。",
+        "pinyin": "Méi shén me, wǒ gē ge gào su tā le.",
+        "vi": "Không có gì, anh trai mình đã nói với người ấy rồi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "真的没事儿吗？对不起，我第一次工作。",
+        "pinyin": "Zhēn de méi shìr ma? Duì bu qǐ, wǒ dì yī cì gōng zuò.",
+        "vi": "Thật sự không sao à? Xin lỗi, mình mới đi làm lần đầu."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "没事儿。五点了，下班了，我们回学校吧。",
+        "pinyin": "Méi shìr. Wǔ diǎn le, xià bān le, wǒ men huí xué xiào ba.",
+        "vi": "Không sao. Năm giờ rồi, tan làm rồi, chúng ta về trường thôi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好。工作很累，不过我今天很高兴。",
+        "pinyin": "Hǎo. Gōng zuò hěn lèi, bù guò wǒ jīn tiān hěn gāo xìng.",
+        "vi": "Được. Làm việc rất mệt, nhưng hôm nay mình rất vui."
+      }
+    ],
+    "properNouns": ["国贸"]
   }
 ]
