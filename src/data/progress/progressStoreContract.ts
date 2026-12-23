@@ -1,11 +1,13 @@
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
 import { createBackup, parseBackup } from '../../lib/backup';
 import { emptyProgressDataSet, type ProgressDataSet } from '../../lib/merge';
 import { createCard, SRS_RATING } from '../../lib/srs';
 import {
   countRows,
+  type OutboxEntry,
   type ProgressStore,
   type ReviewAnswer,
+  type SettingRecord,
 } from './ProgressStore';
 
 export interface ContractStoreOptions {
@@ -14,6 +16,9 @@ export interface ContractStoreOptions {
   /** Asks for a store that shares no data with other stores of the same test. */
   separate?: boolean;
 }
+
+/** Deletes a card row behind the store's back; no store method removes single rows. */
+export type DropCard = (store: ProgressStore, wordId: string) => Promise<void>;
 
 export type ContractStoreFactory = (
   options: ContractStoreOptions,
@@ -39,6 +44,7 @@ function sequenceUuid(prefix = 'uuid'): () => string {
 export function runProgressStoreContract(
   label: string,
   create: ContractStoreFactory,
+  dropCard: DropCard,
 ): void {
   const open = (options: Partial<ContractStoreOptions> = {}): ProgressStore =>
     create({ clock: () => NOW, uuid: sequenceUuid('id'), ...options });
@@ -606,6 +612,477 @@ export function runProgressStoreContract(
           { table: 'settings', key: 'dailyGoal' },
         ]);
         expect(outbox).toHaveLength(before.length + 2);
+      });
+    });
+
+    describe('sync', () => {
+      const EARLIER = '2026-01-01T00:00:00.000Z';
+      const LATER = '2026-04-01T00:00:00.000Z';
+      const NO_COUNTS = countRows(emptyProgressDataSet());
+      const remoteSet = (
+        part: Partial<ProgressDataSet> = {},
+      ): ProgressDataSet => ({ ...emptyProgressDataSet(), ...part });
+      const remoteCard = (wordId: string, updatedAt: string, reps = 7) => ({
+        ...createCard(wordId, NOW),
+        reps,
+        updatedAt,
+      });
+      const setting = (
+        key: string,
+        value: number,
+        updatedAt: string,
+      ): SettingRecord => ({ key, value, updatedAt });
+      const keysOf = (entries: OutboxEntry[]) =>
+        entries.map(({ table, key }) => ({ table, key }));
+      const ackAll = async (store: ProgressStore): Promise<void> =>
+        store.ackOutbox((await store.getOutbox()).map((entry) => entry.id));
+
+      /** One row in every synced table, with a non-empty outbox. */
+      const fill = async (store: ProgressStore): Promise<void> => {
+        await store.saveReview(createCard('w1', NOW), ANSWER);
+        await store.putLessonProgress({
+          lessonId: 'l1',
+          completedParts: ['a'],
+          bestQuizScore: 50,
+          completedAt: null,
+        });
+        await store.unlockAchievement('a1');
+        await store.putRecordIfBetter('speed60', 5);
+        await store.addWordReport('w1', 'note');
+        await store.putSetting('theme', 'dark');
+      };
+
+      describe('applyRemote', () => {
+        it('writes merged rows that differ from local and leaves the others untouched', async () => {
+          const store = open();
+          const { card: w1 } = await store.saveReview(
+            createCard('w1', NOW),
+            ANSWER,
+          );
+          await store.saveReview(createCard('w2', NOW), ANSWER);
+          await store.putLessonProgress({
+            lessonId: 'l1',
+            completedParts: ['b'],
+            bestQuizScore: 50,
+            completedAt: null,
+          });
+          const newer = remoteCard('w2', LATER);
+          const added = remoteCard('w3', EARLIER);
+
+          const counts = await store.applyRemote(
+            remoteSet({
+              cards: [newer, added],
+              lessonProgress: [
+                {
+                  lessonId: 'l1',
+                  completedParts: ['a'],
+                  bestQuizScore: 40,
+                  completedAt: EARLIER,
+                  updatedAt: EARLIER,
+                },
+              ],
+            }),
+            { pushLocalOnly: false },
+          );
+
+          expect(counts).toEqual({ ...NO_COUNTS, cards: 2, lessonProgress: 1 });
+          expect(await store.getCard('w1')).toEqual(w1);
+          expect(await store.getCard('w2')).toEqual(newer);
+          expect(await store.getCard('w3')).toEqual(added);
+          expect(await store.getLessonProgress('l1')).toEqual({
+            lessonId: 'l1',
+            completedParts: ['a', 'b'],
+            bestQuizScore: 50,
+            completedAt: EARLIER,
+            updatedAt: NOW.toISOString(),
+          });
+          expect(await store.getReviewLogs()).toHaveLength(2);
+        });
+
+        it('writes new rows of every table', async () => {
+          const source = open();
+          await fill(source);
+          const remote = await source.exportAll();
+
+          const target = open({ uuid: sequenceUuid('other'), separate: true });
+          const counts = await target.applyRemote(remote, {
+            pushLocalOnly: false,
+          });
+
+          expect(counts).toEqual(countRows(remote));
+          expect(Object.values(counts)).toEqual([1, 1, 1, 1, 1, 1, 1]);
+          expect(await target.exportAll()).toEqual(remote);
+          expect(await target.getOutbox()).toEqual([]);
+        });
+
+        it.each([true, false])(
+          'changes nothing when a write fails (pushLocalOnly %s)',
+          async (pushLocalOnly) => {
+            const store = open();
+            await fill(store);
+            const before = await store.exportAll();
+            const outbox = await store.getOutbox();
+            const listener = vi.fn();
+            store.subscribeWrites(listener);
+
+            // A function cannot be stored; settings are the last table written.
+            const unstorable = {
+              ...setting('bad', 1, LATER),
+              value: () => 1,
+            } as unknown as SettingRecord;
+            await expect(
+              store.applyRemote(
+                remoteSet({
+                  cards: [remoteCard('w1', LATER), remoteCard('w9', LATER)],
+                  settings: [unstorable],
+                }),
+                { pushLocalOnly },
+              ),
+            ).rejects.toThrow();
+
+            expect(await store.exportAll()).toEqual(before);
+            expect(await store.getOutbox()).toEqual(outbox);
+            expect(listener).not.toHaveBeenCalled();
+          },
+        );
+
+        it('adds outbox entries only for keys whose merged row differs from the incoming copy', async () => {
+          const store = open();
+          await store.saveReview(createCard('mine-newer', NOW), ANSWER);
+          await store.saveReview(createCard('remote-newer', NOW), ANSWER);
+          await store.saveReview(createCard('absent', NOW), ANSWER);
+          await store.putRecordIfBetter('speed60', 20);
+          await ackAll(store);
+
+          const counts = await store.applyRemote(
+            remoteSet({
+              cards: [
+                remoteCard('mine-newer', EARLIER),
+                remoteCard('remote-newer', LATER),
+                remoteCard('new', LATER),
+              ],
+              // Both sides contribute: value from local, updatedAt from incoming.
+              records: [{ key: 'speed60', value: 10, updatedAt: LATER }],
+            }),
+            { pushLocalOnly: false },
+          );
+
+          expect(counts).toEqual({ ...NO_COUNTS, cards: 2, records: 1 });
+          expect(await store.getRecord('speed60')).toEqual({
+            key: 'speed60',
+            value: 20,
+            updatedAt: LATER,
+          });
+          expect(keysOf(await store.getOutbox())).toEqual([
+            { table: 'cards', key: 'mine-newer' },
+            { table: 'records', key: 'speed60' },
+          ]);
+        });
+
+        it.each([true, false])(
+          'an incoming set equal to local writes and queues nothing (pushLocalOnly %s)',
+          async (pushLocalOnly) => {
+            const store = open();
+            await fill(store);
+            await ackAll(store);
+            const same = await store.exportAll();
+            expect(await store.applyRemote(same, { pushLocalOnly })).toEqual(
+              NO_COUNTS,
+            );
+            expect(await store.exportAll()).toEqual(same);
+            expect(await store.getOutbox()).toEqual([]);
+          },
+        );
+
+        it('queues local rows missing from incoming only with pushLocalOnly', async () => {
+          const store = open();
+          await fill(store);
+          await ackAll(store);
+          const { cards } = await store.exportAll();
+          const remote = remoteSet({
+            cards,
+            settings: [setting('dailyGoal', 30, LATER)],
+          });
+
+          await store.applyRemote(remote, { pushLocalOnly: false });
+          expect(await store.getOutbox()).toEqual([]);
+
+          const counts = await store.applyRemote(remote, {
+            pushLocalOnly: true,
+          });
+          expect(counts).toEqual(NO_COUNTS);
+          expect(keysOf(await store.getOutbox())).toEqual([
+            { table: 'reviewLogs', key: 'id-2' },
+            { table: 'lessonProgress', key: 'l1' },
+            { table: 'achievements', key: 'a1' },
+            { table: 'records', key: 'speed60' },
+            { table: 'wordReports', key: 'id-3' },
+            { table: 'settings', key: 'theme' },
+          ]);
+        });
+      });
+
+      describe('outbox batches', () => {
+        it('getOutboxBatch returns the oldest ids and the current rows of their distinct keys', async () => {
+          const store = open();
+          expect(await store.getOutboxBatch(10)).toEqual({
+            ids: [],
+            rows: emptyProgressDataSet(),
+          });
+
+          await store.putSetting('theme', 'light');
+          await store.putSetting('theme', 'dark');
+          const { card, log } = await store.saveReview(
+            createCard('w1', NOW),
+            ANSWER,
+          );
+          const theme = await store.putSetting('theme', 'system');
+          const ids = (await store.getOutbox()).map((entry) => entry.id);
+          expect(ids).toHaveLength(5);
+
+          expect(await store.getOutboxBatch(3)).toEqual({
+            ids: ids.slice(0, 3),
+            rows: remoteSet({ settings: [theme], cards: [card] }),
+          });
+          expect(await store.getOutboxBatch(100)).toEqual({
+            ids,
+            rows: remoteSet({
+              settings: [theme],
+              cards: [card],
+              reviewLogs: [log],
+            }),
+          });
+          // Reading a batch removes nothing.
+          expect(await store.getOutbox()).toHaveLength(5);
+        });
+
+        it('getOutboxBatch skips keys that have no row but still returns their ids', async () => {
+          const store = open();
+          const { log } = await store.saveReview(createCard('w1', NOW), ANSWER);
+          await dropCard(store, 'w1');
+          const ids = (await store.getOutbox()).map((entry) => entry.id);
+          expect(await store.getOutboxBatch(10)).toEqual({
+            ids,
+            rows: remoteSet({ reviewLogs: [log] }),
+          });
+        });
+
+        it('getOutboxBatch returns the current rows of every table', async () => {
+          const store = open();
+          await fill(store);
+          const { rows } = await store.getOutboxBatch(100);
+          expect(rows).toEqual(await store.exportAll());
+        });
+
+        it('ackOutbox removes exactly the given ids and keeps entries added later', async () => {
+          const store = open();
+          await store.putSetting('a', 1);
+          await store.putSetting('b', 1);
+          await store.putSetting('c', 1);
+          const batch = await store.getOutboxBatch(2);
+          // Written while the batch is being pushed, one of them for the same key.
+          await store.putSetting('a', 2);
+
+          await store.ackOutbox([...batch.ids, 9999]);
+          expect(keysOf(await store.getOutbox())).toEqual([
+            { table: 'settings', key: 'c' },
+            { table: 'settings', key: 'a' },
+          ]);
+
+          await store.ackOutbox([]);
+          expect(await store.getOutbox()).toHaveLength(2);
+
+          // Ids are never reused, so a late second ack cannot drop new entries.
+          await ackAll(store);
+          await store.putSetting('d', 1);
+          await store.ackOutbox(batch.ids);
+          expect(keysOf(await store.getOutbox())).toEqual([
+            { table: 'settings', key: 'd' },
+          ]);
+        });
+      });
+
+      describe('sync meta', () => {
+        const cursor = (key: string) => ({ serverUpdatedAt: LATER, key });
+
+        it('round-trips userId and per-table cursors and stays out of exportAll', async () => {
+          const store = open();
+          await fill(store);
+          const before = await store.exportAll();
+          expect(await store.getSyncMeta()).toEqual({
+            userId: null,
+            cursors: {},
+          });
+
+          await store.putSyncMeta({
+            userId: 'user-1',
+            cursors: { cards: cursor('w1') },
+          });
+          // Only the given fields and tables change.
+          await store.putSyncMeta({ cursors: { reviewLogs: cursor('id-2') } });
+          await store.putSyncMeta({ cursors: { cards: cursor('w5') } });
+          expect(await store.getSyncMeta()).toEqual({
+            userId: 'user-1',
+            cursors: { cards: cursor('w5'), reviewLogs: cursor('id-2') },
+          });
+          expect(await store.exportAll()).toEqual(before);
+
+          await store.putSyncMeta({ userId: null, cursors: { cards: null } });
+          expect(await store.getSyncMeta()).toEqual({
+            userId: null,
+            cursors: { reviewLogs: cursor('id-2') },
+          });
+        });
+
+        it('clearLocalData empties tables, outbox and sync meta, keeps deviceId and local settings', async () => {
+          const store = open();
+          await fill(store);
+          await store.putLocalSetting('speechRate', 0.8);
+          await store.putSyncMeta({
+            userId: 'user-1',
+            cursors: { cards: cursor('w1'), settings: cursor('theme') },
+          });
+          const { ids } = await store.getOutboxBatch(100);
+
+          await store.clearLocalData();
+
+          expect(await store.exportAll()).toEqual(emptyProgressDataSet());
+          expect(await store.getOutbox()).toEqual([]);
+          expect(await store.getSyncMeta()).toEqual({
+            userId: null,
+            cursors: {},
+          });
+          expect(await store.getDeviceId()).toBe('id-1');
+          expect(await store.getLocalSetting('speechRate')).toBe(0.8);
+
+          // The store still works, and old ids do not match new entries.
+          await store.putSetting('theme', 'light');
+          await store.ackOutbox(ids);
+          expect(await store.getOutbox()).toHaveLength(1);
+        });
+      });
+
+      describe('subscribeWrites', () => {
+        it('fires once per committed write that added outbox entries, until unsubscribed', async () => {
+          const store = open();
+          const listener = vi.fn();
+          const other = vi.fn();
+          const unsubscribe = store.subscribeWrites(listener);
+          store.subscribeWrites(other);
+
+          const writes: (() => Promise<unknown>)[] = [
+            () => store.saveReview(createCard('w1', NOW), ANSWER),
+            () => store.logAnswer('w1', ANSWER),
+            () => store.unlockAchievement('a1'),
+            () => store.putRecordIfBetter('speed60', 5),
+            () =>
+              store.putLessonProgress({
+                lessonId: 'l1',
+                completedParts: ['a'],
+                bestQuizScore: null,
+                completedAt: null,
+              }),
+            () => store.putSetting('theme', 'dark'),
+            async () =>
+              store.resolveWordReport(
+                (await store.addWordReport('w1', 'note')).id,
+              ),
+            () =>
+              store.importMerge(
+                remoteSet({
+                  cards: [remoteCard('w2', LATER), remoteCard('w3', LATER)],
+                }),
+              ),
+            () =>
+              store.applyRemote(
+                remoteSet({
+                  cards: [remoteCard('w2', EARLIER), remoteCard('w3', EARLIER)],
+                }),
+                { pushLocalOnly: false },
+              ),
+          ];
+          const calls: number[] = [];
+          for (const write of writes) {
+            listener.mockClear();
+            await write();
+            calls.push(listener.mock.calls.length);
+          }
+          // The seventh step makes two writes: add, then resolve.
+          expect(calls).toEqual([1, 1, 1, 1, 1, 1, 2, 1, 1]);
+
+          unsubscribe();
+          listener.mockClear();
+          other.mockClear();
+          await store.putSetting('theme', 'light');
+          expect(listener).not.toHaveBeenCalled();
+          expect(other).toHaveBeenCalledTimes(1);
+        });
+
+        it('is told after the write is committed', async () => {
+          const store = open();
+          const seen: Promise<OutboxEntry[]>[] = [];
+          store.subscribeWrites(() => seen.push(store.getOutbox()));
+          await store.putSetting('theme', 'dark');
+          expect(keysOf(await seen[0]!)).toEqual([
+            { table: 'settings', key: 'theme' },
+          ]);
+        });
+
+        it('does not fire for reads, no-op writes or failed writes', async () => {
+          let n = 0;
+          const store = open({ uuid: () => (n++ === 0 ? 'device' : 'dup') });
+          await fill(store);
+          const report = (await store.getWordReports())[0]!;
+          await store.resolveWordReport(report.id);
+          const same = await store.exportAll();
+          const listener = vi.fn();
+          store.subscribeWrites(listener);
+
+          await store.exportAll();
+          await store.getAllCards();
+          await store.getOutbox();
+          await store.getSyncMeta();
+          const { ids } = await store.getOutboxBatch(1);
+
+          await store.unlockAchievement('a1');
+          await store.putRecordIfBetter('speed60', 1);
+          await store.resolveWordReport(report.id);
+          await store.importMerge(same);
+          await store.applyRemote(same, { pushLocalOnly: true });
+          // Written locally, but the server already has it.
+          await store.applyRemote(
+            remoteSet({ settings: [setting('dailyGoal', 30, LATER)] }),
+            { pushLocalOnly: false },
+          );
+          await store.putLocalSetting('speechRate', 1);
+          await store.putSyncMeta({ userId: 'user-1' });
+          await store.ackOutbox(ids);
+          await expect(
+            store.saveReview(createCard('w1', NOW), ANSWER),
+          ).rejects.toThrow();
+          await store.clearLocalData();
+
+          expect(listener).not.toHaveBeenCalled();
+        });
+
+        it('a failing listener neither rejects the write nor stops other listeners', async () => {
+          const store = open();
+          const logged = vi
+            .spyOn(console, 'error')
+            .mockImplementation(() => undefined);
+          const other = vi.fn();
+          store.subscribeWrites(() => {
+            throw new Error('listener failed');
+          });
+          store.subscribeWrites(other);
+          try {
+            await store.putSetting('theme', 'dark');
+            expect(other).toHaveBeenCalledTimes(1);
+            expect(logged).toHaveBeenCalledTimes(1);
+          } finally {
+            logged.mockRestore();
+          }
+        });
       });
     });
   });

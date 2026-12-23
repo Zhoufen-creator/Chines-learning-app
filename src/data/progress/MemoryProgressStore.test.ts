@@ -3,9 +3,18 @@ import { createCard } from '../../lib/srs';
 import { MemoryProgressStore } from './MemoryProgressStore';
 import { runProgressStoreContract } from './progressStoreContract';
 
-runProgressStoreContract('MemoryProgressStore', (options) => {
-  return new MemoryProgressStore(options);
-});
+/** Exposes a row delete, which the store itself does not offer. */
+class DroppableStore extends MemoryProgressStore {
+  dropCard(wordId: string): void {
+    this.cards.delete(wordId);
+  }
+}
+
+runProgressStoreContract(
+  'MemoryProgressStore',
+  (options) => new DroppableStore(options),
+  async (store, wordId) => (store as DroppableStore).dropCard(wordId),
+);
 
 describe('MemoryProgressStore', () => {
   it('returns copies so callers cannot change stored rows', async () => {

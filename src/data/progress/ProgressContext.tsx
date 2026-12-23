@@ -12,10 +12,12 @@ import { DexieProgressStore } from './DexieProgressStore';
 import { MemoryProgressStore } from './MemoryProgressStore';
 import type {
   AchievementRecord,
+  ApplyRemoteOptions,
   CardRecord,
   ImportCounts,
   LessonProgressInput,
   LessonProgressRecord,
+  OutboxBatch,
   OutboxEntry,
   PersonalRecord,
   ProgressStore,
@@ -23,6 +25,8 @@ import type {
   ReviewLogRecord,
   SettingRecord,
   SettingValue,
+  SyncMeta,
+  SyncMetaPatch,
   WordReportRecord,
 } from './ProgressStore';
 
@@ -192,6 +196,46 @@ class FallbackProgressStore implements ProgressStore {
 
   async importMerge(incoming: ProgressDataSet): Promise<ImportCounts> {
     return (await this.active).importMerge(incoming);
+  }
+
+  async applyRemote(
+    incoming: ProgressDataSet,
+    options: ApplyRemoteOptions,
+  ): Promise<ImportCounts> {
+    return (await this.active).applyRemote(incoming, options);
+  }
+
+  async getOutboxBatch(limit: number): Promise<OutboxBatch> {
+    return (await this.active).getOutboxBatch(limit);
+  }
+
+  async ackOutbox(ids: readonly number[]): Promise<void> {
+    return (await this.active).ackOutbox(ids);
+  }
+
+  async getSyncMeta(): Promise<SyncMeta> {
+    return (await this.active).getSyncMeta();
+  }
+
+  async putSyncMeta(patch: SyncMetaPatch): Promise<void> {
+    return (await this.active).putSyncMeta(patch);
+  }
+
+  async clearLocalData(): Promise<void> {
+    return (await this.active).clearLocalData();
+  }
+
+  /** Attaches once the store is known, still ahead of any write made after this call. */
+  subscribeWrites(listener: () => void): () => void {
+    let cancelled = false;
+    let unsubscribe: (() => void) | undefined;
+    void this.active.then((store) => {
+      if (!cancelled) unsubscribe = store.subscribeWrites(listener);
+    });
+    return () => {
+      cancelled = true;
+      unsubscribe?.();
+    };
   }
 }
 

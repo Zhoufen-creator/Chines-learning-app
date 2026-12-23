@@ -1,29 +1,68 @@
-import Dexie, { type EntityTable } from 'dexie';
+import Dexie, { type EntityTable, type Table } from 'dexie';
 import { mergeAll, type ProgressDataSet } from '../../lib/merge';
 import type { SrsCard } from '../../lib/srs';
 import {
   LOCAL_SETTING_PREFIX,
+  SYNCED_TABLES,
+  WriteListeners,
   countRows,
+  keysByTable,
   outboxKeysOf,
   type SettingValue,
   type AchievementRecord,
+  type ApplyRemoteOptions,
   type CardRecord,
   type ImportCounts,
   type LessonProgressInput,
   type LessonProgressRecord,
   type MetaRecord,
+  type OutboxBatch,
   type OutboxEntry,
   type PersonalRecord,
   type ProgressStore,
   type ReviewAnswer,
   type ReviewLogRecord,
   type SettingRecord,
+  type SyncCursor,
+  type SyncMeta,
+  type SyncMetaPatch,
   type SyncedTable,
   type WordReportRecord,
 } from './ProgressStore';
 
 export const DATABASE_NAME = 'hoc-tieng-trung';
 export const SCHEMA_VERSION = 1;
+
+const USER_ID_KEY = 'userId';
+const cursorKey = (table: SyncedTable): string => `lastPulledAt:${table}`;
+/** Meta keys of the sync meta, all device-only. */
+const SYNC_META_KEYS = [USER_ID_KEY, ...SYNCED_TABLES.map(cursorKey)];
+
+/** Reads a stored cursor; an unreadable one counts as missing, so the table is pulled in full. */
+function parseCursor(value: SettingValue | undefined): SyncCursor | undefined {
+  if (typeof value !== 'string') return undefined;
+  try {
+    const parsed = JSON.parse(value) as Partial<SyncCursor> | null;
+    if (
+      typeof parsed?.serverUpdatedAt === 'string' &&
+      typeof parsed.key === 'string'
+    ) {
+      return { serverUpdatedAt: parsed.serverUpdatedAt, key: parsed.key };
+    }
+  } catch {
+    // Not JSON: handled as missing.
+  }
+  return undefined;
+}
+
+function present<T>(rows: (T | undefined)[]): T[] {
+  return rows.filter((row): row is T => row !== undefined);
+}
+
+/** Queues rows for the next push, inside the running transaction. */
+type AddOutbox = (
+  entries: { table: SyncedTable; key: string }[],
+) => Promise<void>;
 
 export interface DexieProgressStoreOptions {
   /** Database name; tests pass a unique one. */
@@ -66,6 +105,7 @@ export class DexieProgressStore implements ProgressStore {
   private readonly clock: () => Date;
   private readonly uuid: () => string;
   private readonly ready: Promise<string>;
+  private readonly writeListeners = new WriteListeners();
 
   constructor(options: DexieProgressStoreOptions = {}) {
     this.db = new ProgressDatabase(options.name ?? DATABASE_NAME);
@@ -96,11 +136,26 @@ export class DexieProgressStore implements ProgressStore {
     return this.clock().toISOString();
   }
 
-  private outboxEntry(
-    table: SyncedTable,
-    key: string,
-  ): Omit<OutboxEntry, 'id'> {
-    return { table, key };
+  /**
+   * Runs `work` in one transaction over the given tables and the outbox. Every
+   * outbox entry goes through here, so write listeners hear about it once the
+   * transaction has committed.
+   */
+  private async write<T>(
+    tables: Table[],
+    work: (addOutbox: AddOutbox) => Promise<T>,
+  ): Promise<T> {
+    const { db } = this;
+    let queued = false;
+    const result = await db.transaction('rw', [...tables, db.outbox], () =>
+      work(async (entries) => {
+        if (entries.length === 0) return;
+        await db.outbox.bulkAdd(entries);
+        queued = true;
+      }),
+    );
+    if (queued) this.writeListeners.notify();
+    return result;
   }
 
   /** Releases the connection (used by tests before deleting the database). */
@@ -146,19 +201,15 @@ export class DexieProgressStore implements ProgressStore {
       deviceId,
       updatedAt,
     };
-    await this.db.transaction(
-      'rw',
-      [this.db.cards, this.db.reviewLogs, this.db.outbox],
-      async () => {
-        await this.db.cards.put(cardRecord);
-        // `add` (not `put`) so a duplicate id fails and rolls everything back.
-        await this.db.reviewLogs.add(log);
-        await this.db.outbox.bulkAdd([
-          this.outboxEntry('cards', cardRecord.wordId),
-          this.outboxEntry('reviewLogs', log.id),
-        ]);
-      },
-    );
+    await this.write([this.db.cards, this.db.reviewLogs], async (addOutbox) => {
+      await this.db.cards.put(cardRecord);
+      // `add` (not `put`) so a duplicate id fails and rolls everything back.
+      await this.db.reviewLogs.add(log);
+      await addOutbox([
+        { table: 'cards', key: cardRecord.wordId },
+        { table: 'reviewLogs', key: log.id },
+      ]);
+    });
     return { card: cardRecord, log };
   }
 
@@ -194,14 +245,10 @@ export class DexieProgressStore implements ProgressStore {
       deviceId,
       updatedAt,
     };
-    await this.db.transaction(
-      'rw',
-      [this.db.reviewLogs, this.db.outbox],
-      async () => {
-        await this.db.reviewLogs.add(log);
-        await this.db.outbox.add(this.outboxEntry('reviewLogs', log.id));
-      },
-    );
+    await this.write([this.db.reviewLogs], async (addOutbox) => {
+      await this.db.reviewLogs.add(log);
+      await addOutbox([{ table: 'reviewLogs', key: log.id }]);
+    });
     return log;
   }
 
@@ -213,24 +260,20 @@ export class DexieProgressStore implements ProgressStore {
   async unlockAchievement(id: string): Promise<AchievementRecord> {
     await this.ready;
     const updatedAt = this.now();
-    return this.db.transaction(
-      'rw',
-      [this.db.achievements, this.db.outbox],
-      async () => {
-        const existing = await this.db.achievements.get(id);
-        if (existing) {
-          return existing;
-        }
-        const record: AchievementRecord = {
-          id,
-          unlockedAt: updatedAt,
-          updatedAt,
-        };
-        await this.db.achievements.add(record);
-        await this.db.outbox.add(this.outboxEntry('achievements', id));
-        return record;
-      },
-    );
+    return this.write([this.db.achievements], async (addOutbox) => {
+      const existing = await this.db.achievements.get(id);
+      if (existing) {
+        return existing;
+      }
+      const record: AchievementRecord = {
+        id,
+        unlockedAt: updatedAt,
+        updatedAt,
+      };
+      await this.db.achievements.add(record);
+      await addOutbox([{ table: 'achievements', key: id }]);
+      return record;
+    });
   }
 
   async getRecord(key: string): Promise<PersonalRecord | undefined> {
@@ -241,20 +284,16 @@ export class DexieProgressStore implements ProgressStore {
   async putRecordIfBetter(key: string, value: number): Promise<PersonalRecord> {
     await this.ready;
     const updatedAt = this.now();
-    return this.db.transaction(
-      'rw',
-      [this.db.records, this.db.outbox],
-      async () => {
-        const existing = await this.db.records.get(key);
-        if (existing && existing.value >= value) {
-          return existing;
-        }
-        const record: PersonalRecord = { key, value, updatedAt };
-        await this.db.records.put(record);
-        await this.db.outbox.add(this.outboxEntry('records', key));
-        return record;
-      },
-    );
+    return this.write([this.db.records], async (addOutbox) => {
+      const existing = await this.db.records.get(key);
+      if (existing && existing.value >= value) {
+        return existing;
+      }
+      const record: PersonalRecord = { key, value, updatedAt };
+      await this.db.records.put(record);
+      await addOutbox([{ table: 'records', key }]);
+      return record;
+    });
   }
 
   async getLessonProgress(
@@ -280,16 +319,10 @@ export class DexieProgressStore implements ProgressStore {
       completedAt: input.completedAt,
       updatedAt: this.now(),
     };
-    await this.db.transaction(
-      'rw',
-      [this.db.lessonProgress, this.db.outbox],
-      async () => {
-        await this.db.lessonProgress.put(record);
-        await this.db.outbox.add(
-          this.outboxEntry('lessonProgress', record.lessonId),
-        );
-      },
-    );
+    await this.write([this.db.lessonProgress], async (addOutbox) => {
+      await this.db.lessonProgress.put(record);
+      await addOutbox([{ table: 'lessonProgress', key: record.lessonId }]);
+    });
     return record;
   }
 
@@ -301,14 +334,10 @@ export class DexieProgressStore implements ProgressStore {
   async putSetting(key: string, value: SettingValue): Promise<SettingRecord> {
     await this.ready;
     const record: SettingRecord = { key, value, updatedAt: this.now() };
-    await this.db.transaction(
-      'rw',
-      [this.db.settings, this.db.outbox],
-      async () => {
-        await this.db.settings.put(record);
-        await this.db.outbox.add(this.outboxEntry('settings', key));
-      },
-    );
+    await this.write([this.db.settings], async (addOutbox) => {
+      await this.db.settings.put(record);
+      await addOutbox([{ table: 'settings', key }]);
+    });
     return record;
   }
 
@@ -333,14 +362,10 @@ export class DexieProgressStore implements ProgressStore {
       resolved: false,
       updatedAt: at,
     };
-    await this.db.transaction(
-      'rw',
-      [this.db.wordReports, this.db.outbox],
-      async () => {
-        await this.db.wordReports.add(record);
-        await this.db.outbox.add(this.outboxEntry('wordReports', record.id));
-      },
-    );
+    await this.write([this.db.wordReports], async (addOutbox) => {
+      await this.db.wordReports.add(record);
+      await addOutbox([{ table: 'wordReports', key: record.id }]);
+    });
     return record;
   }
 
@@ -357,24 +382,20 @@ export class DexieProgressStore implements ProgressStore {
   async resolveWordReport(id: string): Promise<WordReportRecord | undefined> {
     await this.ready;
     const updatedAt = this.now();
-    return this.db.transaction(
-      'rw',
-      [this.db.wordReports, this.db.outbox],
-      async () => {
-        const existing = await this.db.wordReports.get(id);
-        if (!existing || existing.resolved) {
-          return existing;
-        }
-        const record: WordReportRecord = {
-          ...existing,
-          resolved: true,
-          updatedAt,
-        };
-        await this.db.wordReports.put(record);
-        await this.db.outbox.add(this.outboxEntry('wordReports', id));
-        return record;
-      },
-    );
+    return this.write([this.db.wordReports], async (addOutbox) => {
+      const existing = await this.db.wordReports.get(id);
+      if (!existing || existing.resolved) {
+        return existing;
+      }
+      const record: WordReportRecord = {
+        ...existing,
+        resolved: true,
+        updatedAt,
+      };
+      await this.db.wordReports.put(record);
+      await addOutbox([{ table: 'wordReports', key: id }]);
+      return record;
+    });
   }
 
   async getOutbox(): Promise<OutboxEntry[]> {
@@ -382,7 +403,7 @@ export class DexieProgressStore implements ProgressStore {
     return this.db.outbox.orderBy('id').toArray();
   }
 
-  private syncedTables() {
+  private syncedTables(): Table[] {
     const { db } = this;
     return [
       db.cards,
@@ -431,29 +452,128 @@ export class DexieProgressStore implements ProgressStore {
     return this.db.transaction('r', this.syncedTables(), () => this.readAll());
   }
 
+  /** Rows of the given keys that exist; keys with no row are left out. */
+  private async readRows(
+    entries: readonly { table: SyncedTable; key: string }[],
+  ): Promise<ProgressDataSet> {
+    const { db } = this;
+    const keys = keysByTable(entries);
+    return {
+      cards: present(await db.cards.bulkGet(keys.cards)),
+      reviewLogs: present(await db.reviewLogs.bulkGet(keys.reviewLogs)),
+      lessonProgress: present(
+        await db.lessonProgress.bulkGet(keys.lessonProgress),
+      ),
+      achievements: present(await db.achievements.bulkGet(keys.achievements)),
+      records: present(await db.records.bulkGet(keys.records)),
+      wordReports: present(await db.wordReports.bulkGet(keys.wordReports)),
+      settings: present(await db.settings.bulkGet(keys.settings)),
+    };
+  }
+
+  private async writeRows(rows: ProgressDataSet): Promise<void> {
+    const { db } = this;
+    await db.cards.bulkPut(rows.cards);
+    await db.reviewLogs.bulkPut(rows.reviewLogs);
+    await db.lessonProgress.bulkPut(rows.lessonProgress);
+    await db.achievements.bulkPut(rows.achievements);
+    await db.records.bulkPut(rows.records);
+    await db.wordReports.bulkPut(rows.wordReports);
+    await db.settings.bulkPut(rows.settings);
+  }
+
   async importMerge(incoming: ProgressDataSet): Promise<ImportCounts> {
+    await this.ready;
+    return this.write(this.syncedTables(), async (addOutbox) => {
+      const { changed } = mergeAll(await this.readAll(), incoming);
+      await this.writeRows(changed);
+      await addOutbox(outboxKeysOf(changed));
+      return countRows(changed);
+    });
+  }
+
+  async applyRemote(
+    incoming: ProgressDataSet,
+    { pushLocalOnly }: ApplyRemoteOptions,
+  ): Promise<ImportCounts> {
+    await this.ready;
+    return this.write(this.syncedTables(), async (addOutbox) => {
+      // Without pushLocalOnly no local-only row is read, so `toPush` has none.
+      const local = pushLocalOnly
+        ? await this.readAll()
+        : await this.readRows(outboxKeysOf(incoming));
+      const { changed, toPush } = mergeAll(local, incoming);
+      await this.writeRows(changed);
+      await addOutbox(outboxKeysOf(toPush));
+      return countRows(changed);
+    });
+  }
+
+  async getOutboxBatch(limit: number): Promise<OutboxBatch> {
     await this.ready;
     const { db } = this;
     return db.transaction(
-      'rw',
+      'r',
       [...this.syncedTables(), db.outbox],
       async () => {
-        const local = await this.readAll();
-        const { changed } = mergeAll(local, incoming);
-        await db.cards.bulkPut(changed.cards);
-        await db.reviewLogs.bulkPut(changed.reviewLogs);
-        await db.lessonProgress.bulkPut(changed.lessonProgress);
-        await db.achievements.bulkPut(changed.achievements);
-        await db.records.bulkPut(changed.records);
-        await db.wordReports.bulkPut(changed.wordReports);
-        await db.settings.bulkPut(changed.settings);
-        await db.outbox.bulkAdd(
-          outboxKeysOf(changed).map(({ table, key }) =>
-            this.outboxEntry(table, key),
-          ),
-        );
-        return countRows(changed);
+        const entries = await db.outbox.orderBy('id').limit(limit).toArray();
+        return {
+          ids: entries.map((entry) => entry.id),
+          rows: await this.readRows(entries),
+        };
       },
     );
+  }
+
+  async ackOutbox(ids: readonly number[]): Promise<void> {
+    await this.ready;
+    await this.db.outbox.bulkDelete([...ids]);
+  }
+
+  async getSyncMeta(): Promise<SyncMeta> {
+    await this.ready;
+    const rows = present(await this.db.meta.bulkGet(SYNC_META_KEYS));
+    const values = new Map(rows.map((row) => [row.key, row.value]));
+    const userId = values.get(USER_ID_KEY);
+    const cursors: SyncMeta['cursors'] = {};
+    for (const table of SYNCED_TABLES) {
+      const cursor = parseCursor(values.get(cursorKey(table)));
+      if (cursor) cursors[table] = cursor;
+    }
+    return { userId: typeof userId === 'string' ? userId : null, cursors };
+  }
+
+  async putSyncMeta({ userId, cursors = {} }: SyncMetaPatch): Promise<void> {
+    await this.ready;
+    const puts: MetaRecord[] = [];
+    const deletes: string[] = [];
+    if (userId === null) deletes.push(USER_ID_KEY);
+    else if (userId !== undefined)
+      puts.push({ key: USER_ID_KEY, value: userId });
+    for (const table of SYNCED_TABLES) {
+      const cursor = cursors[table];
+      const key = cursorKey(table);
+      if (cursor === null) deletes.push(key);
+      else if (cursor) puts.push({ key, value: JSON.stringify(cursor) });
+    }
+    const { meta } = this.db;
+    await this.db.transaction('rw', meta, async () => {
+      await meta.bulkPut(puts);
+      await meta.bulkDelete(deletes);
+    });
+  }
+
+  async clearLocalData(): Promise<void> {
+    await this.ready;
+    const { db } = this;
+    const emptied = [...this.syncedTables(), db.outbox];
+    await db.transaction('rw', [...emptied, db.meta], async () => {
+      for (const table of emptied) await table.clear();
+      await db.meta.bulkDelete(SYNC_META_KEYS);
+    });
+  }
+
+  subscribeWrites(listener: () => void): () => void {
+    return this.writeListeners.add(listener);
   }
 }

@@ -1,20 +1,27 @@
 import { mergeAll, type ProgressDataSet } from '../../lib/merge';
 import type { SrsCard } from '../../lib/srs';
 import {
+  SYNCED_TABLES,
+  WriteListeners,
   countRows,
+  keysByTable,
   outboxKeysOf,
   type SettingValue,
   type AchievementRecord,
+  type ApplyRemoteOptions,
   type CardRecord,
   type ImportCounts,
   type LessonProgressInput,
   type LessonProgressRecord,
+  type OutboxBatch,
   type OutboxEntry,
   type PersonalRecord,
   type ProgressStore,
   type ReviewAnswer,
   type ReviewLogRecord,
   type SettingRecord,
+  type SyncMeta,
+  type SyncMetaPatch,
   type SyncedTable,
   type WordReportRecord,
 } from './ProgressStore';
@@ -43,7 +50,9 @@ export class MemoryProgressStore implements ProgressStore {
   protected readonly settings = new Map<string, SettingRecord>();
   /** Device-only settings; the counterpart of `local:` rows in Dexie `meta`. */
   private readonly localSettings = new Map<string, SettingValue>();
-  private readonly outbox: OutboxEntry[] = [];
+  private syncMeta: SyncMeta = { userId: null, cursors: {} };
+  private outbox: OutboxEntry[] = [];
+  private readonly writeListeners = new WriteListeners();
   private nextOutboxId = 1;
   private readonly clock: () => Date;
   private readonly uuid: () => string;
@@ -68,8 +77,13 @@ export class MemoryProgressStore implements ProgressStore {
     return this.clock().toISOString();
   }
 
-  private addOutbox(table: SyncedTable, key: string): void {
-    this.outbox.push({ id: this.nextOutboxId++, table, key });
+  /** Last step of every write: queues its rows and tells the write listeners once. */
+  private addOutbox(entries: { table: SyncedTable; key: string }[]): void {
+    if (entries.length === 0) return;
+    for (const { table, key } of entries) {
+      this.outbox.push({ id: this.nextOutboxId++, table, key });
+    }
+    this.writeListeners.notify();
   }
 
   async getDeviceId(): Promise<string> {
@@ -123,8 +137,10 @@ export class MemoryProgressStore implements ProgressStore {
     }
     this.cards.set(cardRecord.wordId, cardRecord);
     this.reviewLogs.set(log.id, log);
-    this.addOutbox('cards', cardRecord.wordId);
-    this.addOutbox('reviewLogs', log.id);
+    this.addOutbox([
+      { table: 'cards', key: cardRecord.wordId },
+      { table: 'reviewLogs', key: log.id },
+    ]);
     return { card: { ...cardRecord }, log: { ...log } };
   }
 
@@ -170,7 +186,7 @@ export class MemoryProgressStore implements ProgressStore {
       throw new Error(`Review log ${log.id} already exists`);
     }
     this.reviewLogs.set(log.id, log);
-    this.addOutbox('reviewLogs', log.id);
+    this.addOutbox([{ table: 'reviewLogs', key: log.id }]);
     return { ...log };
   }
 
@@ -186,7 +202,7 @@ export class MemoryProgressStore implements ProgressStore {
     const updatedAt = this.now();
     const record: AchievementRecord = { id, unlockedAt: updatedAt, updatedAt };
     this.achievements.set(id, record);
-    this.addOutbox('achievements', id);
+    this.addOutbox([{ table: 'achievements', key: id }]);
     return { ...record };
   }
 
@@ -202,7 +218,7 @@ export class MemoryProgressStore implements ProgressStore {
     }
     const record: PersonalRecord = { key, value, updatedAt: this.now() };
     this.records.set(key, record);
-    this.addOutbox('records', key);
+    this.addOutbox([{ table: 'records', key }]);
     return { ...record };
   }
 
@@ -233,7 +249,7 @@ export class MemoryProgressStore implements ProgressStore {
       updatedAt: this.now(),
     };
     this.lessonProgress.set(record.lessonId, record);
-    this.addOutbox('lessonProgress', record.lessonId);
+    this.addOutbox([{ table: 'lessonProgress', key: record.lessonId }]);
     return { ...record, completedParts: [...record.completedParts] };
   }
 
@@ -244,7 +260,7 @@ export class MemoryProgressStore implements ProgressStore {
   async putSetting(key: string, value: SettingValue): Promise<SettingRecord> {
     const record: SettingRecord = { key, value, updatedAt: this.now() };
     this.settings.set(key, record);
-    this.addOutbox('settings', key);
+    this.addOutbox([{ table: 'settings', key }]);
     return { ...record };
   }
 
@@ -270,7 +286,7 @@ export class MemoryProgressStore implements ProgressStore {
       throw new Error(`Word report ${record.id} already exists`);
     }
     this.wordReports.set(record.id, record);
-    this.addOutbox('wordReports', record.id);
+    this.addOutbox([{ table: 'wordReports', key: record.id }]);
     return { ...record };
   }
 
@@ -295,7 +311,7 @@ export class MemoryProgressStore implements ProgressStore {
       updatedAt: this.now(),
     };
     this.wordReports.set(id, record);
-    this.addOutbox('wordReports', id);
+    this.addOutbox([{ table: 'wordReports', key: id }]);
     return { ...record };
   }
 
@@ -319,20 +335,103 @@ export class MemoryProgressStore implements ProgressStore {
     };
   }
 
+  /** Rows of the given keys that exist; keys with no row are left out. */
+  private rowsOf(
+    entries: readonly { table: SyncedTable; key: string }[],
+  ): ProgressDataSet {
+    const keys = keysByTable(entries);
+    const pick = <T>(rows: Map<string, T>, wanted: string[]): T[] =>
+      wanted.flatMap((key) => {
+        const row = rows.get(key);
+        return row === undefined ? [] : [row];
+      });
+    return {
+      cards: pick(this.cards, keys.cards),
+      reviewLogs: pick(this.reviewLogs, keys.reviewLogs),
+      lessonProgress: pick(this.lessonProgress, keys.lessonProgress),
+      achievements: pick(this.achievements, keys.achievements),
+      records: pick(this.records, keys.records),
+      wordReports: pick(this.wordReports, keys.wordReports),
+      settings: pick(this.settings, keys.settings),
+    };
+  }
+
+  private writeRows(rows: ProgressDataSet): void {
+    for (const row of rows.cards) this.cards.set(row.wordId, row);
+    for (const row of rows.reviewLogs) this.reviewLogs.set(row.id, row);
+    for (const row of rows.lessonProgress) {
+      this.lessonProgress.set(row.lessonId, row);
+    }
+    for (const row of rows.achievements) this.achievements.set(row.id, row);
+    for (const row of rows.records) this.records.set(row.key, row);
+    for (const row of rows.wordReports) this.wordReports.set(row.id, row);
+    for (const row of rows.settings) this.settings.set(row.key, row);
+  }
+
   async importMerge(incoming: ProgressDataSet): Promise<ImportCounts> {
     // Everything that can fail runs first, on copies; the writes below cannot throw.
     const { changed } = mergeAll(this.snapshot(), structuredClone(incoming));
     const keys = outboxKeysOf(changed);
-    for (const row of changed.cards) this.cards.set(row.wordId, row);
-    for (const row of changed.reviewLogs) this.reviewLogs.set(row.id, row);
-    for (const row of changed.lessonProgress) {
-      this.lessonProgress.set(row.lessonId, row);
-    }
-    for (const row of changed.achievements) this.achievements.set(row.id, row);
-    for (const row of changed.records) this.records.set(row.key, row);
-    for (const row of changed.wordReports) this.wordReports.set(row.id, row);
-    for (const row of changed.settings) this.settings.set(row.key, row);
-    for (const { table, key } of keys) this.addOutbox(table, key);
+    this.writeRows(changed);
+    this.addOutbox(keys);
     return countRows(changed);
+  }
+
+  async applyRemote(
+    incoming: ProgressDataSet,
+    { pushLocalOnly }: ApplyRemoteOptions,
+  ): Promise<ImportCounts> {
+    // As in importMerge: everything that can fail runs before the first write.
+    const remote = structuredClone(incoming);
+    const local = pushLocalOnly
+      ? this.snapshot()
+      : this.rowsOf(outboxKeysOf(remote));
+    const { changed, toPush } = mergeAll(local, remote);
+    const keys = outboxKeysOf(toPush);
+    this.writeRows(changed);
+    this.addOutbox(keys);
+    return countRows(changed);
+  }
+
+  async getOutboxBatch(limit: number): Promise<OutboxBatch> {
+    const entries = this.outbox.slice(0, limit);
+    return {
+      ids: entries.map((entry) => entry.id),
+      rows: structuredClone(this.rowsOf(entries)),
+    };
+  }
+
+  async ackOutbox(ids: readonly number[]): Promise<void> {
+    const acked = new Set(ids);
+    this.outbox = this.outbox.filter((entry) => !acked.has(entry.id));
+  }
+
+  async getSyncMeta(): Promise<SyncMeta> {
+    return structuredClone(this.syncMeta);
+  }
+
+  async putSyncMeta({ userId, cursors = {} }: SyncMetaPatch): Promise<void> {
+    if (userId !== undefined) this.syncMeta.userId = userId;
+    for (const table of SYNCED_TABLES) {
+      const cursor = cursors[table];
+      if (cursor === null) delete this.syncMeta.cursors[table];
+      else if (cursor) this.syncMeta.cursors[table] = { ...cursor };
+    }
+  }
+
+  async clearLocalData(): Promise<void> {
+    this.cards.clear();
+    this.reviewLogs.clear();
+    this.lessonProgress.clear();
+    this.achievements.clear();
+    this.records.clear();
+    this.wordReports.clear();
+    this.settings.clear();
+    this.outbox = [];
+    this.syncMeta = { userId: null, cursors: {} };
+  }
+
+  subscribeWrites(listener: () => void): () => void {
+    return this.writeListeners.add(listener);
   }
 }

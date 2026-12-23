@@ -11,6 +11,17 @@ export type SyncedTable =
   | 'wordReports'
   | 'settings';
 
+/** Every synced table. */
+export const SYNCED_TABLES: readonly SyncedTable[] = [
+  'cards',
+  'reviewLogs',
+  'lessonProgress',
+  'achievements',
+  'records',
+  'wordReports',
+  'settings',
+];
+
 /** Every progress record carries `updatedAt`: ISO string from the device clock. */
 export interface Timestamped {
   updatedAt: string;
@@ -79,12 +90,45 @@ export interface OutboxEntry {
 }
 
 /**
- * Device-only key/value: `schemaVersion`, `deviceId`, later `lastPulledAt` and
- * `userId`, plus device-only settings under the `local:` key prefix.
+ * Device-only key/value: `schemaVersion`, `deviceId`, the sync meta (`userId` and
+ * one `lastPulledAt:<table>` cursor per table, as JSON text), plus device-only
+ * settings under the `local:` key prefix.
  */
 export interface MetaRecord {
   key: string;
   value: SettingValue;
+}
+
+/** Position of the last pulled row of one table: server time, then row key as tie-break. */
+export interface SyncCursor {
+  serverUpdatedAt: string;
+  key: string;
+}
+
+/** Device-only sync state; never exported or backed up. */
+export interface SyncMeta {
+  /** Account this device last synced with, or null. */
+  userId: string | null;
+  /** A table without a cursor has never been pulled. */
+  cursors: Partial<Record<SyncedTable, SyncCursor>>;
+}
+
+/** Fields and tables that are left out keep their stored value; null removes it. */
+export interface SyncMetaPatch {
+  userId?: string | null;
+  cursors?: Partial<Record<SyncedTable, SyncCursor | null>>;
+}
+
+export interface ApplyRemoteOptions {
+  /** Also queue every local row that is missing from the incoming set (first sign-in). */
+  pushLocalOnly: boolean;
+}
+
+export interface OutboxBatch {
+  /** Outbox entries covered by this batch, oldest first; pass them to `ackOutbox`. */
+  ids: number[];
+  /** Current rows of the distinct keys; a key whose row no longer exists is left out. */
+  rows: ProgressDataSet;
 }
 
 /** What the player did on one question; the store adds id, deviceId, at and updatedAt. */
@@ -171,9 +215,61 @@ export interface ProgressStore {
    * per table. When anything fails nothing is changed.
    */
   importMerge(incoming: ProgressDataSet): Promise<ImportCounts>;
+  /**
+   * Merges rows pulled from the server into the stored ones, in one transaction.
+   * Writes only rows that changed (`updatedAt` untouched) and returns how many per
+   * table. Adds an outbox entry only for a row the server needs: its merged form
+   * differs from the incoming copy or, with `pushLocalOnly`, it is missing from
+   * incoming. When anything fails nothing is changed.
+   */
+  applyRemote(
+    incoming: ProgressDataSet,
+    options: ApplyRemoteOptions,
+  ): Promise<ImportCounts>;
+  /** The oldest `limit` outbox entries and the rows to push for them. */
+  getOutboxBatch(limit: number): Promise<OutboxBatch>;
+  /** Deletes exactly these outbox entries; ids that do not exist are ignored. */
+  ackOutbox(ids: readonly number[]): Promise<void>;
+  getSyncMeta(): Promise<SyncMeta>;
+  putSyncMeta(patch: SyncMetaPatch): Promise<void>;
+  /**
+   * Empties every synced table, the outbox and the sync meta. The device id, the
+   * schema version and the device-only settings stay.
+   */
+  clearLocalData(): Promise<void>;
+  /**
+   * Calls the listener after each committed write that added outbox entries (made
+   * through this store). Returns the unsubscribe function.
+   */
+  subscribeWrites(listener: () => void): () => void;
 }
 
-/** Rows written per synced table by `importMerge`. */
+/** Listeners of `subscribeWrites`, shared by the store implementations. */
+export class WriteListeners {
+  private readonly entries = new Set<{ listener: () => void }>();
+
+  add(listener: () => void): () => void {
+    // Wrapped, so subscribing the same function twice gives two subscriptions.
+    const entry = { listener };
+    this.entries.add(entry);
+    return () => {
+      this.entries.delete(entry);
+    };
+  }
+
+  /** The write is already committed, so a failing listener must not reject it. */
+  notify(): void {
+    for (const { listener } of [...this.entries]) {
+      try {
+        listener();
+      } catch (error) {
+        console.error('Progress write listener failed', error);
+      }
+    }
+  }
+}
+
+/** Rows written per synced table by `importMerge` and `applyRemote`. */
 export type ImportCounts = Record<SyncedTable, number>;
 
 /** Outbox keys (table and primary key) of every row in the data set, table by table. */
@@ -201,6 +297,24 @@ export function outboxKeysOf(
     })),
     ...rows.settings.map((r) => ({ table: 'settings' as const, key: r.key })),
   ];
+}
+
+/** Distinct keys per table, in first-seen order. */
+export function keysByTable(
+  entries: readonly { table: SyncedTable; key: string }[],
+): Record<SyncedTable, string[]> {
+  const keysOf = (table: SyncedTable): string[] => [
+    ...new Set(entries.filter((e) => e.table === table).map((e) => e.key)),
+  ];
+  return {
+    cards: keysOf('cards'),
+    reviewLogs: keysOf('reviewLogs'),
+    lessonProgress: keysOf('lessonProgress'),
+    achievements: keysOf('achievements'),
+    records: keysOf('records'),
+    wordReports: keysOf('wordReports'),
+    settings: keysOf('settings'),
+  };
 }
 
 /** Number of rows per table. */

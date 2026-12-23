@@ -1,6 +1,6 @@
 import Dexie from 'dexie';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { emptyProgressDataSet } from '../../lib/merge';
+import { emptyProgressDataSet, type ProgressDataSet } from '../../lib/merge';
 import { createCard, SRS_RATING } from '../../lib/srs';
 import { DATABASE_NAME, DexieProgressStore } from './DexieProgressStore';
 import type { ReviewAnswer } from './ProgressStore';
@@ -153,7 +153,7 @@ describe('persistence', () => {
   });
 });
 
-describe('importMerge failure', () => {
+describe('merge write failure', () => {
   const TABLES = [
     'cards',
     'reviewLogs',
@@ -169,55 +169,107 @@ describe('importMerge failure', () => {
     return Promise.all(TABLES.map((table) => rawRows(table)));
   }
 
-  it('leaves every table and the outbox unchanged when a write fails midway', async () => {
-    const store = open({ uuid: sequenceUuid('id') });
-    await store.saveReview(createCard('w1', NOW), ANSWER);
-    await store.unlockAchievement('a1');
-    const before = await snapshot();
+  it.each<[string, (s: DexieProgressStore, d: ProgressDataSet) => unknown]>([
+    ['importMerge', (s, d) => s.importMerge(d)],
+    ['applyRemote', (s, d) => s.applyRemote(d, { pushLocalOnly: true })],
+  ])(
+    '%s leaves every table and the outbox unchanged when a write fails midway',
+    async (_name, merge) => {
+      const store = open({ uuid: sequenceUuid('id') });
+      await store.saveReview(createCard('w1', NOW), ANSWER);
+      await store.unlockAchievement('a1');
+      const before = await snapshot();
 
-    // The outbox write is last, so every table has already been written.
-    const db = (
-      store as unknown as { db: { outbox: { bulkAdd: () => never } } }
-    ).db;
-    const spy = vi.spyOn(db.outbox, 'bulkAdd').mockImplementation(() => {
-      throw new Error('injected failure');
+      // The outbox write is last, so every table has already been written.
+      const db = (
+        store as unknown as { db: { outbox: { bulkAdd: () => never } } }
+      ).db;
+      const spy = vi.spyOn(db.outbox, 'bulkAdd').mockImplementation(() => {
+        throw new Error('injected failure');
+      });
+
+      const incoming = {
+        ...emptyProgressDataSet(),
+        cards: [
+          {
+            ...createCard('w9', NOW),
+            updatedAt: '2026-04-01T00:00:00.000Z',
+          },
+        ],
+        reviewLogs: [
+          {
+            id: 'remote',
+            wordId: 'w9',
+            game: 'quiz',
+            correct: true,
+            rating: SRS_RATING.Good,
+            xp: 1,
+            at: '2026-04-01T00:00:00.000Z',
+            deviceId: 'phone',
+            updatedAt: '2026-04-01T00:00:00.000Z',
+          },
+        ],
+        settings: [
+          {
+            key: 'dailyGoal',
+            value: 30,
+            updatedAt: '2026-04-01T00:00:00.000Z',
+          },
+        ],
+      };
+      await expect(merge(store, incoming)).rejects.toThrow('injected failure');
+      spy.mockRestore();
+
+      expect(await snapshot()).toEqual(before);
+      expect(await store.getCard('w9')).toBeUndefined();
+    },
+  );
+});
+
+describe('sync meta rows', () => {
+  it('stores cursors as JSON text under lastPulledAt:<table> and keeps the other rows on clear', async () => {
+    const store = open();
+    const cursor = { serverUpdatedAt: '2026-04-01T00:00:00.000Z', key: 'w1' };
+    await store.putLocalSetting('speechRate', 0.8);
+    const kept = await rawRows('meta');
+    expect(kept).toHaveLength(3);
+
+    await store.putSyncMeta({ userId: 'user-1', cursors: { cards: cursor } });
+    const meta = await rawRows('meta');
+    expect(meta).toHaveLength(5);
+    expect(meta).toContainEqual({ key: 'userId', value: 'user-1' });
+    expect(meta).toContainEqual({
+      key: 'lastPulledAt:cards',
+      value: JSON.stringify(cursor),
     });
 
-    const incoming = {
-      ...emptyProgressDataSet(),
-      cards: [
-        {
-          ...createCard('w9', NOW),
-          updatedAt: '2026-04-01T00:00:00.000Z',
-        },
-      ],
-      reviewLogs: [
-        {
-          id: 'remote',
-          wordId: 'w9',
-          game: 'quiz',
-          correct: true,
-          rating: SRS_RATING.Good,
-          xp: 1,
-          at: '2026-04-01T00:00:00.000Z',
-          deviceId: 'phone',
-          updatedAt: '2026-04-01T00:00:00.000Z',
-        },
-      ],
-      settings: [
-        { key: 'dailyGoal', value: 30, updatedAt: '2026-04-01T00:00:00.000Z' },
-      ],
-    };
-    await expect(store.importMerge(incoming)).rejects.toThrow(
-      'injected failure',
-    );
-    spy.mockRestore();
+    await store.clearLocalData();
+    expect(await rawRows('meta')).toEqual(kept);
+  });
 
-    expect(await snapshot()).toEqual(before);
-    expect(await store.getCard('w9')).toBeUndefined();
+  it('treats an unreadable cursor as missing', async () => {
+    const store = open();
+    await store.getDeviceId();
+    const db = new Dexie(name);
+    await db.open();
+    await db.table('meta').bulkPut([
+      { key: 'lastPulledAt:cards', value: 'not json' },
+      { key: 'lastPulledAt:records', value: '{"key":"a"}' },
+      { key: 'lastPulledAt:settings', value: 5 },
+    ]);
+    db.close();
+    expect(await store.getSyncMeta()).toEqual({ userId: null, cursors: {} });
   });
 });
 
-runProgressStoreContract('DexieProgressStore', ({ separate, ...options }) =>
-  open(separate ? { ...options, name: `${name}-separate` } : options),
+runProgressStoreContract(
+  'DexieProgressStore',
+  ({ separate, ...options }) =>
+    open(separate ? { ...options, name: `${name}-separate` } : options),
+  async (_store, wordId) => {
+    const db = new Dexie(name);
+    await db.open();
+    await db.table('cards').delete(wordId);
+    db.close();
+  },
 );
