@@ -1,5 +1,10 @@
-import { describe, expect, it, vi } from 'vitest';
-import { createSupabaseClient, type SupabaseLoader } from './supabaseClient';
+import { afterEach, describe, expect, it, vi } from 'vitest';
+import {
+  createSupabaseClient,
+  getSupabaseClient,
+  resetSupabaseClientForTests,
+  type SupabaseLoader,
+} from './supabaseClient';
 
 function loaderWith(createClient: ReturnType<typeof vi.fn>): SupabaseLoader {
   return vi.fn(() =>
@@ -50,5 +55,31 @@ describe('createSupabaseClient', () => {
         },
       },
     );
+  });
+});
+
+describe('getSupabaseClient', () => {
+  const env = {
+    url: 'http://127.0.0.1:54321',
+    publishableKey: 'sb_publishable_x',
+  };
+
+  afterEach(() => {
+    resetSupabaseClientForTests();
+  });
+
+  it('retries after a failed load and then keeps one shared client', async () => {
+    const client = { tag: 'client' };
+    const load = vi
+      .fn()
+      .mockRejectedValueOnce(new Error('chunk failed'))
+      .mockResolvedValue({
+        createClient: () => client,
+      }) as unknown as SupabaseLoader;
+
+    await expect(getSupabaseClient(env, load)).rejects.toThrow('chunk failed');
+    await expect(getSupabaseClient(env, load)).resolves.toBe(client);
+    await expect(getSupabaseClient(env, load)).resolves.toBe(client);
+    expect(load).toHaveBeenCalledTimes(2);
   });
 });

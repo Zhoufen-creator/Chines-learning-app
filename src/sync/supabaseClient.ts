@@ -45,8 +45,24 @@ export async function createSupabaseClient(
 
 let shared: Promise<SupabaseClient | null> | undefined;
 
-/** The one client of the app, created on first use from the build-time env. */
-export function getSupabaseClient(): Promise<SupabaseClient | null> {
-  shared ??= createSupabaseClient();
-  return shared;
+/**
+ * The one client of the app, created on first use from the build-time env. A failed load (offline,
+ * chunk not fetched) is forgotten so the next call retries; a created client stays shared.
+ */
+export function getSupabaseClient(
+  env?: SupabaseEnv,
+  load?: SupabaseLoader,
+): Promise<SupabaseClient | null> {
+  if (shared) return shared;
+  const attempt = createSupabaseClient(env, load);
+  shared = attempt;
+  attempt.catch(() => {
+    if (shared === attempt) shared = undefined;
+  });
+  return attempt;
+}
+
+/** Test hook: drop the shared client. */
+export function resetSupabaseClientForTests(): void {
+  shared = undefined;
 }
