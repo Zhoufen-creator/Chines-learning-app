@@ -39,6 +39,13 @@ function setup(target: Word = word) {
 }
 
 describe('WordPopover', () => {
+  it('offsets its bottom edge by the shared nav height, not a fixed value', () => {
+    setup();
+    const dialog = screen.getByRole('dialog', { name: '学生' });
+    expect(dialog.className).toContain('bottom-(--nav-h)');
+    expect(dialog.className).not.toMatch(/(?<![:\w-])bottom-(12|16)\b/);
+  });
+
   it('shows pinyin, Hán Việt and meaning', () => {
     setup();
     const dialog = screen.getByRole('dialog', { name: '学生' });

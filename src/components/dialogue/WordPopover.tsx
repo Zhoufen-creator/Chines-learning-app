@@ -38,7 +38,7 @@ export function WordPopover({ word, onClose }: WordPopoverProps) {
     <div
       role="dialog"
       aria-label={word.hanzi}
-      className="fixed inset-x-0 bottom-16 z-20 max-h-[60vh] overflow-y-auto rounded-t-2xl border border-slate-200 bg-white p-4 text-slate-900 shadow-lg lg:absolute lg:inset-x-auto lg:bottom-auto lg:left-0 lg:top-full lg:mt-2 lg:w-80 lg:rounded-2xl"
+      className="fixed inset-x-0 bottom-(--nav-h) z-20 max-h-[60vh] overflow-y-auto rounded-t-2xl border border-slate-200 bg-white p-4 text-slate-900 shadow-lg lg:absolute lg:inset-x-auto lg:bottom-auto lg:left-0 lg:top-full lg:mt-2 lg:w-80 lg:rounded-2xl"
     >
       <div className="flex items-start justify-between gap-2">
         <p lang="zh-CN" className="text-3xl font-bold">

@@ -38,6 +38,16 @@ describe('AnswerFeedback', () => {
     expect(screen.getByText(t.correct)).toBeInTheDocument();
   });
 
+  it('offsets its bottom edge by the shared nav height, not a fixed value', () => {
+    render(<AnswerFeedback correct correctAnswer="x" onContinue={vi.fn()} />);
+    const panel = screen.getByRole('button', {
+      name: t.continue,
+    }).parentElement;
+    expect(panel).not.toBeNull();
+    expect(panel?.className).toContain('bottom-(--nav-h)');
+    expect(panel?.className).not.toMatch(/(?<![:\w-])bottom-(12|16)\b/);
+  });
+
   it('focuses Tiếp tục and continues on click', async () => {
     const onContinue = vi.fn();
     render(

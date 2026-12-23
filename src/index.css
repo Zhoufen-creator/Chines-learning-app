@@ -10,6 +10,8 @@
   --tone-2: #15803d;
   --tone-3: #2563eb;
   --tone-4: #7e22ce;
+  /* Height of the bottom nav on a phone; the only source for that height. */
+  --nav-h: 3.5rem;
 }
 
 :root.dark {

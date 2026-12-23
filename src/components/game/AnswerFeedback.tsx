@@ -72,7 +72,7 @@ export default function AnswerFeedback({
       initial={reduced ? false : { opacity: 0, y: 16 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: reduced ? 0 : 0.18 }}
-      className={`fixed inset-x-0 bottom-12 z-20 flex flex-col gap-3 border-t-2 p-4 lg:static lg:mt-4 lg:rounded-xl lg:border-2 ${tone}`}
+      className={`fixed inset-x-0 bottom-(--nav-h) z-20 flex flex-col gap-3 border-t-2 p-4 lg:static lg:mt-4 lg:rounded-xl lg:border-2 ${tone}`}
     >
       <div role="status" aria-live="polite" className="flex flex-col gap-1">
         <p className="text-lg font-bold">{correct ? t.correct : t.incorrect}</p>

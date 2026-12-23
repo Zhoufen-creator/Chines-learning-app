@@ -41,17 +41,17 @@ export default function AppShell({ children }: { children: ReactNode }) {
     <div className="min-h-screen bg-slate-50 text-slate-900 lg:flex dark:bg-slate-900 dark:text-slate-100">
       <nav
         aria-label={vi.nav.ariaLabel}
-        className="fixed inset-x-0 bottom-0 z-10 border-t border-slate-200 bg-white dark:border-slate-700 dark:bg-slate-800 lg:inset-y-0 lg:right-auto lg:w-56 lg:border-t-0 lg:border-r"
+        className="fixed inset-x-0 bottom-0 z-10 border-t border-slate-200 bg-white dark:border-slate-700 dark:bg-slate-800 h-(--nav-h) lg:h-auto lg:inset-y-0 lg:right-auto lg:w-56 lg:border-t-0 lg:border-r"
       >
-        <ul className="flex lg:h-full lg:flex-col lg:gap-1 lg:p-3">
+        <ul className="flex h-full lg:flex-col lg:gap-1 lg:p-3">
           {NAV_ITEMS.map((item) => {
             const active = isActive(item, pathname);
             return (
-              <li key={item.to} className="flex-1 lg:flex-none">
+              <li key={item.to} className="min-w-0 flex-1 lg:flex-none">
                 <Link
                   to={item.to}
                   aria-current={active ? 'page' : undefined}
-                  className={`block px-1 py-3 text-center text-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-600 lg:rounded-md lg:px-3 lg:text-left lg:text-base ${
+                  className={`flex h-full items-center justify-center whitespace-nowrap px-0.5 text-center text-[11px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-600 lg:block lg:h-auto lg:whitespace-normal lg:rounded-md lg:px-3 lg:py-3 lg:text-left lg:text-base ${
                     active
                       ? 'bg-red-50 font-bold text-red-700 dark:bg-red-950 dark:text-red-300'
                       : 'text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-700'
@@ -64,7 +64,7 @@ export default function AppShell({ children }: { children: ReactNode }) {
           })}
         </ul>
       </nav>
-      <main className="flex-1 p-4 pb-20 lg:ml-56 lg:p-8">
+      <main className="flex-1 p-4 pb-[calc(var(--nav-h)+1rem)] lg:ml-56 lg:p-8">
         {persistent ? null : (
           <p
             role="status"
