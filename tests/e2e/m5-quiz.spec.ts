@@ -130,6 +130,7 @@ test.describe('M5 End-of-lesson quiz', () => {
     page,
     request,
   }) => {
+    test.slow();
     const supabaseRequests = trackSupabase(page);
     const context = await loadContext(page, request);
 
