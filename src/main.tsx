@@ -7,6 +7,7 @@ import App from './App';
 import { ContentProvider } from './data/content/ContentContext';
 import { ProgressProvider } from './data/progress/ProgressContext';
 import { SpeakerProvider } from './speech/SpeakerContext';
+import { SyncProvider } from './sync/SyncContext';
 
 const container = document.getElementById('root');
 if (!container) {
@@ -18,9 +19,11 @@ createRoot(container).render(
     <BrowserRouter>
       <ContentProvider>
         <ProgressProvider>
-          <SpeakerProvider>
-            <App />
-          </SpeakerProvider>
+          <SyncProvider>
+            <SpeakerProvider>
+              <App />
+            </SpeakerProvider>
+          </SyncProvider>
         </ProgressProvider>
       </ContentProvider>
     </BrowserRouter>

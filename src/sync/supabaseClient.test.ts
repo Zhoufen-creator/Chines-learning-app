@@ -1,7 +1,12 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
+import { RemoteError } from './remote';
+import { SupabaseGateway } from './SupabaseGateway';
 import {
+  REQUEST_TIMEOUT_MS,
   createSupabaseClient,
+  fetchWithTimeout,
   getSupabaseClient,
+  isSupabaseConfigured,
   resetSupabaseClientForTests,
   type SupabaseLoader,
 } from './supabaseClient';
@@ -30,6 +35,7 @@ describe('createSupabaseClient', () => {
       ).resolves.toBeNull();
       expect(load).not.toHaveBeenCalled();
       expect(createClient).not.toHaveBeenCalled();
+      expect(isSupabaseConfigured({ url, publishableKey })).toBe(false);
     },
   );
 
@@ -53,7 +59,74 @@ describe('createSupabaseClient', () => {
           detectSessionInUrl: true,
           flowType: 'implicit',
         },
+        global: { fetch: expect.any(Function) },
       },
+    );
+  });
+});
+
+describe('request timeout', () => {
+  /** A fetch that only ends when it is aborted, like a server that never answers. */
+  function hangingFetch(_input: unknown, init?: RequestInit) {
+    return new Promise<Response>((_resolve, reject) => {
+      init?.signal?.addEventListener('abort', () =>
+        reject(init.signal?.reason as Error),
+      );
+    });
+  }
+
+  afterEach(() => {
+    vi.useRealTimers();
+    vi.unstubAllGlobals();
+  });
+
+  it('ends a hung request of the real client after 30 s as an unreachable error', async () => {
+    vi.useFakeTimers();
+    const fetchMock = vi.fn(hangingFetch);
+    vi.stubGlobal('fetch', fetchMock);
+    const client = await createSupabaseClient({
+      url: 'http://127.0.0.1:54321',
+      publishableKey: 'sb_publishable_x',
+    });
+    if (!client) throw new Error('No client');
+    await client.auth.getSession();
+    const results: unknown[] = [];
+    const gateway = new SupabaseGateway(client);
+    const settled = [
+      gateway.pullPage('cards', null, 500, 'u1'),
+      gateway.push(
+        'records',
+        [{ key: 'speed60', value: 1, updatedAt: '2026-03-01T08:00:00.000Z' }],
+        'u1',
+      ),
+    ].map((call) => call.catch((error: unknown) => results.push(error)));
+
+    await vi.advanceTimersByTimeAsync(REQUEST_TIMEOUT_MS - 1000);
+    expect(fetchMock).toHaveBeenCalledTimes(2);
+    expect(results).toEqual([]);
+    await vi.advanceTimersByTimeAsync(1000);
+    await Promise.all(settled);
+    expect(results).toHaveLength(2);
+    for (const error of results) {
+      expect(error).toBeInstanceOf(RemoteError);
+      expect(error).toMatchObject({ kind: 'unreachable' });
+    }
+    await client.auth.dispose();
+  });
+
+  it('passes the request on and also follows the signal of the caller', async () => {
+    const fetchMock = vi.fn(hangingFetch);
+    vi.stubGlobal('fetch', fetchMock);
+    const caller = new AbortController();
+    const request = fetchWithTimeout(60_000)('http://x.test/', {
+      method: 'POST',
+      signal: caller.signal,
+    });
+    caller.abort(new Error('caller stopped'));
+    await expect(request).rejects.toThrow('caller stopped');
+    expect(fetchMock).toHaveBeenCalledWith(
+      'http://x.test/',
+      expect.objectContaining({ method: 'POST' }),
     );
   });
 });

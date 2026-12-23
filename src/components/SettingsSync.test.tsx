@@ -7,6 +7,7 @@ import { vi as viText } from '../i18n/vi';
 import { FakeSpeaker } from '../speech/FakeSpeaker';
 import { SpeakerProvider, useSpeaker } from '../speech/SpeakerContext';
 import { DEFAULT_SETTINGS, useSettingsStore } from '../state/settingsStore';
+import { useSyncStore } from '../state/syncStore';
 import PreferencesSection from './settings/PreferencesSection';
 import SettingsSync from './SettingsSync';
 
@@ -180,6 +181,50 @@ describe('SettingsSync', () => {
     });
     const goal = (await store.getSettings()).find((s) => s.key === 'dailyGoal');
     expect(goal?.value).toBe(20);
+  });
+
+  it('FR-19: reads the settings again when a sync wrote to the store, without saving them', async () => {
+    const store = new MemoryProgressStore();
+    renderSync(store);
+    await loaded();
+    await store.putSetting('dailyGoal', 100);
+    await store.putSetting('theme', 'dark');
+    const outboxBefore = (await store.getOutbox()).length;
+    expect(useSettingsStore.getState().dailyGoal).toBe(50);
+
+    act(() => useSyncStore.getState().bumpRemoteVersion());
+    await waitFor(() =>
+      expect(useSettingsStore.getState()).toMatchObject({
+        dailyGoal: 100,
+        theme: 'dark',
+      }),
+    );
+    await loaded();
+    expect(screen.getByRole('radio', { name: '100 XP' })).toBeChecked();
+    expect(await store.getOutbox()).toHaveLength(outboxBefore);
+  });
+
+  it('keeps changes the user makes around a second read', async () => {
+    const store = new MemoryProgressStore();
+    renderSync(store);
+    await loaded();
+    await store.putSetting('theme', 'dark');
+    act(() => {
+      useSettingsStore.getState().setShowPinyin(false);
+      useSyncStore.getState().bumpRemoteVersion();
+      useSettingsStore.getState().setDailyGoal(20);
+    });
+    await loaded();
+    await loaded();
+    expect(useSettingsStore.getState()).toMatchObject({
+      showPinyin: false,
+      dailyGoal: 20,
+      theme: 'dark',
+    });
+    const saved = Object.fromEntries(
+      (await store.getSettings()).map((s) => [s.key, s.value]),
+    );
+    expect(saved).toEqual({ showPinyin: false, dailyGoal: 20, theme: 'dark' });
   });
 
   it('FR-13: theme dark adds the dark class and light removes it', async () => {

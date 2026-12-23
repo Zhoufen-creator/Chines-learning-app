@@ -22,6 +22,39 @@ export const vi = {
     notSaved:
       'Tiến độ chưa được lưu trên thiết bị này. Bạn vẫn học được, nhưng tiến độ sẽ mất khi đóng trang.',
   },
+  sync: {
+    /** Prefix of the accessible name of the status button. */
+    buttonLabel: 'Trạng thái đồng bộ',
+    states: {
+      synced: 'Đã đồng bộ',
+      syncing: 'Đang đồng bộ',
+      offline: 'Ngoại tuyến',
+      error: 'Lỗi đồng bộ',
+      signedOut: 'Chưa đăng nhập',
+    },
+    details: {
+      synced: 'Tiến độ đã được lưu vào tài khoản của bạn.',
+      syncing: 'Đang gửi và nhận tiến độ. Bạn cứ học tiếp.',
+      offline:
+        'Không có mạng. Tiến độ vẫn được lưu trên máy này và sẽ tự đồng bộ khi có mạng trở lại.',
+      signedOut:
+        'Tiến độ chỉ được lưu trên máy này. Đăng nhập để học tiếp trên thiết bị khác.',
+    },
+    errors: {
+      unreachable:
+        'Không kết nối được với máy chủ. Máy chủ có thể đang tạm dừng. Tiến độ vẫn được lưu trên máy này.',
+      auth: 'Phiên đăng nhập không còn hiệu lực. Hãy đăng nhập lại. Tiến độ vẫn được lưu trên máy này.',
+      rejected:
+        'Máy chủ từ chối dữ liệu gửi lên. Tiến độ vẫn được lưu trên máy này.',
+      unknown:
+        'Đã có lỗi không rõ khi đồng bộ. Tiến độ vẫn được lưu trên máy này.',
+    },
+    account: 'Tài khoản',
+    lastSync: 'Lần đồng bộ gần nhất',
+    pending: 'Thay đổi chưa gửi',
+    retry: 'Thử lại',
+    signIn: 'Đăng nhập',
+  },
   pages: {
     today: {
       title: 'Hôm nay',

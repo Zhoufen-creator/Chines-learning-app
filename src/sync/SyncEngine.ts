@@ -53,7 +53,7 @@ export interface SyncEngineOptions {
   isOnline?: () => boolean;
   /** Defaults to `document.visibilityState === 'visible'`. */
   isVisible?: () => boolean;
-  /** Source of `online` and `visibilitychange`; defaults to `window` (both reach it). */
+  /** Source of `online`, `offline` and `visibilitychange`; defaults to `window` (all reach it). */
   events?: Pick<EventTarget, 'addEventListener' | 'removeEventListener'>;
 }
 
@@ -106,7 +106,7 @@ function overlapStart(cursor: SyncCursor | undefined): SyncCursor | null {
 }
 
 /** Sync meta patch that sets every table: tables without a cursor lose the stored one. */
-function wholeMeta(
+export function wholeMeta(
   userId: string | null,
   cursors: Partial<Record<SyncedTable, SyncCursor>>,
 ): SyncMetaPatch {
@@ -215,6 +215,7 @@ export class SyncEngine {
   private start(): void {
     this.unsubscribeWrites = this.store.subscribeWrites(this.handleWrite);
     this.events.addEventListener('online', this.handleOnline);
+    this.events.addEventListener('offline', this.handleOffline);
     this.events.addEventListener('visibilitychange', this.handleVisibility);
     void this.syncNow();
   }
@@ -229,6 +230,7 @@ export class SyncEngine {
     this.unsubscribeWrites?.();
     this.unsubscribeWrites = undefined;
     this.events.removeEventListener('online', this.handleOnline);
+    this.events.removeEventListener('offline', this.handleOffline);
     this.events.removeEventListener('visibilitychange', this.handleVisibility);
     // A cancelled run starts no new store write, so only the one in flight matters. A remote
     // call in flight is not waited for: its result is dropped.
@@ -256,7 +258,14 @@ export class SyncEngine {
   };
 
   private readonly handleOnline = (): void => {
+    // A run that was active when the network went is still ending; the next one follows it.
+    if (this.session) this.report({ state: 'syncing' });
     void this.syncNow();
+  };
+
+  private readonly handleOffline = (): void => {
+    this.cancelRetryTimer();
+    this.report({ state: 'offline' });
   };
 
   private readonly handleVisibility = (): void => {
@@ -306,9 +315,16 @@ export class SyncEngine {
       await this.pull(session);
       await this.push(session);
       this.failures = 0;
-      this.report({ state: 'synced', at: this.clock().toISOString() });
+      this.report(
+        this.isOnline()
+          ? { state: 'synced', at: this.clock().toISOString() }
+          : { state: 'offline' },
+      );
     } catch (error) {
-      if (!session.cancelled) this.fail(error);
+      if (session.cancelled) return;
+      if (this.isOnline()) this.fail(error);
+      // The network went during the run: that is no server error, and `online` starts the next.
+      else this.report({ state: 'offline' });
     }
   }
 

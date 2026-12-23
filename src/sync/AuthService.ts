@@ -13,11 +13,20 @@ export type RequestLinkResult =
   | 'failed'
   | 'unconfigured';
 
+/**
+ * Whether requests can be made for a user now. `unreachable`: signed in, but the expired token
+ * could not be renewed yet. `missing`: no session, or the session of another user.
+ */
+export type SessionState = 'ready' | 'unreachable' | 'missing';
+
 /** Email magic-link login. No method ever rejects. */
 export interface AuthService {
   /** The user of the persisted session, or null when signed out. */
   getUser(): Promise<AuthUser | null>;
-  /** Report sign-in and sign-out. Returns the unsubscribe function. */
+  /**
+   * Report sign-in and sign-out. A session that only cannot be renewed yet (offline, server
+   * down) still counts as signed in. Returns the unsubscribe function.
+   */
   onChange(listener: (user: AuthUser | null) => void): () => void;
   /** Email a login link to an account that already exists; never creates one. */
   requestLink(email: string): Promise<RequestLinkResult>;
@@ -43,7 +52,10 @@ export interface AuthApi {
     email: string;
     options: { shouldCreateUser: boolean; emailRedirectTo: string };
   }): Promise<{ error: AuthErrorLike | null }>;
-  getSession(): Promise<{ data: { session: SessionLike | null } }>;
+  getSession(): Promise<{
+    data: { session: SessionLike | null };
+    error?: AuthErrorLike | null;
+  }>;
   onAuthStateChange(
     callback: (event: string, session: SessionLike | null) => void,
   ): { data: { subscription: { unsubscribe(): void } } };
@@ -70,6 +82,37 @@ const UNREACHABLE_STATUSES = new Set([0, 502, 503, 504]);
 function toUser(session: SessionLike | null | undefined): AuthUser | null {
   if (!session) return null;
   return { id: session.user.id, email: session.user.email ?? '' };
+}
+
+const LAST_USER_KEY = 'hoc-tieng-trung:last-user';
+
+/**
+ * The user this device was last signed in as, until a real sign-out. auth-js hides a stored
+ * session while its token is expired and cannot be renewed, so this is what tells an owner who
+ * is offline from someone who is signed out.
+ */
+export function readLastUser(): AuthUser | null {
+  try {
+    const value: unknown = JSON.parse(
+      localStorage.getItem(LAST_USER_KEY) ?? 'null',
+    );
+    if (typeof value !== 'object' || value === null) return null;
+    const { id, email } = value as Partial<Record<keyof AuthUser, unknown>>;
+    return typeof id === 'string' && typeof email === 'string'
+      ? { id, email }
+      : null;
+  } catch {
+    return null;
+  }
+}
+
+function writeLastUser(user: AuthUser | null): void {
+  try {
+    if (user) localStorage.setItem(LAST_USER_KEY, JSON.stringify(user));
+    else localStorage.removeItem(LAST_USER_KEY);
+  } catch {
+    // Storage is blocked: the user is only known while the session can be read.
+  }
 }
 
 function asErrorLike(error: unknown): AuthErrorLike {
@@ -100,6 +143,12 @@ export function classifyLinkError(error: unknown): RequestLinkResult {
   return 'failed';
 }
 
+/** Whether a session read failed only because the server could not be reached. */
+function isTransient(error: unknown): boolean {
+  const { name } = asErrorLike(error);
+  return name === 'AuthRetryableFetchError' || name === 'TypeError';
+}
+
 export class SupabaseAuthService implements AuthService {
   constructor(
     private readonly auth: AuthApi,
@@ -107,26 +156,49 @@ export class SupabaseAuthService implements AuthService {
   ) {}
 
   async getUser(): Promise<AuthUser | null> {
-    try {
-      const { data } = await this.auth.getSession();
-      return toUser(data.session);
-    } catch {
-      return null;
-    }
+    const { user, transient } = await this.readSession();
+    return user ?? (transient ? readLastUser() : null);
+  }
+
+  /** Renews an expired token when it can, so it is also the check before a sync request. */
+  async checkSession(userId: string): Promise<SessionState> {
+    const { user, transient } = await this.readSession();
+    if (user?.id === userId) return 'ready';
+    return transient ? 'unreachable' : 'missing';
   }
 
   onChange(listener: (user: AuthUser | null) => void): () => void {
     let subscription: { unsubscribe(): void } | undefined;
     let active = true;
+    /** Counts events, so a late session check does not undo a newer one. */
+    let events = 0;
+    const report = (user: AuthUser | null): void => {
+      writeLastUser(user);
+      try {
+        listener(user);
+      } catch {
+        // A faulty listener must not break supabase-js.
+      }
+    };
     try {
       // The callback stays synchronous: supabase-js holds its lock while it runs.
-      const result = this.auth.onAuthStateChange((_event, session) => {
+      const result = this.auth.onAuthStateChange((event, session) => {
         if (!active) return;
-        try {
-          listener(toUser(session));
-        } catch {
-          // A faulty listener must not break supabase-js.
+        events += 1;
+        const seen = events;
+        const lastUser = readLastUser();
+        // INITIAL_SESSION also has no session when an expired token could not be renewed.
+        if (event !== 'INITIAL_SESSION' || session || !lastUser) {
+          report(toUser(session));
+          return;
         }
+        report(lastUser);
+        // Outside the callback, because the read may need the lock.
+        setTimeout(() => {
+          void this.readSession().then(({ user, transient }) => {
+            if (active && events === seen && !user && !transient) report(null);
+          });
+        }, 0);
       });
       subscription = result.data.subscription;
     } catch {
@@ -159,12 +231,29 @@ export class SupabaseAuthService implements AuthService {
   }
 
   async signOut(): Promise<void> {
+    writeLastUser(null);
     try {
       // Scope local removes the session before the revoke request, so it holds when the network
       // is down; the default global scope keeps the session when that request fails.
       await this.auth.signOut({ scope: 'local' });
     } catch {
       // The local session is already cleared; revoking on the server is best effort.
+    }
+    // A token renewed while signing out may have reported the user once more.
+    writeLastUser(null);
+  }
+
+  private async readSession(): Promise<{
+    user: AuthUser | null;
+    /** No user could be read, but only because the server could not be reached. */
+    transient: boolean;
+  }> {
+    try {
+      const { data, error } = await this.auth.getSession();
+      const user = toUser(data.session);
+      return { user, transient: !user && isTransient(error) };
+    } catch (error) {
+      return { user: null, transient: isTransient(error) };
     }
   }
 }

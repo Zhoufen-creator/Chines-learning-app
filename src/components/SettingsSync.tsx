@@ -1,3 +1,4 @@
+/* eslint-disable react-refresh/only-export-components */
 import { useEffect } from 'react';
 import { useProgress } from '../data/progress/ProgressContext';
 import type {
@@ -6,11 +7,13 @@ import type {
 } from '../data/progress/ProgressStore';
 import {
   DAILY_GOALS,
+  DEFAULT_SETTINGS,
   SPEECH_RATES,
   THEMES,
   useSettingsStore,
   type SettingsValues,
 } from '../state/settingsStore';
+import { useSyncStore } from '../state/syncStore';
 
 type SettingKey = keyof SettingsValues;
 
@@ -46,6 +49,26 @@ function validate(key: SettingKey, value: SettingValue | undefined) {
   }
 }
 
+/** True while values are put into settingsStore that must not be saved as user changes. */
+let replacing = false;
+
+function replaceSettings(values: Partial<SettingsValues>): void {
+  replacing = true;
+  try {
+    useSettingsStore.getState().hydrate(values);
+  } finally {
+    replacing = false;
+  }
+}
+
+/**
+ * Put the defaults in settingsStore without saving them: a saved default would count as a new
+ * change and later win over the settings of the account.
+ */
+export function resetSettings(): void {
+  replaceSettings(DEFAULT_SETTINGS);
+}
+
 async function loadSaved(
   store: ProgressStore,
 ): Promise<Partial<SettingsValues>> {
@@ -78,17 +101,17 @@ function applyTheme(dark: boolean): void {
 }
 
 /**
- * Loads saved settings into settingsStore on start, then saves each later
- * change. Renders nothing. Failures keep the in-memory values.
+ * Loads saved settings into settingsStore on start and after a sync wrote to
+ * the store, and saves each change the user makes. Renders nothing. Failures
+ * keep the in-memory values.
  */
 function usePersistedSettings(): void {
   const progress = useProgress();
   useEffect(() => {
     let active = true;
-    let loaded = false;
-    let hydrating = false;
-    // Keys the user changed before the saved values arrived.
-    const early = new Set<SettingKey>();
+    // Per read that has not been applied: the keys the user changed since it was requested.
+    const reads = new Set<Set<SettingKey>>();
+    // Reads and saves run one at a time, so a read sees every earlier change.
     let queue: Promise<void> = Promise.resolve();
 
     const save = (key: SettingKey, value: SettingValue): void => {
@@ -103,33 +126,39 @@ function usePersistedSettings(): void {
         .catch(() => undefined);
     };
 
-    const unsubscribe = useSettingsStore.subscribe((state, previous) => {
-      if (hydrating) return;
-      for (const key of ALL_KEYS) {
-        if (state[key] === previous[key]) continue;
-        if (loaded) save(key, state[key]);
-        else early.add(key);
-      }
-    });
+    const load = (): void => {
+      const changed = new Set<SettingKey>();
+      reads.add(changed);
+      queue = queue
+        .then(() => loadSaved(progress))
+        .then((values) => {
+          reads.delete(changed);
+          if (!active) return;
+          for (const key of changed) delete values[key];
+          replaceSettings(values);
+        })
+        .catch(() => undefined);
+    };
 
-    void loadSaved(progress).then((saved) => {
-      if (!active) return;
-      const values: Partial<SettingsValues> = { ...saved };
-      for (const key of early) delete values[key];
-      hydrating = true;
-      try {
-        useSettingsStore.getState().hydrate(values);
-      } finally {
-        hydrating = false;
-      }
-      loaded = true;
-      const current = useSettingsStore.getState();
-      for (const key of early) save(key, current[key]);
+    const unsubscribeSettings = useSettingsStore.subscribe(
+      (state, previous) => {
+        if (replacing) return;
+        for (const key of ALL_KEYS) {
+          if (state[key] === previous[key]) continue;
+          for (const changed of reads) changed.add(key);
+          save(key, state[key]);
+        }
+      },
+    );
+    const unsubscribeSync = useSyncStore.subscribe((state, previous) => {
+      if (state.remoteVersion > previous.remoteVersion) load();
     });
+    load();
 
     return () => {
       active = false;
-      unsubscribe();
+      unsubscribeSettings();
+      unsubscribeSync();
     };
   }, [progress]);
 }

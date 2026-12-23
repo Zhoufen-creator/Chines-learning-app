@@ -14,11 +14,43 @@ export type SupabaseLoader = () => Promise<
 
 const loadSupabase: SupabaseLoader = () => import('@supabase/supabase-js');
 
+/** A request without a complete answer after this long fails, so a sync cannot hang. */
+export const REQUEST_TIMEOUT_MS = 30_000;
+
+/**
+ * A fetch that aborts after a timeout, also while the body is still being read. supabase-js
+ * reports an aborted request like a failed connection (status 0).
+ */
+export function fetchWithTimeout(
+  timeoutMs: number = REQUEST_TIMEOUT_MS,
+): typeof fetch {
+  return (input, init) => {
+    const controller = new AbortController();
+    const outer = init?.signal;
+    const abortWithOuter = (): void => controller.abort(outer?.reason);
+    if (outer?.aborted) abortWithOuter();
+    outer?.addEventListener('abort', abortWithOuter, { once: true });
+    // Not cleared when the headers arrive, because the body can hang too. Aborting a request
+    // that has finished does nothing.
+    setTimeout(
+      () =>
+        controller.abort(new DOMException('Request timed out', 'TimeoutError')),
+      timeoutMs,
+    );
+    return fetch(input, { ...init, signal: controller.signal });
+  };
+}
+
 function readEnv(): SupabaseEnv {
   return {
     url: import.meta.env.VITE_SUPABASE_URL,
     publishableKey: import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY,
   };
+}
+
+/** Whether both public values are set; when not, no client is ever created. */
+export function isSupabaseConfigured(env: SupabaseEnv = readEnv()): boolean {
+  return Boolean(env.url?.trim() && env.publishableKey?.trim());
 }
 
 /**
@@ -40,6 +72,7 @@ export async function createSupabaseClient(
       detectSessionInUrl: true,
       flowType: 'implicit',
     },
+    global: { fetch: fetchWithTimeout() },
   });
 }
 

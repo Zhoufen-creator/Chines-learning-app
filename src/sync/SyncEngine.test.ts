@@ -458,6 +458,65 @@ describe('triggers', () => {
     expect(await t.store.getOutbox()).toEqual([]);
   });
 
+  it('FR-20: the offline event reports offline at once and cancels a planned retry', async () => {
+    const t = setup();
+    t.remote.failNext(UNREACHABLE);
+    await t.signIn();
+    expect(t.last()).toEqual({ state: 'error', kind: 'unreachable' });
+    const calls = t.remote.calls.length;
+    t.env.online = false;
+    t.events.dispatchEvent(new Event('offline'));
+    expect(t.last()).toEqual({ state: 'offline' });
+    await vi.advanceTimersByTimeAsync(600_000);
+    expect(t.remote.calls).toHaveLength(calls);
+    expect(t.last()).toEqual({ state: 'offline' });
+
+    await t.engine.setUser(null);
+    t.events.dispatchEvent(new Event('offline'));
+    expect(t.last()).toEqual({ state: 'signedOut' });
+  });
+
+  it.each(['fails', 'ends well'])(
+    'stays offline when a run that was active then %s, and online starts the next one',
+    async (outcome) => {
+      const t = setup();
+      const held = gate();
+      t.remote.onCall = async () => {
+        await held.opened;
+        if (outcome === 'fails' && !t.env.online) throw UNREACHABLE;
+      };
+      await t.signIn();
+      expect(t.last()).toEqual({ state: 'syncing' });
+      t.env.online = false;
+      t.events.dispatchEvent(new Event('offline'));
+      expect(t.last()).toEqual({ state: 'offline' });
+      held.open();
+      await vi.advanceTimersByTimeAsync(600_000);
+      expect(t.last()).toEqual({ state: 'offline' });
+      expect(t.statuses.some((status) => status.state === 'error')).toBe(false);
+
+      t.env.online = true;
+      t.events.dispatchEvent(new Event('online'));
+      expect(t.last()).toEqual({ state: 'syncing' });
+      await vi.advanceTimersByTimeAsync(0);
+      expect(t.last()?.state).toBe('synced');
+    },
+  );
+
+  it('coming online while the old run still hangs shows syncing and runs again', async () => {
+    const t = setup();
+    const held = gate();
+    t.remote.onCall = () => held.opened;
+    await t.signIn();
+    t.events.dispatchEvent(new Event('offline'));
+    t.events.dispatchEvent(new Event('online'));
+    expect(t.last()).toEqual({ state: 'syncing' });
+    held.open();
+    await vi.advanceTimersByTimeAsync(0);
+    expect(t.runs()).toBe(2);
+    expect(t.last()?.state).toBe('synced');
+  });
+
   it('a tab that becomes visible starts a sync, a hidden one does not', async () => {
     const t = setup();
     await t.signIn();

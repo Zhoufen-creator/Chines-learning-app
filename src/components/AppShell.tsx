@@ -2,6 +2,7 @@ import type { ReactNode } from 'react';
 import { Link, useLocation } from 'react-router';
 import { usePersistence } from '../data/progress/ProgressContext';
 import { vi } from '../i18n/vi';
+import SyncStatus from './SyncStatus';
 
 interface NavItem {
   label: string;
@@ -64,6 +65,10 @@ export default function AppShell({ children }: { children: ReactNode }) {
           })}
         </ul>
       </nav>
+      {/* Phone: a bar that sticks to the top of the column. Laptop: the foot of the sidebar. */}
+      <div className="sticky top-0 z-20 border-b border-slate-200 bg-white lg:fixed lg:top-auto lg:bottom-0 lg:left-0 lg:w-56 lg:border-t lg:border-r lg:border-b-0 dark:border-slate-700 dark:bg-slate-800">
+        <SyncStatus />
+      </div>
       <main className="flex-1 p-4 pb-[calc(var(--nav-h)+1rem)] lg:ml-56 lg:p-8">
         {persistent ? null : (
           <p

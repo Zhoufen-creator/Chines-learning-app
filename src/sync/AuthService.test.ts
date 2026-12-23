@@ -1,8 +1,10 @@
-import { describe, expect, it, vi } from 'vitest';
+import { createClient } from '@supabase/supabase-js';
+import { beforeEach, describe, expect, it, vi } from 'vitest';
 import {
   SupabaseAuthService,
   UnconfiguredAuthService,
   createAuthService,
+  readLastUser,
   type AuthApi,
 } from './AuthService';
 
@@ -61,6 +63,10 @@ function apiError(
 ) {
   return { name, message: 'x', status, code };
 }
+
+beforeEach(() => {
+  localStorage.clear();
+});
 
 describe('SupabaseAuthService.requestLink', () => {
   it('asks only for existing accounts, redirects to /dang-nhap/xong and resolves to sent', async () => {
@@ -186,6 +192,152 @@ describe('SupabaseAuthService.getUser', () => {
     const broken = fakeAuth();
     broken.mocks.getSession.mockRejectedValueOnce(new Error('storage'));
     await expect(service(broken.api).getUser()).resolves.toBeNull();
+  });
+});
+
+describe('a stored session whose token cannot be renewed (FR-18)', () => {
+  const USER = { id: 'u1', email: 'a@b.vn' };
+  const RETRYABLE = apiError(0, undefined, 'AuthRetryableFetchError');
+  type SessionResult = Awaited<ReturnType<AuthApi['getSession']>>;
+
+  /** Signs in once, then makes getSession answer like auth-js after a failed refresh. */
+  function expired(error: SessionResult['error']) {
+    const fake = fakeAuth();
+    const svc = service(fake.api);
+    const stop = svc.onChange(vi.fn());
+    fake.emit('SIGNED_IN', { user: USER });
+    stop();
+    fake.mocks.getSession.mockImplementation(() =>
+      Promise.resolve({ data: { session: null }, error } as never),
+    );
+    const listener = vi.fn();
+    service(fake.api).onChange(listener);
+    return { fake, svc: service(fake.api), listener };
+  }
+
+  const nextTask = () => new Promise((resolve) => setTimeout(resolve, 5));
+
+  it('keeps the last user while the server cannot be reached', async () => {
+    const { fake, svc, listener } = expired(RETRYABLE);
+    fake.emit('INITIAL_SESSION', null);
+    await nextTask();
+    expect(listener.mock.calls).toEqual([[USER]]);
+    await expect(svc.getUser()).resolves.toEqual(USER);
+    await expect(svc.checkSession('u1')).resolves.toBe('unreachable');
+    expect(readLastUser()).toEqual(USER);
+  });
+
+  it('makes no client call inside the callback', () => {
+    const { fake } = expired(RETRYABLE);
+    fake.emit('INITIAL_SESSION', null);
+    expect(fake.mocks.getSession).not.toHaveBeenCalled();
+  });
+
+  it('forgets the user when the server refuses the refresh', async () => {
+    const { fake, svc, listener } = expired(
+      apiError(400, 'refresh_token_not_found'),
+    );
+    fake.emit('SIGNED_OUT', null);
+    expect(listener).toHaveBeenLastCalledWith(null);
+    expect(readLastUser()).toBeNull();
+    await expect(svc.getUser()).resolves.toBeNull();
+    await expect(svc.checkSession('u1')).resolves.toBe('missing');
+  });
+
+  it('forgets the user when there is no stored session any more', async () => {
+    const { fake, listener } = expired(null);
+    fake.emit('INITIAL_SESSION', null);
+    await nextTask();
+    expect(listener.mock.calls).toEqual([[USER], [null]]);
+    expect(readLastUser()).toBeNull();
+  });
+
+  it('a sign-in during that check wins', async () => {
+    const { fake, listener } = expired(null);
+    fake.emit('INITIAL_SESSION', null);
+    fake.emit('SIGNED_IN', { user: { id: 'u2', email: 'c@d.vn' } });
+    await nextTask();
+    expect(listener).toHaveBeenLastCalledWith({ id: 'u2', email: 'c@d.vn' });
+    expect(readLastUser()?.id).toBe('u2');
+  });
+
+  it('signOut forgets the user although the server cannot be reached', async () => {
+    const { fake, svc } = expired(RETRYABLE);
+    fake.mocks.signOut.mockResolvedValueOnce({ error: RETRYABLE });
+    await svc.signOut();
+    expect(readLastUser()).toBeNull();
+    await expect(svc.getUser()).resolves.toBeNull();
+  });
+
+  it('real auth-js: offline with an expired token keeps the user, a refused refresh does not', async () => {
+    vi.useFakeTimers();
+    vi.spyOn(console, 'warn').mockImplementation(() => undefined);
+    try {
+      let online = false;
+      const client = createClient('http://auth.test', 'sb_publishable_x', {
+        auth: { storageKey: 'session', detectSessionInUrl: false },
+        global: {
+          fetch: () =>
+            online
+              ? Promise.resolve(
+                  Response.json(
+                    { code: 'refresh_token_not_found', message: 'gone' },
+                    { status: 400 },
+                  ),
+                )
+              : Promise.reject(new TypeError('Failed to fetch')),
+        },
+      });
+      localStorage.setItem(
+        'session',
+        JSON.stringify({
+          access_token: 'a.b.c',
+          refresh_token: 'r',
+          token_type: 'bearer',
+          expires_in: 3600,
+          expires_at: Math.floor(Date.now() / 1000) - 60,
+          user: USER,
+        }),
+      );
+      const known = fakeAuth();
+      service(known.api).onChange(vi.fn());
+      known.emit('SIGNED_IN', { user: USER });
+
+      const svc = service(client.auth as AuthApi);
+      const listener = vi.fn();
+      svc.onChange(listener);
+      await vi.advanceTimersByTimeAsync(40_000);
+      expect(listener.mock.calls).toEqual([[USER]]);
+      await expect(svc.checkSession('u1')).resolves.toBe('unreachable');
+
+      online = true;
+      // Longer than the time for which auth-js repeats a failed refresh.
+      await vi.advanceTimersByTimeAsync(90_000);
+      await expect(svc.checkSession('u1')).resolves.toBe('missing');
+      expect(listener).toHaveBeenLastCalledWith(null);
+      expect(readLastUser()).toBeNull();
+      await client.auth.dispose();
+    } finally {
+      vi.useRealTimers();
+      vi.restoreAllMocks();
+    }
+  });
+
+  it('ignores a remembered value that is not a user', () => {
+    expired(null);
+    const key = localStorage.key(0) as string;
+    for (const value of ['{', '1', '{"id":1,"email":"x"}']) {
+      localStorage.setItem(key, value);
+      expect(readLastUser()).toBeNull();
+    }
+  });
+});
+
+describe('SupabaseAuthService.checkSession', () => {
+  it('is ready only for the user of the session', async () => {
+    const svc = service(fakeAuth({ user: { id: 'u1' } }).api);
+    await expect(svc.checkSession('u1')).resolves.toBe('ready');
+    await expect(svc.checkSession('u2')).resolves.toBe('missing');
   });
 });
 
