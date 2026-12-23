@@ -18,13 +18,51 @@ const loadSupabase: SupabaseLoader = () => import('@supabase/supabase-js');
 export const REQUEST_TIMEOUT_MS = 30_000;
 
 /**
+ * Answers to a token refresh that only say the server is paused or busy. auth-js treats these as
+ * final and deletes the stored session, but the owner is still signed in.
+ */
+const BUSY_REFRESH_STATUSES = new Set([408, 429, 540]);
+/** A status that auth-js counts as retryable and keeps the session for. */
+const RETRYABLE_STATUS = 503;
+
+function urlOf(input: Parameters<typeof fetch>[0]): string {
+  if (typeof input === 'string') return input;
+  return input instanceof URL ? input.href : input.url;
+}
+
+function isRefreshRequest(input: Parameters<typeof fetch>[0]): boolean {
+  const url = urlOf(input);
+  return (
+    url.includes('/auth/v1/token') && url.includes('grant_type=refresh_token')
+  );
+}
+
+/**
+ * Turn a busy answer to the refresh request into a retryable one. Only the refresh: the 429 of
+ * the login-link request stays visible, and 400, 401 and 403 still mean a refused session.
+ */
+function keepSessionOnBusy(
+  input: Parameters<typeof fetch>[0],
+  response: Response,
+): Response {
+  if (!BUSY_REFRESH_STATUSES.has(response.status) || !isRefreshRequest(input)) {
+    return response;
+  }
+  return new Response(null, {
+    status: RETRYABLE_STATUS,
+    statusText: `HTTP ${response.status}`,
+    headers: response.headers,
+  });
+}
+
+/**
  * A fetch that aborts after a timeout, also while the body is still being read. supabase-js
  * reports an aborted request like a failed connection (status 0).
  */
 export function fetchWithTimeout(
   timeoutMs: number = REQUEST_TIMEOUT_MS,
 ): typeof fetch {
-  return (input, init) => {
+  return async (input, init) => {
     const controller = new AbortController();
     const outer = init?.signal;
     const abortWithOuter = (): void => controller.abort(outer?.reason);
@@ -37,7 +75,8 @@ export function fetchWithTimeout(
         controller.abort(new DOMException('Request timed out', 'TimeoutError')),
       timeoutMs,
     );
-    return fetch(input, { ...init, signal: controller.signal });
+    const response = await fetch(input, { ...init, signal: controller.signal });
+    return keepSessionOnBusy(input, response);
   };
 }
 

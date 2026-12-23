@@ -1,9 +1,11 @@
 import { createClient } from '@supabase/supabase-js';
-import { beforeEach, describe, expect, it, vi } from 'vitest';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import {
   SupabaseAuthService,
   UnconfiguredAuthService,
+  clearSignOutForNewLogin,
   createAuthService,
+  isSignOutPending,
   readLastUser,
   type AuthApi,
 } from './AuthService';
@@ -366,6 +368,77 @@ describe('SupabaseAuthService.signOut', () => {
       await expect(svc.signOut()).resolves.toBeUndefined();
       await expect(svc.getUser()).resolves.toBeNull();
     }
+  });
+});
+
+describe('a sign-out that a reload interrupts', () => {
+  const USER = { id: 'u1', email: 'a@b.vn' };
+  const nextTask = () => new Promise((resolve) => setTimeout(resolve, 5));
+
+  afterEach(() => {
+    window.history.replaceState(null, '', '/');
+  });
+
+  it('is marked before the sign-out starts, and unmarked when it ended', async () => {
+    const fake = fakeAuth({ user: USER });
+    let finish: () => void = () => undefined;
+    fake.mocks.signOut.mockImplementationOnce(
+      () =>
+        new Promise((resolve) => {
+          finish = () => resolve({ error: null });
+        }),
+    );
+    const ended = service(fake.api).signOut();
+    expect(isSignOutPending()).toBe(true);
+    expect(readLastUser()).toBeNull();
+    finish();
+    await ended;
+    expect(isSignOutPending()).toBe(false);
+  });
+
+  it('after a reload reports no user, finishes the sign-out, and only then clears the marker', async () => {
+    // The first page: the sign-out started, the session is still stored, the page was closed.
+    localStorage.setItem('hoc-tieng-trung:signing-out', '1');
+    const fake = fakeAuth({ user: USER });
+    let finish: () => void = () => undefined;
+    fake.mocks.signOut.mockImplementationOnce(
+      () =>
+        new Promise((resolve) => {
+          finish = () => resolve({ error: null });
+        }),
+    );
+    const listener = vi.fn();
+    const svc = service(fake.api);
+    svc.onChange(listener);
+    fake.emit('INITIAL_SESSION', { user: USER });
+    fake.emit('TOKEN_REFRESHED', { user: USER });
+    await nextTask();
+    await expect(svc.getUser()).resolves.toBeNull();
+    expect(fake.mocks.signOut).toHaveBeenCalledWith({ scope: 'local' });
+    expect(isSignOutPending()).toBe(true);
+    expect(listener.mock.calls.every(([user]) => user === null)).toBe(true);
+    expect(readLastUser()).toBeNull();
+
+    finish();
+    await nextTask();
+    expect(isSignOutPending()).toBe(false);
+    expect(readLastUser()).toBeNull();
+    // Later events are normal again.
+    fake.emit('SIGNED_IN', { user: USER });
+    expect(listener).toHaveBeenLastCalledWith(USER);
+  });
+
+  it('a login link in the URL ends the pending sign-out, so nobody is locked out', () => {
+    localStorage.setItem('hoc-tieng-trung:signing-out', '1');
+    clearSignOutForNewLogin();
+    expect(isSignOutPending()).toBe(true);
+    window.history.replaceState(
+      null,
+      '',
+      '/dang-nhap/xong#access_token=a.b.c&refresh_token=r&type=magiclink',
+    );
+    clearSignOutForNewLogin();
+    expect(isSignOutPending()).toBe(false);
   });
 });
 

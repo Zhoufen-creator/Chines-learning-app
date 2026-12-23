@@ -7,7 +7,7 @@ import { MemoryProgressStore } from '../data/progress/MemoryProgressStore';
 import { ProgressProvider } from '../data/progress/ProgressContext';
 import { DEFAULT_SETTINGS, useSettingsStore } from '../state/settingsStore';
 import { useSyncStore } from '../state/syncStore';
-import { readLastUser } from './AuthService';
+import { isSignOutPending, readLastUser } from './AuthService';
 import { SyncProvider, useSync, type SyncValue } from './SyncContext';
 import { SyncEngine } from './SyncEngine';
 import { resetSupabaseClientForTests } from './supabaseClient';
@@ -467,6 +467,61 @@ describe('signOut', () => {
     );
     expect(await store.getRecord('speed60')).toBeDefined();
     expect(current.user).toEqual(ALICE);
+  });
+
+  it('a reload while a slow sign-out runs does not sign the owner back in, and finishes it', async () => {
+    const fake = fakeClient({ user: ALICE });
+    const first = renderProvider(() => Promise.resolve(fake.client));
+    await settle();
+    // Offline: auth-js retries the refresh for a long time before it removes the session.
+    let finish: () => void = () => undefined;
+    fake.auth.signOut.mockImplementationOnce(
+      () =>
+        new Promise((resolve) => {
+          finish = () => {
+            fake.emit('SIGNED_OUT', null);
+            resolve({ error: null });
+          };
+        }),
+    );
+    let ended: Promise<void> = Promise.resolve();
+    act(() => {
+      ended = current.signOut({ clearLocal: true });
+    });
+    await settle(1000);
+    expect(current.user).toBeNull();
+    expect(isSignOutPending()).toBe(true);
+    first.unmount();
+
+    // The session is still stored, as the slow sign-out has not removed it.
+    const again = renderProvider(
+      () => Promise.resolve(fake.client),
+      first.store,
+    );
+    await settle();
+    expect(current.user).toBeNull();
+    expect(current.status).toEqual({ state: 'signedOut' });
+    expect(fake.auth.signOut).toHaveBeenCalledTimes(2);
+    expect(isSignOutPending()).toBe(false);
+    again.unmount();
+    finish();
+    await act(() => ended);
+    expect(isSignOutPending()).toBe(false);
+  });
+
+  it('a login link at start-up ends an unfinished sign-out, so the new session stays', async () => {
+    localStorage.setItem('hoc-tieng-trung:signing-out', '1');
+    window.history.replaceState(null, '', '/dang-nhap/xong#access_token=a.b.c');
+    try {
+      const fake = fakeClient({ user: ALICE });
+      renderProvider(() => Promise.resolve(fake.client));
+      await settle();
+      expect(isSignOutPending()).toBe(false);
+      expect(fake.auth.signOut).not.toHaveBeenCalled();
+      expect(current.user).toEqual(ALICE);
+    } finally {
+      window.history.replaceState(null, '', '/');
+    }
   });
 
   it('works without a server too', async () => {

@@ -115,6 +115,47 @@ function writeLastUser(user: AuthUser | null): void {
   }
 }
 
+const SIGNING_OUT_KEY = 'hoc-tieng-trung:signing-out';
+
+/**
+ * Whether a sign-out was started and has not ended. Ending it can take long when the server
+ * cannot be reached, and the session stays stored until then, so a reload in between must finish
+ * the sign-out instead of signing the owner back in.
+ */
+export function isSignOutPending(): boolean {
+  try {
+    return localStorage.getItem(SIGNING_OUT_KEY) !== null;
+  } catch {
+    return false;
+  }
+}
+
+function setSignOutPending(pending: boolean): void {
+  try {
+    if (pending) localStorage.setItem(SIGNING_OUT_KEY, '1');
+    else localStorage.removeItem(SIGNING_OUT_KEY);
+  } catch {
+    // Storage is blocked: the sign-out cannot survive a reload.
+  }
+}
+
+/** Whether the URL is the return of a login link (implicit flow puts the tokens in the hash). */
+function hasLoginTokensInUrl(): boolean {
+  try {
+    return /[#&]access_token=/.test(globalThis.location.hash);
+  } catch {
+    return false;
+  }
+}
+
+/**
+ * A new login clears the pending sign-out, so the owner is not locked out. Call it at start-up,
+ * before supabase-js reads and removes the tokens in the URL.
+ */
+export function clearSignOutForNewLogin(): void {
+  if (hasLoginTokensInUrl()) setSignOutPending(false);
+}
+
 function asErrorLike(error: unknown): AuthErrorLike {
   return typeof error === 'object' && error !== null
     ? (error as AuthErrorLike)
@@ -172,7 +213,10 @@ export class SupabaseAuthService implements AuthService {
     let active = true;
     /** Counts events, so a late session check does not undo a newer one. */
     let events = 0;
-    const report = (user: AuthUser | null): void => {
+    /** A sign-out from before a reload is being finished: no event may report a user. */
+    let finishing = isSignOutPending();
+    const report = (reported: AuthUser | null): void => {
+      const user = finishing ? null : reported;
       writeLastUser(user);
       try {
         listener(user);
@@ -186,6 +230,10 @@ export class SupabaseAuthService implements AuthService {
         if (!active) return;
         events += 1;
         const seen = events;
+        if (finishing) {
+          report(null);
+          return;
+        }
         const lastUser = readLastUser();
         // INITIAL_SESSION also has no session when an expired token could not be renewed.
         if (event !== 'INITIAL_SESSION' || session || !lastUser) {
@@ -201,6 +249,14 @@ export class SupabaseAuthService implements AuthService {
         }, 0);
       });
       subscription = result.data.subscription;
+      if (finishing) {
+        // Outside the callback, because the sign-out takes the lock that the callback runs in.
+        setTimeout(() => {
+          void this.signOut().then(() => {
+            finishing = false;
+          });
+        }, 0);
+      }
     } catch {
       // No subscription: the listener is never called.
     }
@@ -231,6 +287,8 @@ export class SupabaseAuthService implements AuthService {
   }
 
   async signOut(): Promise<void> {
+    // Before anything else: a reload during the sign-out must not bring the session back.
+    setSignOutPending(true);
     writeLastUser(null);
     try {
       // Scope local removes the session before the revoke request, so it holds when the network
@@ -241,6 +299,7 @@ export class SupabaseAuthService implements AuthService {
     }
     // A token renewed while signing out may have reported the user once more.
     writeLastUser(null);
+    setSignOutPending(false);
   }
 
   private async readSession(): Promise<{
@@ -248,6 +307,7 @@ export class SupabaseAuthService implements AuthService {
     /** No user could be read, but only because the server could not be reached. */
     transient: boolean;
   }> {
+    if (isSignOutPending()) return { user: null, transient: false };
     try {
       const { data, error } = await this.auth.getSession();
       const user = toUser(data.session);

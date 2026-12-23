@@ -55,6 +55,63 @@ export const vi = {
     retry: 'Thử lại',
     signIn: 'Đăng nhập',
   },
+  account: {
+    section: {
+      title: 'Tài khoản',
+      signedOutIntro:
+        'Bạn chưa đăng nhập. Tiến độ chỉ được lưu trên máy này. Đăng nhập để học tiếp trên thiết bị khác.',
+      signInLink: 'Đăng nhập',
+      signedInAs: 'Đã đăng nhập bằng',
+      signOut: 'Đăng xuất',
+      signingOut: 'Đang đăng xuất…',
+      signOutFailed:
+        'Chưa đăng xuất được vì phần đăng nhập chưa tải xong. Hãy kiểm tra mạng rồi thử lại. Dữ liệu của bạn chưa bị thay đổi.',
+    },
+    signOutDialog: {
+      title: 'Đăng xuất khỏi tài khoản',
+      question: 'Bạn có muốn xoá tiến độ học trên thiết bị này không?',
+      unsynced:
+        'Còn {n} thay đổi chưa được đồng bộ lên tài khoản. Nếu bạn xoá dữ liệu trên máy, những thay đổi này sẽ mất.',
+      keep: 'Giữ dữ liệu trên máy này',
+      delete: 'Xoá dữ liệu trên máy này',
+      cancel: 'Huỷ',
+      working: 'Đang đăng xuất…',
+    },
+    login: {
+      title: 'Đăng nhập',
+      intro:
+        'Nhập email của tài khoản đã được tạo sẵn. Một đường link đăng nhập sẽ được gửi vào email, không cần mật khẩu.',
+      emailLabel: 'Email',
+      submit: 'Gửi link đăng nhập',
+      sending: 'Đang gửi…',
+      invalidEmail: 'Email chưa đúng. Hãy nhập lại, ví dụ ten@example.com.',
+      unconfigured:
+        'Bản này chưa kết nối với máy chủ nên chưa đăng nhập được. Bạn vẫn học bình thường, tiến độ được lưu trên máy này.',
+      signedIn: 'Bạn đã đăng nhập bằng {email}.',
+      settingsLink: 'Mở Cài đặt',
+      results: {
+        sent: 'Đã gửi link đăng nhập. Hãy mở email và bấm vào link. Nếu chưa thấy, hãy kiểm tra cả thư mục thư rác (spam).',
+        'not-allowed':
+          'Email này chưa có tài khoản. Chỉ tài khoản đã được tạo sẵn mới đăng nhập được.',
+        'rate-limited':
+          'Bạn đã yêu cầu link quá nhiều lần. Hãy chờ ít phút rồi thử lại.',
+        unreachable:
+          'Không kết nối được với máy chủ. Hãy kiểm tra mạng rồi thử lại. Máy chủ cũng có thể đang tạm dừng.',
+        failed: 'Chưa gửi được link đăng nhập. Hãy thử lại sau.',
+        unconfigured:
+          'Bản này chưa kết nối với máy chủ nên chưa đăng nhập được.',
+      },
+    },
+    callback: {
+      title: 'Đăng nhập',
+      waiting: 'Đang xác nhận đăng nhập…',
+      success: 'Đăng nhập thành công. Tiến độ sẽ tự đồng bộ giữa các thiết bị.',
+      home: 'Về trang chủ',
+      invalid:
+        'Link đăng nhập đã hết hạn hoặc không hợp lệ. Mỗi link chỉ dùng được một lần. Hãy gửi lại một link mới.',
+      back: 'Quay lại trang đăng nhập',
+    },
+  },
   pages: {
     today: {
       title: 'Hôm nay',

@@ -4,6 +4,8 @@ import SettingsSync from './components/SettingsSync';
 import DictionaryPage from './pages/DictionaryPage';
 import JourneyPage from './pages/JourneyPage';
 import LessonPage from './pages/LessonPage';
+import LoginCallbackPage from './pages/LoginCallbackPage';
+import LoginPage from './pages/LoginPage';
 import ProgressPage from './pages/ProgressPage';
 import ReviewPage from './pages/ReviewPage';
 import SettingsPage from './pages/SettingsPage';
@@ -25,6 +27,8 @@ export default function App() {
         <Route path="/tu-dien" element={<DictionaryPage />} />
         <Route path="/tien-do" element={<ProgressPage />} />
         <Route path="/cai-dat" element={<SettingsPage />} />
+        <Route path="/dang-nhap" element={<LoginPage />} />
+        <Route path="/dang-nhap/xong" element={<LoginCallbackPage />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
     </AppShell>

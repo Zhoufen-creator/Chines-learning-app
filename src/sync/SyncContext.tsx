@@ -17,6 +17,8 @@ import { useSyncStore } from '../state/syncStore';
 import {
   SupabaseAuthService,
   UnconfiguredAuthService,
+  clearSignOutForNewLogin,
+  isSignOutPending,
   readLastUser,
   type AuthService,
   type AuthUser,
@@ -189,7 +191,10 @@ function startConfigured(
 
   // The last user counts as signed in at once: reading the session can take long while the
   // server cannot be reached.
-  applyUser(readLastUser());
+  // A login link starts a new session, so it ends a sign-out that was left unfinished; this has
+  // to happen before supabase-js reads and removes the tokens from the URL.
+  clearSignOutForNewLogin();
+  applyUser(isSignOutPending() ? null : readLastUser());
   tryConnect();
   window.addEventListener('online', tryConnect);
 

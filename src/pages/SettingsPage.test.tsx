@@ -78,12 +78,17 @@ describe('SettingsPage', () => {
     ).toBeInTheDocument();
   });
 
-  it('stacks the preferences, backup and report sections in order', () => {
+  it('stacks the account, preferences, backup and report sections in order', () => {
     renderSettings();
     const headings = screen
       .getAllByRole('heading', { level: 2 })
       .map((h) => h.textContent);
-    expect(headings).toEqual([text.title, backup.title, reports.title]);
+    expect(headings).toEqual([
+      viText.account.section.title,
+      text.title,
+      backup.title,
+      reports.title,
+    ]);
   });
 
   it('FR-13: every control has an accessible label and shows the current value', () => {

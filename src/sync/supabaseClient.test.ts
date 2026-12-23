@@ -131,6 +131,138 @@ describe('request timeout', () => {
   });
 });
 
+describe('answers to the token refresh', () => {
+  const REFRESH =
+    'http://127.0.0.1:54321/auth/v1/token?grant_type=refresh_token';
+  const OTP = 'http://127.0.0.1:54321/auth/v1/otp';
+
+  afterEach(() => {
+    vi.unstubAllGlobals();
+  });
+
+  async function statusOf(url: string, status: number): Promise<number> {
+    vi.stubGlobal(
+      'fetch',
+      vi.fn(() => Promise.resolve(new Response('{}', { status }))),
+    );
+    const response = await fetchWithTimeout()(url, { method: 'POST' });
+    return response.status;
+  }
+
+  it.each([540, 429, 408])(
+    'turns %i on the refresh into a retryable 503, so auth-js keeps the session',
+    async (status) => {
+      expect(await statusOf(REFRESH, status)).toBe(503);
+    },
+  );
+
+  it.each([400, 401, 403, 200, 500, 503])(
+    'leaves %i on the refresh as it is',
+    async (status) => {
+      expect(await statusOf(REFRESH, status)).toBe(status);
+    },
+  );
+
+  it('keeps the 429 of the login-link request, which requestLink reports as rate-limited', async () => {
+    expect(await statusOf(OTP, 429)).toBe(429);
+    expect(await statusOf(OTP, 540)).toBe(540);
+  });
+
+  it.each([540, 429, 408])(
+    'real client: %i on the refresh keeps the stored session and the retry can still work',
+    async (status) => {
+      vi.useFakeTimers();
+      vi.spyOn(console, 'warn').mockImplementation(() => undefined);
+      try {
+        let refreshes = 0;
+        const fetchMock = vi.fn((input: unknown) => {
+          const url = String(input);
+          if (url.includes('grant_type=refresh_token')) {
+            refreshes += 1;
+            return Promise.resolve(
+              Response.json(
+                { code: 'project_paused', message: 'paused' },
+                { status },
+              ),
+            );
+          }
+          return Promise.resolve(Response.json({}, { status: 404 }));
+        });
+        vi.stubGlobal('fetch', fetchMock);
+        const client = await createSupabaseClient({
+          url: 'http://127.0.0.1:54321',
+          publishableKey: 'sb_publishable_x',
+        });
+        if (!client) throw new Error('No client');
+        const key = 'sb-127-auth-token';
+        const stored = JSON.stringify({
+          access_token: 'a.b.c',
+          refresh_token: 'r',
+          token_type: 'bearer',
+          expires_in: 3600,
+          expires_at: Math.floor(Date.now() / 1000) - 60,
+          user: { id: 'u1', email: 'a@b.vn' },
+        });
+        localStorage.setItem(key, stored);
+        await vi.advanceTimersByTimeAsync(120_000);
+        expect(refreshes).toBeGreaterThan(0);
+        expect(localStorage.getItem(key)).toBe(stored);
+        const { error } = await client.auth.getSession();
+        expect(error?.name).toBe('AuthRetryableFetchError');
+        expect(localStorage.getItem(key)).toBe(stored);
+        await client.auth.dispose();
+      } finally {
+        vi.useRealTimers();
+        vi.restoreAllMocks();
+        localStorage.clear();
+      }
+    },
+  );
+
+  it('real client: a refused refresh (400) still removes the session', async () => {
+    vi.useFakeTimers();
+    vi.spyOn(console, 'warn').mockImplementation(() => undefined);
+    try {
+      vi.stubGlobal(
+        'fetch',
+        vi.fn(() =>
+          Promise.resolve(
+            Response.json(
+              { code: 'refresh_token_not_found', message: 'gone' },
+              { status: 400 },
+            ),
+          ),
+        ),
+      );
+      const client = await createSupabaseClient({
+        url: 'http://127.0.0.1:54321',
+        publishableKey: 'sb_publishable_x',
+      });
+      if (!client) throw new Error('No client');
+      const key = 'sb-127-auth-token';
+      localStorage.setItem(
+        key,
+        JSON.stringify({
+          access_token: 'a.b.c',
+          refresh_token: 'r',
+          token_type: 'bearer',
+          expires_in: 3600,
+          expires_at: Math.floor(Date.now() / 1000) - 60,
+          user: { id: 'u1', email: 'a@b.vn' },
+        }),
+      );
+      await vi.advanceTimersByTimeAsync(120_000);
+      await client.auth.getSession();
+      expect(localStorage.getItem(key)).toBeNull();
+      await client.auth.dispose();
+    } finally {
+      vi.useRealTimers();
+      vi.restoreAllMocks();
+      localStorage.clear();
+    }
+  });
+});
+
 describe('getSupabaseClient', () => {
   const env = {
     url: 'http://127.0.0.1:54321',
