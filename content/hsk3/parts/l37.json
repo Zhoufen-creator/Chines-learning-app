@@ -1,0 +1,450 @@
+{
+  "lesson": {
+    "id": "h3-l37",
+    "order": 37,
+    "title": "Tình nguyện vì môi trường",
+    "topic": "Tình nguyện và môi trường",
+    "mapStop": "白鹭湾湿地公园",
+    "dialogueId": "h3-d37",
+    "grammarNotes": [
+      "Mẫu 把……: 先把地上的瓶子和纸拿起来. 把 đưa tân ngữ lên trước động từ, nhấn mạnh việc xử lý vật đó; sau động từ thường có bổ ngữ như 起来, 在这里.",
+      "Mẫu 对……造成……: 对环境造成了很大的危害 (gây tác hại rất lớn cho môi trường). 对 giới thiệu đối tượng chịu tác động, 造成 đi với kết quả không tốt như 危害, 问题.",
+      "Mẫu 不能等……才……: 不能等环境坏了才去管 (không thể đợi môi trường hỏng rồi mới đi lo). 等 + sự việc + 才 + hành động nói việc làm quá muộn."
+    ],
+    "level": 3,
+    "wordIds": [
+      "h3-0001",
+      "h3-0020",
+      "h3-0176",
+      "h3-0186",
+      "h3-0187",
+      "h3-0246",
+      "h3-0306",
+      "h3-0307",
+      "h3-0410",
+      "h3-0541",
+      "h3-0749",
+      "h3-0784",
+      "h3-0794",
+      "h3-0804",
+      "h3-0878",
+      "h3-0885",
+      "h3-0903",
+      "h3-0921",
+      "h3-0922"
+    ]
+  },
+  "words": [
+    {
+      "id": "h3-0001",
+      "hanzi": "爱心",
+      "pinyin": "ài xīn",
+      "tones": [4, 1],
+      "hanViet": "ái tâm",
+      "meaningVi": ["lòng yêu thương", "tấm lòng nhân ái"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "她是一个很有爱心的人。",
+        "pinyin": "Tā shì yī gè hěn yǒu ài xīn de rén.",
+        "vi": "Cô ấy là người rất có lòng yêu thương."
+      },
+      "emoji": "💝",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0020",
+      "hanzi": "保护",
+      "pinyin": "bǎo hù",
+      "tones": [3, 4],
+      "hanViet": "bảo hộ",
+      "meaningVi": ["bảo vệ", "giữ gìn"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "我们要保护地球。",
+        "pinyin": "Wǒ men yào bǎo hù dì qiú.",
+        "vi": "Chúng ta phải bảo vệ Trái Đất."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0176",
+      "hanzi": "发生",
+      "pinyin": "fā shēng",
+      "tones": [1, 1],
+      "hanViet": "phát sinh",
+      "meaningVi": ["xảy ra", "phát sinh"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "昨天路上发生了一件事。",
+        "pinyin": "Zuó tiān lù shàng fā shēng le yī jiàn shì.",
+        "vi": "Hôm qua trên đường đã xảy ra một chuyện."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0186",
+      "hanzi": "防",
+      "pinyin": "fáng",
+      "tones": [2],
+      "hanViet": "phòng",
+      "meaningVi": ["phòng", "đề phòng"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "天气冷了，要多穿衣服，防感冒。",
+        "pinyin": "Tiān qì lěng le, yào duō chuān yī fu, fáng gǎn mào.",
+        "vi": "Trời lạnh rồi, phải mặc thêm áo để phòng cảm."
+      },
+      "mnemonic": "Hay ghép thành 预防, 防止, 防火.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0187",
+      "hanzi": "防止",
+      "pinyin": "fáng zhǐ",
+      "tones": [2, 3],
+      "hanViet": "phòng chỉ",
+      "meaningVi": ["ngăn ngừa", "phòng tránh"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "为了防止生病，他每天跑步。",
+        "pinyin": "Wèi le fáng zhǐ shēng bìng, tā měi tiān pǎo bù.",
+        "vi": "Để phòng tránh bệnh, ngày nào anh ấy cũng chạy bộ."
+      },
+      "mnemonic": "Sau 防止 là việc xấu không muốn xảy ra: 防止生病, 防止出事.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0246",
+      "hanzi": "公共",
+      "pinyin": "gōng gòng",
+      "tones": [1, 4],
+      "hanViet": "công cộng",
+      "meaningVi": ["công cộng"],
+      "pos": "Adj",
+      "level": 3,
+      "example": {
+        "zh": "在公共汽车上，我们要给老人让座。",
+        "pinyin": "Zài gōng gòng qì chē shàng, wǒ men yào gěi lǎo rén ràng zuò.",
+        "vi": "Trên xe buýt, chúng ta phải nhường chỗ cho người già."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0306",
+      "hanzi": "环保",
+      "pinyin": "huán bǎo",
+      "tones": [2, 3],
+      "hanViet": "hoàn bảo",
+      "meaningVi": ["bảo vệ môi trường", "thân thiện môi trường"],
+      "pos": "N/Adj",
+      "level": 3,
+      "example": {
+        "zh": "这个杯子很环保，可以用很多次。",
+        "pinyin": "Zhè ge bēi zi hěn huán bǎo, kě yǐ yòng hěn duō cì.",
+        "vi": "Chiếc cốc này rất thân thiện môi trường, dùng được nhiều lần."
+      },
+      "mnemonic": "Viết tắt của 环境保护.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0307",
+      "hanzi": "环境",
+      "pinyin": "huán jìng",
+      "tones": [2, 4],
+      "hanViet": "hoàn cảnh",
+      "meaningVi": ["môi trường", "hoàn cảnh"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这儿的环境很好，空气也很干净。",
+        "pinyin": "Zhè r de huán jìng hěn hǎo, kōng qì yě hěn gān jìng.",
+        "vi": "Môi trường ở đây rất tốt, không khí cũng sạch."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0410",
+      "hanzi": "开展",
+      "pinyin": "kāi zhǎn",
+      "tones": [1, 3],
+      "hanViet": "khai triển",
+      "meaningVi": ["triển khai", "tổ chức"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "学校下个月要开展一个读书活动。",
+        "pinyin": "Xué xiào xià gè yuè yào kāi zhǎn yī gè dú shū huó dòng.",
+        "vi": "Tháng sau trường sẽ tổ chức một hoạt động đọc sách."
+      },
+      "mnemonic": "Thường đi với 活动, 工作: 开展活动.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0541",
+      "hanzi": "破坏",
+      "pinyin": "pò huài",
+      "tones": [4, 4],
+      "hanViet": "phá hoại",
+      "meaningVi": ["phá hoại", "làm hỏng"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "大风破坏了很多树。",
+        "pinyin": "Dà fēng pò huài le hěn duō shù.",
+        "vi": "Gió lớn đã làm hỏng rất nhiều cây."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0749",
+      "hanzi": "危害",
+      "pinyin": "wēi hài",
+      "tones": [1, 4],
+      "hanViet": "nguy hại",
+      "meaningVi": ["gây hại", "tác hại"],
+      "pos": "V/N",
+      "level": 3,
+      "example": {
+        "zh": "太多的糖对身体有危害。",
+        "pinyin": "Tài duō de táng duì shēn tǐ yǒu wēi hài.",
+        "vi": "Quá nhiều đường có hại cho cơ thể."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0784",
+      "hanzi": "现象",
+      "pinyin": "xiàn xiàng",
+      "tones": [4, 4],
+      "hanViet": "hiện tượng",
+      "meaningVi": ["hiện tượng"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这个现象在冬天很常见。",
+        "pinyin": "Zhè ge xiàn xiàng zài dōng tiān hěn cháng jiàn.",
+        "vi": "Hiện tượng này rất thường gặp vào mùa đông."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0794",
+      "hanzi": "消失",
+      "pinyin": "xiāo shī",
+      "tones": [1, 1],
+      "hanViet": "tiêu thất",
+      "meaningVi": ["biến mất", "mất đi"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "太阳出来以后，天上的星星消失了。",
+        "pinyin": "Tài yáng chū lái yǐ hòu, tiān shàng de xīng xing xiāo shī le.",
+        "vi": "Sau khi mặt trời lên, các ngôi sao trên trời biến mất."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0804",
+      "hanzi": "形成",
+      "pinyin": "xíng chéng",
+      "tones": [2, 2],
+      "hanViet": "hình thành",
+      "meaningVi": ["hình thành", "tạo thành"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "好习惯是一天一天形成的。",
+        "pinyin": "Hǎo xí guàn shì yī tiān yī tiān xíng chéng de.",
+        "vi": "Thói quen tốt được hình thành từng ngày một."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0878",
+      "hanzi": "造成",
+      "pinyin": "zào chéng",
+      "tones": [4, 2],
+      "hanViet": "tạo thành",
+      "meaningVi": ["gây ra", "dẫn đến"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "大雨造成了很多问题。",
+        "pinyin": "Dà yǔ zào chéng le hěn duō wèn tí.",
+        "vi": "Mưa lớn đã gây ra nhiều vấn đề."
+      },
+      "mnemonic": "Thường nói về kết quả không tốt: 造成危害, 造成事故.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0885",
+      "hanzi": "者",
+      "pinyin": "zhě",
+      "tones": [3],
+      "hanViet": "giả",
+      "meaningVi": ["người (hậu tố)"],
+      "pos": "Suffix",
+      "level": 3,
+      "example": {
+        "zh": "他是这本书的作者。",
+        "pinyin": "Tā shì zhè běn shū de zuò zhě.",
+        "vi": "Anh ấy là tác giả của cuốn sách này."
+      },
+      "mnemonic": "Đứng sau động từ hoặc danh từ để chỉ người: 作者, 读者, 志愿者.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0903",
+      "hanzi": "支持",
+      "pinyin": "zhī chí",
+      "tones": [1, 2],
+      "hanViet": "chi trì",
+      "meaningVi": ["ủng hộ", "hỗ trợ"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "谢谢你一直支持我学中文。",
+        "pinyin": "Xiè xie nǐ yī zhí zhī chí wǒ xué Zhōng wén.",
+        "vi": "Cảm ơn bạn luôn ủng hộ mình học tiếng Trung."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0921",
+      "hanzi": "志愿",
+      "pinyin": "zhì yuàn",
+      "tones": [4, 4],
+      "hanViet": "chí nguyện",
+      "meaningVi": ["tình nguyện", "nguyện vọng"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "他在医院做志愿工作。",
+        "pinyin": "Tā zài yī yuàn zuò zhì yuàn gōng zuò.",
+        "vi": "Anh ấy làm công việc tình nguyện ở bệnh viện."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0922",
+      "hanzi": "志愿者",
+      "pinyin": "zhì yuàn zhě",
+      "tones": [4, 4, 3],
+      "hanViet": "chí nguyện giả",
+      "meaningVi": ["tình nguyện viên"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "志愿者们帮老人洗衣服。",
+        "pinyin": "Zhì yuàn zhě men bāng lǎo rén xǐ yī fu.",
+        "vi": "Các tình nguyện viên giúp người già giặt quần áo."
+      },
+      "emoji": "🙋",
+      "reviewed": false
+    }
+  ],
+  "dialogue": {
+    "id": "h3-d37",
+    "episode": 98,
+    "title": "Tình nguyện vì môi trường",
+    "characters": ["minh", "xiaozhou", "he-laoban"],
+    "lines": [
+      {
+        "speaker": "xiaozhou",
+        "zh": "阿明，这里就是白鹭湾湿地公园。今天我们志愿者要在这里开展环保活动。",
+        "pinyin": "Ā Míng, zhè lǐ jiù shì Bái lù wān shī dì gōng yuán. Jīn tiān wǒ men zhì yuàn zhě yào zài zhè lǐ kāi zhǎn huán bǎo huó dòng.",
+        "vi": "A Minh, đây chính là công viên đất ngập nước Bạch Lộ Loan. Hôm nay các tình nguyện viên chúng ta sẽ tổ chức hoạt động bảo vệ môi trường ở đây."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我第一次当志愿者，要先做什么？",
+        "pinyin": "Wǒ dì yī cì dāng zhì yuàn zhě, yào xiān zuò shén me?",
+        "vi": "Mình lần đầu làm tình nguyện viên, phải làm gì trước?"
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "先把地上的瓶子和纸拿起来。这是公共的地方，每个人都要保护它。",
+        "pinyin": "Xiān bǎ dì shàng de píng zi hé zhǐ ná qǐ lái. Zhè shì gōng gòng de dì fang, měi gè rén dōu yào bǎo hù tā.",
+        "vi": "Trước hết nhặt chai và giấy trên đất lên. Đây là nơi công cộng, ai cũng phải bảo vệ nó."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "小周，阿明，你们好！我也来支持你们的活动。",
+        "pinyin": "Xiǎo Zhōu, Ā Míng, nǐ men hǎo! Wǒ yě lái zhī chí nǐ men de huó dòng.",
+        "vi": "Tiểu Chu, A Minh, chào các cháu! Chú cũng đến ủng hộ hoạt động của các cháu."
+      },
+      {
+        "speaker": "minh",
+        "zh": "何老板，您也来了！您的店就在这儿旁边吧？",
+        "pinyin": "Hé lǎo bǎn, nín yě lái le! Nín de diàn jiù zài zhè r páng biān ba?",
+        "vi": "Ông chủ Hà, ông cũng đến ạ! Quán của ông ở ngay cạnh đây phải không?"
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "对，我在这儿住了几十年。以前这里有很多鸟，后来鸟慢慢消失了。",
+        "pinyin": "Duì, wǒ zài zhè r zhù le jǐ shí nián. Yǐ qián zhè lǐ yǒu hěn duō niǎo, hòu lái niǎo màn màn xiāo shī le.",
+        "vi": "Ừ, chú sống ở đây mấy chục năm rồi. Trước kia nơi này có rất nhiều chim, sau đó chim dần dần biến mất."
+      },
+      {
+        "speaker": "minh",
+        "zh": "为什么会这样？",
+        "pinyin": "Wèi shén me huì zhè yàng?",
+        "vi": "Vì sao lại như vậy ạ?"
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "来玩儿的人多了，有的人不注意，把吃的东西和瓶子留在水边，破坏了鸟的家，也对环境造成了很大的危害。",
+        "pinyin": "Lái wánr de rén duō le, yǒu de rén bù zhù yì, bǎ chī de dōng xi hé píng zi liú zài shuǐ biān, pò huài le niǎo de jiā, yě duì huán jìng zào chéng le hěn dà de wēi hài.",
+        "vi": "Người đến chơi đông hơn, có người không chú ý, để đồ ăn và chai lọ lại bên nước, phá hỏng nhà của chim, cũng gây tác hại rất lớn cho môi trường."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "这样的现象不是一天形成的，很多公园都发生过。所以我们要做志愿者，防止它再发生。",
+        "pinyin": "Zhè yàng de xiàn xiàng bù shì yī tiān xíng chéng de, hěn duō gōng yuán dōu fā shēng guo. Suǒ yǐ wǒ men yào zuò zhì yuàn zhě, fáng zhǐ tā zài fā shēng.",
+        "vi": "Hiện tượng như vậy không phải hình thành trong một ngày, nhiều công viên đều từng xảy ra. Vì thế chúng ta làm tình nguyện viên để ngăn nó xảy ra lần nữa."
+      },
+      {
+        "speaker": "minh",
+        "zh": "光拿瓶子够吗？",
+        "pinyin": "Guāng ná píng zi gòu ma?",
+        "vi": "Chỉ nhặt chai thôi có đủ không?"
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "不够。做环保要靠防，不能等环境坏了才去管。",
+        "pinyin": "Bù gòu. Zuò huán bǎo yào kào fáng, bù néng děng huán jìng huài le cái qù guǎn.",
+        "vi": "Không đủ. Làm bảo vệ môi trường phải dựa vào phòng ngừa, không thể đợi môi trường hỏng rồi mới đi lo."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "对，我们还要给来玩儿的人发介绍，告诉他们怎么保护这里。有一点爱心，就是环保的开始。",
+        "pinyin": "Duì, wǒ men hái yào gěi lái wánr de rén fā jiè shào, gào su tā men zěn me bǎo hù zhè lǐ. Yǒu yī diǎn ài xīn, jiù shì huán bǎo de kāi shǐ.",
+        "vi": "Đúng, chúng ta còn phát tờ giới thiệu cho người đến chơi, nói họ cách bảo vệ nơi này. Có chút lòng yêu thương chính là khởi đầu của bảo vệ môi trường."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "你看，那边有几个孩子也在帮忙，他们都很有爱心。",
+        "pinyin": "Nǐ kàn, nà biān yǒu jǐ gè hái zi yě zài bāng máng, tā men dōu hěn yǒu ài xīn.",
+        "vi": "Cháu xem, bên kia có mấy đứa trẻ cũng đang giúp, các em đều rất có lòng yêu thương."
+      },
+      {
+        "speaker": "minh",
+        "zh": "今天我认识了很多新朋友，大家为了一件事一起做，感觉特别好。",
+        "pinyin": "Jīn tiān wǒ rèn shi le hěn duō xīn péng you, dà jiā wèi le yī jiàn shì yī qǐ zuò, gǎn jué tè bié hǎo.",
+        "vi": "Hôm nay mình quen được nhiều bạn mới, mọi người cùng làm vì một việc, cảm giác đặc biệt tốt."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "对，一起做事，人和人就更近了。下个月我的店也要开展一个环保活动，你们来吧。",
+        "pinyin": "Duì, yī qǐ zuò shì, rén hé rén jiù gèng jìn le. Xià gè yuè wǒ de diàn yě yào kāi zhǎn yī gè huán bǎo huó dòng, nǐ men lái ba.",
+        "vi": "Đúng, cùng làm việc thì người với người gần nhau hơn. Tháng sau quán của chú cũng tổ chức một hoạt động bảo vệ môi trường, các cháu đến nhé."
+      }
+    ],
+    "properNouns": ["白鹭湾湿地公园", "阿明", "小周", "何老板"]
+  }
+}

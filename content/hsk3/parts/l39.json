@@ -1,0 +1,412 @@
+{
+  "lesson": {
+    "id": "h3-l39",
+    "order": 39,
+    "title": "Một ngày ở làng quê",
+    "topic": "Làng quê và nông nghiệp",
+    "mapStop": "崇州道明竹艺村",
+    "dialogueId": "h3-d39",
+    "grammarNotes": [
+      "Mẫu 往往: 农民往往天一亮就下地 (nông dân thường trời vừa sáng đã ra đồng). 往往 nói về thói quen hay quy luật hay lặp lại, đứng trước động từ, không dùng cho việc sẽ xảy ra trong tương lai.",
+      "Số ước chừng với 大约, 左右, 将近: 两个月左右 (khoảng hai tháng), 大约要四个月 (khoảng bốn tháng), 将近七十岁 (gần bảy mươi tuổi). 左右 đứng sau số lượng, còn 大约 và 将近 đứng trước.",
+      "Mẫu 虽然……但是……: 虽然不太漂亮，但是这是我自己做的 (tuy không đẹp lắm nhưng là do mình tự làm). Hai vế đối lập, 但是 mở vế sau."
+    ],
+    "level": 3,
+    "wordIds": [
+      "h3-0120",
+      "h3-0129",
+      "h3-0310",
+      "h3-0348",
+      "h3-0497",
+      "h3-0516",
+      "h3-0517",
+      "h3-0518",
+      "h3-0634",
+      "h3-0672",
+      "h3-0730",
+      "h3-0748",
+      "h3-0890",
+      "h3-0895",
+      "h3-0931",
+      "h3-0932",
+      "h3-0970"
+    ]
+  },
+  "words": [
+    {
+      "id": "h3-0120",
+      "hanzi": "村",
+      "pinyin": "cūn",
+      "tones": [1],
+      "hanViet": "thôn",
+      "meaningVi": ["làng", "thôn"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "我奶奶住在山里的一个小村。",
+        "pinyin": "Wǒ nǎi nai zhù zài shān lǐ de yī gè xiǎo cūn.",
+        "vi": "Bà nội mình sống ở một ngôi làng nhỏ trong núi."
+      },
+      "mnemonic": "Bộ mộc 木 bên trái: làng nhiều cây.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0129",
+      "hanzi": "大约",
+      "pinyin": "dà yuē",
+      "tones": [4, 1],
+      "hanViet": "đại ước",
+      "meaningVi": ["khoảng", "ước chừng"],
+      "pos": "Adv",
+      "level": 3,
+      "example": {
+        "zh": "从这儿到车站大约要走十分钟。",
+        "pinyin": "Cóng zhè r dào chē zhàn dà yuē yào zǒu shí fēn zhōng.",
+        "vi": "Từ đây đến bến xe phải đi khoảng mười phút."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0310",
+      "hanzi": "活",
+      "pinyin": "huó",
+      "tones": [2],
+      "hanViet": "hoạt",
+      "meaningVi": ["sống", "sinh động"],
+      "pos": "Adj/V",
+      "level": 3,
+      "example": {
+        "zh": "这条鱼还活着。",
+        "pinyin": "Zhè tiáo yú hái huó zhe.",
+        "vi": "Con cá này vẫn còn sống."
+      },
+      "mnemonic": "Bên trái là nước 氵, bên phải 舌: có nước thì mới sống được.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0348",
+      "hanzi": "将近",
+      "pinyin": "jiāng jìn",
+      "tones": [1, 4],
+      "hanViet": "tương cận",
+      "meaningVi": ["gần", "xấp xỉ"],
+      "pos": "Adv",
+      "level": 3,
+      "example": {
+        "zh": "我等了他将近一个小时。",
+        "pinyin": "Wǒ děng le tā jiāng jìn yī gè xiǎo shí.",
+        "vi": "Mình đã đợi anh ấy gần một tiếng."
+      },
+      "mnemonic": "Nói số lượng chưa đến hẳn: 将近一百, 将近三年.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0497",
+      "hanzi": "木头",
+      "pinyin": "mù tou",
+      "tones": [4, 0],
+      "hanViet": "mộc đầu",
+      "meaningVi": ["gỗ"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这张桌子是用木头做的。",
+        "pinyin": "Zhè zhāng zhuō zi shì yòng mù tou zuò de.",
+        "vi": "Chiếc bàn này làm bằng gỗ."
+      },
+      "emoji": "🪵",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0516",
+      "hanzi": "农村",
+      "pinyin": "nóng cūn",
+      "tones": [2, 1],
+      "hanViet": "nông thôn",
+      "meaningVi": ["nông thôn"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "他在农村长大。",
+        "pinyin": "Tā zài nóng cūn zhǎng dà.",
+        "vi": "Anh ấy lớn lên ở nông thôn."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0517",
+      "hanzi": "农民",
+      "pinyin": "nóng mín",
+      "tones": [2, 2],
+      "hanViet": "nông dân",
+      "meaningVi": ["nông dân"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "农民在地里种菜。",
+        "pinyin": "Nóng mín zài dì lǐ zhòng cài.",
+        "vi": "Nông dân trồng rau trên đồng."
+      },
+      "emoji": "🧑‍🌾",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0518",
+      "hanzi": "农业",
+      "pinyin": "nóng yè",
+      "tones": [2, 4],
+      "hanViet": "nông nghiệp",
+      "meaningVi": ["nông nghiệp"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这个地区的农业很发达。",
+        "pinyin": "Zhè ge dì qū de nóng yè hěn fā dá.",
+        "vi": "Nông nghiệp của vùng này rất phát triển."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0634",
+      "hanzi": "生长",
+      "pinyin": "shēng zhǎng",
+      "tones": [1, 3],
+      "hanViet": "sinh trưởng",
+      "meaningVi": ["mọc", "sinh trưởng"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "这种树在南方生长得很快。",
+        "pinyin": "Zhè zhǒng shù zài nán fāng shēng zhǎng de hěn kuài.",
+        "vi": "Loại cây này mọc rất nhanh ở miền Nam."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0672",
+      "hanzi": "手指",
+      "pinyin": "shǒu zhǐ",
+      "tones": [3, 3],
+      "hanViet": "thủ chỉ",
+      "meaningVi": ["ngón tay"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "我的手指受伤了，不能写字。",
+        "pinyin": "Wǒ de shǒu zhǐ shòu shāng le, bù néng xiě zì.",
+        "vi": "Ngón tay mình bị thương, không viết chữ được."
+      },
+      "emoji": "☝️",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0730",
+      "hanzi": "土",
+      "pinyin": "tǔ",
+      "tones": [3],
+      "hanViet": "thổ",
+      "meaningVi": ["đất", "bụi đất"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "孩子的鞋上都是土。",
+        "pinyin": "Hái zi de xié shàng dōu shì tǔ.",
+        "vi": "Trên giày của đứa trẻ toàn là đất."
+      },
+      "mnemonic": "Hình cây nhú lên từ mặt đất.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0748",
+      "hanzi": "往往",
+      "pinyin": "wǎng wǎng",
+      "tones": [3, 3],
+      "hanViet": "vãng vãng",
+      "meaningVi": ["thường thường", "hay"],
+      "pos": "Adv",
+      "level": 3,
+      "example": {
+        "zh": "周末他往往在家看书。",
+        "pinyin": "Zhōu mò tā wǎng wǎng zài jiā kàn shū.",
+        "vi": "Cuối tuần anh ấy thường ở nhà đọc sách."
+      },
+      "mnemonic": "Chỉ thói quen đã xảy ra nhiều lần, không dùng với tương lai.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0890",
+      "hanzi": "整个",
+      "pinyin": "zhěng gè",
+      "tones": [3, 4],
+      "hanViet": "chỉnh cá",
+      "meaningVi": ["cả", "toàn bộ"],
+      "pos": "Adj",
+      "level": 3,
+      "example": {
+        "zh": "整个下午他都在睡觉。",
+        "pinyin": "Zhěng gè xià wǔ tā dōu zài shuì jiào.",
+        "vi": "Cả buổi chiều anh ấy đều ngủ."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0895",
+      "hanzi": "整整",
+      "pinyin": "zhěng zhěng",
+      "tones": [3, 3],
+      "hanViet": "chỉnh chỉnh",
+      "meaningVi": ["tròn", "đủ"],
+      "pos": "Adv",
+      "level": 3,
+      "example": {
+        "zh": "我整整等了三个小时。",
+        "pinyin": "Wǒ zhěng zhěng děng le sān gè xiǎo shí.",
+        "vi": "Mình đã đợi tròn ba tiếng."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0931",
+      "hanzi": "种",
+      "pinyin": "zhǒng",
+      "tones": [3],
+      "hanViet": "chủng",
+      "meaningVi": ["loại", "thứ"],
+      "pos": "M",
+      "level": 3,
+      "example": {
+        "zh": "这里有三种茶，你想喝哪一种？",
+        "pinyin": "Zhè lǐ yǒu sān zhǒng chá, nǐ xiǎng hē nǎ yī zhǒng?",
+        "vi": "Ở đây có ba loại trà, bạn muốn uống loại nào?"
+      },
+      "mnemonic": "Còn đọc zhòng với nghĩa \"trồng\": 种菜.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0932",
+      "hanzi": "种子",
+      "pinyin": "zhǒng zi",
+      "tones": [3, 0],
+      "hanViet": "chủng tử",
+      "meaningVi": ["hạt giống"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "我们把种子放进土里。",
+        "pinyin": "Wǒ men bǎ zhǒng zi fàng jìn tǔ lǐ.",
+        "vi": "Chúng mình cho hạt giống vào đất."
+      },
+      "emoji": "🌱",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0970",
+      "hanzi": "左右",
+      "pinyin": "zuǒ yòu",
+      "tones": [3, 4],
+      "hanViet": "tả hữu",
+      "meaningVi": ["khoảng", "trên dưới"],
+      "pos": "N/V",
+      "level": 3,
+      "example": {
+        "zh": "他今年三十岁左右。",
+        "pinyin": "Tā jīn nián sān shí suì zuǒ yòu.",
+        "vi": "Năm nay anh ấy khoảng ba mươi tuổi."
+      },
+      "reviewed": false
+    }
+  ],
+  "dialogue": {
+    "id": "h3-d39",
+    "episode": 100,
+    "title": "Một ngày ở làng quê",
+    "characters": ["minh", "xiaozhou"],
+    "lines": [
+      {
+        "speaker": "xiaozhou",
+        "zh": "阿明，到了！这里就是崇州道明竹艺村，是离成都不远的一个农村。",
+        "pinyin": "Ā Míng, dào le! Zhè lǐ jiù shì Chóng zhōu Dào míng zhú yì cūn, shì lí Chéng dū bù yuǎn de yī gè nóng cūn.",
+        "vi": "A Minh, đến rồi! Đây là làng nghề tre Đạo Minh ở Sùng Châu, một vùng nông thôn cách Thành Đô không xa."
+      },
+      {
+        "speaker": "minh",
+        "zh": "空气真好！整个村子都很安静，和城市完全不一样。",
+        "pinyin": "Kōng qì zhēn hǎo! Zhěng gè cūn zi dōu hěn ān jìng, hé chéng shì wán quán bù yī yàng.",
+        "vi": "Không khí thật tốt! Cả làng đều yên tĩnh, hoàn toàn khác thành phố."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "这里的农民往往天一亮就下地干活儿，一直忙到很晚。",
+        "pinyin": "Zhè lǐ de nóng mín wǎng wǎng tiān yī liàng jiù xià dì gàn huór, yī zhí máng dào hěn wǎn.",
+        "vi": "Nông dân ở đây thường trời vừa sáng đã ra đồng làm việc, bận rộn đến rất khuya."
+      },
+      {
+        "speaker": "minh",
+        "zh": "地里的菜看起来真好吃。那些菜长得这么快吗？",
+        "pinyin": "Dì lǐ de cài kàn qǐ lái zhēn hǎo chī. Nà xiē cài zhǎng de zhè me kuài ma?",
+        "vi": "Rau trên ruộng nhìn ngon thật. Những loại rau đó lớn nhanh vậy sao?"
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "这种菜长得很快，两个月左右就能吃。那种慢一点儿，大约要四个月。",
+        "pinyin": "Zhè zhǒng cài zhǎng de hěn kuài, liǎng gè yuè zuǒ yòu jiù néng chī. Nà zhǒng màn yī diǎnr, dà yuē yào sì gè yuè.",
+        "vi": "Loại rau này lớn rất nhanh, khoảng hai tháng là ăn được. Loại kia chậm hơn một chút, khoảng bốn tháng."
+      },
+      {
+        "speaker": "minh",
+        "zh": "把种子放进土里，它们就会生长吗？",
+        "pinyin": "Bǎ zhǒng zi fàng jìn tǔ lǐ, tā men jiù huì shēng zhǎng ma?",
+        "vi": "Cho hạt giống vào đất là chúng sẽ lớn lên sao?"
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "对，还要有水和阳光。农业就是这样，要等，不能急。",
+        "pinyin": "Duì, hái yào yǒu shuǐ hé yáng guāng. Nóng yè jiù shì zhè yàng, yào děng, bù néng jí.",
+        "vi": "Đúng, còn cần nước và ánh nắng. Nông nghiệp là như vậy, phải đợi, không thể vội."
+      },
+      {
+        "speaker": "minh",
+        "zh": "那位老农民今年将近七十岁了吧？",
+        "pinyin": "Nà wèi lǎo nóng mín jīn nián jiāng jìn qī shí suì le ba?",
+        "vi": "Bác nông dân kia năm nay gần bảy mươi tuổi rồi nhỉ?"
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "对，他活得很健康，每天还自己去地里工作。来，我们也去做一个小东西。村里的人还会用木头做很多东西。你看，手指要这样放，慢一点儿。",
+        "pinyin": "Duì, tā huó de hěn jiàn kāng, měi tiān hái zì jǐ qù dì lǐ gōng zuò. Lái, wǒ men yě qù zuò yī gè xiǎo dōng xi. Cūn lǐ de rén hái huì yòng mù tou zuò hěn duō dōng xi. Nǐ kàn, shǒu zhǐ yào zhè yàng fàng, màn yī diǎnr.",
+        "vi": "Đúng, bác sống rất khỏe mạnh, mỗi ngày vẫn tự ra đồng làm việc. Nào, chúng mình cũng đi làm một món đồ nhỏ. Người trong làng còn dùng gỗ làm nhiều thứ. Bạn xem, ngón tay phải đặt thế này, chậm một chút."
+      },
+      {
+        "speaker": "minh",
+        "zh": "啊，我的手指好疼！太难了。",
+        "pinyin": "A, wǒ de shǒu zhǐ hǎo téng! Tài nán le.",
+        "vi": "Á, ngón tay mình đau quá! Khó quá."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "刚开始都这样。你已经做了整整一个小时了，真不错。",
+        "pinyin": "Gāng kāi shǐ dōu zhè yàng. Nǐ yǐ jīng zuò le zhěng zhěng yī gè xiǎo shí le, zhēn bú cuò.",
+        "vi": "Lúc mới bắt đầu ai cũng vậy. Bạn đã làm tròn một tiếng rồi, giỏi thật."
+      },
+      {
+        "speaker": "minh",
+        "zh": "做好了！虽然不太漂亮，但是这是我自己做的。",
+        "pinyin": "Zuò hǎo le! Suī rán bù tài piào liang, dàn shì zhè shì wǒ zì jǐ zuò de.",
+        "vi": "Làm xong rồi! Tuy không đẹp lắm, nhưng là do mình tự làm."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "农村的生活和城市很不一样，对吧？",
+        "pinyin": "Nóng cūn de shēng huó hé chéng shì hěn bù yī yàng, duì ba?",
+        "vi": "Cuộc sống nông thôn khác thành phố nhiều, đúng không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "对，城市快，农村慢。可是这里的人也很开心，我觉得很有意思。",
+        "pinyin": "Duì, chéng shì kuài, nóng cūn màn. Kě shì zhè lǐ de rén yě hěn kāi xīn, wǒ jué de hěn yǒu yì si.",
+        "vi": "Đúng, thành phố nhanh, nông thôn chậm. Nhưng người ở đây cũng rất vui, mình thấy rất thú vị."
+      }
+    ],
+    "properNouns": ["崇州道明竹艺村", "成都", "阿明"]
+  }
+}

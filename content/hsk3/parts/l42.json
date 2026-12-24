@@ -1,0 +1,501 @@
+{
+  "lesson": {
+    "id": "h3-l42",
+    "order": 42,
+    "title": "Quy định nơi công cộng",
+    "topic": "Quy định và đời sống xã hội",
+    "mapStop": "成都图书馆",
+    "dialogueId": "h3-d42",
+    "grammarNotes": [
+      "Mẫu 按照……: 按照规定，办卡要带护照 (theo quy định, làm thẻ phải mang hộ chiếu). 按照 + danh từ chỉ quy tắc, kế hoạch hay yêu cầu, rồi mới đến hành động.",
+      "Mẫu 比如……: 比如不能大声说话 (ví dụ như không được nói to). 比如 đứng đầu vế đưa ví dụ, sau đó thường liệt kê một hoặc hai điều.",
+      "Mẫu 是……的 nhấn mạnh mục đích: 是给外国人讲规定的 (là để nói về quy định cho người nước ngoài). Giữa 是 và 的 là thành phần muốn nhấn mạnh, như người nghe, thời gian, nơi chốn."
+    ],
+    "level": 3,
+    "wordIds": [
+      "h3-0005",
+      "h3-0067",
+      "h3-0069",
+      "h3-0081",
+      "h3-0245",
+      "h3-0247",
+      "h3-0248",
+      "h3-0249",
+      "h3-0272",
+      "h3-0273",
+      "h3-0287",
+      "h3-0533",
+      "h3-0590",
+      "h3-0621",
+      "h3-0622",
+      "h3-0646",
+      "h3-0682",
+      "h3-0745",
+      "h3-0846",
+      "h3-0923",
+      "h3-0924",
+      "h3-0933"
+    ]
+  },
+  "words": [
+    {
+      "id": "h3-0005",
+      "hanzi": "按照",
+      "pinyin": "àn zhào",
+      "tones": [4, 4],
+      "hanViet": "án chiếu",
+      "meaningVi": ["theo", "dựa theo"],
+      "pos": "Prep",
+      "level": 3,
+      "example": {
+        "zh": "请按照老师说的做。",
+        "pinyin": "Qǐng àn zhào lǎo shī shuō de zuò.",
+        "vi": "Xin hãy làm theo lời thầy giáo nói."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0067",
+      "hanzi": "部",
+      "pinyin": "bù",
+      "tones": [4],
+      "hanViet": "bộ",
+      "meaningVi": ["bộ (lượng từ)", "bộ phận"],
+      "pos": "N/M",
+      "level": 3,
+      "example": {
+        "zh": "我昨天看了一部好电影。",
+        "pinyin": "Wǒ zuó tiān kàn le yī bù hǎo diàn yǐng.",
+        "vi": "Hôm qua mình xem một bộ phim hay."
+      },
+      "mnemonic": "Lượng từ cho phim, sách lớn: 一部电影. Cũng là bộ phận: 部门.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0069",
+      "hanzi": "部长",
+      "pinyin": "bù zhǎng",
+      "tones": [4, 3],
+      "hanViet": "bộ trưởng",
+      "meaningVi": ["bộ trưởng", "trưởng ban"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "部长明天要来我们公司。",
+        "pinyin": "Bù zhǎng míng tiān yào lái wǒ men gōng sī.",
+        "vi": "Ngày mai bộ trưởng sẽ đến công ty chúng ta."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0081",
+      "hanzi": "场所",
+      "pinyin": "chǎng suǒ",
+      "tones": [3, 3],
+      "hanViet": "trường sở",
+      "meaningVi": ["nơi", "địa điểm"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "图书馆是学习的好场所。",
+        "pinyin": "Tú shū guǎn shì xué xí de hǎo chǎng suǒ.",
+        "vi": "Thư viện là nơi học tập tốt."
+      },
+      "mnemonic": "Hay gặp trong 公共场所 (nơi công cộng).",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0245",
+      "hanzi": "公布",
+      "pinyin": "gōng bù",
+      "tones": [1, 4],
+      "hanViet": "công bố",
+      "meaningVi": ["công bố", "thông báo"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "学校公布了考试成绩。",
+        "pinyin": "Xué xiào gōng bù le kǎo shì chéng jì.",
+        "vi": "Nhà trường đã công bố điểm thi."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0247",
+      "hanzi": "公开",
+      "pinyin": "gōng kāi",
+      "tones": [1, 1],
+      "hanViet": "công khai",
+      "meaningVi": ["công khai"],
+      "pos": "Adj/V",
+      "level": 3,
+      "example": {
+        "zh": "老师把成绩公开了。",
+        "pinyin": "Lǎo shī bǎ chéng jì gōng kāi le.",
+        "vi": "Thầy giáo đã công khai điểm số."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0248",
+      "hanzi": "公民",
+      "pinyin": "gōng mín",
+      "tones": [1, 2],
+      "hanViet": "công dân",
+      "meaningVi": ["công dân"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "公民都应当按照规定做事。",
+        "pinyin": "Gōng mín dōu yīng dāng àn zhào guī dìng zuò shì.",
+        "vi": "Công dân đều phải làm việc theo quy định."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0249",
+      "hanzi": "公务员",
+      "pinyin": "gōng wù yuán",
+      "tones": [1, 4, 2],
+      "hanViet": "công vụ viên",
+      "meaningVi": ["công chức", "viên chức nhà nước"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "她是一名公务员，每天九点上班。",
+        "pinyin": "Tā shì yī míng gōng wù yuán, měi tiān jiǔ diǎn shàng bān.",
+        "vi": "Cô ấy là công chức, mỗi ngày chín giờ đi làm."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0272",
+      "hanzi": "规定",
+      "pinyin": "guī dìng",
+      "tones": [1, 4],
+      "hanViet": "quy định",
+      "meaningVi": ["quy định"],
+      "pos": "V/N",
+      "level": 3,
+      "example": {
+        "zh": "学校规定不能带手机进教室。",
+        "pinyin": "Xué xiào guī dìng bù néng dài shǒu jī jìn jiào shì.",
+        "vi": "Nhà trường quy định không được mang điện thoại vào lớp."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0273",
+      "hanzi": "规范",
+      "pinyin": "guī fàn",
+      "tones": [1, 4],
+      "hanViet": "quy phạm",
+      "meaningVi": ["chuẩn mực", "quy phạm"],
+      "pos": "Adj/N/V",
+      "level": 3,
+      "example": {
+        "zh": "你的字写得很规范。",
+        "pinyin": "Nǐ de zì xiě de hěn guī fàn.",
+        "vi": "Chữ của bạn viết rất chuẩn."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0287",
+      "hanzi": "合法",
+      "pinyin": "hé fǎ",
+      "tones": [2, 3],
+      "hanViet": "hợp pháp",
+      "meaningVi": ["hợp pháp"],
+      "pos": "Adj",
+      "level": 3,
+      "example": {
+        "zh": "这样做是合法的。",
+        "pinyin": "Zhè yàng zuò shì hé fǎ de.",
+        "vi": "Làm như vậy là hợp pháp."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0533",
+      "hanzi": "批准",
+      "pinyin": "pī zhǔn",
+      "tones": [1, 3],
+      "hanViet": "phê chuẩn",
+      "meaningVi": ["phê chuẩn", "cho phép"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "老师批准了我的请假。",
+        "pinyin": "Lǎo shī pī zhǔn le wǒ de qǐng jià.",
+        "vi": "Thầy giáo đã đồng ý cho mình xin nghỉ."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0590",
+      "hanzi": "人民",
+      "pinyin": "rén mín",
+      "tones": [2, 2],
+      "hanViet": "nhân dân",
+      "meaningVi": ["nhân dân"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "中国人民很热情。",
+        "pinyin": "Zhōng guó rén mín hěn rè qíng.",
+        "vi": "Nhân dân Trung Quốc rất nhiệt tình."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0621",
+      "hanzi": "设立",
+      "pinyin": "shè lì",
+      "tones": [4, 4],
+      "hanViet": "thiết lập",
+      "meaningVi": ["thành lập", "lập ra"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "公司设立了一个新部门。",
+        "pinyin": "Gōng sī shè lì le yī gè xīn bù mén.",
+        "vi": "Công ty đã lập ra một bộ phận mới."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0622",
+      "hanzi": "社会",
+      "pinyin": "shè huì",
+      "tones": [4, 4],
+      "hanViet": "xã hội",
+      "meaningVi": ["xã hội"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "社会在不断发展。",
+        "pinyin": "Shè huì zài bù duàn fā zhǎn.",
+        "vi": "Xã hội không ngừng phát triển."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0646",
+      "hanzi": "实行",
+      "pinyin": "shí xíng",
+      "tones": [2, 2],
+      "hanViet": "thực hành",
+      "meaningVi": ["thực hiện", "áp dụng"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "学校从下周开始实行新的上课时间。",
+        "pinyin": "Xué xiào cóng xià zhōu kāi shǐ shí xíng xīn de shàng kè shí jiān.",
+        "vi": "Từ tuần sau trường bắt đầu áp dụng giờ học mới."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0682",
+      "hanzi": "属于",
+      "pinyin": "shǔ yú",
+      "tones": [3, 2],
+      "hanViet": "thuộc vu",
+      "meaningVi": ["thuộc về"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "这本书属于图书馆。",
+        "pinyin": "Zhè běn shū shǔ yú tú shū guǎn.",
+        "vi": "Quyển sách này thuộc về thư viện."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0745",
+      "hanzi": "完善",
+      "pinyin": "wán shàn",
+      "tones": [2, 4],
+      "hanViet": "hoàn thiện",
+      "meaningVi": ["hoàn thiện", "hoàn bị"],
+      "pos": "Adj/V",
+      "level": 3,
+      "example": {
+        "zh": "这个办法还要不断完善。",
+        "pinyin": "Zhè ge bàn fǎ hái yào bù duàn wán shàn.",
+        "vi": "Cách làm này còn phải không ngừng hoàn thiện."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0846",
+      "hanzi": "应当",
+      "pinyin": "yīng dāng",
+      "tones": [1, 1],
+      "hanViet": "ưng đương",
+      "meaningVi": ["nên", "cần phải"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "学生应当每天复习。",
+        "pinyin": "Xué sheng yīng dāng měi tiān fù xí.",
+        "vi": "Học sinh nên ôn bài mỗi ngày."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0923",
+      "hanzi": "制定",
+      "pinyin": "zhì dìng",
+      "tones": [4, 4],
+      "hanViet": "chế định",
+      "meaningVi": ["đặt ra", "xây dựng (kế hoạch, quy định)"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "我们一起制定一个学习计划。",
+        "pinyin": "Wǒ men yī qǐ zhì dìng yī gè xué xí jì huà.",
+        "vi": "Chúng mình cùng lập một kế hoạch học tập."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0924",
+      "hanzi": "制度",
+      "pinyin": "zhì dù",
+      "tones": [4, 4],
+      "hanViet": "chế độ",
+      "meaningVi": ["chế độ", "quy chế"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "公司有很好的休假制度。",
+        "pinyin": "Gōng sī yǒu hěn hǎo de xiū jià zhì dù.",
+        "vi": "Công ty có chế độ nghỉ phép rất tốt."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0933",
+      "hanzi": "重大",
+      "pinyin": "zhòng dà",
+      "tones": [4, 4],
+      "hanViet": "trọng đại",
+      "meaningVi": ["trọng đại", "to lớn"],
+      "pos": "Adj",
+      "level": 3,
+      "example": {
+        "zh": "这是一件很重大的事。",
+        "pinyin": "Zhè shì yī jiàn hěn zhòng dà de shì.",
+        "vi": "Đây là một việc rất trọng đại."
+      },
+      "reviewed": false
+    }
+  ],
+  "dialogue": {
+    "id": "h3-d42",
+    "episode": 103,
+    "title": "Quy định nơi công cộng",
+    "characters": ["minh", "xiaozhou"],
+    "lines": [
+      {
+        "speaker": "xiaozhou",
+        "zh": "阿明，这就是成都图书馆。你不是说想办一张卡吗？",
+        "pinyin": "Ā Míng, zhè jiù shì Chéng dū tú shū guǎn. Nǐ bú shì shuō xiǎng bàn yī zhāng kǎ ma?",
+        "vi": "A Minh, đây là Thư viện Thành Đô. Bạn chẳng phải nói muốn làm một cái thẻ sao?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "对。办卡以前，我想先看看这里的规定。",
+        "pinyin": "Duì. Bàn kǎ yǐ qián, wǒ xiǎng xiān kàn kan zhè lǐ de guī dìng.",
+        "vi": "Đúng. Trước khi làm thẻ, mình muốn xem qua quy định ở đây."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "你看，门口公布了很多规定，比如不能大声说话，也不能在里面吃东西。",
+        "pinyin": "Nǐ kàn, mén kǒu gōng bù le hěn duō guī dìng, bǐ rú bù néng dà shēng shuō huà, yě bù néng zài lǐ miàn chī dōng xi.",
+        "vi": "Bạn xem, ngoài cửa đã công bố nhiều quy định, ví dụ như không được nói to, cũng không được ăn ở bên trong."
+      },
+      {
+        "speaker": "minh",
+        "zh": "图书馆是公共场所，大家都应当安静。书也属于大家，要好好保护。",
+        "pinyin": "Tú shū guǎn shì gōng gòng chǎng suǒ, dà jiā dōu yīng dāng ān jìng. Shū yě shǔ yú dà jiā, yào hǎo hāo bǎo hù.",
+        "vi": "Thư viện là nơi công cộng, mọi người đều phải giữ yên tĩnh. Sách cũng thuộc về mọi người, phải giữ gìn cẩn thận."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "对。按照规定，办卡要带护照；中国公民要带身份证。",
+        "pinyin": "Duì. Àn zhào guī dìng, bàn kǎ yào dài hù zhào; Zhōng guó gōng mín yào dài shēn fèn zhèng.",
+        "vi": "Đúng. Theo quy định, làm thẻ phải mang hộ chiếu; công dân Trung Quốc thì mang chứng minh thư."
+      },
+      {
+        "speaker": "minh",
+        "zh": "办好了！这张卡可以借几本书？",
+        "pinyin": "Bàn hǎo le! Zhè zhāng kǎ kě yǐ jiè jǐ běn shū?",
+        "vi": "Làm xong rồi! Thẻ này mượn được mấy quyển sách?"
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "最多十本。对了，下午旁边有一个报告，是给外国人讲规定和社会生活的，你想去吗？",
+        "pinyin": "Zuì duō shí běn. Duì le, xià wǔ páng biān yǒu yī gè bào gào, shì gěi wài guó rén jiǎng guī dìng hé shè huì shēng huó de, nǐ xiǎng qù ma?",
+        "vi": "Nhiều nhất mười quyển. À này, chiều nay bên cạnh có một buổi báo cáo, là để nói về quy định và đời sống xã hội cho người nước ngoài, bạn muốn đi không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "想去！我是新来的，应该多知道一些这里的社会。",
+        "pinyin": "Xiǎng qù! Wǒ shì xīn lái de, yīng gāi duō zhī dào yī xiē zhè lǐ de shè huì.",
+        "vi": "Muốn đi! Mình là người mới đến, nên biết thêm về xã hội ở đây."
+      },
+      {
+        "speaker": "minh",
+        "zh": "报告真有意思，开始以前还放了一部影片。",
+        "pinyin": "Bào gào zhēn yǒu yì si, kāi shǐ yǐ qián hái fàng le yī bù yǐng piàn.",
+        "vi": "Buổi báo cáo thật thú vị, trước khi bắt đầu còn chiếu một bộ phim ngắn."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "来讲话的那位部长说了什么？你都听懂了吗？",
+        "pinyin": "Lái jiǎng huà de nà wèi bù zhǎng shuō le shén me? Nǐ dōu tīng dǒng le ma?",
+        "vi": "Vị bộ trưởng đến phát biểu nói gì vậy? Bạn nghe hiểu hết chưa?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "听懂了一些。他说国家制定了很多制度，公务员也要按照规定做事。所有的规定都是公开的，人民都可以看。",
+        "pinyin": "Tīng dǒng le yī xiē. Tā shuō guó jiā zhì dìng le hěn duō zhì dù, gōng wù yuán yě yào àn zhào guī dìng zuò shì. Suǒ yǒu de guī dìng dōu shì gōng kāi de, rén mín dōu kě yǐ kàn.",
+        "vi": "Mình hiểu được một ít. Ông ấy nói nhà nước đã đặt ra nhiều chế độ, công chức cũng phải làm việc theo quy định. Mọi quy định đều công khai, nhân dân ai cũng xem được."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "那外国人呢？有什么特别的吗？",
+        "pinyin": "Nà wài guó rén ne? Yǒu shén me tè bié de ma?",
+        "vi": "Thế còn người nước ngoài? Có gì đặc biệt không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "外国人要合法地生活，就要有证件，工作还要有批准。新的规范从下个月开始实行。",
+        "pinyin": "Wài guó rén yào hé fǎ de shēng huó, jiù yào yǒu zhèng jiàn, gōng zuò hái yào yǒu pī zhǔn. Xīn de guī fàn cóng xià gè yuè kāi shǐ shí xíng.",
+        "vi": "Người nước ngoài muốn sống hợp pháp thì phải có giấy tờ, đi làm còn phải được phê chuẩn. Quy phạm mới sẽ bắt đầu thực hiện từ tháng sau."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "城市还为外国人设立了专门的办公室，有重大的事也可以去问。",
+        "pinyin": "Chéng shì hái wèi wài guó rén shè lì le zhuān mén de bàn gōng shì, yǒu zhòng dà de shì yě kě yǐ qù wèn.",
+        "vi": "Thành phố còn lập một văn phòng riêng cho người nước ngoài, có việc trọng đại cũng có thể đến hỏi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "这些规定还要不断完善，对吧？",
+        "pinyin": "Zhè xiē guī dìng hái yào bù duàn wán shàn, duì ba?",
+        "vi": "Những quy định này còn phải không ngừng hoàn thiện, đúng không?"
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "对。住在一个新的社会，要知道自己的责任。你已经开始了。",
+        "pinyin": "Duì. Zhù zài yī gè xīn de shè huì, yào zhī dào zì jǐ de zé rèn. Nǐ yǐ jīng kāi shǐ le.",
+        "vi": "Đúng. Sống trong một xã hội mới, phải biết trách nhiệm của mình. Bạn đã bắt đầu rồi."
+      }
+    ],
+    "properNouns": ["成都图书馆", "阿明", "成都"]
+  }
+}

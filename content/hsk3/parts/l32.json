@@ -7,9 +7,9 @@
     "mapStop": "大熊猫繁育研究基地",
     "dialogueId": "h3-d32",
     "grammarNotes": [
-      "Mẫu 从来 + 没(有)……过 / 从来不…… nghĩa là \"từ trước đến nay chưa từng…\": 我从来没有离熊猫这么近过 (mình chưa bao giờ ở gần gấu trúc đến thế). Phủ định đi sau 从来, thường kèm 过 để nói về kinh nghiệm.",
+      "Mẫu 从来 + 没(有)……过 / 从来不…… nghĩa là \"từ trước đến nay chưa từng…\": 我从来没有离它们这么近过 (mình chưa bao giờ ở gần chúng đến thế). Phủ định đi sau 从来, thường kèm 过 để nói về kinh nghiệm.",
       "Mẫu 越来越…… nghĩa là \"càng ngày càng…\": 人类越来越多，山上的树越来越少 (loài người ngày càng nhiều, cây trên núi ngày càng ít). Sau 越来越 là tính từ hoặc động từ chỉ trạng thái, không thêm 很.",
-      "Mẫu 把 + tân ngữ + động từ + kết quả: 先把竹子的皮拿掉 (bóc vỏ trúc ra trước). 把 đưa tân ngữ lên trước động từ để nhấn mạnh việc tác động lên nó, và sau động từ phải có bổ ngữ như 掉."
+      "Mẫu 把 + tân ngữ + động từ + kết quả: 先把外面的皮拿掉 (bóc lớp vỏ bên ngoài ra trước). 把 đưa tân ngữ lên trước động từ để nhấn mạnh việc tác động lên nó, và sau động từ phải có bổ ngữ như 掉."
     ],
     "level": 3,
     "wordIds": [
@@ -323,9 +323,9 @@
     "lines": [
       {
         "speaker": "minh",
-        "zh": "到了！这里就是大熊猫繁育研究基地。你看，那只熊猫正在吃竹子。",
-        "pinyin": "Dào le! Zhè lǐ jiù shì Dà xióng māo fán yù yán jiū jī dì. Nǐ kàn, nà zhī xióng māo zhèng zài chī zhú zi.",
-        "vi": "Đến rồi! Đây chính là Cơ sở nhân giống và nghiên cứu gấu trúc lớn. Bạn nhìn kìa, con gấu trúc đó đang ăn trúc."
+        "zh": "到了！这里就是大熊猫繁育研究基地。你看，那只动物正在吃东西。",
+        "pinyin": "Dào le! Zhè lǐ jiù shì Dà xióng māo fán yù yán jiū jī dì. Nǐ kàn, nà zhī dòng wù zhèng zài chī dōng xi.",
+        "vi": "Đến rồi! Đây chính là Cơ sở nhân giống và nghiên cứu gấu trúc lớn. Bạn nhìn kìa, con vật kia đang ăn."
       },
       {
         "speaker": "xiaowang",
@@ -335,15 +335,15 @@
       },
       {
         "speaker": "minh",
-        "zh": "它们一天要吃很多竹子，所以才这么胖。",
-        "pinyin": "Tā men yī tiān yào chī hěn duō zhú zi, suǒ yǐ cái zhè me pàng.",
-        "vi": "Một ngày chúng phải ăn rất nhiều trúc, nên mới béo như vậy."
+        "zh": "它们一天要吃很多东西，所以才这么胖。",
+        "pinyin": "Tā men yī tiān yào chī hěn duō dōng xi, suǒ yǐ cái zhè me pàng.",
+        "vi": "Một ngày chúng phải ăn rất nhiều, nên mới béo như vậy."
       },
       {
         "speaker": "xiaowang",
-        "zh": "我从来没有离熊猫这么近过，以前都是在电视里看的。",
-        "pinyin": "Wǒ cóng lái méi yǒu lí xióng māo zhè me jìn guò, yǐ qián dōu shì zài diàn shì lǐ kàn de.",
-        "vi": "Mình chưa bao giờ ở gần gấu trúc đến vậy, trước đây đều xem trên tivi."
+        "zh": "我从来没有离它们这么近过，以前都是在电视里看的。",
+        "pinyin": "Wǒ cóng lái méi yǒu lí tā men zhè me jìn guò, yǐ qián dōu shì zài diàn shì lǐ kàn de.",
+        "vi": "Mình chưa bao giờ ở gần chúng đến vậy, trước đây đều xem trên tivi."
       },
       {
         "speaker": "minh",
@@ -353,9 +353,9 @@
       },
       {
         "speaker": "xiaowang",
-        "zh": "你看，它吃竹子的时候，先把竹子的皮拿掉。",
-        "pinyin": "Nǐ kàn, tā chī zhú zi de shí hou, xiān bǎ zhú zi de pí ná diào.",
-        "vi": "Bạn nhìn, lúc ăn trúc nó bóc vỏ trúc ra trước."
+        "zh": "你看，它吃东西的时候，先把外面的皮拿掉。",
+        "pinyin": "Nǐ kàn, tā chī dōng xi de shí hou, xiān bǎ wài miàn de pí ná diào.",
+        "vi": "Bạn nhìn, lúc ăn nó bóc lớp vỏ bên ngoài ra trước."
       },
       {
         "speaker": "minh",
@@ -371,9 +371,9 @@
       },
       {
         "speaker": "minh",
-        "zh": "刚才有一位工作人员告诉我，熊猫早就存在了，已经生存了几百万年。",
-        "pinyin": "Gāng cái yǒu yī wèi gōng zuò rén yuán gào su wǒ, xióng māo zǎo jiù cún zài le, yǐ jīng shēng cún le jǐ bǎi wàn nián.",
-        "vi": "Lúc nãy một nhân viên nói với mình rằng gấu trúc đã tồn tại từ lâu, đã sinh tồn mấy triệu năm rồi."
+        "zh": "刚才有一位工作人员告诉我，这些动物早就存在了，已经生存了几百万年。",
+        "pinyin": "Gāng cái yǒu yī wèi gōng zuò rén yuán gào su wǒ, zhè xiē dòng wù zǎo jiù cún zài le, yǐ jīng shēng cún le jǐ bǎi wàn nián.",
+        "vi": "Lúc nãy một nhân viên nói với mình rằng những con vật này đã tồn tại từ lâu, đã sinh tồn mấy triệu năm rồi."
       },
       {
         "speaker": "xiaowang",
@@ -412,6 +412,6 @@
         "vi": "Ngày mai mình đi Đô Giang Yển nhé, nghe nói ở đó có những câu chuyện rất xưa."
       }
     ],
-    "properNouns": ["大熊猫繁育研究基地", "大熊猫", "熊猫", "竹子", "都江堰"]
+    "properNouns": ["大熊猫繁育研究基地", "都江堰"]
   }
 }

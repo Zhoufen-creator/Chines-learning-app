@@ -385,9 +385,9 @@
       },
       {
         "speaker": "xiaowang",
-        "zh": "我最想看大熊猫。你认得去的路吗？",
-        "pinyin": "Wǒ zuì xiǎng kàn dà xióng māo. Nǐ rèn de qù de lù ma?",
-        "vi": "Mình muốn xem gấu trúc nhất. Bạn có biết đường đi không?"
+        "zh": "我最想去大熊猫繁育研究基地。你认得去的路吗？",
+        "pinyin": "Wǒ zuì xiǎng qù Dà xióng māo fán yù yán jiū jī dì. Nǐ rèn de qù de lù ma?",
+        "vi": "Mình muốn đến Cơ sở nhân giống và nghiên cứu gấu trúc lớn nhất. Bạn có biết đường đi không?"
       },
       {
         "speaker": "minh",
@@ -420,6 +420,6 @@
         "vi": "Ngày mai trời nắng, vừa hay. Mình dậy sớm một chút nhé."
       }
     ],
-    "properNouns": ["小王", "成都", "大熊猫"]
+    "properNouns": ["小王", "成都", "大熊猫繁育研究基地"]
   }
 }
