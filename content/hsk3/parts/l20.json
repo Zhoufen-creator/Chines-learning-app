@@ -1,0 +1,526 @@
+{
+  "lesson": {
+    "id": "h3-l20",
+    "level": 3,
+    "order": 20,
+    "title": "Bàn chuyện hợp tác",
+    "topic": "Thương mại và đàm phán",
+    "mapStop": "成都国际金融中心",
+    "wordIds": [
+      "h3-0023",
+      "h3-0060",
+      "h3-0167",
+      "h3-0180",
+      "h3-0184",
+      "h3-0185",
+      "h3-0200",
+      "h3-0274",
+      "h3-0286",
+      "h3-0290",
+      "h3-0354",
+      "h3-0404",
+      "h3-0409",
+      "h3-0451",
+      "h3-0576",
+      "h3-0613",
+      "h3-0633",
+      "h3-0653",
+      "h3-0686",
+      "h3-0696",
+      "h3-0815",
+      "h3-0863",
+      "h3-0864",
+      "h3-0887"
+    ],
+    "dialogueId": "h3-d20",
+    "grammarNotes": [
+      "Mẫu 对 + đối tượng + 有利/有效/有用 để nói có lợi, có hiệu quả với ai: 这样对双方都有利 (như vậy có lợi cho cả hai bên). Phủ định dùng 不利: 对身体不利.",
+      "Mẫu 把 + vật + động từ + kết quả/hướng: 把生意做到很多国家 (đưa việc làm ăn đến nhiều nước), 把今天的内容都写好了 (ghi xong hết nội dung hôm nay). Sau 把 là vật đã xác định, động từ không đứng một mình.",
+      "Mẫu 如果……，……就/都 nêu giả thiết rồi kết quả: 如果出了问题，双方都要负责 (nếu có vấn đề, hai bên đều phải chịu trách nhiệm). 不过 ở đầu vế sau báo ý chuyển hướng nhẹ: 不过合作也有风险."
+    ]
+  },
+  "words": [
+    {
+      "id": "h3-0023",
+      "hanzi": "保证",
+      "pinyin": "bǎo zhèng",
+      "tones": [3, 4],
+      "hanViet": "bảo chứng",
+      "meaningVi": ["cam đoan, bảo đảm", "lời bảo đảm"],
+      "pos": "V/N",
+      "level": 3,
+      "example": {
+        "zh": "我保证明天一定交作业。",
+        "pinyin": "Wǒ bǎo zhèng míng tiān yī dìng jiāo zuò yè.",
+        "vi": "Tôi cam đoan ngày mai nhất định nộp bài tập."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0060",
+      "hanzi": "补充",
+      "pinyin": "bǔ chōng",
+      "tones": [3, 1],
+      "hanViet": "bổ sung",
+      "meaningVi": ["bổ sung, thêm vào", "phần bổ sung"],
+      "pos": "V/N",
+      "level": 3,
+      "example": {
+        "zh": "老师又补充了几句。",
+        "pinyin": "Lǎo shī yòu bǔ chōng le jǐ jù.",
+        "vi": "Cô giáo lại nói thêm vài câu."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0167",
+      "hanzi": "对方",
+      "pinyin": "duì fāng",
+      "tones": [4, 1],
+      "hanViet": "đối phương",
+      "meaningVi": ["phía bên kia", "đối phương"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "我们要先听听对方的意见。",
+        "pinyin": "Wǒ men yào xiān tīng tīng duì fāng de yì jiàn.",
+        "vi": "Chúng ta phải nghe ý kiến của phía bên kia trước."
+      },
+      "mnemonic": "对 (đối) + 方 (phía): bên đối diện, trái với 我方.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0180",
+      "hanzi": "反对",
+      "pinyin": "fǎn duì",
+      "tones": [3, 4],
+      "hanViet": "phản đối",
+      "meaningVi": ["phản đối", "không đồng ý"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "大家都反对这个办法。",
+        "pinyin": "Dà jiā dōu fǎn duì zhè ge bàn fǎ.",
+        "vi": "Mọi người đều phản đối cách này."
+      },
+      "mnemonic": "反 (ngược) + 对 (đúng): đứng về phía ngược lại.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0184",
+      "hanzi": "范围",
+      "pinyin": "fàn wéi",
+      "tones": [4, 2],
+      "hanViet": "phạm vi",
+      "meaningVi": ["phạm vi", "giới hạn"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这件事不在我的工作范围里。",
+        "pinyin": "Zhè jiàn shì bù zài wǒ de gōng zuò fàn wéi lǐ.",
+        "vi": "Việc này không nằm trong phạm vi công việc của tôi."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0185",
+      "hanzi": "方式",
+      "pinyin": "fāng shì",
+      "tones": [1, 4],
+      "hanViet": "phương thức",
+      "meaningVi": ["cách thức", "phương thức"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "学汉语有很多种方式。",
+        "pinyin": "Xué hàn yǔ yǒu hěn duō zhǒng fāng shì.",
+        "vi": "Học tiếng Trung có rất nhiều cách."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0200",
+      "hanzi": "风险",
+      "pinyin": "fēng xiǎn",
+      "tones": [1, 3],
+      "hanViet": "phong hiểm",
+      "meaningVi": ["rủi ro", "nguy cơ"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "做生意有风险，要小心。",
+        "pinyin": "Zuò shēng yì yǒu fēng xiǎn, yào xiǎo xīn.",
+        "vi": "Làm ăn có rủi ro, phải cẩn thận."
+      },
+      "mnemonic": "风 (gió) + 险 (hiểm): gió to nguy hiểm, nên chỉ rủi ro.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0274",
+      "hanzi": "国内",
+      "pinyin": "guó nèi",
+      "tones": [2, 4],
+      "hanViet": "quốc nội",
+      "meaningVi": ["trong nước", "nội địa"],
+      "pos": "",
+      "level": 3,
+      "example": {
+        "zh": "这家公司在国内有很多店。",
+        "pinyin": "Zhè jiā gōng sī zài guó nèi yǒu hěn duō diàn.",
+        "vi": "Công ty này có rất nhiều cửa hàng trong nước."
+      },
+      "mnemonic": "Trái nghĩa với 国外 (nước ngoài).",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0286",
+      "hanzi": "合",
+      "pinyin": "hé",
+      "tones": [2],
+      "hanViet": "hợp",
+      "meaningVi": ["hợp lại, gộp lại", "hợp, khớp"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "请把两个班合在一起上课。",
+        "pinyin": "Qǐng bǎ liǎng gè bān hé zài yī qǐ shàng kè.",
+        "vi": "Hãy gộp hai lớp lại để học chung."
+      },
+      "mnemonic": "Là chữ trong 合作, 联合, 合适: ý chung là ghép lại với nhau.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0290",
+      "hanzi": "合作",
+      "pinyin": "hé zuò",
+      "tones": [2, 4],
+      "hanViet": "hợp tác",
+      "meaningVi": ["hợp tác"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "我们公司想和你们合作。",
+        "pinyin": "Wǒ men gōng sī xiǎng hé nǐ men hé zuò.",
+        "vi": "Công ty chúng tôi muốn hợp tác với các bạn."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0354",
+      "hanzi": "交易",
+      "pinyin": "jiāo yì",
+      "tones": [1, 4],
+      "hanViet": "giao dịch",
+      "meaningVi": ["giao dịch", "mua bán"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这次交易一共花了三万块。",
+        "pinyin": "Zhè cì jiāo yì yī gòng huā le sān wàn kuài.",
+        "vi": "Giao dịch lần này tốn tổng cộng ba vạn tệ."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0404",
+      "hanzi": "绝对",
+      "pinyin": "jué duì",
+      "tones": [2, 4],
+      "hanViet": "tuyệt đối",
+      "meaningVi": ["tuyệt đối", "nhất định"],
+      "pos": "Adv",
+      "level": 3,
+      "example": {
+        "zh": "你放心，我绝对不会忘。",
+        "pinyin": "Nǐ fàng xīn, wǒ jué duì bù huì wàng.",
+        "vi": "Bạn yên tâm, tôi tuyệt đối không quên."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0409",
+      "hanzi": "开业",
+      "pinyin": "kāi yè",
+      "tones": [1, 4],
+      "hanViet": "khai nghiệp",
+      "meaningVi": ["khai trương", "mở cửa kinh doanh"],
+      "pos": "",
+      "level": 3,
+      "example": {
+        "zh": "新饭馆下个月开业。",
+        "pinyin": "Xīn fàn guǎn xià gè yuè kāi yè.",
+        "vi": "Quán ăn mới tháng sau khai trương."
+      },
+      "mnemonic": "开 (mở) + 业 (nghề, việc buôn bán): bắt đầu mở cửa làm ăn.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0451",
+      "hanzi": "联合",
+      "pinyin": "lián hé",
+      "tones": [2, 2],
+      "hanViet": "liên hợp",
+      "meaningVi": ["liên hợp", "cùng nhau làm"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "几家公司联合做了这个活动。",
+        "pinyin": "Jǐ jiā gōng sī lián hé zuò le zhè ge huó dòng.",
+        "vi": "Mấy công ty cùng nhau tổ chức hoạt động này."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0576",
+      "hanzi": "全球",
+      "pinyin": "quán qiú",
+      "tones": [2, 2],
+      "hanViet": "toàn cầu",
+      "meaningVi": ["toàn cầu", "khắp thế giới"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这个手机在全球都很有名。",
+        "pinyin": "Zhè ge shǒu jī zài quán qiú dōu hěn yǒu míng.",
+        "vi": "Chiếc điện thoại này nổi tiếng khắp toàn cầu."
+      },
+      "mnemonic": "全 (toàn) + 球 (quả cầu, tức Trái Đất): cả hành tinh.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0613",
+      "hanzi": "商业",
+      "pinyin": "shāng yè",
+      "tones": [1, 4],
+      "hanViet": "thương nghiệp",
+      "meaningVi": ["thương mại", "kinh doanh"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这里是成都的商业中心。",
+        "pinyin": "Zhè lǐ shì Chéng dū de shāng yè zhōng xīn.",
+        "vi": "Đây là trung tâm thương mại của Thành Đô."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0633",
+      "hanzi": "生意",
+      "pinyin": "shēng yi",
+      "tones": [1, 0],
+      "hanViet": "sinh ý",
+      "meaningVi": ["việc buôn bán", "làm ăn"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "他的生意越做越大。",
+        "pinyin": "Tā de shēng yì yuè zuò yuè dà.",
+        "vi": "Việc làm ăn của anh ấy càng làm càng lớn."
+      },
+      "mnemonic": "Âm Hán Việt \"sinh ý\" khác nghĩa: ở tiếng Trung là việc buôn bán. Chữ 意 đọc nhẹ.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0653",
+      "hanzi": "世界",
+      "pinyin": "shì jiè",
+      "tones": [4, 4],
+      "hanViet": "thế giới",
+      "meaningVi": ["thế giới", "thiên hạ"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "世界很大，我想去看看。",
+        "pinyin": "Shì jiè hěn dà, wǒ xiǎng qù kàn kàn.",
+        "vi": "Thế giới rộng lớn, tôi muốn đi xem."
+      },
+      "emoji": "🌏",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0686",
+      "hanzi": "双方",
+      "pinyin": "shuāng fāng",
+      "tones": [1, 1],
+      "hanViet": "song phương",
+      "meaningVi": ["hai bên", "đôi bên"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "双方都同意这个办法。",
+        "pinyin": "Shuāng fāng dōu tóng yì zhè ge bàn fǎ.",
+        "vi": "Hai bên đều đồng ý cách này."
+      },
+      "mnemonic": "双 (đôi) + 方 (phía): cả hai phía.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0696",
+      "hanzi": "谈判",
+      "pinyin": "tán pàn",
+      "tones": [2, 4],
+      "hanViet": "đàm phán",
+      "meaningVi": ["đàm phán", "thương lượng"],
+      "pos": "V/N",
+      "level": 3,
+      "example": {
+        "zh": "两家公司的谈判进行了三天。",
+        "pinyin": "Liǎng jiā gōng sī de tán pàn jìn xíng le sān tiān.",
+        "vi": "Cuộc đàm phán của hai công ty diễn ra trong ba ngày."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0815",
+      "hanzi": "需求",
+      "pinyin": "xū qiú",
+      "tones": [1, 2],
+      "hanViet": "nhu cầu",
+      "meaningVi": ["nhu cầu", "yêu cầu"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "客人的需求很多，我们要认真听。",
+        "pinyin": "Kè rén de xū qiú hěn duō, wǒ men yào rèn zhēn tīng.",
+        "vi": "Nhu cầu của khách rất nhiều, chúng ta phải nghe cho kỹ."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0863",
+      "hanzi": "有利",
+      "pinyin": "yǒu lì",
+      "tones": [3, 4],
+      "hanViet": "hữu lợi",
+      "meaningVi": ["có lợi"],
+      "pos": "Adj",
+      "level": 3,
+      "example": {
+        "zh": "多运动对身体有利。",
+        "pinyin": "Duō yùn dòng duì shēn tǐ yǒu lì.",
+        "vi": "Vận động nhiều có lợi cho cơ thể."
+      },
+      "mnemonic": "Hay dùng với 对: 对……有利.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0864",
+      "hanzi": "有效",
+      "pinyin": "yǒu xiào",
+      "tones": [3, 4],
+      "hanViet": "hữu hiệu",
+      "meaningVi": ["có hiệu quả", "hữu hiệu"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "这个办法很有效。",
+        "pinyin": "Zhè ge bàn fǎ hěn yǒu xiào.",
+        "vi": "Cách này rất hiệu quả."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0887",
+      "hanzi": "争",
+      "pinyin": "zhēng",
+      "tones": [1],
+      "hanViet": "tranh",
+      "meaningVi": ["tranh giành", "giành lấy"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "他们都想争第一。",
+        "pinyin": "Tā men dōu xiǎng zhēng dì yī.",
+        "vi": "Họ đều muốn giành hạng nhất."
+      },
+      "reviewed": false
+    }
+  ],
+  "dialogue": {
+    "id": "h3-d20",
+    "episode": 81,
+    "title": "Bàn chuyện hợp tác",
+    "characters": ["minh", "xiaozhou"],
+    "lines": [
+      {
+        "speaker": "xiaozhou",
+        "zh": "阿明，谈判马上开始了。今天双方要谈合作的事，我来说，你负责记。",
+        "pinyin": "Ā Míng, tán pàn mǎ shàng kāi shǐ le. Jīn tiān shuāng fāng yào tán hé zuò de shì, wǒ lái shuō, nǐ fù zé jì.",
+        "vi": "A Minh, cuộc đàm phán sắp bắt đầu rồi. Hôm nay hai bên bàn chuyện hợp tác, anh nói còn em phụ trách ghi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好，本子我准备好了。对方的公司在全球都有生意，我们现在做的是国内的商业。",
+        "pinyin": "Hǎo, běn zi wǒ zhǔn bèi hǎo le. Duì fāng de gōng sī zài quán qiú dōu yǒu shēng yì, wǒ men xiàn zài zuò de shì guó nèi de shāng yè.",
+        "vi": "Vâng, em chuẩn bị sổ rồi. Công ty bên kia có làm ăn khắp toàn cầu, còn chúng ta hiện làm thương mại trong nước."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "所以要先说清楚合作的范围，哪些事一起做，哪些不做。",
+        "pinyin": "Suǒ yǐ yào xiān shuō qīng chǔ hé zuò de fàn wéi, nǎ xiē shì yī qǐ zuò, nǎ xiē bù zuò.",
+        "vi": "Vì thế phải nói rõ phạm vi hợp tác trước, việc nào cùng làm, việc nào không."
+      },
+      {
+        "speaker": "minh",
+        "zh": "对方说他们有新的需求，想用新的方式，要快，也要有效。",
+        "pinyin": "Duì fāng shuō tā men yǒu xīn de xū qiú, xiǎng yòng xīn de fāng shì, yào kuài, yě yào yǒu xiào.",
+        "vi": "Bên kia nói họ có nhu cầu mới, muốn dùng cách mới, phải nhanh và cũng phải hiệu quả."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "这个我可以保证。不过合作也有风险，我们要先谈好交易的办法。",
+        "pinyin": "Zhè ge wǒ kě yǐ bǎo zhèng. Bù guò hé zuò yě yǒu fēng xiǎn, wǒ men yào xiān tán hǎo jiāo yì de bàn fǎ.",
+        "vi": "Điều này tôi có thể bảo đảm. Có điều hợp tác cũng có rủi ro, chúng ta phải bàn xong cách giao dịch trước."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我来补充一点：如果出了问题，双方都要负责，不能让对方一个人负责。",
+        "pinyin": "Wǒ lái bǔ chōng yī diǎn: rú guǒ chū le wèn tí, shuāng fāng dōu yào fù zé, bù néng ràng duì fāng yī gè rén fù zé.",
+        "vi": "Em bổ sung một điểm: nếu có vấn đề, hai bên đều phải chịu trách nhiệm, không thể để một mình bên kia chịu."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "对，这样对双方都有利。对方好像不反对。",
+        "pinyin": "Duì, zhè yàng duì shuāng fāng dōu yǒu lì. Duì fāng hǎo xiàng bù fǎn duì.",
+        "vi": "Đúng, như vậy có lợi cho cả hai bên. Bên kia có vẻ không phản đối."
+      },
+      {
+        "speaker": "minh",
+        "zh": "他们不反对，但是想争一个更低的价格。",
+        "pinyin": "Tā men bù fǎn duì, dàn shì xiǎng zhēng yī gè gèng dī de jià gé.",
+        "vi": "Họ không phản đối, nhưng muốn giành một mức giá thấp hơn."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "价格可以再谈。我们两家公司合在一起，就能把生意做到世界上很多国家。",
+        "pinyin": "Jià gé kě yǐ zài tán. Wǒ men liǎng jiā gōng sī hé zài yī qǐ, jiù néng bǎ shēng yì zuò dào shì jiè shàng hěn duō guó jiā.",
+        "vi": "Giá có thể bàn lại. Hai công ty hợp lại sẽ đưa việc làm ăn đến rất nhiều nước trên thế giới."
+      },
+      {
+        "speaker": "minh",
+        "zh": "对方的新店明年在成都开业，他们想让我们联合做一个活动。",
+        "pinyin": "Duì fāng de xīn diàn míng nián zài Chéng dū kāi yè, tā men xiǎng ràng wǒ men lián hé zuò yī gè huó dòng.",
+        "vi": "Cửa hàng mới của bên kia sang năm khai trương ở Thành Đô, họ muốn chúng ta cùng làm một hoạt động."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "好办法。我们绝对要让他们满意。",
+        "pinyin": "Hǎo bàn fǎ. Wǒ men jué duì yào ràng tā men mǎn yì.",
+        "vi": "Cách hay. Chúng ta nhất định phải làm họ hài lòng."
+      },
+      {
+        "speaker": "minh",
+        "zh": "谈了三个小时，双方都说好了。我把今天的内容都写好了。",
+        "pinyin": "Tán le sān gè xiǎo shí, shuāng fāng dōu shuō hǎo le. Wǒ bǎ jīn tiān de nèi róng dōu xiě hǎo le.",
+        "vi": "Bàn ba tiếng, hai bên đều đã nhất trí. Em đã ghi xong hết nội dung hôm nay."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "太好了，公司又多了一个大生意！晚上我请你吃饭。",
+        "pinyin": "Tài hǎo le, gōng sī yòu duō le yī gè dà shēng yì! Wǎn shàng wǒ qǐng nǐ chī fàn.",
+        "vi": "Tuyệt quá, công ty có thêm một mối làm ăn lớn! Tối nay anh mời em ăn cơm."
+      }
+    ],
+    "properNouns": ["成都"]
+  }
+}

@@ -1,0 +1,527 @@
+{
+  "lesson": {
+    "id": "h3-l22",
+    "level": 3,
+    "order": 22,
+    "title": "Khóa huấn luyện",
+    "topic": "Học tập và đào tạo",
+    "mapStop": "电子科技大学",
+    "wordIds": [
+      "h3-0098",
+      "h3-0156",
+      "h3-0181",
+      "h3-0214",
+      "h3-0316",
+      "h3-0327",
+      "h3-0330",
+      "h3-0419",
+      "h3-0441",
+      "h3-0504",
+      "h3-0606",
+      "h3-0626",
+      "h3-0647",
+      "h3-0648",
+      "h3-0665",
+      "h3-0701",
+      "h3-0702",
+      "h3-0821",
+      "h3-0868",
+      "h3-0915",
+      "h3-0917",
+      "h3-0918",
+      "h3-0960"
+    ],
+    "dialogueId": "h3-d22",
+    "grammarNotes": [
+      "Mẫu 只有……才…… nghĩa là chỉ có... mới...: 只有多训练，才能学得好 (chỉ khi luyện nhiều mới học tốt được). Vế sau thường có 才 đi với 能/会.",
+      "Mẫu động từ + 得 + tính từ là bổ ngữ trạng thái, nói việc làm ra sao: 学得好 (học tốt), 说得对 (nói đúng). Nếu động từ có tân ngữ thì lặp động từ: 说汉语说得很好.",
+      "如何 là cách nói trang trọng của 怎么/怎么样: 我应该如何学才好？(em nên học thế nào mới tốt?). Hay gặp trong văn viết và lời nói lịch sự: 请问如何去机场？"
+    ]
+  },
+  "words": [
+    {
+      "id": "h3-0098",
+      "hanzi": "程度",
+      "pinyin": "chéng dù",
+      "tones": [2, 4],
+      "hanViet": "trình độ",
+      "meaningVi": ["mức độ", "trình độ"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "他的汉语程度很高。",
+        "pinyin": "Tā de hàn yǔ chéng dù hěn gāo.",
+        "vi": "Trình độ tiếng Trung của anh ấy rất cao."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0156",
+      "hanzi": "定期",
+      "pinyin": "dìng qī",
+      "tones": [4, 1],
+      "hanViet": "định kỳ",
+      "meaningVi": ["định kỳ", "đều đặn"],
+      "pos": "V/Adj",
+      "level": 3,
+      "example": {
+        "zh": "我们要定期检查身体。",
+        "pinyin": "Wǒ men yào dìng qī jiǎn chá shēn tǐ.",
+        "vi": "Chúng ta phải khám sức khỏe định kỳ."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0181",
+      "hanzi": "反复",
+      "pinyin": "fǎn fù",
+      "tones": [3, 4],
+      "hanViet": "phản phục",
+      "meaningVi": ["lặp đi lặp lại", "nhiều lần"],
+      "pos": "Adv/N",
+      "level": 3,
+      "example": {
+        "zh": "老师反复说了三遍。",
+        "pinyin": "Lǎo shī fǎn fù shuō le sān biàn.",
+        "vi": "Cô giáo nhắc đi nhắc lại ba lần."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0214",
+      "hanzi": "概念",
+      "pinyin": "gài niàn",
+      "tones": [4, 4],
+      "hanViet": "khái niệm",
+      "meaningVi": ["khái niệm"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这个概念很难懂。",
+        "pinyin": "Zhè ge gài niàn hěn nán dǒng.",
+        "vi": "Khái niệm này rất khó hiểu."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0316",
+      "hanzi": "基础",
+      "pinyin": "jī chǔ",
+      "tones": [1, 3],
+      "hanViet": "cơ sở",
+      "meaningVi": ["nền tảng", "cơ sở"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "学汉语要先打好基础。",
+        "pinyin": "Xué hàn yǔ yào xiān dǎ hǎo jī chǔ.",
+        "vi": "Học tiếng Trung phải xây nền tảng tốt trước."
+      },
+      "mnemonic": "基 (nền) + 础 (tảng đá kê cột): phần nằm dưới cùng, đỡ cả công trình.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0327",
+      "hanzi": "继续",
+      "pinyin": "jì xù",
+      "tones": [4, 4],
+      "hanViet": "kế tục",
+      "meaningVi": ["tiếp tục", "làm tiếp"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "请继续说，我在听。",
+        "pinyin": "Qǐng jì xù shuō, wǒ zài tīng.",
+        "vi": "Xin cứ nói tiếp, tôi đang nghe."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0330",
+      "hanzi": "加强",
+      "pinyin": "jiā qiáng",
+      "tones": [1, 2],
+      "hanViet": "gia cường",
+      "meaningVi": ["tăng cường", "làm mạnh thêm"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "我们要加强练习。",
+        "pinyin": "Wǒ men yào jiā qiáng liàn xí.",
+        "vi": "Chúng ta phải tăng cường luyện tập."
+      },
+      "mnemonic": "加 (thêm) + 强 (mạnh): làm cho mạnh hơn.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0419",
+      "hanzi": "课程",
+      "pinyin": "kè chéng",
+      "tones": [4, 2],
+      "hanViet": "khóa trình",
+      "meaningVi": ["khóa học", "chương trình học"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这个课程一共有二十节课。",
+        "pinyin": "Zhè ge kè chéng yī gòng yǒu èr shí jié kè.",
+        "vi": "Khóa học này có tổng cộng hai mươi buổi."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0441",
+      "hanzi": "理论",
+      "pinyin": "lǐ lùn",
+      "tones": [3, 4],
+      "hanViet": "lý luận",
+      "meaningVi": ["lý thuyết", "lý luận"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "光有理论不够，还要多做实验。",
+        "pinyin": "Guāng yǒu lǐ lùn bù gòu, hái yào duō zuò shí yàn.",
+        "vi": "Chỉ có lý thuyết thì chưa đủ, còn phải làm nhiều thí nghiệm."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0504",
+      "hanzi": "难度",
+      "pinyin": "nán dù",
+      "tones": [2, 4],
+      "hanViet": "nan độ",
+      "meaningVi": ["độ khó"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这个题目的难度不大。",
+        "pinyin": "Zhè ge tí mù dì nán dù bù dà.",
+        "vi": "Độ khó của bài này không lớn."
+      },
+      "mnemonic": "难 (khó) + 度 (mức độ): mức độ khó.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0606",
+      "hanzi": "如何",
+      "pinyin": "rú hé",
+      "tones": [2, 2],
+      "hanViet": "như hà",
+      "meaningVi": ["thế nào", "làm sao"],
+      "pos": "Pron",
+      "level": 3,
+      "example": {
+        "zh": "请问如何去机场？",
+        "pinyin": "Qǐng wèn rú hé qù jī chǎng?",
+        "vi": "Xin hỏi đi đến sân bay như thế nào?"
+      },
+      "mnemonic": "Giống 怎么 nhưng trang trọng hơn.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0626",
+      "hanzi": "深入",
+      "pinyin": "shēn rù",
+      "tones": [1, 4],
+      "hanViet": "thâm nhập",
+      "meaningVi": ["đi sâu", "sâu sắc"],
+      "pos": "V/Adj",
+      "level": 3,
+      "example": {
+        "zh": "我们要深入地想一想这个问题。",
+        "pinyin": "Wǒ men yào shēn rù dì xiǎng yī xiǎng zhè ge wèn tí.",
+        "vi": "Chúng ta cần suy nghĩ sâu hơn về vấn đề này."
+      },
+      "mnemonic": "深 (sâu) + 入 (vào): đi sâu vào bên trong.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0647",
+      "hanzi": "实验",
+      "pinyin": "shí yàn",
+      "tones": [2, 4],
+      "hanViet": "thực nghiệm",
+      "meaningVi": ["thí nghiệm", "làm thí nghiệm"],
+      "pos": "V/N",
+      "level": 3,
+      "example": {
+        "zh": "我们明天要做一个新的实验。",
+        "pinyin": "Wǒ men míng tiān yào zuò yī gè xīn de shí yàn.",
+        "vi": "Ngày mai chúng tôi sẽ làm một thí nghiệm mới."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0648",
+      "hanzi": "实验室",
+      "pinyin": "shí yàn shì",
+      "tones": [2, 4, 4],
+      "hanViet": "thực nghiệm thất",
+      "meaningVi": ["phòng thí nghiệm"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "实验室里有很多机器。",
+        "pinyin": "Shí yàn shì lǐ yǒu hěn duō jī qì.",
+        "vi": "Trong phòng thí nghiệm có rất nhiều máy móc."
+      },
+      "emoji": "🔬",
+      "mnemonic": "实验 + 室 (phòng): nơi làm thí nghiệm.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0665",
+      "hanzi": "适用",
+      "pinyin": "shì yòng",
+      "tones": [4, 4],
+      "hanViet": "thích dụng",
+      "meaningVi": ["phù hợp, áp dụng được"],
+      "pos": "Adj",
+      "level": 3,
+      "example": {
+        "zh": "这个办法对大家都适用。",
+        "pinyin": "Zhè ge bàn fǎ duì dà jiā dōu shì yòng.",
+        "vi": "Cách này áp dụng được cho mọi người."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0701",
+      "hanzi": "提问",
+      "pinyin": "tí wèn",
+      "tones": [2, 4],
+      "hanViet": "đề vấn",
+      "meaningVi": ["đặt câu hỏi", "hỏi"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "学生可以随时向老师提问。",
+        "pinyin": "Xué shēng kě yǐ suí shí xiàng lǎo shī tí wèn.",
+        "vi": "Học sinh có thể hỏi thầy cô bất cứ lúc nào."
+      },
+      "mnemonic": "提 (nêu ra) + 问 (hỏi): đưa câu hỏi ra.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0702",
+      "hanzi": "题目",
+      "pinyin": "tí mù",
+      "tones": [2, 4],
+      "hanViet": "đề mục",
+      "meaningVi": ["đề bài", "câu hỏi"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这个题目我不会做。",
+        "pinyin": "Zhè ge tí mù wǒ bù huì zuò.",
+        "vi": "Đề này tôi không biết làm."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0821",
+      "hanzi": "训练",
+      "pinyin": "xùn liàn",
+      "tones": [4, 4],
+      "hanViet": "huấn luyện",
+      "meaningVi": ["luyện tập", "huấn luyện"],
+      "pos": "V/N",
+      "level": 3,
+      "example": {
+        "zh": "他每天训练两个小时。",
+        "pinyin": "Tā měi tiān xùn liàn liǎng gè xiǎo shí.",
+        "vi": "Anh ấy luyện tập hai tiếng mỗi ngày."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0868",
+      "hanzi": "预习",
+      "pinyin": "yù xí",
+      "tones": [4, 2],
+      "hanViet": "dự tập",
+      "meaningVi": ["chuẩn bị bài trước", "xem trước bài"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "上课以前，我先预习新课文。",
+        "pinyin": "Shàng kè yǐ qián, wǒ xiān yù xí xīn kè wén.",
+        "vi": "Trước khi lên lớp, tôi xem trước bài khóa mới."
+      },
+      "mnemonic": "预 (trước) + 习 (học): học trước khi lên lớp. Trái với 复习 (ôn bài).",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0915",
+      "hanzi": "只有",
+      "pinyin": "zhǐ yǒu",
+      "tones": [3, 3],
+      "hanViet": "chỉ hữu",
+      "meaningVi": ["chỉ có"],
+      "pos": "Conj",
+      "level": 3,
+      "example": {
+        "zh": "只有努力，才能得到好成绩。",
+        "pinyin": "Zhǐ yǒu nǔ lì, cái néng dé dào hǎo chéng jì.",
+        "vi": "Chỉ có cố gắng mới đạt được thành tích tốt."
+      },
+      "mnemonic": "Hay đi cặp với 才: 只有……才……",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0917",
+      "hanzi": "指出",
+      "pinyin": "zhǐ chū",
+      "tones": [3, 1],
+      "hanViet": "chỉ xuất",
+      "meaningVi": ["chỉ ra", "nêu ra"],
+      "pos": "",
+      "level": 3,
+      "example": {
+        "zh": "老师指出了我作文里的错误。",
+        "pinyin": "Lǎo shī zhǐ chū le wǒ zuò wén lǐ de cuò wù.",
+        "vi": "Cô giáo chỉ ra lỗi sai trong bài văn của tôi."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0918",
+      "hanzi": "指导",
+      "pinyin": "zhǐ dǎo",
+      "tones": [3, 3],
+      "hanViet": "chỉ đạo",
+      "meaningVi": ["hướng dẫn", "chỉ đạo"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "老师指导我做实验。",
+        "pinyin": "Lǎo shī zhǐ dǎo wǒ zuò shí yàn.",
+        "vi": "Thầy hướng dẫn tôi làm thí nghiệm."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0960",
+      "hanzi": "自觉",
+      "pinyin": "zì jué",
+      "tones": [4, 2],
+      "hanViet": "tự giác",
+      "meaningVi": ["tự giác"],
+      "pos": "Adj",
+      "level": 3,
+      "example": {
+        "zh": "他很自觉，不用别人说就去学习。",
+        "pinyin": "Tā hěn zì jué, bù yòng bié rén shuō jiù qù xué xí.",
+        "vi": "Cậu ấy rất tự giác, không cần ai nhắc đã đi học."
+      },
+      "mnemonic": "自 (tự mình) + 觉 (nhận ra): tự biết mình phải làm gì.",
+      "reviewed": false
+    }
+  ],
+  "dialogue": {
+    "id": "h3-d22",
+    "episode": 83,
+    "title": "Khóa huấn luyện",
+    "characters": ["minh", "xiaozhou", "li-laoshi"],
+    "lines": [
+      {
+        "speaker": "xiaozhou",
+        "zh": "阿明，公司让你去电子科技大学上一个课程，有理论，也有实验。",
+        "pinyin": "Ā Míng, gōng sī ràng nǐ qù Diàn zǐ Kē jì Dà xué shàng yī gè kè chéng, yǒu lǐ lùn, yě yǒu shí yàn.",
+        "vi": "A Minh, công ty cho em đến Đại học Khoa học Kỹ thuật Điện tử học một khóa, có lý thuyết và cả thực nghiệm."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我知道。今天是第一天，我的基础不太好，不知道难度大不大。",
+        "pinyin": "Wǒ zhī dào. Jīn tiān shì dì yī tiān, wǒ de jī chǔ bù tài hǎo, bù zhī dào nán dù dà bù dà.",
+        "vi": "Em biết. Hôm nay là ngày đầu, nền tảng của em chưa tốt lắm, không biết độ khó có lớn không."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "别紧张。只有多训练，才能学得好。你的汉语程度已经不错了。",
+        "pinyin": "Bié jǐn zhāng. Zhǐ yǒu duō xùn liàn, cái néng xué dé hǎo. Nǐ de hàn yǔ chéng dù yǐ jīng bù cuò le.",
+        "vi": "Đừng căng thẳng. Chỉ có luyện nhiều mới học tốt được. Trình độ tiếng Trung của em đã khá rồi."
+      },
+      {
+        "speaker": "li-laoshi",
+        "zh": "各位同学，今天先学一个新概念。有问题可以随时提问。",
+        "pinyin": "Gè wèi tóng xué, jīn tiān xiān xué yī gè xīn gài niàn. Yǒu wèn tí kě yǐ suí shí tí wèn.",
+        "vi": "Các em, hôm nay học một khái niệm mới trước. Có câu hỏi thì cứ hỏi bất cứ lúc nào."
+      },
+      {
+        "speaker": "minh",
+        "zh": "老师，我想提问：这个概念在工作里也适用吗？",
+        "pinyin": "Lǎo shī, wǒ xiǎng tí wèn: zhè ge gài niàn zài gōng zuò lǐ yě shì yòng ma?",
+        "vi": "Thưa thầy, em muốn hỏi: khái niệm này dùng trong công việc cũng phù hợp ạ?"
+      },
+      {
+        "speaker": "li-laoshi",
+        "zh": "适用。下午我们去实验室做第一个实验，你就明白了。",
+        "pinyin": "Shì yòng. Xià wǔ wǒ men qù shí yàn shì zuò dì yī gè shí yàn, nǐ jiù míng bái le.",
+        "vi": "Phù hợp. Chiều nay chúng ta đến phòng thí nghiệm làm thí nghiệm đầu tiên, em sẽ hiểu."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好。这个题目我预习过了，但是还有一个地方不太懂。",
+        "pinyin": "Hǎo. Zhè ge tí mù wǒ yù xí guò le, dàn shì hái yǒu yī gè dì fāng bù tài dǒng.",
+        "vi": "Vâng. Đề này em đã xem trước rồi, nhưng vẫn còn một chỗ chưa hiểu lắm."
+      },
+      {
+        "speaker": "li-laoshi",
+        "zh": "这个题目的难度比较大，你可以再深入想一想。",
+        "pinyin": "Zhè ge tí mù dì nán dù bǐ jiào dà, nǐ kě yǐ zài shēn rù xiǎng yī xiǎng.",
+        "vi": "Độ khó của đề này khá lớn, em có thể nghĩ sâu thêm một chút."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我每天晚上都做作业，周末也继续练习。",
+        "pinyin": "Wǒ měi tiān wǎn shàng dōu zuò zuò yè, zhōu mò yě jì xù liàn xí.",
+        "vi": "Tối nào em cũng làm bài tập, cuối tuần cũng tiếp tục luyện."
+      },
+      {
+        "speaker": "li-laoshi",
+        "zh": "我看到了，你很自觉，也很努力。不过我要指出，你的基础还不够好，需要加强。",
+        "pinyin": "Wǒ kàn dào le, nǐ hěn zì jué, yě hěn nǔ lì. Bù guò wǒ yào zhǐ chū, nǐ de jī chǔ hái bù gòu hǎo, xū yào jiā qiáng.",
+        "vi": "Thầy thấy rồi, em rất tự giác và chăm chỉ. Nhưng thầy phải nói thẳng, nền tảng của em còn chưa đủ tốt, cần củng cố."
+      },
+      {
+        "speaker": "minh",
+        "zh": "您说得对。我应该如何学才好？",
+        "pinyin": "Nín shuō dé duì. Wǒ yīng gāi rú hé xué cái hǎo?",
+        "vi": "Thầy nói đúng ạ. Em nên học thế nào mới tốt?"
+      },
+      {
+        "speaker": "li-laoshi",
+        "zh": "要定期复习，反复做题。我可以指导你，有问题就来找我。",
+        "pinyin": "Yào dìng qī fù xí, fǎn fù zuò tí. Wǒ kě yǐ zhǐ dǎo nǐ, yǒu wèn tí jiù lái zhǎo wǒ.",
+        "vi": "Phải ôn bài đều đặn, làm đi làm lại bài tập. Thầy có thể hướng dẫn em, có vấn đề thì đến tìm thầy."
+      },
+      {
+        "speaker": "minh",
+        "zh": "谢谢老师。我每个星期复习一次。",
+        "pinyin": "Xiè xiè lǎo shī. Wǒ měi gè xīng qī fù xí yī cì.",
+        "vi": "Cảm ơn thầy. Mỗi tuần em sẽ ôn một lần."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "怎么样，第一天的课程累不累？",
+        "pinyin": "Zěn me yàng, dì yī tiān de kè chéng lèi bù lèi?",
+        "vi": "Thế nào, khóa học ngày đầu có mệt không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "很累，但是我学到了很多。我想把这个课程学完。",
+        "pinyin": "Hěn lèi, dàn shì wǒ xué dào le hěn duō. Wǒ xiǎng bǎ zhè ge kè chéng xué wán.",
+        "vi": "Mệt lắm, nhưng em học được rất nhiều. Em muốn học hết khóa này."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "好。回来以后，把理论用在工作上。",
+        "pinyin": "Hǎo. Huí lái yǐ hòu, bǎ lǐ lùn yòng zài gōng zuò shàng.",
+        "vi": "Tốt. Khi về rồi, hãy đem lý thuyết dùng vào công việc."
+      }
+    ],
+    "properNouns": ["电子科技大学"]
+  }
+}

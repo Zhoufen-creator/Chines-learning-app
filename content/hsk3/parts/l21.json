@@ -1,0 +1,553 @@
+{
+  "lesson": {
+    "id": "h3-l21",
+    "level": 3,
+    "order": 21,
+    "title": "Lên báo và lên truyền hình",
+    "topic": "Truyền thông và báo chí",
+    "mapStop": "红星路35号",
+    "wordIds": [
+      "h3-0024",
+      "h3-0026",
+      "h3-0044",
+      "h3-0054",
+      "h3-0055",
+      "h3-0110",
+      "h3-0149",
+      "h3-0150",
+      "h3-0151",
+      "h3-0270",
+      "h3-0323",
+      "h3-0450",
+      "h3-0463",
+      "h3-0464",
+      "h3-0478",
+      "h3-0657",
+      "h3-0668",
+      "h3-0669",
+      "h3-0670",
+      "h3-0818",
+      "h3-0850",
+      "h3-0875",
+      "h3-0907",
+      "h3-0926"
+    ],
+    "dialogueId": "h3-d21",
+    "grammarNotes": [
+      "Mẫu 正在 + động từ chỉ việc đang diễn ra: 电视台正在播放你们的新闻 (đài truyền hình đang chiếu tin của các bạn). Có thể thêm 呢 ở cuối câu: 他正在看电视呢.",
+      "Mẫu 是……的 dùng để nhấn mạnh thời gian, nơi chốn hay cách thức của việc đã xảy ra: 不是直播，是昨天录的 (không phải phát trực tiếp, là quay hôm qua). Trọng tâm nằm giữa 是 và 的.",
+      "Mẫu 通过 + phương tiện + động từ nghĩa là thông qua, nhờ vào: 通过媒体传播到很多地方 (lan truyền đến nhiều nơi qua truyền thông). Còn 把 + vật + 发给 + người nghĩa là gửi vật gì cho ai: 我把你的新闻发给了全班同学."
+    ]
+  },
+  "words": [
+    {
+      "id": "h3-0024",
+      "hanzi": "报",
+      "pinyin": "bào",
+      "tones": [4],
+      "hanViet": "báo",
+      "meaningVi": ["tờ báo", "báo chí"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "爸爸每天早上都看报。",
+        "pinyin": "Bà ba měi tiān zǎo shàng dōu kàn bào.",
+        "vi": "Bố sáng nào cũng đọc báo."
+      },
+      "emoji": "📰",
+      "mnemonic": "报 là tờ báo; thường ghép thành 报纸, 日报, 晚报.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0026",
+      "hanzi": "报道",
+      "pinyin": "bào dào",
+      "tones": [4, 4],
+      "hanViet": "báo đạo",
+      "meaningVi": ["đưa tin", "bài tường thuật"],
+      "pos": "V/N",
+      "level": 3,
+      "example": {
+        "zh": "报纸上有一条这个城市的新报道。",
+        "pinyin": "Bào zhǐ shàng yǒu yī tiáo zhè ge chéng shì de xīn bào dào.",
+        "vi": "Trên báo có một bài đưa tin mới về thành phố này."
+      },
+      "mnemonic": "报 (báo cho biết) + 道 (nói): thông tin được đưa ra. Vừa là động từ vừa là danh từ.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0044",
+      "hanzi": "标题",
+      "pinyin": "biāo tí",
+      "tones": [1, 2],
+      "hanViet": "tiêu đề",
+      "meaningVi": ["tiêu đề", "đầu đề"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这篇新闻的标题很有意思。",
+        "pinyin": "Zhè piān xīn wén de biāo tí hěn yǒu yì sī.",
+        "vi": "Tiêu đề của bài tin này rất thú vị."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0054",
+      "hanzi": "播出",
+      "pinyin": "bō chū",
+      "tones": [1, 1],
+      "hanViet": "bá xuất",
+      "meaningVi": ["phát sóng", "chiếu"],
+      "pos": "",
+      "level": 3,
+      "example": {
+        "zh": "这个节目晚上八点播出。",
+        "pinyin": "Zhè ge jié mù wǎn shàng bā diǎn bō chū.",
+        "vi": "Chương trình này phát sóng lúc tám giờ tối."
+      },
+      "mnemonic": "播 (phát) + 出 (ra): đưa ra sóng truyền hình hay radio.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0055",
+      "hanzi": "播放",
+      "pinyin": "bō fàng",
+      "tones": [1, 4],
+      "hanViet": "bá phóng",
+      "meaningVi": ["phát, chiếu", "mở cho nghe"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "电视里正在播放一条新闻。",
+        "pinyin": "Diàn shì lǐ zhèng zài bō fàng yī tiáo xīn wén.",
+        "vi": "Trên tivi đang phát một bản tin."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0110",
+      "hanzi": "传播",
+      "pinyin": "chuán bō",
+      "tones": [2, 1],
+      "hanViet": "truyền bá",
+      "meaningVi": ["lan truyền", "truyền đi"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "好消息在网上传播得很快。",
+        "pinyin": "Hǎo xiāo xī zài wǎng shàng chuán bō dé hěn kuài.",
+        "vi": "Tin vui lan truyền rất nhanh trên mạng."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0149",
+      "hanzi": "电视剧",
+      "pinyin": "diàn shì jù",
+      "tones": [4, 4, 4],
+      "hanViet": "điện thị kịch",
+      "meaningVi": ["phim truyền hình"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "奶奶很喜欢看电视剧。",
+        "pinyin": "Nǎi nai hěn xǐ huan kàn diàn shì jù.",
+        "vi": "Bà rất thích xem phim truyền hình."
+      },
+      "emoji": "📺",
+      "mnemonic": "电视 (tivi) + 剧 (kịch): vở diễn trên tivi.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0150",
+      "hanzi": "电视台",
+      "pinyin": "diàn shì tái",
+      "tones": [4, 4, 2],
+      "hanViet": "điện thị đài",
+      "meaningVi": ["đài truyền hình"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "他哥哥在电视台工作。",
+        "pinyin": "Tā gē ge zài diàn shì tái gōng zuò.",
+        "vi": "Anh trai của cậu ấy làm việc ở đài truyền hình."
+      },
+      "mnemonic": "电视 + 台 (đài): nơi làm chương trình truyền hình.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0151",
+      "hanzi": "电台",
+      "pinyin": "diàn tái",
+      "tones": [4, 2],
+      "hanViet": "điện đài",
+      "meaningVi": ["đài phát thanh", "đài radio"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "我每天早上都听电台。",
+        "pinyin": "Wǒ měi tiān zǎo shàng dōu tīng diàn tái.",
+        "vi": "Sáng nào tôi cũng nghe đài."
+      },
+      "emoji": "📻",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0270",
+      "hanzi": "广播",
+      "pinyin": "guǎng bō",
+      "tones": [3, 1],
+      "hanViet": "quảng bá",
+      "meaningVi": ["phát thanh", "thông báo qua loa"],
+      "pos": "V/N",
+      "level": 3,
+      "example": {
+        "zh": "机场广播说飞机要晚一个小时起飞。",
+        "pinyin": "Jī chǎng guǎng bō shuō fēi jī yào wǎn yī gè xiǎo shí qǐ fēi.",
+        "vi": "Loa sân bay thông báo máy bay sẽ cất cánh muộn một tiếng."
+      },
+      "mnemonic": "Vừa là động từ (phát thanh) vừa là danh từ (chương trình, loa phát thanh).",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0323",
+      "hanzi": "记者",
+      "pinyin": "jì zhě",
+      "tones": [4, 3],
+      "hanViet": "ký giả",
+      "meaningVi": ["phóng viên", "nhà báo"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "记者问了他很多问题。",
+        "pinyin": "Jì zhě wèn le tā hěn duō wèn tí.",
+        "vi": "Phóng viên hỏi anh ấy rất nhiều câu."
+      },
+      "mnemonic": "记 (ghi chép) + 者 (người): người ghi chép, đưa tin.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0450",
+      "hanzi": "连续剧",
+      "pinyin": "lián xù jù",
+      "tones": [2, 4, 4],
+      "hanViet": "liên tục kịch",
+      "meaningVi": ["phim truyền hình dài tập"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这个连续剧很长，我看了两个月。",
+        "pinyin": "Zhè ge lián xù jù hěn cháng, wǒ kàn le liǎng gè yuè.",
+        "vi": "Bộ phim dài tập này rất dài, tôi xem hai tháng."
+      },
+      "mnemonic": "Nhiều tập nối tiếp nhau, gần với 电视剧.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0463",
+      "hanzi": "录",
+      "pinyin": "lù",
+      "tones": [4],
+      "hanViet": "lục",
+      "meaningVi": ["ghi âm, ghi hình", "thu lại"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "我想把你唱的歌录下来。",
+        "pinyin": "Wǒ xiǎng bǎ nǐ chàng de gē lù xià lái.",
+        "vi": "Tôi muốn thu lại bài hát bạn hát."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0464",
+      "hanzi": "录音",
+      "pinyin": "lù yīn",
+      "tones": [4, 1],
+      "hanViet": "lục âm",
+      "meaningVi": ["ghi âm", "bản ghi âm"],
+      "pos": "V/N",
+      "level": 3,
+      "example": {
+        "zh": "我用手机录了老师的话，这个录音很清楚。",
+        "pinyin": "Wǒ yòng shǒu jī lù le lǎo shī de huà, zhè ge lù yīn hěn qīng chǔ.",
+        "vi": "Tôi dùng điện thoại ghi lại lời cô giáo, bản ghi âm này rất rõ."
+      },
+      "emoji": "🎙️",
+      "mnemonic": "录 (ghi) + 音 (âm thanh): ghi lại tiếng.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0478",
+      "hanzi": "媒体",
+      "pinyin": "méi tǐ",
+      "tones": [2, 3],
+      "hanViet": "môi thể",
+      "meaningVi": ["phương tiện truyền thông", "truyền thông"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "现在人们常常通过媒体知道很多事。",
+        "pinyin": "Xiàn zài rén men cháng cháng tōng guò méi tǐ zhī dào hěn duō shì.",
+        "vi": "Bây giờ mọi người thường biết nhiều chuyện qua truyền thông."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0657",
+      "hanzi": "事件",
+      "pinyin": "shì jiàn",
+      "tones": [4, 4],
+      "hanViet": "sự kiện",
+      "meaningVi": ["sự kiện", "vụ việc"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这个事件让很多人很难过。",
+        "pinyin": "Zhè ge shì jiàn ràng hěn duō rén hěn nán guò.",
+        "vi": "Sự kiện này khiến rất nhiều người buồn."
+      },
+      "mnemonic": "事 (việc) + 件 (món, vụ): một vụ việc cụ thể.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0668",
+      "hanzi": "收看",
+      "pinyin": "shōu kàn",
+      "tones": [1, 4],
+      "hanViet": "thu khán",
+      "meaningVi": ["xem (chương trình)", "theo dõi"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "晚上八点请收看新闻。",
+        "pinyin": "Wǎn shàng bā diǎn qǐng shōu kàn xīn wén.",
+        "vi": "Tám giờ tối mời quý vị xem bản tin."
+      },
+      "mnemonic": "Dùng cho tivi: 收看, còn radio thì dùng 收听.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0669",
+      "hanzi": "收听",
+      "pinyin": "shōu tīng",
+      "tones": [1, 1],
+      "hanViet": "thu thính",
+      "meaningVi": ["nghe (chương trình)", "theo dõi bằng tai"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "我每天都收听英语广播。",
+        "pinyin": "Wǒ měi tiān dōu shōu tīng yīng yǔ guǎng bō.",
+        "vi": "Mỗi ngày tôi đều nghe chương trình phát thanh tiếng Anh."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0670",
+      "hanzi": "收音机",
+      "pinyin": "shōu yīn jī",
+      "tones": [1, 1, 1],
+      "hanViet": "thu âm cơ",
+      "meaningVi": ["chiếc radio", "máy thu thanh"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "爷爷的收音机用了二十年。",
+        "pinyin": "Yé ye de shōu yīn jī yòng le èr shí nián.",
+        "vi": "Chiếc radio của ông đã dùng hai mươi năm."
+      },
+      "emoji": "📻",
+      "mnemonic": "收 (thu) + 音 (âm thanh) + 机 (máy): máy thu âm thanh.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0818",
+      "hanzi": "宣传",
+      "pinyin": "xuān chuán",
+      "tones": [1, 2],
+      "hanViet": "tuyên truyền",
+      "meaningVi": ["quảng bá", "tuyên truyền"],
+      "pos": "V/N",
+      "level": 3,
+      "example": {
+        "zh": "公司在网上宣传新的手机。",
+        "pinyin": "Gōng sī zài wǎng shàng xuān chuán xīn de shǒu jī.",
+        "vi": "Công ty quảng bá chiếc điện thoại mới trên mạng."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0850",
+      "hanzi": "影视",
+      "pinyin": "yǐng shì",
+      "tones": [3, 4],
+      "hanViet": "ảnh thị",
+      "meaningVi": ["phim ảnh và truyền hình"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "他很喜欢影视，常常去电影院。",
+        "pinyin": "Tā hěn xǐ huan yǐng shì, cháng cháng qù diàn yǐng yuàn.",
+        "vi": "Anh ấy rất thích phim ảnh, thường đi rạp chiếu phim."
+      },
+      "mnemonic": "影 (phim) + 视 (hình ảnh nhìn): chỉ chung phim điện ảnh và truyền hình.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0875",
+      "hanzi": "杂志",
+      "pinyin": "zá zhì",
+      "tones": [2, 4],
+      "hanViet": "tạp chí",
+      "meaningVi": ["tạp chí"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这本杂志里有很多漂亮的照片。",
+        "pinyin": "Zhè běn zá zhì lǐ yǒu hěn duō piào liang de zhào piàn.",
+        "vi": "Cuốn tạp chí này có rất nhiều bức ảnh đẹp."
+      },
+      "emoji": "📖",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0907",
+      "hanzi": "直播",
+      "pinyin": "zhí bō",
+      "tones": [2, 1],
+      "hanViet": "trực bá",
+      "meaningVi": ["phát trực tiếp"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "晚会在电视台直播。",
+        "pinyin": "Wǎn huì zài diàn shì tái zhí bō.",
+        "vi": "Buổi liên hoan được phát trực tiếp ở đài truyền hình."
+      },
+      "mnemonic": "直 (thẳng) + 播 (phát): phát thẳng, không qua ghi hình.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0926",
+      "hanzi": "制作",
+      "pinyin": "zhì zuò",
+      "tones": [4, 4],
+      "hanViet": "chế tác",
+      "meaningVi": ["sản xuất, làm ra", "chế tác"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "他们正在制作一个新节目。",
+        "pinyin": "Tā men zhèng zài zhì zuò yī gè xīn jié mù.",
+        "vi": "Họ đang làm một chương trình mới."
+      },
+      "reviewed": false
+    }
+  ],
+  "dialogue": {
+    "id": "h3-d21",
+    "episode": 82,
+    "title": "Lên báo và lên truyền hình",
+    "characters": ["minh", "xiaozhou", "he-laoban", "zhang-ayi", "xiaolin"],
+    "lines": [
+      {
+        "speaker": "xiaozhou",
+        "zh": "阿明，电视台的记者到了，他想报道我们做的东西。你准备好了吗？",
+        "pinyin": "Ā Míng, diàn shì tái de jì zhě dào le, tā xiǎng bào dào wǒ men zuò de dōng xī. Nǐ zhǔn bèi hǎo le ma?",
+        "vi": "A Minh, phóng viên đài truyền hình đến rồi, anh ấy muốn đưa tin về việc chúng ta làm. Em chuẩn bị xong chưa?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "我有点儿紧张。这是我第一次面对媒体，我应该说什么？",
+        "pinyin": "Wǒ yǒu diǎnr jǐn zhāng. Zhè shì wǒ dì yī cì miàn duì méi tǐ, wǒ yīng gāi shuō shén me?",
+        "vi": "Em hơi căng thẳng. Đây là lần đầu em đối mặt với truyền thông, em nên nói gì?"
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "说你知道的就好。他们会把话录好，晚上在新闻里播出。",
+        "pinyin": "Shuō nǐ zhī dào de jiù hǎo. Tā men huì bǎ huà lù hǎo, wǎn shàng zài xīn wén lǐ bō chū.",
+        "vi": "Em nói điều mình biết là được. Họ sẽ thu lời xong, tối phát trong bản tin."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好。我想说，我们做的东西让很多人用起来更方便，我们想让更多的人知道它。",
+        "pinyin": "Hǎo. Wǒ xiǎng shuō, wǒ men zuò de dōng xī ràng hěn duō rén yòng qǐ lái gèng fāng biàn, wǒ men xiǎng ràng gèng duō de rén zhī dào tā.",
+        "vi": "Vâng. Em muốn nói rằng thứ chúng ta làm giúp nhiều người dùng tiện hơn, chúng ta muốn có thêm nhiều người biết đến nó."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "说得好！记者说标题就叫成都的新办法。",
+        "pinyin": "Shuō dé hǎo! Jì zhě shuō biāo tí jiù jiào Chéng dū de xīn bàn fǎ.",
+        "vi": "Nói hay lắm! Phóng viên bảo tiêu đề sẽ là Cách mới của Thành Đô."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "阿明，快来！电视台正在播放你们的新闻。",
+        "pinyin": "Ā Míng, kuài lái! Diàn shì tái zhèng zài bō fàng nǐ men de xīn wén.",
+        "vi": "A Minh, lại đây mau! Đài truyền hình đang chiếu tin của các cháu."
+      },
+      {
+        "speaker": "minh",
+        "zh": "何老板，这是直播吗？",
+        "pinyin": "Hé lǎo bǎn, zhè shì zhí bō ma?",
+        "vi": "Ông chủ Hà, đây là phát trực tiếp ạ?"
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "不是直播，是昨天录的。你在电视上说得很清楚，一点儿也不紧张。",
+        "pinyin": "Bù shì zhí bō, shì zuó tiān lù de. Nǐ zài diàn shì shàng shuō dé hěn qīng chǔ, yī diǎnr yě bù jǐn zhāng.",
+        "vi": "Không phải phát trực tiếp, quay từ hôm qua. Cháu nói trên tivi rất rõ, chẳng hề căng thẳng."
+      },
+      {
+        "speaker": "minh",
+        "zh": "真的吗？我自己都不好意思收看。",
+        "pinyin": "Zhēn de ma? Wǒ zì jǐ dōu bù hǎo yì si shōu kàn.",
+        "vi": "Thật ạ? Cháu còn ngại không dám xem."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "你们的报道会通过媒体传播到很多地方，这对公司是很好的宣传。",
+        "pinyin": "Nǐ men de bào dào huì tōng guò méi tǐ chuán bō dào hěn duō dì fāng, zhè duì gōng sī shì hěn hǎo de xuān chuán.",
+        "vi": "Bài đưa tin của các cháu sẽ qua truyền thông lan đến nhiều nơi, đây là sự quảng bá rất tốt cho công ty."
+      },
+      {
+        "speaker": "minh",
+        "zh": "您平时也看这样的节目吗？",
+        "pinyin": "Nín píng shí yě kàn zhè yàng de jié mù ma?",
+        "vi": "Bình thường ông cũng xem chương trình thế này ạ?"
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "我喜欢收听电台，茶店里的收音机放了很多年。电视剧我也爱看，不过今天看的是你。",
+        "pinyin": "Wǒ xǐ huan shōu tīng diàn tái, chá diàn lǐ de shōu yīn jī fàng le hěn duō nián. Diàn shì jù wǒ yě ài kàn, bù guò jīn tiān kàn de shì nǐ.",
+        "vi": "Ông thích nghe đài, chiếc radio trong tiệm trà bật bao nhiêu năm rồi. Phim truyền hình ông cũng thích, nhưng hôm nay ông xem là xem cháu."
+      },
+      {
+        "speaker": "minh",
+        "zh": "啊，张阿姨给我发来一段录音。",
+        "pinyin": "A, zhāng ā yí gěi wǒ fā lái yī duàn lù yīn.",
+        "vi": "À, dì Trương gửi cho cháu một đoạn ghi âm."
+      },
+      {
+        "speaker": "zhang-ayi",
+        "zh": "阿明，我在店里的电视上看到你了，真高兴！明天来我这儿，我给你做好吃的。",
+        "pinyin": "Ā Míng, wǒ zài diàn lǐ de diàn shì shàng kàn dào nǐ le, zhēn gāo xìng! Míng tiān lái wǒ zhèr, wǒ gěi nǐ zuò hǎo chī de.",
+        "vi": "A Minh, dì thấy cháu trên tivi trong tiệm, vui quá! Mai qua chỗ dì, dì nấu món ngon cho cháu."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "阿明，我把你的新闻发给了上海的同学，他们说杂志也会写你。",
+        "pinyin": "Ā Míng, wǒ bǎ nǐ de xīn wén fā gěi le Shàng hǎi de tóng xué, tā men shuō zá zhì yě huì xiě nǐ.",
+        "vi": "A Minh, mình gửi bản tin của bạn cho các bạn ở Thượng Hải, họ nói tạp chí cũng sẽ viết về bạn."
+      },
+      {
+        "speaker": "minh",
+        "zh": "谢谢大家。也谢谢电视台的人，他们制作得很认真。",
+        "pinyin": "Xiè xiè dà jiā. Yě xiè xiè diàn shì tái de rén, tā men zhì zuò dé hěn rèn zhēn.",
+        "vi": "Cảm ơn mọi người. Cũng cảm ơn người ở đài truyền hình, họ làm chương trình rất nghiêm túc."
+      }
+    ],
+    "properNouns": ["成都", "上海"]
+  }
+}

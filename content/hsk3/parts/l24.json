@@ -1,0 +1,418 @@
+{
+  "lesson": {
+    "id": "h3-l24",
+    "level": 3,
+    "order": 24,
+    "title": "Tiệc mừng thành công",
+    "topic": "Thành công và ăn mừng",
+    "mapStop": "麓湖",
+    "wordIds": [
+      "h3-0064",
+      "h3-0077",
+      "h3-0089",
+      "h3-0090",
+      "h3-0091",
+      "h3-0093",
+      "h3-0095",
+      "h3-0365",
+      "h3-0376",
+      "h3-0538",
+      "h3-0568",
+      "h3-0627",
+      "h3-0635",
+      "h3-0726",
+      "h3-0751",
+      "h3-0817",
+      "h3-0852"
+    ],
+    "dialogueId": "h3-d24",
+    "grammarNotes": [
+      "Mẫu 不仅……而且…… nghĩa là \"không chỉ… mà còn…\": 他不仅学得快，而且很认真 (anh ấy không chỉ học nhanh mà còn rất chăm chú). Hai vế cùng nói về một người hoặc một việc.",
+      "Mẫu 为……干杯 / 为……高兴 dùng 为 (đọc wèi, nghĩa là vì, cho) trước đối tượng được chúc mừng: 为我们的成就干杯 (nâng ly vì thành tựu của chúng ta), 我为你高兴 (anh mừng cho em).",
+      "Mẫu 从……成长为…… và 已经……了 chỉ sự thay đổi theo thời gian: 你已经从一个新人成长为一个很成熟的朋友了 (anh đã trưởng thành từ người mới thành một người bạn rất chín chắn). Dùng 了 cuối câu để báo sự việc đã khác trước; ở đây 为 đọc wéi."
+    ]
+  },
+  "words": [
+    {
+      "id": "h3-0064",
+      "hanzi": "不仅",
+      "pinyin": "bù jǐn",
+      "tones": [4, 3],
+      "hanViet": "bất cẩn",
+      "meaningVi": ["không chỉ", "chẳng những"],
+      "pos": "Conj",
+      "level": 3,
+      "example": {
+        "zh": "他不仅会说汉语，还会写汉字。",
+        "pinyin": "Tā bù jǐn huì shuō hàn yǔ, hái huì xiě hàn zì.",
+        "vi": "Anh ấy không chỉ biết nói tiếng Trung mà còn biết viết chữ Hán."
+      },
+      "mnemonic": "Thường đi với 而且 hoặc 还/也 ở vế sau.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0077",
+      "hanzi": "长处",
+      "pinyin": "cháng chù",
+      "tones": [2, 4],
+      "hanViet": "trường xứ",
+      "meaningVi": ["sở trường", "điểm mạnh"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "每个人都有自己的长处。",
+        "pinyin": "Měi gè rén dōu yǒu zì jǐ de cháng chù.",
+        "vi": "Ai cũng có sở trường của riêng mình."
+      },
+      "mnemonic": "长 (dài, mạnh) + 处 (chỗ): chỗ mạnh của một người. Trái nghĩa với 短处.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0089",
+      "hanzi": "成功",
+      "pinyin": "chéng gōng",
+      "tones": [2, 1],
+      "hanViet": "thành công",
+      "meaningVi": ["thành công"],
+      "pos": "V/Adj",
+      "level": 3,
+      "example": {
+        "zh": "这次比赛我们成功了。",
+        "pinyin": "Zhè cì bǐ sài wǒ men chéng gōng le.",
+        "vi": "Cuộc thi lần này chúng tôi đã thành công."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0090",
+      "hanzi": "成果",
+      "pinyin": "chéng guǒ",
+      "tones": [2, 3],
+      "hanViet": "thành quả",
+      "meaningVi": ["thành quả", "kết quả đạt được"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这是大家一年工作的成果。",
+        "pinyin": "Zhè shì dà jiā yī nián gōng zuò de chéng guǒ.",
+        "vi": "Đây là thành quả làm việc cả năm của mọi người."
+      },
+      "mnemonic": "成 (thành) + 果 (quả): quả đã chín sau công sức.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0091",
+      "hanzi": "成就",
+      "pinyin": "chéng jiù",
+      "tones": [2, 4],
+      "hanViet": "thành tựu",
+      "meaningVi": ["thành tựu", "đạt được"],
+      "pos": "N/V",
+      "level": 3,
+      "example": {
+        "zh": "他在工作上有很大的成就。",
+        "pinyin": "Tā zài gōng zuò shàng yǒu hěn dà de chéng jiù.",
+        "vi": "Anh ấy có thành tựu lớn trong công việc."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0093",
+      "hanzi": "成熟",
+      "pinyin": "chéng shú",
+      "tones": [2, 2],
+      "hanViet": "thành thục",
+      "meaningVi": ["chín chắn", "chín"],
+      "pos": "Adj",
+      "level": 3,
+      "example": {
+        "zh": "他比去年成熟多了。",
+        "pinyin": "Tā bǐ qù nián chéng shú duō le.",
+        "vi": "Anh ấy chín chắn hơn năm ngoái nhiều."
+      },
+      "mnemonic": "Cũng nói về quả chín, nhưng ở đây thường nói về người.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0095",
+      "hanzi": "成长",
+      "pinyin": "chéng zhǎng",
+      "tones": [2, 3],
+      "hanViet": "thành trưởng",
+      "meaningVi": ["trưởng thành", "lớn lên"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "孩子们在爱里慢慢成长。",
+        "pinyin": "Hái zi men zài ài lǐ màn màn chéng zhǎng.",
+        "vi": "Bọn trẻ dần trưởng thành trong tình yêu thương."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0365",
+      "hanzi": "结束",
+      "pinyin": "jié shù",
+      "tones": [2, 4],
+      "hanViet": "kết thúc",
+      "meaningVi": ["kết thúc", "xong"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "会开了两个小时才结束。",
+        "pinyin": "Huì kāi le liǎng gè xiǎo shí cái jié shù.",
+        "vi": "Cuộc họp họp hai tiếng mới kết thúc."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0376",
+      "hanzi": "进步",
+      "pinyin": "jìn bù",
+      "tones": [4, 4],
+      "hanViet": "tiến bộ",
+      "meaningVi": ["tiến bộ"],
+      "pos": "V/Adj",
+      "level": 3,
+      "example": {
+        "zh": "你的汉语进步得真快。",
+        "pinyin": "Nǐ de hàn yǔ jìn bù dé zhēn kuài.",
+        "vi": "Tiếng Trung của bạn tiến bộ nhanh thật."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0538",
+      "hanzi": "评价",
+      "pinyin": "píng jià",
+      "tones": [2, 4],
+      "hanViet": "bình giá",
+      "meaningVi": ["đánh giá", "nhận xét"],
+      "pos": "V/N",
+      "level": 3,
+      "example": {
+        "zh": "老师对他的评价很高。",
+        "pinyin": "Lǎo shī duì tā de píng jià hěn gāo.",
+        "vi": "Cô giáo đánh giá anh ấy rất cao."
+      },
+      "mnemonic": "Là động từ (đánh giá) hoặc danh từ (lời đánh giá).",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0568",
+      "hanzi": "庆祝",
+      "pinyin": "qìng zhù",
+      "tones": [4, 4],
+      "hanViet": "khánh chúc",
+      "meaningVi": ["chúc mừng", "ăn mừng"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "我们一起去饭馆庆祝他的生日。",
+        "pinyin": "Wǒ men yī qǐ qù fàn guǎn qìng zhù tā de shēng rì.",
+        "vi": "Chúng tôi cùng đến nhà hàng mừng sinh nhật anh ấy."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0627",
+      "hanzi": "升",
+      "pinyin": "shēng",
+      "tones": [1],
+      "hanViet": "thăng",
+      "meaningVi": ["lên", "thăng"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "他在公司里升了一级。",
+        "pinyin": "Tā zài gōng sī lǐ shēng le yī jí.",
+        "vi": "Anh ấy được lên một bậc ở công ty."
+      },
+      "mnemonic": "Có trong 上升 (đi lên) và 升学 (lên lớp).",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0635",
+      "hanzi": "声明",
+      "pinyin": "shēng míng",
+      "tones": [1, 2],
+      "hanViet": "thanh minh",
+      "meaningVi": ["tuyên bố", "thông báo"],
+      "pos": "V/N",
+      "level": 3,
+      "example": {
+        "zh": "公司发了一个声明。",
+        "pinyin": "Gōng sī fā le yī gè shēng míng.",
+        "vi": "Công ty đã đưa ra một bản thông báo."
+      },
+      "mnemonic": "Vừa là động từ vừa là danh từ (bản tuyên bố).",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0726",
+      "hanzi": "突出",
+      "pinyin": "tū chū",
+      "tones": [1, 1],
+      "hanViet": "đột xuất",
+      "meaningVi": ["nổi bật", "xuất sắc"],
+      "pos": "Adj/V",
+      "level": 3,
+      "example": {
+        "zh": "他在这次工作中的表现很突出。",
+        "pinyin": "Tā zài zhè cì gōng zuò zhōng de biǎo xiàn hěn tū chū.",
+        "vi": "Anh ấy thể hiện rất nổi bật trong công việc lần này."
+      },
+      "mnemonic": "突 (đột ngột) + 出 (ra): vượt lên khỏi mọi người.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0751",
+      "hanzi": "为",
+      "pinyin": "wéi",
+      "tones": [2],
+      "hanViet": "vi",
+      "meaningVi": ["vì", "làm"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "他成为了一名老师。",
+        "pinyin": "Tā chéng wéi le yī míng lǎo shī.",
+        "vi": "Anh ấy đã trở thành một giáo viên."
+      },
+      "mnemonic": "Đọc wéi khi là động từ (làm, trở thành, như trong 成为, 成长为). Khi là giới từ \"vì, cho\" thì đọc wèi, như 为你高兴.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0817",
+      "hanzi": "宣布",
+      "pinyin": "xuān bù",
+      "tones": [1, 4],
+      "hanViet": "tuyên bố",
+      "meaningVi": ["tuyên bố", "công bố"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "老师宣布明天不上课。",
+        "pinyin": "Lǎo shī xuān bù míng tiān bù shàng kè.",
+        "vi": "Cô giáo thông báo ngày mai không có tiết."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0852",
+      "hanzi": "优点",
+      "pinyin": "yōu diǎn",
+      "tones": [1, 3],
+      "hanViet": "ưu điểm",
+      "meaningVi": ["ưu điểm", "điểm tốt"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这个房子的优点是很安静。",
+        "pinyin": "Zhè ge fáng zi de yōu diǎn shì hěn ān jìng.",
+        "vi": "Ưu điểm của căn nhà này là rất yên tĩnh."
+      },
+      "mnemonic": "Trái nghĩa với 缺点.",
+      "reviewed": false
+    }
+  ],
+  "dialogue": {
+    "id": "h3-d24",
+    "episode": 85,
+    "title": "Tiệc mừng thành công",
+    "characters": ["minh", "xiaozhou", "he-laoban"],
+    "lines": [
+      {
+        "speaker": "he-laoban",
+        "zh": "大家好！今天我们在麓湖庆祝，因为这次的工作成功结束了。",
+        "pinyin": "Dà jiā hǎo! Jīn tiān wǒ men zài Lù Hú qìng zhù, yīn wèi zhè cì de gōng zuò chéng gōng jié shù le.",
+        "vi": "Chào mọi người! Hôm nay chúng ta ăn mừng ở hồ Lộc, vì công việc lần này đã kết thúc thành công."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "何老板说得对。这个成果是大家一起做出来的。",
+        "pinyin": "Hé lǎo bǎn shuō dé duì. Zhè ge chéng guǒ shì dà jiā yī qǐ zuò chū lái de.",
+        "vi": "Sếp Hà nói đúng. Thành quả này là do mọi người cùng làm ra."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "现在我来宣布一个声明：公司给每个人买了一份礼物。",
+        "pinyin": "Xiàn zài wǒ lái xuān bù yī gè shēng míng: gōng sī gěi měi gè rén mǎi le yī fèn lǐ wù.",
+        "vi": "Bây giờ tôi xin tuyên bố một thông báo: công ty mua cho mỗi người một món quà."
+      },
+      {
+        "speaker": "minh",
+        "zh": "真的吗？太好了，谢谢何老板！",
+        "pinyin": "Zhēn de ma? Tài hǎo le, xiè xiè Hé lǎo bǎn!",
+        "vi": "Thật sao? Tốt quá rồi, cảm ơn sếp Hà!"
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "我还要说说每个人的长处。小周的优点是认真，不仅数字做得好，而且很会和人谈。",
+        "pinyin": "Wǒ hái yào shuō shuō měi gè rén de cháng chù. Xiǎo Zhōu de yōu diǎn shì rèn zhēn, bù jǐn shù zì zuò dé hǎo, ér qiě hěn huì hé rén tán.",
+        "vi": "Tôi còn muốn nói về sở trường của từng người. Ưu điểm của Tiểu Chu là chăm chỉ, không chỉ làm số liệu tốt mà còn biết nói chuyện với người khác."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "谢谢您。我还要向大家学习。",
+        "pinyin": "Xiè xiè nín. Wǒ hái yào xiàng dà jiā xué xí.",
+        "vi": "Cảm ơn sếp. Tôi còn phải học hỏi mọi người."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "阿明这几个月进步很快，在工作中很突出，大家对他的评价也很高。",
+        "pinyin": "Ā Míng zhè jǐ gè yuè jìn bù hěn kuài, zài gōng zuò zhōng hěn tū chū, dà jiā duì tā de píng jià yě hěn gāo.",
+        "vi": "A Minh mấy tháng nay tiến bộ rất nhanh, rất nổi bật trong công việc, mọi người cũng đánh giá cậu ấy rất cao."
+      },
+      {
+        "speaker": "minh",
+        "zh": "不是我一个人做的，是大家帮了我。",
+        "pinyin": "Bù shì wǒ yī gè rén zuò de, shì dà jiā bāng le wǒ.",
+        "vi": "Đâu phải một mình em làm, là mọi người đã giúp em."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "公司决定，下个月让阿明升一级。",
+        "pinyin": "Gōng sī jué dìng, xià gè yuè ràng Ā Míng shēng yī jí.",
+        "vi": "Công ty quyết định, tháng sau cho A Minh lên một bậc."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "太好了！阿明，我为你高兴，来，为我们的成就干杯！",
+        "pinyin": "Tài hǎo le! Ā Míng, wǒ wèi nǐ gāo xìng, lái, wèi wǒ men de chéng jiù gān bēi!",
+        "vi": "Tuyệt quá! A Minh, anh mừng cho em, nào, nâng ly vì thành tựu của chúng ta!"
+      },
+      {
+        "speaker": "minh",
+        "zh": "干杯！小周，你已经从一个新人成长为一个很成熟的朋友了，我也要谢谢你。",
+        "pinyin": "Gān bēi! Xiǎo Zhōu, nǐ yǐ jīng cóng yī gè xīn rén chéng zhǎng wéi yī gè hěn chéng shú de péng yǒu le, wǒ yě yào xiè xiè nǐ.",
+        "vi": "Cạn ly! Tiểu Chu, anh đã trưởng thành từ một người mới thành một người bạn rất chín chắn, em cũng phải cảm ơn anh."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "你才是进步最大的人。想想你刚来的时候，什么都不太会。",
+        "pinyin": "Nǐ cái shì jìn bù zuì dà de rén. Xiǎng xiǎng nǐ gāng lái de shí hòu, shén me dōu bù tài huì.",
+        "vi": "Em mới là người tiến bộ nhiều nhất. Nghĩ xem lúc em mới đến, chẳng biết gì mấy."
+      },
+      {
+        "speaker": "minh",
+        "zh": "是啊，几个月前，我还是一个第一次来成都的人，什么都不认识。",
+        "pinyin": "Shì a, jǐ gè yuè qián, wǒ hái shì yī gè dì yī cì lái Chéng dū de rén, shén me dōu bù rèn shi.",
+        "vi": "Vâng, mấy tháng trước, em vẫn là một người lần đầu đến Thành Đô, chẳng quen ai cả."
+      },
+      {
+        "speaker": "minh",
+        "zh": "现在我有了朋友，有了工作，也有了自己的故事。",
+        "pinyin": "Xiàn zài wǒ yǒu le péng yǒu, yǒu le gōng zuò, yě yǒu le zì jǐ de gù shì.",
+        "vi": "Bây giờ em có bạn bè, có công việc, và cũng có câu chuyện của riêng mình."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "好，大家吃饭吧，这个晚上是你们的！",
+        "pinyin": "Hǎo, dà jiā chī fàn ba, zhè ge wǎn shàng shì nǐ men de!",
+        "vi": "Được rồi, mọi người ăn cơm đi, buổi tối này là của các bạn!"
+      }
+    ],
+    "properNouns": ["麓湖"]
+  }
+}

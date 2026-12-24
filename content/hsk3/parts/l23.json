@@ -1,0 +1,544 @@
+{
+  "lesson": {
+    "id": "h3-l23",
+    "level": 3,
+    "order": 23,
+    "title": "Bản báo cáo kết quả",
+    "topic": "Báo cáo và số liệu",
+    "mapStop": "兴隆湖",
+    "wordIds": [
+      "h3-0027",
+      "h3-0038",
+      "h3-0047",
+      "h3-0049",
+      "h3-0104",
+      "h3-0124",
+      "h3-0154",
+      "h3-0212",
+      "h3-0321",
+      "h3-0322",
+      "h3-0378",
+      "h3-0449",
+      "h3-0493",
+      "h3-0510",
+      "h3-0512",
+      "h3-0617",
+      "h3-0658",
+      "h3-0684",
+      "h3-0779",
+      "h3-0788",
+      "h3-0796",
+      "h3-0880",
+      "h3-0951",
+      "h3-0965"
+    ],
+    "dialogueId": "h3-d23",
+    "grammarNotes": [
+      "Mẫu 从……到…… chỉ khoảng thời gian hoặc nơi chốn từ đâu đến đâu: 从年初到年底 (từ đầu năm đến cuối năm), 从家到公司. Sau 到 là điểm kết thúc.",
+      "Mẫu 一边……一边…… hoặc rút gọn 边……边…… nói hai việc làm cùng lúc: 边走边想怎么讲 (vừa đi vừa nghĩ nên nói thế nào). Hai động từ cùng chủ ngữ.",
+      "Mẫu A + 比 + B + 更 + tính từ để so sánh hơn: 你比我更清楚这些情况 (em hiểu rõ những tình hình này hơn anh). Còn động từ + 得 + tính từ chỉ mức độ của việc làm: 进展得很顺利, 讲得清楚一点."
+    ]
+  },
+  "words": [
+    {
+      "id": "h3-0027",
+      "hanzi": "报告",
+      "pinyin": "bào gào",
+      "tones": [4, 4],
+      "hanViet": "báo cáo",
+      "meaningVi": ["báo cáo", "bản báo cáo"],
+      "pos": "V/N",
+      "level": 3,
+      "example": {
+        "zh": "经理在会上做了一个报告。",
+        "pinyin": "Jīng lǐ zài huì shàng zuò le yī gè bào gào.",
+        "vi": "Giám đốc đã trình bày một bản báo cáo trong cuộc họp."
+      },
+      "mnemonic": "报 (báo) + 告 (cho biết): trình bày cho người trên hoặc mọi người biết. Vừa là động từ vừa là danh từ.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0038",
+      "hanzi": "比例",
+      "pinyin": "bǐ lì",
+      "tones": [3, 4],
+      "hanViet": "tỉ lệ",
+      "meaningVi": ["tỉ lệ", "tỷ lệ"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "班里男生和女生的比例是一比一。",
+        "pinyin": "Bān lǐ nán shēng hé nǚ shēng de bǐ lì shì yī bǐ yī.",
+        "vi": "Tỉ lệ nam và nữ trong lớp là một chọi một."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0047",
+      "hanzi": "表格",
+      "pinyin": "biǎo gé",
+      "tones": [3, 2],
+      "hanViet": "biểu cách",
+      "meaningVi": ["bảng biểu", "bảng"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "请在表格里写上你的名字。",
+        "pinyin": "Qǐng zài biǎo gé lǐ xiě shàng nǐ de míng zì.",
+        "vi": "Xin hãy viết tên của bạn vào bảng."
+      },
+      "mnemonic": "表 (bảng) + 格 (ô, khung): bảng có các ô.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0049",
+      "hanzi": "表明",
+      "pinyin": "biǎo míng",
+      "tones": [3, 2],
+      "hanViet": "biểu minh",
+      "meaningVi": ["cho thấy", "chứng tỏ"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "他的话表明他很生气。",
+        "pinyin": "Tā de huà biǎo míng tā hěn shēng qì.",
+        "vi": "Lời anh ấy cho thấy anh ấy rất tức giận."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0104",
+      "hanzi": "初步",
+      "pinyin": "chū bù",
+      "tones": [1, 4],
+      "hanViet": "sơ bộ",
+      "meaningVi": ["bước đầu", "sơ bộ"],
+      "pos": "Adj",
+      "level": 3,
+      "example": {
+        "zh": "这只是一个初步的想法。",
+        "pinyin": "Zhè zhǐ shì yī gè chū bù de xiǎng fǎ.",
+        "vi": "Đây chỉ là một ý tưởng sơ bộ."
+      },
+      "mnemonic": "初 (đầu) + 步 (bước): bước đầu tiên, chưa hoàn chỉnh.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0124",
+      "hanzi": "达到",
+      "pinyin": "dá dào",
+      "tones": [2, 4],
+      "hanViet": "đạt đáo",
+      "meaningVi": ["đạt đến", "đạt được"],
+      "pos": "",
+      "level": 3,
+      "example": {
+        "zh": "他的汉语已经达到了很高的水平。",
+        "pinyin": "Tā de hàn yǔ yǐ jīng dá dào le hěn gāo de shuǐ píng.",
+        "vi": "Tiếng Trung của anh ấy đã đạt trình độ rất cao."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0154",
+      "hanzi": "调查",
+      "pinyin": "diào chá",
+      "tones": [4, 2],
+      "hanViet": "điều tra",
+      "meaningVi": ["điều tra", "khảo sát"],
+      "pos": "V/N",
+      "level": 3,
+      "example": {
+        "zh": "老师调查了班里同学的爱好。",
+        "pinyin": "Lǎo shī diào chá le bān lǐ tóng xué de ài hào.",
+        "vi": "Cô giáo đã khảo sát sở thích của các bạn trong lớp."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0212",
+      "hanzi": "改进",
+      "pinyin": "gǎi jìn",
+      "tones": [3, 4],
+      "hanViet": "cải tiến",
+      "meaningVi": ["cải tiến", "sửa cho tốt hơn"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "这个做法还需要改进。",
+        "pinyin": "Zhè ge zuò fǎ hái xū yào gǎi jìn.",
+        "vi": "Cách làm này vẫn cần cải tiến."
+      },
+      "mnemonic": "改 (sửa) + 进 (tiến lên): sửa để tốt hơn.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0321",
+      "hanzi": "计算",
+      "pinyin": "jì suàn",
+      "tones": [4, 4],
+      "hanViet": "kế toán",
+      "meaningVi": ["tính toán", "tính"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "请你计算一下一共多少钱。",
+        "pinyin": "Qǐng nǐ jì suàn yī xià yī gòng duō shǎo qián.",
+        "vi": "Bạn hãy tính xem tổng cộng bao nhiêu tiền."
+      },
+      "mnemonic": "Chú ý: 计算 chỉ là \"tính toán\", không phải nghề kế toán như từ Hán Việt gợi ra.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0322",
+      "hanzi": "记录",
+      "pinyin": "jì lù",
+      "tones": [4, 4],
+      "hanViet": "ký lục",
+      "meaningVi": ["ghi chép", "bản ghi"],
+      "pos": "N/V",
+      "level": 3,
+      "example": {
+        "zh": "我在本子上记录每天花的钱。",
+        "pinyin": "Wǒ zài běn zi shàng jì lù měi tiān huā de qián.",
+        "vi": "Tôi ghi lại số tiền tiêu mỗi ngày vào sổ."
+      },
+      "mnemonic": "Là danh từ (bản ghi) hoặc động từ (ghi lại).",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0378",
+      "hanzi": "进展",
+      "pinyin": "jìn zhǎn",
+      "tones": [4, 3],
+      "hanViet": "tiến triển",
+      "meaningVi": ["tiến triển", "có tiến bộ"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "工作进展得很顺利。",
+        "pinyin": "Gōng zuò jìn zhǎn dé hěn shùn lì.",
+        "vi": "Công việc tiến triển rất thuận lợi."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0449",
+      "hanzi": "连续",
+      "pinyin": "lián xù",
+      "tones": [2, 4],
+      "hanViet": "liên tục",
+      "meaningVi": ["liên tiếp", "liên tục"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "他连续三天都没有睡好。",
+        "pinyin": "Tā lián xù sān tiān dōu méi yǒu shuì hǎo.",
+        "vi": "Anh ấy ba ngày liền đều không ngủ ngon."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0493",
+      "hanzi": "明显",
+      "pinyin": "míng xiǎn",
+      "tones": [2, 3],
+      "hanViet": "minh hiển",
+      "meaningVi": ["rõ rệt", "rõ ràng"],
+      "pos": "Adj",
+      "level": 3,
+      "example": {
+        "zh": "天气明显变冷了。",
+        "pinyin": "Tiān qì míng xiǎn biàn lěng le.",
+        "vi": "Thời tiết rõ ràng đã lạnh đi."
+      },
+      "mnemonic": "明 (sáng) + 显 (hiện ra): nhìn thấy rất rõ.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0510",
+      "hanzi": "年初",
+      "pinyin": "nián chū",
+      "tones": [2, 1],
+      "hanViet": "niên sơ",
+      "meaningVi": ["đầu năm"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "我年初来到成都，现在已经快年底了。",
+        "pinyin": "Wǒ nián chū lái dào Chéng dū, xiàn zài yǐ jīng kuài nián dǐ le.",
+        "vi": "Tôi đến Thành Đô hồi đầu năm, bây giờ đã gần cuối năm rồi."
+      },
+      "mnemonic": "Trái nghĩa với 年底.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0512",
+      "hanzi": "年底",
+      "pinyin": "nián dǐ",
+      "tones": [2, 3],
+      "hanViet": "niên để",
+      "meaningVi": ["cuối năm"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "年底大家都很忙。",
+        "pinyin": "Nián dǐ dà jiā dōu hěn máng.",
+        "vi": "Cuối năm ai cũng bận."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0617",
+      "hanzi": "上升",
+      "pinyin": "shàng shēng",
+      "tones": [4, 1],
+      "hanViet": "thượng thăng",
+      "meaningVi": ["tăng lên", "đi lên"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "这几天天气在变热，数字在上升。",
+        "pinyin": "Zhè jǐ tiān tiān qì zài biàn rè, shù zì zài shàng shēng.",
+        "vi": "Mấy hôm nay trời nóng dần, con số đang tăng lên."
+      },
+      "mnemonic": "上 (lên) + 升 (bay lên): đi lên cao hơn.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0658",
+      "hanzi": "事实",
+      "pinyin": "shì shí",
+      "tones": [4, 2],
+      "hanViet": "sự thực",
+      "meaningVi": ["sự thật", "thực tế"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这是一个很清楚的事实。",
+        "pinyin": "Zhè shì yī gè hěn qīng chǔ de shì shí.",
+        "vi": "Đây là một sự thật rất rõ ràng."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0684",
+      "hanzi": "数量",
+      "pinyin": "shù liàng",
+      "tones": [4, 4],
+      "hanViet": "số lượng",
+      "meaningVi": ["số lượng"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这家商店的东西数量很多。",
+        "pinyin": "Zhè jiā shāng diàn de dōng xī shù liàng hěn duō.",
+        "vi": "Hàng hóa của cửa hàng này có số lượng rất lớn."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0779",
+      "hanzi": "显示",
+      "pinyin": "xiǎn shì",
+      "tones": [3, 4],
+      "hanViet": "hiển thị",
+      "meaningVi": ["cho thấy", "hiển thị"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "手机上显示现在是八点。",
+        "pinyin": "Shǒu jī shàng xiǎn shì xiàn zài shì bā diǎn.",
+        "vi": "Điện thoại hiển thị bây giờ là tám giờ."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0788",
+      "hanzi": "相关",
+      "pinyin": "xiāng guān",
+      "tones": [1, 1],
+      "hanViet": "tương quan",
+      "meaningVi": ["liên quan", "có liên hệ"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "请把相关的文件都带来。",
+        "pinyin": "Qǐng bǎ xiāng guān de wén jiàn dōu dài lái.",
+        "vi": "Xin mang tất cả tài liệu liên quan đến."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0796",
+      "hanzi": "效果",
+      "pinyin": "xiào guǒ",
+      "tones": [4, 3],
+      "hanViet": "hiệu quả",
+      "meaningVi": ["hiệu quả", "kết quả"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这个药的效果很好。",
+        "pinyin": "Zhè ge yào de xiào guǒ hěn hǎo.",
+        "vi": "Hiệu quả của thuốc này rất tốt."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0880",
+      "hanzi": "增加",
+      "pinyin": "zēng jiā",
+      "tones": [1, 1],
+      "hanViet": "tăng gia",
+      "meaningVi": ["tăng thêm", "tăng"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "学生的人数增加了。",
+        "pinyin": "Xué shēng de rén shù zēng jiā le.",
+        "vi": "Số học sinh đã tăng lên."
+      },
+      "mnemonic": "增 (thêm) + 加 (cộng): làm cho nhiều hơn.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0951",
+      "hanzi": "状况",
+      "pinyin": "zhuàng kuàng",
+      "tones": [4, 4],
+      "hanViet": "trạng huống",
+      "meaningVi": ["tình trạng", "tình hình"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "他的身体状况很好。",
+        "pinyin": "Tā de shēn tǐ zhuàng kuàng hěn hǎo.",
+        "vi": "Tình trạng sức khỏe của anh ấy rất tốt."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0965",
+      "hanzi": "总结",
+      "pinyin": "zǒng jié",
+      "tones": [3, 2],
+      "hanViet": "tổng kết",
+      "meaningVi": ["tổng kết", "tóm lại"],
+      "pos": "V/N",
+      "level": 3,
+      "example": {
+        "zh": "年底我们要总结一年的工作。",
+        "pinyin": "Nián dǐ wǒ men yào zǒng jié yī nián de gōng zuò.",
+        "vi": "Cuối năm chúng ta phải tổng kết công việc cả năm."
+      },
+      "mnemonic": "Vừa là động từ vừa là danh từ (bản tổng kết).",
+      "reviewed": false
+    }
+  ],
+  "dialogue": {
+    "id": "h3-d23",
+    "episode": 84,
+    "title": "Bản báo cáo kết quả",
+    "characters": ["minh", "xiaozhou"],
+    "lines": [
+      {
+        "speaker": "xiaozhou",
+        "zh": "阿明，年底快到了，我们要做一份总结，还要写一个报告。",
+        "pinyin": "Ā Míng, nián dǐ kuài dào le, wǒ men yào zuò yī fèn zǒng jié, hái yào xiě yī gè bào gào.",
+        "vi": "A Minh, cuối năm sắp đến rồi, chúng ta phải làm một bản tổng kết, còn phải viết một bản báo cáo."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好。年初我们有一个计划，现在做得怎么样，要看数字。",
+        "pinyin": "Hǎo. Nián chū wǒ men yǒu yī gè jì huà, xiàn zài zuò dé zěn me yàng, yào kàn shù zì.",
+        "vi": "Vâng. Đầu năm chúng ta có một kế hoạch, bây giờ làm thế nào thì phải xem số liệu."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "我已经做了一个表格，把每个月的记录都放进去了。",
+        "pinyin": "Wǒ yǐ jīng zuò le yī gè biǎo gé, bǎ měi gè yuè de jì lù dōu fàng jìn qù le.",
+        "vi": "Anh đã làm một cái bảng, bỏ hết ghi chép của từng tháng vào rồi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我来计算比例。用我们东西的人数，从年初到年底增加了很多。",
+        "pinyin": "Wǒ lái jì suàn bǐ lì. Yòng wǒ men dōng xī de rén shù, cóng nián chū dào nián dǐ zēng jiā le hěn duō.",
+        "vi": "Em sẽ tính tỉ lệ. Số người dùng thứ chúng ta làm đã tăng nhiều từ đầu năm đến cuối năm."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "我们还做了调查，连续调查了三个星期。",
+        "pinyin": "Wǒ men hái zuò le diào chá, lián xù diào chá le sān gè xīng qī.",
+        "vi": "Chúng ta còn làm khảo sát, khảo sát liền ba tuần."
+      },
+      {
+        "speaker": "minh",
+        "zh": "调查显示，十个人里有八个人说很方便。",
+        "pinyin": "Diào chá xiǎn shì, shí gè rén lǐ yǒu bā gè rén shuō hěn fāng biàn.",
+        "vi": "Khảo sát cho thấy trong mười người có tám người nói rất tiện."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "这表明我们做的东西很有用，而且效果很明显。",
+        "pinyin": "Zhè biǎo míng wǒ men zuò de dōng xī hěn yǒu yòng, ér qiě xiào guǒ hěn míng xiǎn.",
+        "vi": "Điều này cho thấy thứ chúng ta làm rất có ích, mà hiệu quả còn rất rõ rệt."
+      },
+      {
+        "speaker": "minh",
+        "zh": "对，几个数字都在上升，工作进展得很顺利。初步的结果也不错。",
+        "pinyin": "Duì, jǐ gè shù zì dōu zài shàng shēng, gōng zuò jìn zhǎn dé hěn shùn lì. Chū bù de jié guǒ yě bù cuò.",
+        "vi": "Đúng, mấy con số đều đang tăng, công việc tiến triển rất thuận lợi. Kết quả bước đầu cũng tốt."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "我们去兴隆湖走走吧，边走边想怎么讲。",
+        "pinyin": "Wǒ men qù Xīng lóng Hú zǒu zǒu ba, biān zǒu biān xiǎng zěn me jiǎng.",
+        "vi": "Chúng ta ra hồ Hưng Long đi dạo đi, vừa đi vừa nghĩ nên nói thế nào."
+      },
+      {
+        "speaker": "minh",
+        "zh": "湖边真安静。我想把数字讲得清楚一点，不要光给大家看表格。",
+        "pinyin": "Hú biān zhēn ān jìng. Wǒ xiǎng bǎ shù zì jiǎng dé qīng chǔ yī diǎn, bù yào guāng gěi dà jiā kàn biǎo gé.",
+        "vi": "Bên hồ yên tĩnh thật. Em muốn nói các con số rõ ràng hơn, đừng chỉ cho mọi người xem bảng."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "对。也要说一说事实，有一个数字还没有达到我们的计划，这个地方要改进。",
+        "pinyin": "Duì. Yě yào shuō yī shuō shì shí, yǒu yī gè shù zì hái méi yǒu dá dào wǒ men de jì huà, zhè ge dì fāng yào gǎi jìn.",
+        "vi": "Đúng. Cũng phải nói sự thật, có một con số chưa đạt kế hoạch của chúng ta, chỗ này cần cải tiến."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好。我会把现在的状况和相关的问题都写清楚。",
+        "pinyin": "Hǎo. Wǒ huì bǎ xiàn zài de zhuàng kuàng hé xiāng guān de wèn tí dōu xiě qīng chǔ.",
+        "vi": "Vâng. Em sẽ viết rõ tình hình hiện nay và các vấn đề liên quan."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "这次报告，我想让你来讲。",
+        "pinyin": "Zhè cì bào gào, wǒ xiǎng ràng nǐ lái jiǎng.",
+        "vi": "Bản báo cáo lần này, anh muốn em trình bày."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我？我来公司才几个月。",
+        "pinyin": "Wǒ? Wǒ lái gōng sī cái jǐ gè yuè.",
+        "vi": "Em ạ? Em mới đến công ty được vài tháng."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "大家都说你比我更清楚这些情况。你来讲最好。",
+        "pinyin": "Dà jiā dōu shuō nǐ bǐ wǒ gèng qīng chǔ zhè xiē qíng kuàng. Nǐ lái jiǎng zuì hǎo.",
+        "vi": "Mọi người đều nói em hiểu rõ những tình hình này hơn anh. Em trình bày là tốt nhất."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好，我一定认真准备。",
+        "pinyin": "Hǎo, wǒ yī dìng rèn zhēn zhǔn bèi.",
+        "vi": "Vâng, em nhất định sẽ chuẩn bị kỹ."
+      }
+    ],
+    "properNouns": ["兴隆湖"]
+  }
+}
