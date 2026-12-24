@@ -24,10 +24,12 @@ function choiceStyle(
   answerId: string,
   id: string,
 ): string {
-  if (picked === null) return 'border-slate-300 hover:bg-slate-100';
-  if (id === answerId) return 'border-green-500 bg-green-50';
-  if (id === picked) return 'border-red-500 bg-red-50';
-  return 'border-slate-200 text-slate-400';
+  if (picked === null)
+    return 'border-line-strong bg-surface hover:bg-surface-muted';
+  if (id === answerId)
+    return 'border-success-ink bg-success-soft text-success-ink';
+  if (id === picked) return 'border-danger-ink bg-danger-soft text-danger-ink';
+  return 'border-line text-ink-muted';
 }
 
 function ListenPickCard({
@@ -90,7 +92,7 @@ function ListenPickCard({
   return (
     <section
       aria-label={t.title}
-      className="mx-auto flex max-w-3xl flex-col gap-4 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm lg:p-6"
+      className="mx-auto flex max-w-3xl flex-col gap-4 rounded-2xl border border-line bg-surface p-4 shadow-sm lg:p-6"
     >
       <p className="text-center text-lg font-medium">{t.prompt}</p>
 
@@ -98,14 +100,14 @@ function ListenPickCard({
         <button
           type="button"
           onClick={() => void speaker.speak(word.hanzi)}
-          className="min-h-11 rounded-lg bg-slate-900 px-4 py-2 font-medium text-white"
+          className="min-h-11 rounded-lg bg-primary px-4 py-2 font-medium text-on-primary"
         >
           {t.replay}
         </button>
         <button
           type="button"
           onClick={() => void speaker.speak(word.hanzi, 'slow')}
-          className="min-h-11 rounded-lg border border-slate-300 px-4 py-2 font-medium hover:bg-slate-100"
+          className="min-h-11 rounded-lg border border-line-strong px-4 py-2 font-medium hover:bg-surface-muted"
         >
           {t.slow}
         </button>
@@ -128,14 +130,14 @@ function ListenPickCard({
             <span lang="zh-Hans" className="text-4xl font-semibold">
               {choice.hanzi}
             </span>
-            <span aria-hidden="true" className="text-xs text-slate-500">
+            <span aria-hidden="true" className="text-xs text-ink-muted">
               {index + 1}
             </span>
           </button>
         ))}
       </div>
       {picked === null ? (
-        <p className="text-center text-xs text-slate-500">{t.keyHint}</p>
+        <p className="text-center text-xs text-ink-muted">{t.keyHint}</p>
       ) : null}
 
       {picked !== null ? (

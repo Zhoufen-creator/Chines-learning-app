@@ -43,7 +43,7 @@ function isListenButton(target: EventTarget | null): boolean {
 }
 
 const LISTEN_BUTTON_CLASS =
-  'rounded-lg border border-slate-300 px-3 py-1 text-sm font-medium hover:bg-slate-100';
+  'rounded-lg border border-line-strong px-3 py-1 text-sm font-medium hover:bg-surface-muted';
 
 function FlashcardCard({
   word,
@@ -108,7 +108,7 @@ function FlashcardCard({
   return (
     <section
       aria-label={t.title}
-      className="mx-auto flex max-w-md flex-col gap-4 rounded-2xl border border-slate-200 bg-white p-6 text-center shadow-sm"
+      className="mx-auto flex max-w-md flex-col gap-4 rounded-2xl border border-line bg-surface p-6 text-center shadow-sm"
     >
       <div className="flex flex-col items-center gap-2">
         {word.emoji ? (
@@ -147,23 +147,23 @@ function FlashcardCard({
         {flipped ? (
           <dl className="flex flex-col gap-2">
             <div>
-              <dt className="text-sm text-slate-500">{t.pinyinLabel}</dt>
+              <dt className="text-sm text-ink-muted">{t.pinyinLabel}</dt>
               <dd className="text-2xl">
                 <Pinyin text={word.pinyin} />
               </dd>
             </div>
             {word.hanViet ? (
               <div>
-                <dt className="text-sm text-slate-500">{t.hanVietLabel}</dt>
+                <dt className="text-sm text-ink-muted">{t.hanVietLabel}</dt>
                 <dd>{word.hanViet}</dd>
               </div>
             ) : null}
             <div>
-              <dt className="text-sm text-slate-500">{t.meaningLabel}</dt>
+              <dt className="text-sm text-ink-muted">{t.meaningLabel}</dt>
               <dd>{word.meaningVi.join('; ')}</dd>
             </div>
             <div>
-              <dt className="text-sm text-slate-500">{t.exampleLabel}</dt>
+              <dt className="text-sm text-ink-muted">{t.exampleLabel}</dt>
               <dd>
                 <span className="flex items-center justify-between gap-2">
                   <span lang="zh-Hans" className="text-lg">
@@ -182,14 +182,14 @@ function FlashcardCard({
                   </button>
                 </span>
                 <Pinyin text={word.example.pinyin} className="block text-sm" />
-                <span className="block text-sm text-slate-600">
+                <span className="block text-sm text-ink-muted">
                   {word.example.vi}
                 </span>
               </dd>
             </div>
             {word.mnemonic ? (
               <div>
-                <dt className="text-sm text-slate-500">{t.mnemonicLabel}</dt>
+                <dt className="text-sm text-ink-muted">{t.mnemonicLabel}</dt>
                 <dd>{word.mnemonic}</dd>
               </div>
             ) : null}
@@ -210,7 +210,7 @@ function FlashcardCard({
               {reportText.open}
             </button>
             {reportSaved ? (
-              <p className="text-sm text-green-700">{reportText.saved}</p>
+              <p className="text-sm text-success-ink">{reportText.saved}</p>
             ) : null}
           </div>
         ) : null}
@@ -227,23 +227,23 @@ function FlashcardCard({
               key={option.key}
               type="button"
               onClick={() => grade(option.rating)}
-              className="rounded-lg border border-slate-300 px-2 py-2 font-medium hover:bg-slate-100"
+              className="rounded-lg border border-line-strong px-2 py-2 font-medium hover:bg-surface-muted"
             >
               {option.label}
             </button>
           ))}
-          <p className="col-span-4 text-xs text-slate-500">{t.gradeHint}</p>
+          <p className="col-span-4 text-xs text-ink-muted">{t.gradeHint}</p>
         </div>
       ) : (
         <div className="flex flex-col items-center gap-2">
           <button
             type="button"
             onClick={() => setFlipped(true)}
-            className="rounded-lg bg-slate-900 px-4 py-2 font-medium text-white"
+            className="rounded-lg bg-primary px-4 py-2 font-medium text-on-primary"
           >
             {t.flip}
           </button>
-          <p className="text-xs text-slate-500">{t.flipHint}</p>
+          <p className="text-xs text-ink-muted">{t.flipHint}</p>
         </div>
       )}
       {reportOpen ? (

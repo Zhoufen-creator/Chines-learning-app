@@ -27,13 +27,13 @@ function itemClass(state: 'idle' | 'selected' | 'matched' | 'wrong'): string {
     'flex min-h-11 w-full items-center justify-center gap-2 rounded-xl border-2 px-3 py-2 text-center';
   switch (state) {
     case 'matched':
-      return `${base} border-green-500 bg-green-50 text-green-900`;
+      return `${base} border-success-ink bg-success-soft text-success-ink`;
     case 'wrong':
-      return `${base} border-red-500 bg-red-50 text-red-900`;
+      return `${base} border-danger-ink bg-danger-soft text-danger-ink`;
     case 'selected':
-      return `${base} border-slate-900 bg-slate-100`;
+      return `${base} border-accent-ink bg-accent-soft text-accent-ink`;
     default:
-      return `${base} border-slate-300 hover:bg-slate-100`;
+      return `${base} border-line-strong bg-surface hover:bg-surface-muted`;
   }
 }
 
@@ -174,7 +174,7 @@ function MatchRound({
   return (
     <section
       aria-label={t.title}
-      className="mx-auto flex max-w-3xl flex-col gap-4 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm lg:p-6"
+      className="mx-auto flex max-w-3xl flex-col gap-4 rounded-2xl border border-line bg-surface p-4 shadow-sm lg:p-6"
     >
       <p className="text-center text-lg font-medium">{t.prompt}</p>
       <div className="grid grid-cols-2 gap-3 lg:gap-6">
@@ -194,11 +194,11 @@ function MatchRound({
         </div>
       </div>
       {done ? (
-        <p role="status" className="text-center font-medium text-green-700">
+        <p role="status" className="text-center font-medium text-success-ink">
           {t.done}
         </p>
       ) : (
-        <p className="text-center text-xs text-slate-500">{t.keyHint}</p>
+        <p className="text-center text-xs text-ink-muted">{t.keyHint}</p>
       )}
     </section>
   );

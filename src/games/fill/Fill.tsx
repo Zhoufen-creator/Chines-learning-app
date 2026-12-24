@@ -23,10 +23,12 @@ function choiceStyle(
   answerId: string,
   id: string,
 ): string {
-  if (picked === null) return 'border-slate-300 hover:bg-slate-100';
-  if (id === answerId) return 'border-green-500 bg-green-50';
-  if (id === picked) return 'border-red-500 bg-red-50';
-  return 'border-slate-200 text-slate-400';
+  if (picked === null)
+    return 'border-line-strong bg-surface hover:bg-surface-muted';
+  if (id === answerId)
+    return 'border-success-ink bg-success-soft text-success-ink';
+  if (id === picked) return 'border-danger-ink bg-danger-soft text-danger-ink';
+  return 'border-line text-ink-muted';
 }
 
 function FillCard({
@@ -87,7 +89,7 @@ function FillCard({
   return (
     <section
       aria-label={t.title}
-      className="mx-auto flex max-w-3xl flex-col gap-4 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm lg:p-6"
+      className="mx-auto flex max-w-3xl flex-col gap-4 rounded-2xl border border-line bg-surface p-4 shadow-sm lg:p-6"
     >
       <p className="text-center text-lg font-medium">{t.prompt}</p>
 
@@ -98,16 +100,16 @@ function FillCard({
             <span
               role="img"
               aria-label={t.blankLabel}
-              className="mx-1 inline-block min-w-16 border-b-4 border-slate-400"
+              className="mx-1 inline-block min-w-16 border-b-4 border-ink-muted"
             >
               {'\u00a0'}
             </span>
           ) : (
-            <span className="text-green-700 underline">{blank}</span>
+            <span className="text-success-ink underline">{blank}</span>
           )}
           {after}
         </p>
-        <p className="text-slate-600">{line.vi}</p>
+        <p className="text-ink-muted">{line.vi}</p>
       </div>
 
       <div
@@ -127,14 +129,14 @@ function FillCard({
             <span lang="zh-Hans" className="text-3xl font-semibold">
               {choice.hanzi}
             </span>
-            <span aria-hidden="true" className="text-xs text-slate-500">
+            <span aria-hidden="true" className="text-xs text-ink-muted">
               {index + 1}
             </span>
           </button>
         ))}
       </div>
       {picked === null ? (
-        <p className="text-center text-xs text-slate-500">{t.keyHint}</p>
+        <p className="text-center text-xs text-ink-muted">{t.keyHint}</p>
       ) : null}
 
       {picked !== null ? (

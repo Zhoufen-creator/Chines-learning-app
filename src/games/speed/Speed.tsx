@@ -27,7 +27,7 @@ export interface SpeedProps extends GameProps<SpeedQuestion> {
 type Phase = 'start' | 'running' | 'done';
 
 const CHOICE_CLASS =
-  'flex min-h-14 w-full items-center justify-center gap-2 rounded-xl border-2 border-slate-300 px-3 py-2 text-center text-base hover:bg-slate-100';
+  'flex min-h-14 w-full items-center justify-center gap-2 rounded-xl border-2 border-line-strong bg-surface px-3 py-2 text-center text-base hover:bg-surface-muted';
 
 function SpeedRound({
   question,
@@ -188,7 +188,7 @@ function SpeedRound({
   return (
     <section
       aria-label={t.title}
-      className="mx-auto flex max-w-3xl flex-col gap-4 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm lg:p-6"
+      className="mx-auto flex max-w-3xl flex-col gap-4 rounded-2xl border border-line bg-surface p-4 shadow-sm lg:p-6"
     >
       {phase === 'start' ? (
         <div className="flex flex-col items-center gap-4 py-6 text-center">
@@ -199,7 +199,7 @@ function SpeedRound({
               <button
                 type="button"
                 onClick={start}
-                className="min-h-11 rounded-xl bg-slate-900 px-6 py-2 font-medium text-white hover:bg-slate-700"
+                className="min-h-11 rounded-xl bg-primary px-6 py-2 font-medium text-on-primary hover:opacity-90"
               >
                 {t.start}
               </button>
@@ -214,14 +214,14 @@ function SpeedRound({
           {timer}
           <div
             aria-hidden="true"
-            className="h-2 overflow-hidden rounded-full bg-slate-200"
+            className="h-2 overflow-hidden rounded-full bg-line-strong"
           >
             <div
-              className="h-full bg-slate-700"
+              className="h-full bg-primary"
               style={{ width: `${(remainingMs / durationMs) * 100}%` }}
             />
           </div>
-          <p className="text-center text-sm text-slate-600">{t.prompt}</p>
+          <p className="text-center text-sm text-ink-muted">{t.prompt}</p>
           <p
             lang="zh-Hans"
             className="py-2 text-center text-7xl font-semibold lg:text-8xl"
@@ -240,7 +240,7 @@ function SpeedRound({
                 onClick={() => choose(index)}
                 className={CHOICE_CLASS}
               >
-                <span aria-hidden="true" className="text-sm text-slate-500">
+                <span aria-hidden="true" className="text-sm text-ink-muted">
                   {index + 1}
                 </span>
                 <span>{choice.meaningVi[0]}</span>
@@ -254,13 +254,13 @@ function SpeedRound({
               flash === null
                 ? 'text-transparent'
                 : flash
-                  ? 'text-green-700'
-                  : 'text-red-700'
+                  ? 'text-success-ink'
+                  : 'text-danger-ink'
             }`}
           >
             {flash === null ? '' : flash ? `✓ ${t.right}` : `✗ ${t.wrong}`}
           </p>
-          <p className="text-center text-xs text-slate-500">{t.keyHint}</p>
+          <p className="text-center text-xs text-ink-muted">{t.keyHint}</p>
         </>
       ) : null}
       {phase === 'done' ? (
@@ -273,7 +273,7 @@ function SpeedRound({
             {t.scoreLabel}:{' '}
             <span className="font-bold tabular-nums">{score}</span>
           </p>
-          <p className="text-sm text-slate-600">
+          <p className="text-sm text-ink-muted">
             {t.correctLabel}: {score} · {t.answeredLabel}: {answeredCount}
           </p>
         </div>

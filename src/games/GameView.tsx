@@ -34,7 +34,7 @@ export default function GameView(props: GameProps) {
     ComponentType<GameProps> | undefined;
   if (Game === undefined) {
     return (
-      <p role="alert" className="text-red-700">
+      <p role="alert" className="text-danger-ink">
         {vi.gameCommon.unavailable}
       </p>
     );

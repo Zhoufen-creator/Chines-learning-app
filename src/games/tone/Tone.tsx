@@ -99,9 +99,9 @@ function ToneRound({
   return (
     <section
       aria-label={t.title}
-      className="mx-auto flex max-w-2xl flex-col gap-4 rounded-2xl border border-slate-200 bg-white p-6 text-center shadow-sm"
+      className="mx-auto flex max-w-2xl flex-col gap-4 rounded-2xl border border-line bg-surface p-6 text-center shadow-sm"
     >
-      <p className="text-sm text-slate-600">{t.prompt}</p>
+      <p className="text-sm text-ink-muted">{t.prompt}</p>
 
       <p lang="zh-Hans" className="text-6xl font-semibold">
         {chars.map((ch, i) =>
@@ -109,7 +109,7 @@ function ToneRound({
             <mark
               key={i}
               data-asked="true"
-              className="rounded bg-amber-200 px-1 text-slate-900"
+              className="rounded bg-warning-soft px-1 text-warning-ink"
             >
               <span className="sr-only">{t.askedCharSr}</span>
               <span>{ch}</span>
@@ -126,14 +126,14 @@ function ToneRound({
         <button
           type="button"
           onClick={() => void speaker.speak(word.hanzi)}
-          className="min-h-11 rounded-lg border border-slate-300 px-4 py-2 font-medium hover:bg-slate-100"
+          className="min-h-11 rounded-lg border border-line-strong px-4 py-2 font-medium hover:bg-surface-muted"
         >
           {t.replay}
         </button>
         <button
           type="button"
           onClick={() => void speaker.speak(word.hanzi, 'slow')}
-          className="min-h-11 rounded-lg border border-slate-300 px-4 py-2 font-medium hover:bg-slate-100"
+          className="min-h-11 rounded-lg border border-line-strong px-4 py-2 font-medium hover:bg-surface-muted"
         >
           {t.replaySlow}
         </button>
@@ -152,14 +152,14 @@ function ToneRound({
             aria-keyshortcuts={choice.key}
             aria-pressed={chosen === choice.tone}
             onClick={() => choose(choice.tone)}
-            className="min-h-11 rounded-lg border border-slate-300 px-3 py-2 font-medium hover:bg-slate-100 disabled:opacity-70 aria-pressed:border-slate-900 aria-pressed:bg-slate-100"
+            className="min-h-11 rounded-lg border border-line-strong bg-surface px-3 py-2 font-medium hover:bg-surface-muted disabled:opacity-70 aria-pressed:border-accent-ink aria-pressed:bg-accent-soft aria-pressed:text-accent-ink"
           >
             {choice.label}
           </button>
         ))}
       </div>
       {chosen === null ? (
-        <p className="text-xs text-slate-500">{t.choicesHint}</p>
+        <p className="text-xs text-ink-muted">{t.choicesHint}</p>
       ) : (
         <p data-testid="tone-pinyin" className="text-2xl">
           <span className="sr-only">{`${t.pinyinLabel}: `}</span>

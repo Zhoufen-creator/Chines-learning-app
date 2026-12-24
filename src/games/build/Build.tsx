@@ -8,7 +8,7 @@ import type { GameProps } from '../types';
 const t = vi.games.build;
 
 const PIECE_CLASS =
-  'min-h-11 min-w-11 rounded-lg border border-slate-300 bg-white px-3 py-2 text-2xl font-medium hover:bg-slate-100';
+  'min-h-11 min-w-11 rounded-lg border border-line-strong bg-surface px-3 py-2 text-2xl font-medium hover:bg-surface-muted';
 
 type FocusTarget =
   | { readonly kind: 'bank'; readonly index: number }
@@ -106,19 +106,19 @@ function BuildRound({
   return (
     <section
       aria-label={t.title}
-      className="mx-auto flex max-w-2xl flex-col gap-4 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm"
+      className="mx-auto flex max-w-2xl flex-col gap-4 rounded-2xl border border-line bg-surface p-6 shadow-sm"
     >
-      <p className="text-sm text-slate-600">{t.prompt}</p>
+      <p className="text-sm text-ink-muted">{t.prompt}</p>
       <p className="text-center text-xl font-semibold">{sentence.vi}</p>
 
       <div
         role="group"
         aria-label={t.answerLabel}
         lang="zh-Hans"
-        className="flex min-h-16 flex-wrap items-center gap-2 rounded-xl border-2 border-dashed border-slate-300 p-2"
+        className="flex min-h-16 flex-wrap items-center gap-2 rounded-xl border-2 border-dashed border-line-strong p-2"
       >
         {placed.length === 0 ? (
-          <span lang="vi" className="text-sm text-slate-500">
+          <span lang="vi" className="text-sm text-ink-muted">
             {t.answerPlaceholder}
           </span>
         ) : (
@@ -161,14 +161,14 @@ function BuildRound({
         )}
       </div>
 
-      <p className="text-xs text-slate-500">{t.hint}</p>
+      <p className="text-xs text-ink-muted">{t.hint}</p>
 
       <button
         ref={checkRef}
         type="button"
         disabled={!allPlaced || checked}
         onClick={check}
-        className="min-h-11 w-full rounded-lg bg-slate-900 px-4 py-3 font-medium text-white disabled:opacity-50 sm:w-auto sm:self-end"
+        className="min-h-11 w-full rounded-lg bg-primary px-4 py-3 font-medium text-on-primary disabled:opacity-50 sm:w-auto sm:self-end"
       >
         {t.check}
       </button>
