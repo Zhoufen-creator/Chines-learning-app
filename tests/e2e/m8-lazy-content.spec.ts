@@ -54,7 +54,8 @@ test('NFR-2: opening lesson 1 loads the HSK 1 bundle and no other level', async 
     page.getByRole('heading', { level: 1, name: LESSON_TITLE }),
   ).toBeVisible();
 
-  expect(files).toContain('hsk1.json');
+  // The title comes from lessons.json; the bundle request follows it.
+  await expect.poll(() => files).toContain('hsk1.json');
   expect(files).not.toContain('hsk2.json');
   expect(files).not.toContain('hsk3.json');
 });
