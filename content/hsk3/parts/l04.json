@@ -1,0 +1,470 @@
+{
+  "lesson": {
+    "id": "h3-l04",
+    "level": 3,
+    "order": 4,
+    "title": "Lẩu và món ngon Thành Đô",
+    "topic": "Món ăn và hương vị",
+    "mapStop": "宽窄巷子",
+    "wordIds": [
+      "h3-0010",
+      "h3-0082",
+      "h3-0141",
+      "h3-0170",
+      "h3-0199",
+      "h3-0276",
+      "h3-0311",
+      "h3-0318",
+      "h3-0483",
+      "h3-0515",
+      "h3-0539",
+      "h3-0628",
+      "h3-0697",
+      "h3-0698",
+      "h3-0707",
+      "h3-0791",
+      "h3-0792",
+      "h3-0831",
+      "h3-0848",
+      "h3-0935"
+    ],
+    "dialogueId": "h3-d04",
+    "grammarNotes": [
+      "Tính từ + 极了 diễn tả mức độ rất cao, thường đứng cuối câu: 这个羊肉香极了 (thịt dê này thơm cực kỳ). 超级 + tính từ cũng nhấn mạnh như vậy nhưng đứng trước: 超级好吃 (ngon siêu cấp). Cả hai là cách nói khẩu ngữ, không cần thêm 很.",
+      "果然 nghĩa là quả nhiên, đúng như dự đoán: 你果然不太习惯 (quả nhiên bạn không quen lắm). Khác với 其实 (thật ra) và 当然 (đương nhiên). Lượng từ 顿 dùng cho bữa ăn: 吃一顿饭, 一顿当地的美食 (một bữa ăn ngon của địa phương).",
+      "Cấu trúc 把 + vật + động từ + 在/到 + nơi chốn: 你把肉放在汤里 (cháu bỏ thịt vào trong nồi canh), 他用刀把牛肉分成小片 (ông ấy dùng dao chia thịt bò thành từng lát). Trước động từ chính có thể thêm 用 + dụng cụ để nói dùng cái gì."
+    ]
+  },
+  "words": [
+    {
+      "id": "h3-0010",
+      "hanzi": "白菜",
+      "pinyin": "bái cài",
+      "tones": [2, 4],
+      "hanViet": "bạch thái",
+      "meaningVi": ["cải thảo", "rau cải trắng"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "我买了一些白菜和鸡蛋。",
+        "pinyin": "Wǒ mǎi le yī xiē bái cài hé jī dàn.",
+        "vi": "Tôi mua một ít cải thảo và trứng gà."
+      },
+      "emoji": "🥬",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0082",
+      "hanzi": "超级",
+      "pinyin": "chāo jí",
+      "tones": [1, 2],
+      "hanViet": "siêu cấp",
+      "meaningVi": ["siêu, cực kỳ", "vượt cấp"],
+      "pos": "Adj",
+      "level": 3,
+      "example": {
+        "zh": "这个电影超级好看。",
+        "pinyin": "Zhè ge diàn yǐng chāo jí hǎo kàn.",
+        "vi": "Bộ phim này siêu hay."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0141",
+      "hanzi": "刀",
+      "pinyin": "dāo",
+      "tones": [1],
+      "hanViet": "đao",
+      "meaningVi": ["dao"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "小心，这把刀很快。",
+        "pinyin": "Xiǎo xīn, zhè bǎ dāo hěn kuài.",
+        "vi": "Cẩn thận, con dao này rất sắc."
+      },
+      "emoji": "🔪",
+      "mnemonic": "Hình lưỡi dao cong có cán, nét sổ bên trái là sống dao.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0170",
+      "hanzi": "顿",
+      "pinyin": "dùn",
+      "tones": [4],
+      "hanViet": "đốn",
+      "meaningVi": ["bữa (lượng từ cho bữa ăn)", "dừng lại một chút"],
+      "pos": "M",
+      "level": 3,
+      "example": {
+        "zh": "我们一天吃三顿饭。",
+        "pinyin": "Wǒ men yī tiān chī sān dùn fàn.",
+        "vi": "Chúng tôi ăn ba bữa một ngày."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0199",
+      "hanzi": "丰富",
+      "pinyin": "fēng fù",
+      "tones": [1, 4],
+      "hanViet": "phong phú",
+      "meaningVi": ["phong phú, đa dạng", "làm cho phong phú"],
+      "pos": "Adj",
+      "level": 3,
+      "example": {
+        "zh": "这家店的菜很丰富。",
+        "pinyin": "Zhè jiā diàn de cài hěn fēng fù.",
+        "vi": "Món ăn ở tiệm này rất phong phú."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0276",
+      "hanzi": "果然",
+      "pinyin": "guǒ rán",
+      "tones": [3, 2],
+      "hanViet": "quả nhiên",
+      "meaningVi": ["quả nhiên, đúng như dự đoán"],
+      "pos": "Adv",
+      "level": 3,
+      "example": {
+        "zh": "他说会下雨，果然下雨了。",
+        "pinyin": "Tā shuō huì xià yǔ, guǒ rán xià yǔ le.",
+        "vi": "Anh ấy nói sẽ mưa, quả nhiên trời mưa rồi."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0311",
+      "hanzi": "火",
+      "pinyin": "huǒ",
+      "tones": [3],
+      "hanViet": "hỏa",
+      "meaningVi": ["lửa", "lửa bếp, độ lửa"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "火太大了，请关小一点儿。",
+        "pinyin": "Huǒ tài dà le, qǐng guān xiǎo yī diǎnr.",
+        "vi": "Lửa to quá, làm ơn vặn nhỏ một chút."
+      },
+      "emoji": "🔥",
+      "mnemonic": "Hình ngọn lửa đang cháy với hai tia lửa hai bên.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0318",
+      "hanzi": "极了",
+      "pinyin": "jí le",
+      "tones": [2, 0],
+      "hanViet": "cực liễu",
+      "meaningVi": ["cực kỳ, vô cùng (đứng sau tính từ)"],
+      "pos": "",
+      "level": 3,
+      "example": {
+        "zh": "今天的天气好极了。",
+        "pinyin": "Jīn tiān de tiān qì hǎo jí le.",
+        "vi": "Thời tiết hôm nay tốt cực kỳ."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0483",
+      "hanzi": "美食",
+      "pinyin": "měi shí",
+      "tones": [3, 2],
+      "hanViet": "mỹ thực",
+      "meaningVi": ["món ngon, ẩm thực"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "成都有很多好吃的美食。",
+        "pinyin": "Chéng dū yǒu hěn duō hǎo chī de měi shí.",
+        "vi": "Thành Đô có rất nhiều món ngon."
+      },
+      "emoji": "🍲",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0515",
+      "hanzi": "牛",
+      "pinyin": "niú",
+      "tones": [2],
+      "hanViet": "ngưu",
+      "meaningVi": ["con bò", "thịt bò (trong 牛肉)"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "我爱吃牛肉面。",
+        "pinyin": "Wǒ ài chī niú ròu miàn.",
+        "vi": "Tôi thích ăn mì thịt bò."
+      },
+      "emoji": "🐂",
+      "mnemonic": "Hình đầu bò có hai sừng, nét ngang là hai sừng, nét sổ là mặt.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0539",
+      "hanzi": "苹果",
+      "pinyin": "píng guǒ",
+      "tones": [2, 3],
+      "hanViet": "bình quả",
+      "meaningVi": ["quả táo"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "我早饭后吃了一个苹果。",
+        "pinyin": "Wǒ zǎo fàn hòu chī le yī ge píng guǒ.",
+        "vi": "Sau bữa sáng tôi ăn một quả táo."
+      },
+      "emoji": "🍎",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0628",
+      "hanzi": "生",
+      "pinyin": "shēng",
+      "tones": [1],
+      "hanViet": "sinh",
+      "meaningVi": ["sống, chưa chín", "lạ, không quen"],
+      "pos": "Adj",
+      "level": 3,
+      "example": {
+        "zh": "这块肉还是生的，不能吃。",
+        "pinyin": "Zhè kuài ròu hái shì shēng de, bù néng chī.",
+        "vi": "Miếng thịt này còn sống, không ăn được."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0697",
+      "hanzi": "汤",
+      "pinyin": "tāng",
+      "tones": [1],
+      "hanViet": "thang",
+      "meaningVi": ["canh, súp", "nước dùng"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "妈妈做的汤很好喝。",
+        "pinyin": "Mā ma zuò de tāng hěn hǎo hē.",
+        "vi": "Món canh mẹ nấu rất ngon."
+      },
+      "emoji": "🍜",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0698",
+      "hanzi": "糖",
+      "pinyin": "táng",
+      "tones": [2],
+      "hanViet": "đường",
+      "meaningVi": ["đường", "kẹo"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "茶里不要放糖。",
+        "pinyin": "Chá lǐ bù yào fàng táng.",
+        "vi": "Trong trà đừng cho đường."
+      },
+      "emoji": "🍬",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0707",
+      "hanzi": "甜",
+      "pinyin": "tián",
+      "tones": [2],
+      "hanViet": "điềm",
+      "meaningVi": ["ngọt", "ngọt ngào"],
+      "pos": "Adj",
+      "level": 3,
+      "example": {
+        "zh": "这个苹果很甜。",
+        "pinyin": "Zhè ge píng guǒ hěn tián.",
+        "vi": "Quả táo này rất ngọt."
+      },
+      "mnemonic": "Bộ 舌 (lưỡi) và 甘 (ngọt): lưỡi nếm thấy vị ngọt.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0791",
+      "hanzi": "香",
+      "pinyin": "xiāng",
+      "tones": [1],
+      "hanViet": "hương",
+      "meaningVi": ["thơm", "ngon (món ăn)"],
+      "pos": "Adj",
+      "level": 3,
+      "example": {
+        "zh": "你做的菜真香。",
+        "pinyin": "Nǐ zuò de cài zhēn xiāng.",
+        "vi": "Món bạn nấu thơm thật."
+      },
+      "mnemonic": "Bộ 禾 (lúa) trên và 日 dưới: mùi cơm lúa chín thơm trong nắng.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0792",
+      "hanzi": "香蕉",
+      "pinyin": "xiāng jiāo",
+      "tones": [1, 1],
+      "hanViet": "hương tiêu",
+      "meaningVi": ["chuối"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "孩子喜欢吃香蕉。",
+        "pinyin": "Hái zi xǐ huan chī xiāng jiāo.",
+        "vi": "Trẻ con thích ăn chuối."
+      },
+      "emoji": "🍌",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0831",
+      "hanzi": "羊",
+      "pinyin": "yáng",
+      "tones": [2],
+      "hanViet": "dương",
+      "meaningVi": ["con dê, con cừu", "thịt dê (trong 羊肉)"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "草地上有很多羊。",
+        "pinyin": "Cǎo dì shang yǒu hěn duō yáng.",
+        "vi": "Trên bãi cỏ có rất nhiều dê."
+      },
+      "emoji": "🐑",
+      "mnemonic": "Hình đầu dê có hai sừng cong ở phía trên.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0848",
+      "hanzi": "营养",
+      "pinyin": "yíng yǎng",
+      "tones": [2, 3],
+      "hanViet": "doanh dưỡng",
+      "meaningVi": ["dinh dưỡng", "chất dinh dưỡng"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "水果和菜都有营养。",
+        "pinyin": "Shuǐ guǒ hé cài dōu yǒu yíng yǎng.",
+        "vi": "Trái cây và rau đều có dinh dưỡng."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0935",
+      "hanzi": "猪",
+      "pinyin": "zhū",
+      "tones": [1],
+      "hanViet": "trư",
+      "meaningVi": ["con heo, con lợn", "thịt heo (trong 猪肉)"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "他不吃猪肉。",
+        "pinyin": "Tā bù chī zhū ròu.",
+        "vi": "Anh ấy không ăn thịt heo."
+      },
+      "emoji": "🐖",
+      "reviewed": false
+    }
+  ],
+  "dialogue": {
+    "id": "h3-d04",
+    "episode": 65,
+    "title": "Lẩu và món ngon Thành Đô",
+    "characters": ["minh", "he-laoban"],
+    "lines": [
+      {
+        "speaker": "he-laoban",
+        "zh": "阿明，这里是宽窄巷子。你来成都，一定要吃一顿当地的美食。",
+        "pinyin": "Ā Míng, zhè lǐ shì Kuān zhǎi xiàng zi. Nǐ lái Chéng dū, yī dìng yào chī yī dùn dāng dì de měi shí.",
+        "vi": "A Minh, đây là hẻm Khoan Chách. Cháu đến Thành Đô thì nhất định phải ăn một bữa món ngon địa phương."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好！我听说成都的菜很丰富，我什么都想试试。",
+        "pinyin": "Hǎo! Wǒ tīng shuō Chéng dū de cài hěn fēng fù, wǒ shén me dōu xiǎng shì shi.",
+        "vi": "Vâng! Cháu nghe nói món ăn Thành Đô rất phong phú, cái gì cháu cũng muốn thử."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "这家店有牛肉、羊肉、猪肉，还有白菜。汤是红色的，火要开大一点儿。你看，老板用刀把牛肉分成小片。",
+        "pinyin": "Zhè jiā diàn yǒu niú ròu, yáng ròu, zhū ròu, hái yǒu bái cài. Tāng shì hóng sè de, huǒ yào kāi dà yī diǎnr. Nǐ kàn, lǎo bǎn yòng dāo bǎ niú ròu fēn chéng xiǎo piàn.",
+        "vi": "Quán này có thịt bò, thịt dê, thịt heo, còn có cải thảo. Nước dùng màu đỏ, phải mở lửa to một chút. Cháu xem, ông chủ dùng dao chia thịt bò thành từng lát nhỏ."
+      },
+      {
+        "speaker": "minh",
+        "zh": "肉是生的，我们要自己做吗？",
+        "pinyin": "Ròu shì shēng de, wǒ men yào zì jǐ zuò ma?",
+        "vi": "Thịt còn sống, chúng ta phải tự nấu ạ?"
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "对，你把肉放在汤里，等一会儿就好了。",
+        "pinyin": "Duì, nǐ bǎ ròu fàng zài tāng lǐ, děng yī huìr jiù hǎo le.",
+        "vi": "Đúng, cháu bỏ thịt vào nước dùng, chờ một lát là xong."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我吃一口。啊，嘴好热！眼睛也红了！",
+        "pinyin": "Wǒ chī yī kǒu. A, zuǐ hǎo rè! Yǎn jing yě hóng le!",
+        "vi": "Cháu ăn một miếng. A, miệng nóng quá! Mắt cũng đỏ lên rồi!"
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "你果然不太习惯。当地人从小就吃这样的汤。",
+        "pinyin": "Nǐ guǒ rán bú tài xí guàn. Dāng dì rén cóng xiǎo jiù chī zhè yàng de tāng.",
+        "vi": "Quả nhiên cháu không quen lắm. Người địa phương từ nhỏ đã ăn loại nước dùng này."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我以为我能吃，没想到只能吃一点儿。",
+        "pinyin": "Wǒ yǐ wéi wǒ néng chī, méi xiǎng dào zhǐ néng chī yī diǎnr.",
+        "vi": "Cháu tưởng cháu ăn được, không ngờ chỉ ăn được một chút."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "没关系。先喝一口凉水，再吃一点儿白菜和牛肉。",
+        "pinyin": "Méi guān xi. Xiān hē yī kǒu liáng shuǐ, zài chī yī diǎnr bái cài hé niú ròu.",
+        "vi": "Không sao. Cháu uống một ngụm nước lạnh trước, rồi ăn một chút cải thảo và thịt bò."
+      },
+      {
+        "speaker": "minh",
+        "zh": "这个羊肉香极了！这顿饭超级好吃。",
+        "pinyin": "Zhè ge yáng ròu xiāng jí le! Zhè dùn fàn chāo jí hǎo chī.",
+        "vi": "Thịt dê này thơm cực kỳ! Bữa này siêu ngon."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "吃完以后，我们吃一点儿水果吧。这儿的苹果很甜，一点儿糖也不用放。",
+        "pinyin": "Chī wán yǐ hòu, wǒ men chī yī diǎnr shuǐ guǒ ba. Zhèr de píng guǒ hěn tián, yī diǎnr táng yě bú yòng fàng.",
+        "vi": "Ăn xong chúng ta ăn chút trái cây nhé. Táo ở đây rất ngọt, không cần bỏ chút đường nào."
+      },
+      {
+        "speaker": "minh",
+        "zh": "水果有营养，嘴也不那么热了。我想要香蕉。",
+        "pinyin": "Shuǐ guǒ yǒu yíng yǎng, zuǐ yě bú nà me rè le. Wǒ xiǎng yào xiāng jiāo.",
+        "vi": "Trái cây có dinh dưỡng, miệng cũng đỡ nóng rồi. Cháu muốn ăn chuối."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我想把今天的菜名都记在本子上。小王和张阿姨来成都的时候，我要请他们也来试试。",
+        "pinyin": "Wǒ xiǎng bǎ jīn tiān de cài míng dōu jì zài běn zi shang. Xiǎo Wáng hé Zhāng āyí lái Chéng dū de shí hou, wǒ yào qǐng tā men yě lái shì shi.",
+        "vi": "Cháu muốn ghi tên các món hôm nay vào vở. Khi Tiểu Vương và dì Trương đến Thành Đô, cháu sẽ mời họ đến thử."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "好办法。不过你要告诉他们，吃的时候先少放一点儿，不要急。",
+        "pinyin": "Hǎo bàn fǎ. Bú guò nǐ yào gào su tā men, chī de shí hou xiān shǎo fàng yī diǎnr, bú yào jí.",
+        "vi": "Cách hay đấy. Có điều cháu phải nói với họ, lúc ăn cứ cho ít trước, đừng vội."
+      }
+    ],
+    "properNouns": ["宽窄巷子", "成都"]
+  }
+}

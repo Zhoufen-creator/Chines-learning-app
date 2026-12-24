@@ -1,0 +1,493 @@
+{
+  "lesson": {
+    "id": "h3-l01",
+    "level": 3,
+    "order": 1,
+    "title": "Chuyến bay đến Thành Đô",
+    "topic": "Sân bay và thủ tục nhập cảnh",
+    "mapStop": "天府国际机场",
+    "wordIds": [
+      "h3-0006",
+      "h3-0015",
+      "h3-0017",
+      "h3-0032",
+      "h3-0037",
+      "h3-0102",
+      "h3-0128",
+      "h3-0139",
+      "h3-0143",
+      "h3-0146",
+      "h3-0193",
+      "h3-0281",
+      "h3-0337",
+      "h3-0355",
+      "h3-0448",
+      "h3-0623",
+      "h3-0671",
+      "h3-0757",
+      "h3-0803",
+      "h3-0811",
+      "h3-0898",
+      "h3-0899"
+    ],
+    "dialogueId": "h3-d01",
+    "grammarNotes": [
+      "把 đưa tân ngữ lên trước động từ để nói rõ việc xử lý người hoặc vật đó ra sao: 把 + vật + động từ + kết quả. 把身份证和证件准备好 (chuẩn bị sẵn chứng minh thư và giấy tờ), 把行李拿过来 (mang hành lý lại đây). Sau động từ thường phải có thêm kết quả, như 好, 完, 到, chứ không để động từ trơ trọi.",
+      "被 tạo câu bị động: vật + 被 + (người làm) + động từ + thành phần khác. 我的行李被放在旁边 (hành lý của mình bị để ở bên cạnh). Có thể bỏ người làm hành động, và dùng khi muốn nhấn mạnh điều xảy ra với vật đó.",
+      "叫 + người + động từ nghĩa là bảo, sai ai làm gì: 他叫我等一下 (anh ấy bảo mình chờ một chút). 为了 + mục đích, ... nêu lý do hay mục đích của hành động: 为了半年的学习，我想找一个近一点儿的房子 (vì việc học nửa năm, mình muốn tìm một chỗ ở gần hơn)."
+    ]
+  },
+  "words": [
+    {
+      "id": "h3-0006",
+      "hanzi": "把",
+      "pinyin": "bǎ",
+      "tones": [3],
+      "hanViet": "bả",
+      "meaningVi": ["đưa tân ngữ lên trước động từ (cấu trúc 把)"],
+      "pos": "Prep",
+      "level": 3,
+      "example": {
+        "zh": "请你把手机放在桌子上。",
+        "pinyin": "Qǐng nǐ bǎ shǒu jī fàng zài zhuō zi shang.",
+        "vi": "Bạn làm ơn để điện thoại lên bàn."
+      },
+      "mnemonic": "Bộ thủ 手 (tay) bên trái: dùng tay cầm lấy vật rồi xử lý nó.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0015",
+      "hanzi": "办理",
+      "pinyin": "bàn lǐ",
+      "tones": [4, 3],
+      "hanViet": "biện lý",
+      "meaningVi": ["làm thủ tục", "giải quyết"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "我要去银行办理一张新卡。",
+        "pinyin": "Wǒ yào qù yín háng bàn lǐ yī zhāng xīn kǎ.",
+        "vi": "Tôi phải đến ngân hàng làm một chiếc thẻ mới."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0017",
+      "hanzi": "保安",
+      "pinyin": "bǎo ān",
+      "tones": [3, 1],
+      "hanViet": "bảo an",
+      "meaningVi": ["bảo vệ", "nhân viên an ninh"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "门口的保安对每个人都很热情。",
+        "pinyin": "Mén kǒu de bǎo ān duì měi ge rén dōu hěn rè qíng.",
+        "vi": "Bảo vệ ở cổng rất nhiệt tình với mọi người."
+      },
+      "emoji": "💂",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0032",
+      "hanzi": "被",
+      "pinyin": "bèi",
+      "tones": [4],
+      "hanViet": "bị",
+      "meaningVi": ["bị, được (dùng trong câu bị động)"],
+      "pos": "Prep",
+      "level": 3,
+      "example": {
+        "zh": "我的书被朋友拿走了。",
+        "pinyin": "Wǒ de shū bèi péng you ná zǒu le.",
+        "vi": "Sách của tôi bị bạn lấy đi rồi."
+      },
+      "mnemonic": "Bộ 衣 (áo) bên trái: cái chăn phủ lên người, vật bị phủ lên là vật chịu tác động.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0037",
+      "hanzi": "比较",
+      "pinyin": "bǐ jiào",
+      "tones": [3, 4],
+      "hanViet": "tỉ giảo",
+      "meaningVi": ["tương đối, khá", "so sánh"],
+      "pos": "Adv/V",
+      "level": 3,
+      "example": {
+        "zh": "这个菜比较贵，你可以少买一点儿。",
+        "pinyin": "Zhè ge cài bǐ jiào guì, nǐ kě yǐ shǎo mǎi yī diǎnr.",
+        "vi": "Món này khá đắt, bạn có thể mua ít một chút."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0102",
+      "hanzi": "初",
+      "pinyin": "chū",
+      "tones": [1],
+      "hanViet": "sơ",
+      "meaningVi": ["ban đầu, mới", "đầu (tháng, năm)"],
+      "pos": "Adv",
+      "level": 3,
+      "example": {
+        "zh": "我初到这个城市，不知道路。",
+        "pinyin": "Wǒ chū dào zhè ge chéng shì, bù zhī dào lù.",
+        "vi": "Tôi mới đến thành phố này, không biết đường."
+      },
+      "mnemonic": "Bộ 衣 (áo) và 刀 (dao): cắt vải trước khi may áo, đó là bước đầu tiên.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0128",
+      "hanzi": "大使馆",
+      "pinyin": "dà shǐ guǎn",
+      "tones": [4, 3, 3],
+      "hanViet": "đại sứ quán",
+      "meaningVi": ["đại sứ quán"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "他在大使馆工作，会说三种语言。",
+        "pinyin": "Tā zài dà shǐ guǎn gōng zuò, huì shuō sān zhǒng yǔ yán.",
+        "vi": "Anh ấy làm việc ở đại sứ quán, biết nói ba thứ tiếng."
+      },
+      "emoji": "🏛️",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0139",
+      "hanzi": "当然",
+      "pinyin": "dāng rán",
+      "tones": [1, 2],
+      "hanViet": "đương nhiên",
+      "meaningVi": ["đương nhiên, tất nhiên", "dĩ nhiên là"],
+      "pos": "Adj/Adv",
+      "level": 3,
+      "example": {
+        "zh": "你想来，我们当然欢迎。",
+        "pinyin": "Nǐ xiǎng lái, wǒ men dāng rán huān yíng.",
+        "vi": "Bạn muốn đến thì chúng tôi đương nhiên hoan nghênh."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0143",
+      "hanzi": "到达",
+      "pinyin": "dào dá",
+      "tones": [4, 2],
+      "hanViet": "đáo đạt",
+      "meaningVi": ["đến nơi", "tới"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "火车下午五点到达北京。",
+        "pinyin": "Huǒ chē xià wǔ wǔ diǎn dào dá Běi jīng.",
+        "vi": "Tàu hỏa năm giờ chiều đến Bắc Kinh."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0146",
+      "hanzi": "等待",
+      "pinyin": "děng dài",
+      "tones": [3, 4],
+      "hanViet": "đẳng đãi",
+      "meaningVi": ["chờ đợi", "đợi"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "我们在门口等待老师来开门。",
+        "pinyin": "Wǒ men zài mén kǒu děng dài lǎo shī lái kāi mén.",
+        "vi": "Chúng tôi chờ ở cửa để cô giáo đến mở cửa."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0193",
+      "hanzi": "飞行",
+      "pinyin": "fēi xíng",
+      "tones": [1, 2],
+      "hanViet": "phi hành",
+      "meaningVi": ["bay", "chuyến bay, việc bay"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "飞机飞行了三个小时，我看了一部电影。",
+        "pinyin": "Fēi jī fēi xíng le sān ge xiǎo shí, wǒ kàn le yī bù diàn yǐng.",
+        "vi": "Máy bay bay ba tiếng, tôi xem một bộ phim."
+      },
+      "emoji": "✈️",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0281",
+      "hanzi": "海关",
+      "pinyin": "hǎi guān",
+      "tones": [3, 1],
+      "hanViet": "hải quan",
+      "meaningVi": ["hải quan"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "过海关的时候，要拿出你的护照。",
+        "pinyin": "Guò hǎi guān de shí hou, yào ná chū nǐ de hù zhào.",
+        "vi": "Khi qua hải quan, phải lấy hộ chiếu của bạn ra."
+      },
+      "emoji": "🛃",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0337",
+      "hanzi": "架",
+      "pinyin": "jià",
+      "tones": [4],
+      "hanViet": "giá",
+      "meaningVi": ["chiếc (máy bay, đàn)", "cái giá, khung"],
+      "pos": "M/N/V",
+      "level": 3,
+      "example": {
+        "zh": "天上有一架飞机，飞得很高。",
+        "pinyin": "Tiān shang yǒu yī jià fēi jī, fēi de hěn gāo.",
+        "vi": "Trên trời có một chiếc máy bay, bay rất cao."
+      },
+      "mnemonic": "Bộ 木 (gỗ) ở dưới: khung gỗ để đỡ đồ, nên cũng là lượng từ cho máy bay có khung cánh.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0355",
+      "hanzi": "叫",
+      "pinyin": "jiào",
+      "tones": [4],
+      "hanViet": "khiếu",
+      "meaningVi": ["bảo, sai, khiến ai làm gì", "bị (câu bị động)"],
+      "pos": "Prep",
+      "level": 3,
+      "example": {
+        "zh": "妈妈叫我早一点儿回家。",
+        "pinyin": "Mā ma jiào wǒ zǎo yī diǎnr huí jiā.",
+        "vi": "Mẹ bảo tôi về nhà sớm một chút."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0448",
+      "hanzi": "连忙",
+      "pinyin": "lián máng",
+      "tones": [2, 2],
+      "hanViet": "liên mang",
+      "meaningVi": ["vội vàng, vội vã"],
+      "pos": "Adv",
+      "level": 3,
+      "example": {
+        "zh": "看到老人上车，他连忙站起来。",
+        "pinyin": "Kàn dào lǎo rén shàng chē, tā lián máng zhàn qǐ lái.",
+        "vi": "Thấy người già lên xe, anh ấy vội đứng dậy."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0623",
+      "hanzi": "身份证",
+      "pinyin": "shēn fèn zhèng",
+      "tones": [1, 4, 4],
+      "hanViet": "thân phận chứng",
+      "meaningVi": ["chứng minh thư", "thẻ căn cước"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "你的身份证在包里吗？",
+        "pinyin": "Nǐ de shēn fèn zhèng zài bāo lǐ ma?",
+        "vi": "Chứng minh thư của bạn ở trong túi à?"
+      },
+      "emoji": "🪪",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0671",
+      "hanzi": "手续",
+      "pinyin": "shǒu xù",
+      "tones": [3, 4],
+      "hanViet": "thủ tục",
+      "meaningVi": ["thủ tục"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "办这件事的手续不太难。",
+        "pinyin": "Bàn zhè jiàn shì de shǒu xù bù tài nán.",
+        "vi": "Thủ tục làm việc này không khó lắm."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0757",
+      "hanzi": "为了",
+      "pinyin": "wèi le",
+      "tones": [4, 0],
+      "hanViet": "vị liễu",
+      "meaningVi": ["để, vì (nêu mục đích)"],
+      "pos": "Prep",
+      "level": 3,
+      "example": {
+        "zh": "为了学好汉语，他每天都听新闻。",
+        "pinyin": "Wèi le xué hǎo Hàn yǔ, tā měi tiān dōu tīng xīn wén.",
+        "vi": "Để học giỏi tiếng Trung, ngày nào anh ấy cũng nghe tin tức."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0803",
+      "hanzi": "行李",
+      "pinyin": "xíng li",
+      "tones": [2, 0],
+      "hanViet": "hành lý",
+      "meaningVi": ["hành lý"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "我的行李很重，你能帮我拿吗？",
+        "pinyin": "Wǒ de xíng li hěn zhòng, nǐ néng bāng wǒ ná ma?",
+        "vi": "Hành lý của tôi rất nặng, bạn giúp tôi xách được không?"
+      },
+      "emoji": "🧳",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0811",
+      "hanzi": "性别",
+      "pinyin": "xìng bié",
+      "tones": [4, 2],
+      "hanViet": "tính biệt",
+      "meaningVi": ["giới tính"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这张表要写名字、国家和性别。",
+        "pinyin": "Zhè zhāng biǎo yào xiě míng zi, guó jiā hé xìng bié.",
+        "vi": "Tờ mẫu này phải ghi tên, quốc gia và giới tính."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0898",
+      "hanzi": "证",
+      "pinyin": "zhèng",
+      "tones": [4],
+      "hanViet": "chứng",
+      "meaningVi": ["giấy chứng nhận, thẻ", "chứng minh"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "学生证在这里，请你看一下。",
+        "pinyin": "Xué sheng zhèng zài zhè lǐ, qǐng nǐ kàn yī xià.",
+        "vi": "Thẻ sinh viên ở đây, mời bạn xem một chút."
+      },
+      "mnemonic": "Bộ 讠 (lời nói) và 正 (đúng): dùng lời nói chứng tỏ điều đó là đúng, nên là chứng, giấy chứng nhận.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0899",
+      "hanzi": "证件",
+      "pinyin": "zhèng jiàn",
+      "tones": [4, 4],
+      "hanViet": "chứng kiện",
+      "meaningVi": ["giấy tờ tùy thân", "giấy chứng nhận"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "进大楼要先给保安看证件。",
+        "pinyin": "Jìn dà lóu yào xiān gěi bǎo ān kàn zhèng jiàn.",
+        "vi": "Vào tòa nhà phải đưa giấy tờ cho bảo vệ xem trước."
+      },
+      "emoji": "📄",
+      "reviewed": false
+    }
+  ],
+  "dialogue": {
+    "id": "h3-d01",
+    "episode": 62,
+    "title": "Chuyến bay đến Thành Đô",
+    "characters": ["minh", "he-laoban"],
+    "lines": [
+      {
+        "speaker": "minh",
+        "zh": "何老板，您好！我是阿明。我刚下飞机，现在在海关排队，还要办理手续。",
+        "pinyin": "Hé lǎo bǎn, nín hǎo! Wǒ shì Ā Míng. Wǒ gāng xià fēi jī, xiàn zài zài hǎi guān pái duì, hái yào bàn lǐ shǒu xù.",
+        "vi": "Ông chủ Hà, chào ông! Cháu là A Minh. Cháu vừa xuống máy bay, bây giờ đang xếp hàng ở hải quan, còn phải làm thủ tục nữa."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "阿明，欢迎你来成都！别着急，我就在出口等你。",
+        "pinyin": "Ā Míng, huān yíng nǐ lái Chéng dū! Bié zháo jí, wǒ jiù zài chū kǒu děng nǐ.",
+        "vi": "A Minh, hoan nghênh cháu đến Thành Đô! Đừng vội, ta đang ở lối ra đợi cháu."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好的。这里人很多，大家都在等待。我前边还有一些人。",
+        "pinyin": "Hǎo de. Zhè lǐ rén hěn duō, dà jiā dōu zài děng dài. Wǒ qián biān hái yǒu yī xiē rén.",
+        "vi": "Vâng ạ. Ở đây rất đông người, ai cũng đang chờ. Phía trước cháu còn một số người."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "你先办手续吧。把身份证和证件准备好，他们会问你的名字和性别。",
+        "pinyin": "Nǐ xiān bàn shǒu xù ba. Bǎ shēn fèn zhèng hé zhèng jiàn zhǔn bèi hǎo, tā men huì wèn nǐ de míng zi hé xìng bié.",
+        "vi": "Cháu cứ làm thủ tục trước đi. Chuẩn bị sẵn chứng minh thư và giấy tờ, họ sẽ hỏi tên và giới tính của cháu."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我知道。啊，到我了，我先不说了。",
+        "pinyin": "Wǒ zhī dào. A, dào wǒ le, wǒ xiān bù shuō le.",
+        "vi": "Cháu biết rồi ạ. À, đến lượt cháu rồi, cháu không nói nữa."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "阿明！我在这儿！你的行李呢？",
+        "pinyin": "Ā Míng! Wǒ zài zhèr! Nǐ de xíng li ne?",
+        "vi": "A Minh! Ta ở đây này! Hành lý của cháu đâu?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "何老板！我的行李被放在旁边，我找了半天，才拿到。海关的人看完证件，还叫我等了一会儿。",
+        "pinyin": "Hé lǎo bǎn! Wǒ de xíng li bèi fàng zài páng biān, wǒ zhǎo le bàn tiān, cái ná dào. Hǎi guān de rén kàn wán zhèng jiàn, hái jiào wǒ děng le yī huìr.",
+        "vi": "Ông chủ Hà! Hành lý của cháu bị để ở bên cạnh, cháu tìm mãi mới lấy được. Người ở hải quan xem xong giấy tờ còn bảo cháu chờ một lát nữa."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "是啊，初到成都，大家都这样。你坐的这架飞机飞了多久？",
+        "pinyin": "Shì a, chū dào Chéng dū, dà jiā dōu zhè yàng. Nǐ zuò de zhè jià fēi jī fēi le duō jiǔ?",
+        "vi": "Đúng vậy, mới đến Thành Đô thì ai cũng vậy. Chiếc máy bay cháu đi bay bao lâu?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "三个小时，飞行很顺利。不过机场里人比较多，手续也比较慢。",
+        "pinyin": "Sān ge xiǎo shí, fēi xíng hěn shùn lì. Bú guò jī chǎng lǐ rén bǐ jiào duō, shǒu xù yě bǐ jiào màn.",
+        "vi": "Ba tiếng ạ, chuyến bay rất suôn sẻ. Có điều trong sân bay khá đông người, thủ tục cũng khá chậm."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "当然，天府机场是西南最大的机场，一直有很多人。走吧，我帮你拿行李。",
+        "pinyin": "Dāng rán, Tiān fǔ jī chǎng shì xī nán zuì dà de jī chǎng, yī zhí yǒu hěn duō rén. Zǒu ba, wǒ bāng nǐ ná xíng li.",
+        "vi": "Tất nhiên rồi, sân bay Thiên Phủ là sân bay lớn nhất vùng Tây Nam, lúc nào cũng đông người. Đi thôi, ta giúp cháu xách hành lý."
+      },
+      {
+        "speaker": "minh",
+        "zh": "谢谢您。刚才有个保安连忙过来帮我，大家都很热情。",
+        "pinyin": "Xiè xie nín. Gāng cái yǒu ge bǎo ān lián máng guò lái bāng wǒ, dà jiā dōu hěn rè qíng.",
+        "vi": "Cháu cảm ơn ông. Lúc nãy có một anh bảo vệ vội chạy lại giúp cháu, mọi người đều rất nhiệt tình."
+      },
+      {
+        "speaker": "minh",
+        "zh": "何老板，为了这半年的学习，我想先找一个离学校近的房子。",
+        "pinyin": "Hé lǎo bǎn, wèi le zhè bàn nián de xué xí, wǒ xiǎng xiān zhǎo yī ge lí xué xiào jìn de fáng zi.",
+        "vi": "Ông chủ Hà, vì nửa năm học này, cháu muốn tìm trước một chỗ ở gần trường."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "没问题。你先跟我回我的店，喝杯茶，再说房子的事。",
+        "pinyin": "Méi wèn tí. Nǐ xiān gēn wǒ huí wǒ de diàn, hē bēi chá, zài shuō fáng zi de shì.",
+        "vi": "Không vấn đề gì. Cháu cứ theo ta về quán của ta, uống ly trà rồi hẵng nói chuyện nhà cửa."
+      }
+    ],
+    "properNouns": ["成都", "天府机场"]
+  }
+}

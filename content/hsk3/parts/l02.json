@@ -1,0 +1,468 @@
+{
+  "lesson": {
+    "id": "h3-l02",
+    "level": 3,
+    "order": 2,
+    "title": "Quán trà của ông chủ Hà",
+    "topic": "Quán trà và đồ uống",
+    "mapStop": "人民公园",
+    "wordIds": [
+      "h3-0107",
+      "h3-0138",
+      "h3-0277",
+      "h3-0292",
+      "h3-0293",
+      "h3-0384",
+      "h3-0394",
+      "h3-0405",
+      "h3-0408",
+      "h3-0416",
+      "h3-0430",
+      "h3-0431",
+      "h3-0454",
+      "h3-0468",
+      "h3-0500",
+      "h3-0513",
+      "h3-0536",
+      "h3-0547",
+      "h3-0562",
+      "h3-0934"
+    ],
+    "dialogueId": "h3-d02",
+    "grammarNotes": [
+      "除了 A，还/也 B nghĩa là ngoài A ra còn có B: 除了茶，我这儿还有果汁、咖啡和可乐 (ngoài trà, chỗ mình còn có nước ép, cà phê và cô-ca). Nếu muốn loại A ra hẳn thì dùng 除了 A，都 B: 除了星期天，我都上班 (trừ chủ nhật, mình đều đi làm).",
+      "其实 dùng để nói sự thật khác với điều người ta nghĩ hoặc điều vừa nói, nghĩa là thật ra: 我其实不太喝咖啡 (thật ra mình không hay uống cà phê). 就是 đứng trước vế nói rõ điều chính: 就是喜欢喝茶 (chỉ là mình thích uống trà), hoặc đứng giữa câu để xác nhận: 这就是我的店 (đây chính là quán của ta).",
+      "开始 nghĩa là bắt đầu, đứng trước động từ hoặc dùng một mình: 电影开始了 (phim bắt đầu rồi), 开始很小，客人也不多 (lúc đầu quán rất nhỏ, khách cũng không nhiều). Số từ + 多 + lượng từ nói số lượng hơn con số đó một chút: 二十多年 (hơn hai mươi năm), 八十多岁 (hơn tám mươi tuổi)."
+    ]
+  },
+  "words": [
+    {
+      "id": "h3-0107",
+      "hanzi": "除了",
+      "pinyin": "chú le",
+      "tones": [2, 0],
+      "hanViet": "trừ liễu",
+      "meaningVi": ["ngoài ... ra", "trừ ... ra"],
+      "pos": "Prep",
+      "level": 3,
+      "example": {
+        "zh": "除了星期天，我都要上班。",
+        "pinyin": "Chú le xīng qī tiān, wǒ dōu yào shàng bān.",
+        "vi": "Trừ chủ nhật, tôi đều phải đi làm."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0138",
+      "hanzi": "当地",
+      "pinyin": "dāng dì",
+      "tones": [1, 4],
+      "hanViet": "đương địa",
+      "meaningVi": ["địa phương, tại chỗ", "bản địa"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "我想吃一次当地的菜。",
+        "pinyin": "Wǒ xiǎng chī yī cì dāng dì de cài.",
+        "vi": "Tôi muốn ăn thử một lần món ăn địa phương."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0277",
+      "hanzi": "果汁",
+      "pinyin": "guǒ zhī",
+      "tones": [3, 1],
+      "hanViet": "quả trấp",
+      "meaningVi": ["nước ép trái cây"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "我想喝一杯果汁。",
+        "pinyin": "Wǒ xiǎng hē yī bēi guǒ zhī.",
+        "vi": "Tôi muốn uống một ly nước ép."
+      },
+      "emoji": "🧃",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0292",
+      "hanzi": "红茶",
+      "pinyin": "hóng chá",
+      "tones": [2, 2],
+      "hanViet": "hồng trà",
+      "meaningVi": ["hồng trà, trà đen"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "红茶里放了一点儿牛奶。",
+        "pinyin": "Hóng chá lǐ fàng le yī diǎnr niú nǎi.",
+        "vi": "Trong hồng trà cho một chút sữa bò."
+      },
+      "emoji": "🍵",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0293",
+      "hanzi": "红酒",
+      "pinyin": "hóng jiǔ",
+      "tones": [2, 3],
+      "hanViet": "hồng tửu",
+      "meaningVi": ["rượu vang đỏ"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "他们晚饭的时候喝了一点儿红酒。",
+        "pinyin": "Tā men wǎn fàn de shí hou hē le yī diǎnr hóng jiǔ.",
+        "vi": "Lúc ăn tối, họ uống một chút rượu vang đỏ."
+      },
+      "emoji": "🍷",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0384",
+      "hanzi": "经营",
+      "pinyin": "jīng yíng",
+      "tones": [1, 2],
+      "hanViet": "kinh doanh",
+      "meaningVi": ["kinh doanh, điều hành", "quản lý, vận hành"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "他和妈妈一起经营一家小店。",
+        "pinyin": "Tā hé mā ma yī qǐ jīng yíng yī jiā xiǎo diàn.",
+        "vi": "Anh ấy cùng mẹ điều hành một cửa hàng nhỏ."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0394",
+      "hanzi": "就是",
+      "pinyin": "jiù shì",
+      "tones": [4, 4],
+      "hanViet": "tựu thị",
+      "meaningVi": ["chính là", "chỉ là, nhưng mà"],
+      "pos": "Conj",
+      "level": 3,
+      "example": {
+        "zh": "我喜欢的颜色就是红色。",
+        "pinyin": "Wǒ xǐ huan de yán sè jiù shì hóng sè.",
+        "vi": "Màu tôi thích chính là màu đỏ."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0405",
+      "hanzi": "咖啡",
+      "pinyin": "kā fēi",
+      "tones": [1, 1],
+      "hanViet": "",
+      "meaningVi": ["cà phê"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "他早上一定要喝一杯咖啡。",
+        "pinyin": "Tā zǎo shang yī dìng yào hē yī bēi kā fēi.",
+        "vi": "Buổi sáng nhất định anh ấy phải uống một ly cà phê."
+      },
+      "emoji": "☕",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0408",
+      "hanzi": "开始",
+      "pinyin": "kāi shǐ",
+      "tones": [1, 3],
+      "hanViet": "khai thủy",
+      "meaningVi": ["bắt đầu", "lúc đầu, khởi đầu"],
+      "pos": "V/N",
+      "level": 3,
+      "example": {
+        "zh": "电影八点开始，我们快走吧。",
+        "pinyin": "Diàn yǐng bā diǎn kāi shǐ, wǒ men kuài zǒu ba.",
+        "vi": "Phim tám giờ bắt đầu, chúng ta đi nhanh thôi."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0416",
+      "hanzi": "可乐",
+      "pinyin": "kě lè",
+      "tones": [3, 4],
+      "hanViet": "khả lạc",
+      "meaningVi": ["cô-ca, nước ngọt có ga"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "天气很热，孩子想喝可乐。",
+        "pinyin": "Tiān qì hěn rè, hái zi xiǎng hē kě lè.",
+        "vi": "Trời nóng, đứa trẻ muốn uống cô-ca."
+      },
+      "emoji": "🥤",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0430",
+      "hanzi": "老板",
+      "pinyin": "lǎo bǎn",
+      "tones": [3, 3],
+      "hanViet": "lão bản",
+      "meaningVi": ["ông chủ, bà chủ", "chủ quán, chủ tiệm"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这家店的老板是我的朋友。",
+        "pinyin": "Zhè jiā diàn de lǎo bǎn shì wǒ de péng you.",
+        "vi": "Chủ của cửa hàng này là bạn tôi."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0431",
+      "hanzi": "老太太",
+      "pinyin": "lǎo tài tai",
+      "tones": [3, 4, 0],
+      "hanViet": "lão thái thái",
+      "meaningVi": ["bà cụ", "bà lão"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "老太太坐在公园里看报纸。",
+        "pinyin": "Lǎo tài tai zuò zài gōng yuán lǐ kàn bào zhǐ.",
+        "vi": "Bà cụ ngồi trong công viên đọc báo."
+      },
+      "emoji": "👵",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0454",
+      "hanzi": "凉水",
+      "pinyin": "liáng shuǐ",
+      "tones": [2, 3],
+      "hanViet": "lương thủy",
+      "meaningVi": ["nước lạnh", "nước nguội"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "我不喜欢喝凉水，想喝热水。",
+        "pinyin": "Wǒ bù xǐ huan hē liáng shuǐ, xiǎng hē rè shuǐ.",
+        "vi": "Tôi không thích uống nước lạnh, muốn uống nước nóng."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0468",
+      "hanzi": "绿茶",
+      "pinyin": "lǜ chá",
+      "tones": [4, 2],
+      "hanViet": "lục trà",
+      "meaningVi": ["trà xanh"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这杯绿茶很好喝。",
+        "pinyin": "Zhè bēi lǜ chá hěn hǎo hē.",
+        "vi": "Ly trà xanh này rất ngon."
+      },
+      "emoji": "🍵",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0500",
+      "hanzi": "奶茶",
+      "pinyin": "nǎi chá",
+      "tones": [3, 2],
+      "hanViet": "nãi trà",
+      "meaningVi": ["trà sữa"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "她点了一杯热奶茶。",
+        "pinyin": "Tā diǎn le yī bēi rè nǎi chá.",
+        "vi": "Cô ấy gọi một ly trà sữa nóng."
+      },
+      "emoji": "🧋",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0513",
+      "hanzi": "年纪",
+      "pinyin": "nián jì",
+      "tones": [2, 4],
+      "hanViet": "niên kỷ",
+      "meaningVi": ["tuổi tác", "số tuổi"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "他的年纪不大，可是工作很认真。",
+        "pinyin": "Tā de nián jì bù dà, kě shì gōng zuò hěn rèn zhēn.",
+        "vi": "Tuổi anh ấy không lớn, nhưng làm việc rất chăm chỉ."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0536",
+      "hanzi": "啤酒",
+      "pinyin": "pí jiǔ",
+      "tones": [2, 3],
+      "hanViet": "tì tửu",
+      "meaningVi": ["bia"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "他不喝啤酒，只喝茶。",
+        "pinyin": "Tā bù hē pí jiǔ, zhǐ hē chá.",
+        "vi": "Anh ấy không uống bia, chỉ uống trà."
+      },
+      "emoji": "🍺",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0547",
+      "hanzi": "其实",
+      "pinyin": "qí shí",
+      "tones": [2, 2],
+      "hanViet": "kỳ thực",
+      "meaningVi": ["thật ra, kỳ thực"],
+      "pos": "Adv",
+      "level": 3,
+      "example": {
+        "zh": "这个题其实不难。",
+        "pinyin": "Zhè ge tí qí shí bù nán.",
+        "vi": "Câu này thật ra không khó."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0562",
+      "hanzi": "亲切",
+      "pinyin": "qīn qiè",
+      "tones": [1, 4],
+      "hanViet": "thân thiết",
+      "meaningVi": ["thân thiện, gần gũi", "ấm áp"],
+      "pos": "Adj",
+      "level": 3,
+      "example": {
+        "zh": "老师的笑很亲切。",
+        "pinyin": "Lǎo shī de xiào hěn qīn qiè.",
+        "vi": "Nụ cười của cô giáo rất thân thiện."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0934",
+      "hanzi": "周围",
+      "pinyin": "zhōu wéi",
+      "tones": [1, 2],
+      "hanViet": "chu vi",
+      "meaningVi": ["xung quanh", "vùng lân cận"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "学校周围有很多小店。",
+        "pinyin": "Xué xiào zhōu wéi yǒu hěn duō xiǎo diàn.",
+        "vi": "Xung quanh trường có rất nhiều cửa hàng nhỏ."
+      },
+      "reviewed": false
+    }
+  ],
+  "dialogue": {
+    "id": "h3-d02",
+    "episode": 63,
+    "title": "Quán trà của ông chủ Hà",
+    "characters": ["minh", "he-laoban"],
+    "lines": [
+      {
+        "speaker": "he-laoban",
+        "zh": "阿明，到了，这就是我的店，在人民公园里。",
+        "pinyin": "Ā Míng, dào le, zhè jiù shì wǒ de diàn, zài Rén mín gōng yuán lǐ.",
+        "vi": "A Minh, đến rồi, đây chính là quán của ta, ở trong Công viên Nhân Dân."
+      },
+      {
+        "speaker": "minh",
+        "zh": "这里人真多！周围的老人，有的在喝茶，有的在看报纸。",
+        "pinyin": "Zhè lǐ rén zhēn duō! Zhōu wéi de lǎo rén, yǒu de zài hē chá, yǒu de zài kàn bào zhǐ.",
+        "vi": "Ở đây đông người thật! Các cụ xung quanh, người thì uống trà, người thì đọc báo."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "他们都是我的老客人。那位老太太常常来，她的年纪最大，已经八十多岁了。",
+        "pinyin": "Tā men dōu shì wǒ de lǎo kè rén. Nà wèi lǎo tài tai cháng cháng lái, tā de nián jì zuì dà, yǐ jīng bā shí duō suì le.",
+        "vi": "Họ đều là khách quen của ta. Bà cụ kia hay đến lắm, bà lớn tuổi nhất, đã hơn tám mươi rồi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "八十多岁了？她一点儿也不老，看我的时候，笑得很亲切。",
+        "pinyin": "Bā shí duō suì le? Tā yī diǎnr yě bù lǎo, kàn wǒ de shí hou, xiào de hěn qīn qiè.",
+        "vi": "Hơn tám mươi tuổi ạ? Bà không già chút nào, lúc nhìn cháu bà cười rất thân thiện."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "老人们都喜欢年轻人。你想喝什么？我这里有绿茶、红茶，还有奶茶。",
+        "pinyin": "Lǎo rén men dōu xǐ huan nián qīng rén. Nǐ xiǎng hē shén me? Wǒ zhè lǐ yǒu lǜ chá, hóng chá, hái yǒu nǎi chá.",
+        "vi": "Các cụ đều thích người trẻ. Cháu muốn uống gì? Chỗ ta có trà xanh, hồng trà, còn có cả trà sữa."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我在上海常常喝奶茶，今天想试试当地的茶。",
+        "pinyin": "Wǒ zài Shàng hǎi cháng cháng hē nǎi chá, jīn tiān xiǎng shì shi dāng dì de chá.",
+        "vi": "Ở Thượng Hải cháu hay uống trà sữa, hôm nay cháu muốn thử loại trà của địa phương."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "好，那就喝绿茶。当地人都喜欢喝，喝完茶，再喝一口凉水也很舒服。",
+        "pinyin": "Hǎo, nà jiù hē lǜ chá. Dāng dì rén dōu xǐ huan hē, hē wán chá, zài hē yī kǒu liáng shuǐ yě hěn shū fu.",
+        "vi": "Được, vậy uống trà xanh. Người địa phương đều thích uống, uống xong trà, uống thêm một ngụm nước lạnh cũng rất dễ chịu."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "除了茶，我这儿还有果汁、咖啡和可乐。晚上也有啤酒和红酒。",
+        "pinyin": "Chú le chá, wǒ zhèr hái yǒu guǒ zhī, kā fēi hé kě lè. Wǎn shang yě yǒu pí jiǔ hé hóng jiǔ.",
+        "vi": "Ngoài trà, chỗ ta còn có nước ép, cà phê và cô-ca. Buổi tối cũng có bia và rượu vang đỏ."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我其实不太喝咖啡，晚上也不喝酒，就是喜欢喝茶。",
+        "pinyin": "Wǒ qí shí bú tài hē kā fēi, wǎn shang yě bù hē jiǔ, jiù shì xǐ huan hē chá.",
+        "vi": "Thật ra cháu không hay uống cà phê, buổi tối cũng không uống rượu, chỉ thích uống trà thôi."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "那你来对地方了。这个店我经营了二十多年，开始很小，客人也不多。",
+        "pinyin": "Nà nǐ lái duì dì fang le. Zhè ge diàn wǒ jīng yíng le èr shí duō nián, kāi shǐ hěn xiǎo, kè rén yě bù duō.",
+        "vi": "Vậy cháu đến đúng chỗ rồi. Quán này ta điều hành hơn hai mươi năm, lúc đầu quán rất nhỏ, khách cũng không nhiều."
+      },
+      {
+        "speaker": "minh",
+        "zh": "二十多年！您一定认识很多当地人。",
+        "pinyin": "Èr shí duō nián! Nín yī dìng rèn shi hěn duō dāng dì rén.",
+        "vi": "Hơn hai mươi năm! Chắc ông quen biết rất nhiều người địa phương."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "当然，大家都认识我。他们叫我何老板，其实我是一个喜欢茶的人。",
+        "pinyin": "Dāng rán, dà jiā dōu rèn shi wǒ. Tā men jiào wǒ Hé lǎo bǎn, qí shí wǒ shì yī ge xǐ huan chá de rén.",
+        "vi": "Tất nhiên, ai cũng biết ta. Họ gọi ta là ông chủ Hà, thật ra ta là một người thích trà."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "对了，你要找房子，是吗？我家旁边有一个房间，没有人住，离这儿很近，走路就到。",
+        "pinyin": "Duì le, nǐ yào zhǎo fáng zi, shì ma? Wǒ jiā páng biān yǒu yī ge fáng jiān, méi yǒu rén zhù, lí zhèr hěn jìn, zǒu lù jiù dào.",
+        "vi": "À này, cháu đang tìm nhà đúng không? Bên cạnh nhà ta có một căn phòng không ai ở, cách đây rất gần, đi bộ là tới."
+      },
+      {
+        "speaker": "minh",
+        "zh": "太好了！我愿意租您的房间，明天去看看，好吗？",
+        "pinyin": "Tài hǎo le! Wǒ yuàn yì zū nín de fáng jiān, míng tiān qù kàn kan, hǎo ma?",
+        "vi": "Tuyệt quá! Cháu muốn thuê phòng của ông, ngày mai đi xem thử, được không ạ?"
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "好，明天我带你去。现在，先喝茶吧。",
+        "pinyin": "Hǎo, míng tiān wǒ dài nǐ qù. Xiàn zài, xiān hē chá ba.",
+        "vi": "Được, ngày mai ta dẫn cháu đi. Bây giờ cứ uống trà đã."
+      }
+    ],
+    "properNouns": ["人民公园", "上海"]
+  }
+}

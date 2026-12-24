@@ -1,0 +1,496 @@
+{
+  "lesson": {
+    "id": "h3-l05",
+    "level": 3,
+    "order": 5,
+    "title": "Đi mua sắm ở Xuân Hy",
+    "topic": "Mua sắm và quần áo",
+    "mapStop": "春熙路",
+    "wordIds": [
+      "h3-0086",
+      "h3-0087",
+      "h3-0162",
+      "h3-0203",
+      "h3-0235",
+      "h3-0334",
+      "h3-0335",
+      "h3-0356",
+      "h3-0373",
+      "h3-0424",
+      "h3-0439",
+      "h3-0525",
+      "h3-0535",
+      "h3-0579",
+      "h3-0582",
+      "h3-0583",
+      "h3-0618",
+      "h3-0685",
+      "h3-0738",
+      "h3-0747",
+      "h3-0786",
+      "h3-0892"
+    ],
+    "dialogueId": "h3-d05",
+    "grammarNotes": [
+      "相比 (或 和/与 ... 相比) dùng để đặt hai thứ cạnh nhau: 相比第一家，这家便宜五十块 (so với tiệm đầu, tiệm này rẻ hơn năm mươi tệ). Phần sau nêu kết quả so sánh. 较 là phó từ trang trọng nghĩa là khá, tương đối, đứng trước tính từ: 换一件较大的 (đổi một cái lớn hơn).",
+      "确实 nghĩa là quả thật, đúng là, dùng để xác nhận một nhận định: 衣服也确实好看 (quần áo cũng đúng là đẹp). 缺少 nghĩa là thiếu, chưa có, theo sau là danh từ: 我还缺少一个皮包 (mình còn thiếu một cái túi da). Có thể nói 缺少 + 时间/经验 để chỉ thiếu thứ trừu tượng.",
+      "Lượng từ theo hình dạng và cách dùng: 件 cho áo (一件上衣, 两件衬衣), 条 cho vật dài như quần, váy (一条短裤), 双 cho vật đi thành đôi (一双鞋). Sai lượng từ thì người nghe vẫn hiểu nhưng nghe không tự nhiên, nên học lượng từ cùng với danh từ."
+    ]
+  },
+  "words": [
+    {
+      "id": "h3-0086",
+      "hanzi": "衬衫",
+      "pinyin": "chèn shān",
+      "tones": [4, 1],
+      "hanViet": "sấn sam",
+      "meaningVi": ["áo sơ mi"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "他今天穿了一件白衬衫。",
+        "pinyin": "Tā jīn tiān chuān le yī jiàn bái chèn shān.",
+        "vi": "Hôm nay anh ấy mặc một chiếc áo sơ mi trắng."
+      },
+      "emoji": "👔",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0087",
+      "hanzi": "衬衣",
+      "pinyin": "chèn yī",
+      "tones": [4, 1],
+      "hanViet": "sấn y",
+      "meaningVi": ["áo sơ mi"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这件衬衣太小了。",
+        "pinyin": "Zhè jiàn chèn yī tài xiǎo le.",
+        "vi": "Chiếc áo sơ mi này nhỏ quá."
+      },
+      "mnemonic": "Cùng nghĩa với 衬衫; bộ 衣 (áo) cho thấy đây là đồ mặc.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0162",
+      "hanzi": "短裤",
+      "pinyin": "duǎn kù",
+      "tones": [3, 4],
+      "hanViet": "đoản khố",
+      "meaningVi": ["quần đùi", "quần short"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "夏天我常常穿短裤。",
+        "pinyin": "Xià tiān wǒ cháng cháng chuān duǎn kù.",
+        "vi": "Mùa hè tôi thường mặc quần đùi."
+      },
+      "emoji": "🩳",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0203",
+      "hanzi": "服装",
+      "pinyin": "fú zhuāng",
+      "tones": [2, 1],
+      "hanViet": "phục trang",
+      "meaningVi": ["trang phục", "quần áo"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这家服装店的衣服很好看。",
+        "pinyin": "Zhè jiā fú zhuāng diàn de yī fu hěn hǎo kàn.",
+        "vi": "Quần áo ở tiệm thời trang này rất đẹp."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0235",
+      "hanzi": "各种",
+      "pinyin": "gè zhǒng",
+      "tones": [4, 3],
+      "hanViet": "các chủng",
+      "meaningVi": ["đủ loại", "các kiểu"],
+      "pos": "Pron",
+      "level": 3,
+      "example": {
+        "zh": "超市里有各种水果。",
+        "pinyin": "Chāo shì lǐ yǒu gè zhǒng shuǐ guǒ.",
+        "vi": "Trong siêu thị có đủ loại trái cây."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0334",
+      "hanzi": "价格",
+      "pinyin": "jià gé",
+      "tones": [4, 2],
+      "hanViet": "giá cách",
+      "meaningVi": ["giá cả", "mức giá"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这个手机的价格不高。",
+        "pinyin": "Zhè ge shǒu jī de jià gé bù gāo.",
+        "vi": "Giá của chiếc điện thoại này không cao."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0335",
+      "hanzi": "价钱",
+      "pinyin": "jià qián",
+      "tones": [4, 2],
+      "hanViet": "giá tiền",
+      "meaningVi": ["giá tiền", "giá cả (khẩu ngữ)"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这个价钱可以便宜一点儿吗？",
+        "pinyin": "Zhè ge jià qián kě yǐ pián yi yī diǎnr ma?",
+        "vi": "Giá này có thể rẻ hơn một chút không?"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0356",
+      "hanzi": "较",
+      "pinyin": "jiào",
+      "tones": [4],
+      "hanViet": "giảo",
+      "meaningVi": ["khá, tương đối", "so sánh"],
+      "pos": "Adv",
+      "level": 3,
+      "example": {
+        "zh": "这个房间较大，也较安静。",
+        "pinyin": "Zhè ge fáng jiān jiào dà, yě jiào ān jìng.",
+        "vi": "Căn phòng này khá rộng, cũng khá yên tĩnh."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0373",
+      "hanzi": "紧",
+      "pinyin": "jǐn",
+      "tones": [3],
+      "hanViet": "khẩn",
+      "meaningVi": ["chật, bó", "căng, chặt"],
+      "pos": "Adj",
+      "level": 3,
+      "example": {
+        "zh": "这条裤子太紧了，我穿不了。",
+        "pinyin": "Zhè tiáo kù zi tài jǐn le, wǒ chuān bu liǎo.",
+        "vi": "Chiếc quần này chật quá, tôi mặc không nổi."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0424",
+      "hanzi": "裤子",
+      "pinyin": "kù zi",
+      "tones": [4, 0],
+      "hanViet": "khố tử",
+      "meaningVi": ["quần"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "我想买一条黑色的裤子。",
+        "pinyin": "Wǒ xiǎng mǎi yī tiáo hēi sè de kù zi.",
+        "vi": "Tôi muốn mua một chiếc quần màu đen."
+      },
+      "emoji": "👖",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0439",
+      "hanzi": "理发",
+      "pinyin": "lǐ fà",
+      "tones": [3, 4],
+      "hanViet": "lý phát",
+      "meaningVi": ["cắt tóc", "hớt tóc"],
+      "pos": "",
+      "level": 3,
+      "example": {
+        "zh": "我今天下午要去理发。",
+        "pinyin": "Wǒ jīn tiān xià wǔ yào qù lǐ fà.",
+        "vi": "Chiều nay tôi phải đi cắt tóc."
+      },
+      "emoji": "💇",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0525",
+      "hanzi": "牌子",
+      "pinyin": "pái zi",
+      "tones": [2, 0],
+      "hanViet": "bài tử",
+      "meaningVi": ["nhãn hiệu, thương hiệu", "tấm biển"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这个牌子的鞋很有名。",
+        "pinyin": "Zhè ge pái zi de xié hěn yǒu míng.",
+        "vi": "Giày của hãng này rất nổi tiếng."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0535",
+      "hanzi": "皮包",
+      "pinyin": "pí bāo",
+      "tones": [2, 1],
+      "hanViet": "bì bao",
+      "meaningVi": ["túi da", "cặp da"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "她的皮包里有手机和钱包。",
+        "pinyin": "Tā de pí bāo lǐ yǒu shǒu jī hé qián bāo.",
+        "vi": "Trong túi da của cô ấy có điện thoại và ví tiền."
+      },
+      "emoji": "👜",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0579",
+      "hanzi": "缺少",
+      "pinyin": "quē shǎo",
+      "tones": [1, 3],
+      "hanViet": "khuyết thiểu",
+      "meaningVi": ["thiếu", "chưa đủ"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "这个房间还缺少一把椅子。",
+        "pinyin": "Zhè ge fáng jiān hái quē shǎo yī bǎ yǐ zi.",
+        "vi": "Căn phòng này còn thiếu một cái ghế."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0582",
+      "hanzi": "确实",
+      "pinyin": "què shí",
+      "tones": [4, 2],
+      "hanViet": "xác thực",
+      "meaningVi": ["quả thật, đúng là", "chính xác, đáng tin"],
+      "pos": "Adj/Adv",
+      "level": 3,
+      "example": {
+        "zh": "你说得确实对。",
+        "pinyin": "Nǐ shuō de què shí duì.",
+        "vi": "Bạn nói quả thật đúng."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0583",
+      "hanzi": "裙子",
+      "pinyin": "qún zi",
+      "tones": [2, 0],
+      "hanViet": "quần tử",
+      "meaningVi": ["váy"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "她穿了一条红色的裙子。",
+        "pinyin": "Tā chuān le yī tiáo hóng sè de qún zi.",
+        "vi": "Cô ấy mặc một chiếc váy màu đỏ."
+      },
+      "emoji": "👗",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0618",
+      "hanzi": "上衣",
+      "pinyin": "shàng yī",
+      "tones": [4, 1],
+      "hanViet": "thượng y",
+      "meaningVi": ["áo (mặc phần thân trên)"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这件上衣很漂亮。",
+        "pinyin": "Zhè jiàn shàng yī hěn piào liang.",
+        "vi": "Chiếc áo này rất đẹp."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0685",
+      "hanzi": "双",
+      "pinyin": "shuāng",
+      "tones": [1],
+      "hanViet": "song",
+      "meaningVi": ["đôi (lượng từ)", "hai, cặp"],
+      "pos": "M/Adj",
+      "level": 3,
+      "example": {
+        "zh": "我想买一双新鞋。",
+        "pinyin": "Wǒ xiǎng mǎi yī shuāng xīn xié.",
+        "vi": "Tôi muốn mua một đôi giày mới."
+      },
+      "mnemonic": "Hai chữ 又 (tay) đặt cạnh nhau: một đôi, một cặp.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0738",
+      "hanzi": "退",
+      "pinyin": "tuì",
+      "tones": [4],
+      "hanViet": "thoái",
+      "meaningVi": ["trả lại, hoàn lại", "lùi lại"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "衣服不合适，可以退吗？",
+        "pinyin": "Yī fu bù hé shì, kě yǐ tuì ma?",
+        "vi": "Quần áo không vừa, có thể trả lại không?"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0747",
+      "hanzi": "玩具",
+      "pinyin": "wán jù",
+      "tones": [2, 4],
+      "hanViet": "ngoạn cụ",
+      "meaningVi": ["đồ chơi"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "孩子的房间里有很多玩具。",
+        "pinyin": "Hái zi de fáng jiān lǐ yǒu hěn duō wán jù.",
+        "vi": "Trong phòng của đứa trẻ có rất nhiều đồ chơi."
+      },
+      "emoji": "🧸",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0786",
+      "hanzi": "相比",
+      "pinyin": "xiāng bǐ",
+      "tones": [1, 3],
+      "hanViet": "tương tỉ",
+      "meaningVi": ["so với", "so sánh với nhau"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "相比去年，今年的天气热多了。",
+        "pinyin": "Xiāng bǐ qù nián, jīn nián de tiān qì rè duō le.",
+        "vi": "So với năm ngoái, thời tiết năm nay nóng hơn nhiều."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0892",
+      "hanzi": "整齐",
+      "pinyin": "zhěng qí",
+      "tones": [3, 2],
+      "hanViet": "chỉnh tề",
+      "meaningVi": ["gọn gàng, ngăn nắp", "đều đặn"],
+      "pos": "Adj",
+      "level": 3,
+      "example": {
+        "zh": "他的房间很整齐。",
+        "pinyin": "Tā de fáng jiān hěn zhěng qí.",
+        "vi": "Phòng của anh ấy rất gọn gàng."
+      },
+      "reviewed": false
+    }
+  ],
+  "dialogue": {
+    "id": "h3-d05",
+    "episode": 66,
+    "title": "Đi mua sắm ở Xuân Hy",
+    "characters": ["minh", "xiaolin"],
+    "lines": [
+      {
+        "speaker": "minh",
+        "zh": "小林，我在春熙路！这里服装店太多了，各种牌子都有。",
+        "pinyin": "Xiǎo Lín, wǒ zài Chūn xī lù! Zhè lǐ fú zhuāng diàn tài duō le, gè zhǒng pái zi dōu yǒu.",
+        "vi": "Tiểu Lâm, mình đang ở phố Xuân Hy! Ở đây tiệm quần áo nhiều quá, hãng nào cũng có."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "周末出去买东西很好。你想买什么？",
+        "pinyin": "Zhōu mò chū qù mǎi dōng xi hěn hǎo. Nǐ xiǎng mǎi shén me?",
+        "vi": "Cuối tuần ra ngoài mua đồ thật tốt. Bạn định mua gì?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "下个月我要上课，以后还要去上班，我想买几件上衣和裤子。",
+        "pinyin": "Xià ge yuè wǒ yào shàng kè, yǐ hòu hái yào qù shàng bān, wǒ xiǎng mǎi jǐ jiàn shàng yī hé kù zi.",
+        "vi": "Tháng sau mình đi học, sau này còn phải đi làm, nên mình muốn mua vài cái áo và quần."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "成都夏天很热，你还要买一条短裤。",
+        "pinyin": "Chéng dū xià tiān hěn rè, nǐ hái yào mǎi yī tiáo duǎn kù.",
+        "vi": "Mùa hè Thành Đô rất nóng, bạn còn phải mua một cái quần đùi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "对。这里还有很多裙子，你来成都的时候，我带你来。我先看了这件衬衫，价格不便宜，老板说价钱是三百。",
+        "pinyin": "Duì. Zhè lǐ hái yǒu hěn duō qún zi, nǐ lái Chéng dū de shí hou, wǒ dài nǐ lái. Wǒ xiān kàn le zhè jiàn chèn shān, jià gé bù pián yi, lǎo bǎn shuō jià qián shì sān bǎi.",
+        "vi": "Ừ. Ở đây còn nhiều váy lắm, khi bạn đến Thành Đô mình sẽ dẫn bạn đi. Mình xem cái áo sơ mi này trước, giá không rẻ, ông chủ nói giá là ba trăm."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "太贵了！你要比较几家，一个牌子，别的店可能便宜。",
+        "pinyin": "Tài guì le! Nǐ yào bǐ jiào jǐ jiā, yī ge pái zi, bié de diàn kě néng pián yi.",
+        "vi": "Đắt quá! Bạn phải so sánh vài tiệm, một hãng thì tiệm khác có thể rẻ hơn."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我比较过了。相比第一家，这家便宜五十块，衣服也确实好看。",
+        "pinyin": "Wǒ bǐ jiào guo le. Xiāng bǐ dì yī jiā, zhè jiā pián yi wǔ shí kuài, yī fu yě què shí hǎo kàn.",
+        "vi": "Mình so sánh rồi. So với tiệm đầu, tiệm này rẻ hơn năm mươi tệ, quần áo cũng quả thật đẹp."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我买了两件衬衣，还有一双新鞋。可是我还缺少一个皮包，上班的时候要用。",
+        "pinyin": "Wǒ mǎi le liǎng jiàn chèn yī, hái yǒu yī shuāng xīn xié. Kě shì wǒ hái quē shǎo yī ge pí bāo, shàng bān de shí hou yào yòng.",
+        "vi": "Mình mua hai cái áo sơ mi, còn có một đôi giày mới. Nhưng mình vẫn thiếu một cái túi da, lúc đi làm phải dùng."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "皮包可以以后再买。你先试试衣服，大小合适吗？",
+        "pinyin": "Pí bāo kě yǐ yǐ hòu zài mǎi. Nǐ xiān shì shi yī fu, dà xiǎo hé shì ma?",
+        "vi": "Túi da mua sau cũng được. Bạn thử quần áo trước đi, lớn nhỏ có vừa không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "我回家试了一下，这件上衣有点儿紧，所以我又回到店里，想退了它，换一件较大的。",
+        "pinyin": "Wǒ huí jiā shì le yī xià, zhè jiàn shàng yī yǒu diǎnr jǐn, suǒ yǐ wǒ yòu huí dào diàn lǐ, xiǎng tuì le tā, huàn yī jiàn jiào dà de.",
+        "vi": "Mình về nhà thử một chút, cái áo này hơi chật, nên mình lại quay về tiệm, muốn trả nó và đổi một cái lớn hơn."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "老板说可以吗？",
+        "pinyin": "Lǎo bǎn shuō kě yǐ ma?",
+        "vi": "Ông chủ có nói được không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "可以，现在这件穿起来整齐多了。我发照片给你，你看哪件好？一件白色的，一件蓝色的。",
+        "pinyin": "Kě yǐ, xiàn zài zhè jiàn chuān qǐ lái zhěng qí duō le. Wǒ fā zhào piàn gěi nǐ, nǐ kàn nǎ jiàn hǎo? Yī jiàn bái sè de, yī jiàn lán sè de.",
+        "vi": "Được, bây giờ cái này mặc lên gọn gàng hơn nhiều. Mình gửi ảnh cho bạn, bạn xem cái nào đẹp? Một cái màu trắng, một cái màu xanh."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "蓝色的好看！还有，你的头发也长了，别忘了去理发。",
+        "pinyin": "Lán sè de hǎo kàn! Hái yǒu, nǐ de tóu fa yě cháng le, bié wàng le qù lǐ fà.",
+        "vi": "Cái màu xanh đẹp! Còn nữa, tóc bạn cũng dài rồi, đừng quên đi cắt tóc."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好，明天就去。回去的路上，我还看见一家玩具店，真想进去看看。",
+        "pinyin": "Hǎo, míng tiān jiù qù. Huí qù de lù shang, wǒ hái kàn jiàn yī jiā wán jù diàn, zhēn xiǎng jìn qù kàn kan.",
+        "vi": "Được, mai mình đi liền. Trên đường về, mình còn thấy một tiệm đồ chơi, thật muốn vào xem thử."
+      }
+    ],
+    "properNouns": ["春熙路", "成都"]
+  }
+}

@@ -1,0 +1,531 @@
+{
+  "lesson": {
+    "id": "h3-l03",
+    "level": 3,
+    "order": 3,
+    "title": "Căn phòng ở phố Ngọc Lâm",
+    "topic": "Thuê nhà và đồ đạc",
+    "mapStop": "玉林路",
+    "wordIds": [
+      "h3-0003",
+      "h3-0007",
+      "h3-0012",
+      "h3-0013",
+      "h3-0033",
+      "h3-0078",
+      "h3-0084",
+      "h3-0136",
+      "h3-0188",
+      "h3-0189",
+      "h3-0190",
+      "h3-0259",
+      "h3-0331",
+      "h3-0401",
+      "h3-0421",
+      "h3-0489",
+      "h3-0608",
+      "h3-0666",
+      "h3-0677",
+      "h3-0756",
+      "h3-0766",
+      "h3-0816",
+      "h3-0834"
+    ],
+    "dialogueId": "h3-d03",
+    "grammarNotes": [
+      "把 còn là lượng từ cho đồ vật có tay cầm: 一把椅子 (một cái ghế). Đừng nhầm với 把 trong câu 把: 我帮你把衣服挂起来 (mình giúp bạn treo quần áo lên), 我们一起把空调安装好 (chúng ta cùng lắp xong cái điều hòa). Trong câu 把, vật được xử lý đứng sau 把 và động từ phải có kết quả như 起来, 好.",
+      "决定 và 需要 đều đứng trước động từ hoặc tân ngữ. 决定 + động từ: 我决定租了 (mình quyết định thuê). 需要 + danh từ hoặc động từ: 我需要一床被子 (mình cần một cái chăn). Lượng từ 床 dùng cho chăn, đệm: 一床被子.",
+      "Tính từ + 一点儿 so sánh nhẹ, thường dùng khi mặc cả: 便宜一点儿 (rẻ hơn một chút). 有点儿 + tính từ diễn tả điều không vừa ý: 白天楼下有点儿吵 (ban ngày dưới lầu hơi ồn). So sánh: 有点儿贵 là hơi đắt (chê), còn 贵一点儿 là đắt hơn một chút (so sánh)."
+    ]
+  },
+  "words": [
+    {
+      "id": "h3-0003",
+      "hanzi": "安装",
+      "pinyin": "ān zhuāng",
+      "tones": [1, 1],
+      "hanViet": "an trang",
+      "meaningVi": ["lắp đặt", "cài đặt"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "工人在学校里安装新电脑。",
+        "pinyin": "Gōng rén zài xué xiào lǐ ān zhuāng xīn diàn nǎo.",
+        "vi": "Thợ đang lắp máy tính mới trong trường."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0007",
+      "hanzi": "把",
+      "pinyin": "bǎ",
+      "tones": [3],
+      "hanViet": "bả",
+      "meaningVi": ["cái (lượng từ cho ghế, dao, ô...)", "nắm, một nắm"],
+      "pos": "M",
+      "level": 3,
+      "example": {
+        "zh": "房间里有两把椅子。",
+        "pinyin": "Fáng jiān lǐ yǒu liǎng bǎ yǐ zi.",
+        "vi": "Trong phòng có hai cái ghế."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0012",
+      "hanzi": "搬",
+      "pinyin": "bān",
+      "tones": [1],
+      "hanViet": "ban",
+      "meaningVi": ["khiêng, dọn, chuyển", "dọn đi"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "我们把桌子搬到楼上去。",
+        "pinyin": "Wǒ men bǎ zhuō zi bān dào lóu shang qù.",
+        "vi": "Chúng tôi khiêng cái bàn lên lầu."
+      },
+      "mnemonic": "Bộ 手 (tay) bên trái: dùng tay khiêng đồ đi chỗ khác.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0013",
+      "hanzi": "搬家",
+      "pinyin": "bān jiā",
+      "tones": [1, 1],
+      "hanViet": "ban gia",
+      "meaningVi": ["chuyển nhà", "dọn nhà"],
+      "pos": "",
+      "level": 3,
+      "example": {
+        "zh": "我下个月要搬家了。",
+        "pinyin": "Wǒ xià ge yuè yào bān jiā le.",
+        "vi": "Tháng sau tôi sẽ chuyển nhà."
+      },
+      "emoji": "📦",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0033",
+      "hanzi": "被子",
+      "pinyin": "bèi zi",
+      "tones": [4, 0],
+      "hanViet": "bị tử",
+      "meaningVi": ["chăn", "mền"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "天冷了，我要买一床新被子。",
+        "pinyin": "Tiān lěng le, wǒ yào mǎi yī chuáng xīn bèi zi.",
+        "vi": "Trời lạnh rồi, tôi muốn mua một cái chăn mới."
+      },
+      "emoji": "🛏️",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0078",
+      "hanzi": "长期",
+      "pinyin": "cháng qī",
+      "tones": [2, 1],
+      "hanViet": "trường kỳ",
+      "meaningVi": ["dài hạn, lâu dài"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "他长期在国外工作。",
+        "pinyin": "Tā cháng qī zài guó wài gōng zuò.",
+        "vi": "Anh ấy làm việc ở nước ngoài lâu dài."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0084",
+      "hanzi": "吵",
+      "pinyin": "chǎo",
+      "tones": [3],
+      "hanViet": "sảo",
+      "meaningVi": ["ồn ào", "làm ồn, cãi nhau"],
+      "pos": "Adj/V",
+      "level": 3,
+      "example": {
+        "zh": "楼下太吵了，我睡不着。",
+        "pinyin": "Lóu xià tài chǎo le, wǒ shuì bu zháo.",
+        "vi": "Dưới lầu ồn quá, tôi không ngủ được."
+      },
+      "mnemonic": "Bộ 口 (miệng) và 少 (ít): nhiều miệng nói cùng lúc thì ồn ào.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0136",
+      "hanzi": "单元",
+      "pinyin": "dān yuán",
+      "tones": [1, 2],
+      "hanViet": "đơn nguyên",
+      "meaningVi": [
+        "đơn nguyên, lối vào (của tòa nhà)",
+        "đơn vị, bài (trong giáo trình)"
+      ],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "我家在三号楼二单元。",
+        "pinyin": "Wǒ jiā zài sān hào lóu èr dān yuán.",
+        "vi": "Nhà tôi ở lối số hai của tòa số ba."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0188",
+      "hanzi": "房东",
+      "pinyin": "fáng dōng",
+      "tones": [2, 1],
+      "hanViet": "phòng đông",
+      "meaningVi": ["chủ nhà (cho thuê)"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "房东说下个月房租不变。",
+        "pinyin": "Fáng dōng shuō xià ge yuè fáng zū bù biàn.",
+        "vi": "Chủ nhà nói tháng sau tiền thuê không đổi."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0189",
+      "hanzi": "房屋",
+      "pinyin": "fáng wū",
+      "tones": [2, 1],
+      "hanViet": "phòng ốc",
+      "meaningVi": ["nhà cửa", "nhà ở"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这个房屋很大，也很安静。",
+        "pinyin": "Zhè ge fáng wū hěn dà, yě hěn ān jìng.",
+        "vi": "Căn nhà này rất rộng, cũng rất yên tĩnh."
+      },
+      "emoji": "🏠",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0190",
+      "hanzi": "房租",
+      "pinyin": "fáng zū",
+      "tones": [2, 1],
+      "hanViet": "phòng tô",
+      "meaningVi": ["tiền thuê nhà"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这个城市的房租越来越贵。",
+        "pinyin": "Zhè ge chéng shì de fáng zū yuè lái yuè guì.",
+        "vi": "Tiền thuê nhà ở thành phố này ngày càng đắt."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0259",
+      "hanzi": "挂",
+      "pinyin": "guà",
+      "tones": [4],
+      "hanViet": "quải",
+      "meaningVi": ["treo, móc", "cúp (điện thoại)"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "请把衣服挂在门后。",
+        "pinyin": "Qǐng bǎ yī fu guà zài mén hòu.",
+        "vi": "Làm ơn treo quần áo sau cánh cửa."
+      },
+      "mnemonic": "Bộ 手 (tay) bên trái, bên phải là 圭: dùng tay treo vật lên cao.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0331",
+      "hanzi": "家具",
+      "pinyin": "jiā jù",
+      "tones": [1, 4],
+      "hanViet": "gia cụ",
+      "meaningVi": ["đồ đạc, nội thất"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "新家需要买很多家具。",
+        "pinyin": "Xīn jiā xū yào mǎi hěn duō jiā jù.",
+        "vi": "Nhà mới cần mua rất nhiều đồ đạc."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0401",
+      "hanzi": "决定",
+      "pinyin": "jué dìng",
+      "tones": [2, 4],
+      "hanViet": "quyết định",
+      "meaningVi": ["quyết định", "sự quyết định"],
+      "pos": "V/N",
+      "level": 3,
+      "example": {
+        "zh": "我决定明年去中国学习。",
+        "pinyin": "Wǒ jué dìng míng nián qù Zhōng guó xué xí.",
+        "vi": "Tôi quyết định sang Trung Quốc học vào năm sau."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0421",
+      "hanzi": "空调",
+      "pinyin": "kōng tiáo",
+      "tones": [1, 2],
+      "hanViet": "không điều",
+      "meaningVi": ["máy điều hòa", "điều hòa không khí"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "天太热了，请打开空调。",
+        "pinyin": "Tiān tài rè le, qǐng dǎ kāi kōng tiáo.",
+        "vi": "Trời nóng quá, làm ơn bật điều hòa."
+      },
+      "emoji": "❄️",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0489",
+      "hanzi": "面积",
+      "pinyin": "miàn jī",
+      "tones": [4, 1],
+      "hanViet": "diện tích",
+      "meaningVi": ["diện tích"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这个房间的面积不太大。",
+        "pinyin": "Zhè ge fáng jiān de miàn jī bù tài dà.",
+        "vi": "Diện tích căn phòng này không lớn lắm."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0608",
+      "hanzi": "沙发",
+      "pinyin": "shā fā",
+      "tones": [1, 1],
+      "hanViet": "",
+      "meaningVi": ["ghế sô-pha"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "他坐在沙发上看电视。",
+        "pinyin": "Tā zuò zài shā fā shang kàn diàn shì.",
+        "vi": "Anh ấy ngồi trên sô-pha xem ti vi."
+      },
+      "emoji": "🛋️",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0666",
+      "hanzi": "室",
+      "pinyin": "shì",
+      "tones": [4],
+      "hanViet": "thất",
+      "meaningVi": ["phòng (trong cách đếm phòng)", "gian phòng"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这是一套两室的房子。",
+        "pinyin": "Zhè shì yī tào liǎng shì de fáng zi.",
+        "vi": "Đây là một căn nhà hai phòng."
+      },
+      "mnemonic": "Bộ 宀 (mái nhà) phía trên: căn phòng nằm dưới mái nhà.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0677",
+      "hanzi": "书架",
+      "pinyin": "shū jià",
+      "tones": [1, 4],
+      "hanViet": "thư giá",
+      "meaningVi": ["giá sách", "kệ sách"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "书架上有很多汉语书。",
+        "pinyin": "Shū jià shang yǒu hěn duō Hàn yǔ shū.",
+        "vi": "Trên giá sách có rất nhiều sách tiếng Trung."
+      },
+      "emoji": "📚",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0756",
+      "hanzi": "卫生间",
+      "pinyin": "wèi shēng jiān",
+      "tones": [4, 1, 1],
+      "hanViet": "vệ sinh gian",
+      "meaningVi": ["nhà vệ sinh", "phòng tắm và vệ sinh"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "请问，卫生间在哪儿？",
+        "pinyin": "Qǐng wèn, wèi shēng jiān zài nǎr?",
+        "vi": "Xin hỏi, nhà vệ sinh ở đâu?"
+      },
+      "emoji": "🚻",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0766",
+      "hanzi": "屋子",
+      "pinyin": "wū zi",
+      "tones": [1, 0],
+      "hanViet": "ốc tử",
+      "meaningVi": ["căn phòng", "gian nhà"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这间屋子又大又干净。",
+        "pinyin": "Zhè jiān wū zi yòu dà yòu gān jìng.",
+        "vi": "Căn phòng này vừa rộng vừa sạch."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0816",
+      "hanzi": "需要",
+      "pinyin": "xū yào",
+      "tones": [1, 4],
+      "hanViet": "nhu yếu",
+      "meaningVi": ["cần", "nhu cầu"],
+      "pos": "V/N",
+      "level": 3,
+      "example": {
+        "zh": "你需要帮忙吗？",
+        "pinyin": "Nǐ xū yào bāng máng ma?",
+        "vi": "Bạn có cần giúp đỡ không?"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0834",
+      "hanzi": "衣架",
+      "pinyin": "yī jià",
+      "tones": [1, 4],
+      "hanViet": "y giá",
+      "meaningVi": ["móc quần áo", "cái mắc áo"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "把衣服放在衣架上。",
+        "pinyin": "Bǎ yī fu fàng zài yī jià shang.",
+        "vi": "Hãy để quần áo lên móc."
+      },
+      "emoji": "🧥",
+      "reviewed": false
+    }
+  ],
+  "dialogue": {
+    "id": "h3-d03",
+    "episode": 64,
+    "title": "Căn phòng ở phố Ngọc Lâm",
+    "characters": ["minh", "he-laoban"],
+    "lines": [
+      {
+        "speaker": "he-laoban",
+        "zh": "阿明，到了。这里是玉林路，二单元，你的房间在三楼。请进，这个屋子面积不大，是一室的房屋，不过很干净。",
+        "pinyin": "Ā Míng, dào le. Zhè lǐ shì Yù lín lù, èr dān yuán, nǐ de fáng jiān zài sān lóu. Qǐng jìn, zhè ge wū zi miàn jī bú dà, shì yī shì de fáng wū, bú guò hěn gān jìng.",
+        "vi": "A Minh, đến rồi. Đây là phố Ngọc Lâm, lối số hai, phòng của cháu ở tầng ba. Mời vào, căn phòng này diện tích không lớn, là nhà một phòng, nhưng rất sạch."
+      },
+      {
+        "speaker": "minh",
+        "zh": "真的很干净！有床、沙发、书架，还有一把椅子。",
+        "pinyin": "Zhēn de hěn gān jìng! Yǒu chuáng, shā fā, shū jià, hái yǒu yī bǎ yǐ zi.",
+        "vi": "Sạch thật! Có giường, sô-pha, giá sách, còn có một cái ghế nữa."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "这些家具你可以长期用。卫生间在那边，我昨天洗过了。",
+        "pinyin": "Zhè xiē jiā jù nǐ kě yǐ cháng qī yòng. Wèi shēng jiān zài nà biān, wǒ zuó tiān xǐ guo le.",
+        "vi": "Đồ đạc này cháu cứ dùng lâu dài. Nhà vệ sinh ở bên kia, hôm qua ta đã rửa rồi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我看看。这里吵不吵？",
+        "pinyin": "Wǒ kàn kan. Zhè lǐ chǎo bù chǎo?",
+        "vi": "Để cháu xem. Ở đây có ồn không ạ?"
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "晚上很安静，白天楼下有点儿吵。",
+        "pinyin": "Wǎn shang hěn ān jìng, bái tiān lóu xià yǒu diǎnr chǎo.",
+        "vi": "Buổi tối rất yên tĩnh, ban ngày dưới lầu hơi ồn."
+      },
+      {
+        "speaker": "minh",
+        "zh": "房租一个月多少钱？",
+        "pinyin": "Fáng zū yī ge yuè duō shao qián?",
+        "vi": "Tiền thuê nhà một tháng là bao nhiêu ạ?"
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "你是李老师介绍的人，我当然给你便宜一点儿，一个月一千二。",
+        "pinyin": "Nǐ shì Lǐ lǎo shī jiè shào de rén, wǒ dāng rán gěi nǐ pián yi yī diǎnr, yī ge yuè yī qiān èr.",
+        "vi": "Cháu là người thầy Lý giới thiệu, ta đương nhiên cho cháu rẻ hơn một chút, một tháng một nghìn hai."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好，我决定租了。以后您就是我的房东了。",
+        "pinyin": "Hǎo, wǒ jué dìng zū le. Yǐ hòu nín jiù shì wǒ de fáng dōng le.",
+        "vi": "Vâng, cháu quyết định thuê ạ. Từ nay ông là chủ nhà của cháu rồi."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "好！有事就找我。你还需要什么？",
+        "pinyin": "Hǎo! Yǒu shì jiù zhǎo wǒ. Nǐ hái xū yào shén me?",
+        "vi": "Tốt! Có việc gì cứ tìm ta. Cháu còn cần gì nữa?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "我需要一床被子，别的东西我都有。",
+        "pinyin": "Wǒ xū yào yī chuáng bèi zi, bié de dōng xi wǒ dōu yǒu.",
+        "vi": "Cháu cần một cái chăn, các thứ khác cháu đều có."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "我家有新的，明天给你拿来。",
+        "pinyin": "Wǒ jiā yǒu xīn de, míng tiān gěi nǐ ná lái.",
+        "vi": "Nhà ta có cái mới, mai ta mang cho cháu."
+      },
+      {
+        "speaker": "minh",
+        "zh": "何老板，我今天搬家了！行李不多，我自己搬了两次。",
+        "pinyin": "Hé lǎo bǎn, wǒ jīn tiān bān jiā le! Xíng li bù duō, wǒ zì jǐ bān le liǎng cì.",
+        "vi": "Ông chủ Hà, hôm nay cháu chuyển nhà rồi! Hành lý không nhiều, cháu tự khiêng hai lượt."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "来，我帮你把衣服挂起来。衣架在门旁边。",
+        "pinyin": "Lái, wǒ bāng nǐ bǎ yī fu guà qǐ lái. Yī jià zài mén páng biān.",
+        "vi": "Nào, ta giúp cháu treo quần áo lên. Móc áo ở cạnh cửa."
+      },
+      {
+        "speaker": "minh",
+        "zh": "这个空调是新的吗？",
+        "pinyin": "Zhè ge kōng tiáo shì xīn de ma?",
+        "vi": "Cái điều hòa này là đồ mới ạ?"
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "对，昨天买的。来，我们一起把空调安装好。",
+        "pinyin": "Duì, zuó tiān mǎi de. Lái, wǒ men yī qǐ bǎ kōng tiáo ān zhuāng hǎo.",
+        "vi": "Đúng, hôm qua mới mua. Nào, chúng ta cùng lắp điều hòa cho xong."
+      },
+      {
+        "speaker": "minh",
+        "zh": "太好了。从今天开始，这儿就是我在成都的家了。",
+        "pinyin": "Tài hǎo le. Cóng jīn tiān kāi shǐ, zhèr jiù shì wǒ zài Chéng dū de jiā le.",
+        "vi": "Tuyệt quá. Từ hôm nay, nơi này là nhà của cháu ở Thành Đô."
+      }
+    ],
+    "properNouns": ["玉林路", "成都"]
+  }
+}
