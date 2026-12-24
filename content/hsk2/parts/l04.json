@@ -1,0 +1,473 @@
+{
+  "lesson": {
+    "id": "h2-l04",
+    "level": 2,
+    "order": 4,
+    "title": "Ngày nhập học",
+    "topic": "Nhập học",
+    "mapStop": "复旦大学",
+    "wordIds": [
+      "h2-0014",
+      "h2-0312",
+      "h2-0608",
+      "h2-0609",
+      "h2-0694",
+      "h2-0279",
+      "h2-0399",
+      "h2-0007",
+      "h2-0631",
+      "h2-0362",
+      "h2-0010",
+      "h2-0008",
+      "h2-0028",
+      "h2-0626",
+      "h2-0627",
+      "h2-0206",
+      "h2-0278",
+      "h2-0280",
+      "h2-0281",
+      "h2-0049",
+      "h2-0545"
+    ],
+    "dialogueId": "h2-d04",
+    "grammarNotes": [
+      "Động từ + 着: trạng thái đang tiếp diễn hoặc kết quả còn lại: 表上写着“姓名” (trên mẫu có ghi sẵn chữ \"họ tên\"). 姓 + họ, 叫 + tên: 我姓阮，名字叫阿明.",
+      "要 + động từ chỉ việc phải làm: 我们要去参加, 要去那里报名. Cách chỉ thời gian bằng 下个 + 星期: 下个星期一 là thứ hai tuần sau.",
+      "在 + nơi + động từ: 在国家那里写越南 (viết ở mục quốc gia). 多说多听: lặp 多 + động từ để khuyên làm nhiều lần, rất hay gặp khi nhắc việc học."
+    ]
+  },
+  "words": [
+    {
+      "id": "h2-0014",
+      "hanzi": "报名",
+      "pinyin": "bào míng",
+      "tones": [4, 2],
+      "hanViet": "báo danh",
+      "meaningVi": ["đăng ký", "ghi danh"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "明天可以在这里报名。",
+        "pinyin": "Míng tiān kě yǐ zài zhè lǐ bào míng.",
+        "vi": "Ngày mai có thể đăng ký ở đây."
+      },
+      "mnemonic": "Gồm 报 (báo) + 名 (tên): báo tên mình để ghi danh.",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0312",
+      "hanzi": "开学",
+      "pinyin": "kāi xué",
+      "tones": [1, 2],
+      "hanViet": "khai học",
+      "meaningVi": ["khai giảng", "bắt đầu năm học"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "下个星期开学。",
+        "pinyin": "Xià ge xīng qī kāi xué.",
+        "vi": "Tuần sau khai giảng."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0608",
+      "hanzi": "校园",
+      "pinyin": "xiào yuán",
+      "tones": [4, 2],
+      "hanViet": "hiệu viên",
+      "meaningVi": ["khuôn viên trường", "sân trường"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "我们的校园很大。",
+        "pinyin": "Wǒ men de xiào yuán hěn dà.",
+        "vi": "Khuôn viên trường chúng tôi rất rộng."
+      },
+      "emoji": "🏫",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0609",
+      "hanzi": "校长",
+      "pinyin": "xiào zhǎng",
+      "tones": [4, 3],
+      "hanViet": "hiệu trưởng",
+      "meaningVi": ["hiệu trưởng"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "校长今天来我们班。",
+        "pinyin": "Xiào zhǎng jīn tiān lái wǒ men bān.",
+        "vi": "Hôm nay hiệu trưởng đến lớp chúng tôi."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0694",
+      "hanzi": "院长",
+      "pinyin": "yuàn zhǎng",
+      "tones": [4, 3],
+      "hanViet": "viện trưởng",
+      "meaningVi": ["viện trưởng", "trưởng khoa"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "院长在办公室。",
+        "pinyin": "Yuàn zhǎng zài bàn gōng shì.",
+        "vi": "Viện trưởng đang ở văn phòng."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0279",
+      "hanzi": "教室",
+      "pinyin": "jiào shì",
+      "tones": [4, 4],
+      "hanViet": "giáo thất",
+      "meaningVi": ["phòng học", "lớp học"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "教室里有很多学生。",
+        "pinyin": "Jiào shì lǐ yǒu hěn duō xué sheng.",
+        "vi": "Trong phòng học có nhiều học sinh."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0399",
+      "hanzi": "年级",
+      "pinyin": "nián jí",
+      "tones": [2, 2],
+      "hanViet": "niên cấp",
+      "meaningVi": ["khối lớp", "năm học"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "我是大学一年级的学生。",
+        "pinyin": "Wǒ shì dà xué yī nián jí de xué sheng.",
+        "vi": "Tôi là sinh viên năm nhất đại học."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0007",
+      "hanzi": "班长",
+      "pinyin": "bān zhǎng",
+      "tones": [1, 3],
+      "hanViet": "ban trưởng",
+      "meaningVi": ["lớp trưởng"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "我们的班长很忙。",
+        "pinyin": "Wǒ men de bān zhǎng hěn máng.",
+        "vi": "Lớp trưởng của chúng tôi rất bận."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0631",
+      "hanzi": "学期",
+      "pinyin": "xué qī",
+      "tones": [2, 1],
+      "hanViet": "học kỳ",
+      "meaningVi": ["học kỳ"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "这个学期我学汉语。",
+        "pinyin": "Zhè ge xué qī wǒ xué Hàn yǔ.",
+        "vi": "Học kỳ này tôi học tiếng Trung."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0362",
+      "hanzi": "留学生",
+      "pinyin": "liú xué shēng",
+      "tones": [2, 2, 1],
+      "hanViet": "lưu học sinh",
+      "meaningVi": ["lưu học sinh", "du học sinh"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "学校里有很多留学生。",
+        "pinyin": "Xué xiào lǐ yǒu hěn duō liú xué shēng.",
+        "vi": "Trong trường có rất nhiều lưu học sinh."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0010",
+      "hanzi": "办公室",
+      "pinyin": "bàn gōng shì",
+      "tones": [4, 1, 4],
+      "hanViet": "biện công thất",
+      "meaningVi": ["văn phòng", "phòng làm việc"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "老师在办公室里。",
+        "pinyin": "Lǎo shī zài bàn gōng shì lǐ.",
+        "vi": "Thầy giáo đang ở trong văn phòng."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0008",
+      "hanzi": "办",
+      "pinyin": "bàn",
+      "tones": [4],
+      "hanViet": "biện",
+      "meaningVi": ["làm", "xử lý", "lo liệu"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "这个事我来办。",
+        "pinyin": "Zhè ge shì wǒ lái bàn.",
+        "vi": "Việc này để tôi lo."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0028",
+      "hanzi": "表",
+      "pinyin": "biǎo",
+      "tones": [3],
+      "hanViet": "biểu",
+      "meaningVi": ["biểu mẫu", "bảng"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "请在表上写你的名字。",
+        "pinyin": "Qǐng zài biǎo shàng xiě nǐ de míng zi.",
+        "vi": "Hãy viết tên bạn lên biểu mẫu."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0626",
+      "hanzi": "姓",
+      "pinyin": "xìng",
+      "tones": [4],
+      "hanViet": "tính",
+      "meaningVi": ["họ", "mang họ"],
+      "pos": "N/V",
+      "level": 2,
+      "example": {
+        "zh": "你姓什么？",
+        "pinyin": "Nǐ xìng shén me?",
+        "vi": "Bạn họ gì?"
+      },
+      "mnemonic": "Gồm bộ 女 (nữ) + 生 (sinh): họ xưa truyền theo dòng mẹ.",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0627",
+      "hanzi": "姓名",
+      "pinyin": "xìng míng",
+      "tones": [4, 2],
+      "hanViet": "tính danh",
+      "meaningVi": ["họ tên"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "请写你的姓名。",
+        "pinyin": "Qǐng xiě nǐ de xìng míng.",
+        "vi": "Mời bạn viết họ tên."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0206",
+      "hanzi": "国际",
+      "pinyin": "guó jì",
+      "tones": [2, 4],
+      "hanViet": "quốc tế",
+      "meaningVi": ["quốc tế"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "这是一个国际电话。",
+        "pinyin": "Zhè shì yī ge guó jì diàn huà.",
+        "vi": "Đây là một cuộc điện thoại quốc tế."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0278",
+      "hanzi": "教师",
+      "pinyin": "jiào shī",
+      "tones": [4, 1],
+      "hanViet": "giáo sư",
+      "meaningVi": ["giáo viên", "giảng viên"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "他是大学教师。",
+        "pinyin": "Tā shì dà xué jiào shī.",
+        "vi": "Anh ấy là giảng viên đại học."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0280",
+      "hanzi": "教学",
+      "pinyin": "jiào xué",
+      "tones": [4, 2],
+      "hanViet": "giáo học",
+      "meaningVi": ["giảng dạy", "việc dạy học"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "这个学校的教学很好。",
+        "pinyin": "Zhè ge xué xiào de jiào xué hěn hǎo.",
+        "vi": "Việc dạy học của trường này rất tốt."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0281",
+      "hanzi": "教育",
+      "pinyin": "jiào yù",
+      "tones": [4, 4],
+      "hanViet": "giáo dục",
+      "meaningVi": ["giáo dục", "dạy dỗ"],
+      "pos": "V/N",
+      "level": 2,
+      "example": {
+        "zh": "孩子的教育很重要。",
+        "pinyin": "Hái zi de jiào yù hěn zhòng yào.",
+        "vi": "Việc giáo dục trẻ em rất quan trọng."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0049",
+      "hanzi": "参加",
+      "pinyin": "cān jiā",
+      "tones": [1, 1],
+      "hanViet": "tham gia",
+      "meaningVi": ["tham gia", "dự"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "我明天参加考试。",
+        "pinyin": "Wǒ míng tiān cān jiā kǎo shì.",
+        "vi": "Ngày mai tôi dự thi."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0545",
+      "hanzi": "通知",
+      "pinyin": "tōng zhī",
+      "tones": [1, 1],
+      "hanViet": "thông tri",
+      "meaningVi": ["thông báo", "báo cho biết"],
+      "pos": "V/N",
+      "level": 2,
+      "example": {
+        "zh": "老师通知我们明天考试。",
+        "pinyin": "Lǎo shī tōng zhī wǒ men míng tiān kǎo shì.",
+        "vi": "Thầy giáo thông báo ngày mai chúng tôi thi."
+      },
+      "reviewed": false
+    }
+  ],
+  "dialogue": {
+    "id": "h2-d04",
+    "episode": 29,
+    "title": "Ngày nhập học",
+    "characters": ["minh", "xiaolin"],
+    "lines": [
+      {
+        "speaker": "xiaolin",
+        "zh": "阿明，这就是复旦大学的校园。我们先去办公室报名吧。",
+        "pinyin": "Ā Míng, zhè jiù shì Fù dàn dà xué de xiào yuán. Wǒ men xiān qù bàn gōng shì bào míng ba.",
+        "vi": "A Minh, đây là khuôn viên Đại học Phục Đán. Chúng ta đến văn phòng đăng ký trước nhé."
+      },
+      {
+        "speaker": "minh",
+        "zh": "这个校园真大，我不会走错路吧？",
+        "pinyin": "Zhè ge xiào yuán zhēn dà, wǒ bù huì zǒu cuò lù ba?",
+        "vi": "Khuôn viên này rộng thật, chắc mình không đi nhầm đường đâu nhỉ?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "不会，我跟你一起走。教学楼旁边就是办公室，我们是国际留学生，要去那里报名。",
+        "pinyin": "Bù huì, wǒ gēn nǐ yī qǐ zǒu. Jiào xué lóu páng biān jiù shì bàn gōng shì, wǒ men shì guó jì liú xué shēng, yào qù nà lǐ bào míng.",
+        "vi": "Không đâu, mình đi cùng bạn. Văn phòng ở ngay cạnh tòa nhà giảng đường, chúng ta là lưu học sinh quốc tế nên phải đến đó đăng ký."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好的。报名要办什么事？我不知道。",
+        "pinyin": "Hǎo de. Bào míng yào bàn shén me shì? Wǒ bù zhī dào.",
+        "vi": "Ừ. Đăng ký thì phải làm những việc gì? Mình không biết."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "先写这个表。表上要写姓名、国家和电话。",
+        "pinyin": "Xiān xiě zhè ge biǎo. Biǎo shàng yào xiě xìng míng, guó jiā hé diàn huà.",
+        "vi": "Trước hết điền mẫu này. Trên mẫu phải ghi họ tên, quốc gia và số điện thoại."
+      },
+      {
+        "speaker": "minh",
+        "zh": "表上写着“姓名”。我姓阮，名字叫阿明。",
+        "pinyin": "Biǎo shàng xiě zhe “xìng míng”. Wǒ xìng Ruǎn, míng zi jiào Ā Míng.",
+        "vi": "Trên mẫu có chữ \"họ tên\". Mình họ Nguyễn, tên là A Minh."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "对，在国家那里写越南。",
+        "pinyin": "Duì, zài guó jiā nà lǐ xiě Yuè nán.",
+        "vi": "Đúng rồi, ở mục quốc gia bạn ghi Việt Nam."
+      },
+      {
+        "speaker": "minh",
+        "zh": "写好了。办公室里那个人是谁？",
+        "pinyin": "Xiě hǎo le. Bàn gōng shì lǐ nà ge rén shì shéi?",
+        "vi": "Điền xong rồi. Người trong văn phòng kia là ai vậy?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "他是我们的班长，也是留学生。你可以问他教室在哪儿。",
+        "pinyin": "Tā shì wǒ men de bān zhǎng, yě shì liú xué shēng. Nǐ kě yǐ wèn tā jiào shì zài nǎr.",
+        "vi": "Anh ấy là lớp trưởng của chúng ta, cũng là lưu học sinh. Bạn có thể hỏi anh ấy phòng học ở đâu."
+      },
+      {
+        "speaker": "minh",
+        "zh": "班长给了我一个通知。下个星期一开学，校长和院长都会来说话，我们要去参加。",
+        "pinyin": "Bān zhǎng gěi le wǒ yī ge tōng zhī. Xià ge xīng qī yī kāi xué, xiào zhǎng hé yuàn zhǎng dōu huì lái shuō huà, wǒ men yào qù cān jiā.",
+        "vi": "Lớp trưởng đưa mình một thông báo. Thứ hai tuần sau khai giảng, hiệu trưởng và viện trưởng đều đến phát biểu, chúng ta phải đi dự."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "这个学期我们在一个年级，一个教室上课，我很高兴。",
+        "pinyin": "Zhè ge xué qī wǒ men zài yī ge nián jí, yī ge jiào shì shàng kè, wǒ hěn gāo xìng.",
+        "vi": "Học kỳ này chúng ta học cùng một khối, cùng một phòng học, mình rất vui."
+      },
+      {
+        "speaker": "minh",
+        "zh": "太好了。我们的教师是谁？教学都用汉语吗？",
+        "pinyin": "Tài hǎo le. Wǒ men de jiào shī shì shéi? Jiào xué dōu yòng Hàn yǔ ma?",
+        "vi": "Tuyệt quá. Giảng viên của chúng ta là ai? Việc dạy học đều bằng tiếng Trung à?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "对，都是汉语。李老师说过，在中国学汉语，要多说多听。",
+        "pinyin": "Duì, dōu shì Hàn yǔ. Lǐ lǎo shī shuō guo, zài Zhōng guó xué Hàn yǔ, yào duō shuō duō tīng.",
+        "vi": "Ừ, đều là tiếng Trung. Thầy Lý từng nói, học tiếng Trung ở Trung Quốc thì phải nói nhiều nghe nhiều."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我知道。下个星期，我就是复旦大学的学生了！",
+        "pinyin": "Wǒ zhī dào. Xià ge xīng qī, wǒ jiù shì Fù dàn dà xué de xué sheng le!",
+        "vi": "Mình biết rồi. Tuần sau mình sẽ là sinh viên Đại học Phục Đán rồi!"
+      }
+    ],
+    "properNouns": ["复旦大学", "越南", "阮"]
+  }
+}

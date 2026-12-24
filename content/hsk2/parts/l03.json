@@ -1,0 +1,513 @@
+{
+  "lesson": {
+    "id": "h2-l03",
+    "level": 2,
+    "order": 3,
+    "title": "Căn hộ chung ở 五角场",
+    "topic": "Nhà ở",
+    "mapStop": "五角场",
+    "wordIds": [
+      "h2-0758",
+      "h2-0747",
+      "h2-0587",
+      "h2-0659",
+      "h2-0119",
+      "h2-0436",
+      "h2-0095",
+      "h2-0695",
+      "h2-0233",
+      "h2-0004",
+      "h2-0005",
+      "h2-0705",
+      "h2-0588",
+      "h2-0157",
+      "h2-0163",
+      "h2-0162",
+      "h2-0240",
+      "h2-0402",
+      "h2-0334",
+      "h2-0553",
+      "h2-0772",
+      "h2-0012",
+      "h2-0180"
+    ],
+    "dialogueId": "h2-d03",
+    "grammarNotes": [
+      "别 + động từ + 了: bảo ai dừng việc đang làm, giống \"đừng… nữa\": 别推了. 要 + động từ chỉ việc cần làm, 不要 là đừng: 这个门要拉，不要推.",
+      "Động từ + 错: làm nhầm, làm sai: 我弄错了. Động từ + 不 + kết quả: không làm được: 推不开 (đẩy không mở được), ngược lại là 推得开.",
+      "Mẫu 先 A，再 B: làm A trước rồi mới làm B, kể các bước liên tiếp: 我先放下东西，换衣服，再和你一起干活儿. 一人一半 là cách nói chia đều: mỗi người một nửa."
+    ]
+  },
+  "words": [
+    {
+      "id": "h2-0758",
+      "hanzi": "租",
+      "pinyin": "zū",
+      "tones": [1],
+      "hanViet": "tô",
+      "meaningVi": ["thuê", "cho thuê"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "我想租一个房子。",
+        "pinyin": "Wǒ xiǎng zū yī ge fáng zi.",
+        "vi": "Tôi muốn thuê một căn nhà."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0747",
+      "hanzi": "住房",
+      "pinyin": "zhù fáng",
+      "tones": [4, 2],
+      "hanViet": "trụ phòng",
+      "meaningVi": ["nhà ở", "chỗ ở"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "这个住房有两个房间。",
+        "pinyin": "Zhè ge zhù fáng yǒu liǎng ge fáng jiān.",
+        "vi": "Căn nhà này có hai phòng."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0587",
+      "hanzi": "洗衣机",
+      "pinyin": "xǐ yī jī",
+      "tones": [3, 1, 1],
+      "hanViet": "tẩy y cơ",
+      "meaningVi": ["máy giặt"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "洗衣机在房间里。",
+        "pinyin": "Xǐ yī jī zài fáng jiān lǐ.",
+        "vi": "Máy giặt ở trong phòng."
+      },
+      "mnemonic": "Gồm 洗 (giặt) + 衣 (áo quần) + 机 (máy): máy giặt quần áo.",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0659",
+      "hanzi": "椅子",
+      "pinyin": "yǐ zi",
+      "tones": [3, 0],
+      "hanViet": "ỷ tử",
+      "meaningVi": ["ghế"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "请坐在椅子上。",
+        "pinyin": "Qǐng zuò zài yǐ zi shàng.",
+        "vi": "Mời bạn ngồi lên ghế."
+      },
+      "emoji": "🪑",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0119",
+      "hanzi": "灯",
+      "pinyin": "dēng",
+      "tones": [1],
+      "hanViet": "đăng",
+      "meaningVi": ["đèn"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "请关灯。",
+        "pinyin": "Qǐng guān dēng.",
+        "vi": "Làm ơn tắt đèn."
+      },
+      "emoji": "💡",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0436",
+      "hanzi": "墙",
+      "pinyin": "qiáng",
+      "tones": [2],
+      "hanViet": "tường",
+      "meaningVi": ["tường"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "他的房间墙上有一个大地图。",
+        "pinyin": "Tā de fáng jiān qiáng shàng yǒu yī ge dà dì tú.",
+        "vi": "Trên tường phòng anh ấy có một tấm bản đồ lớn."
+      },
+      "emoji": "🧱",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0095",
+      "hanzi": "大门",
+      "pinyin": "dà mén",
+      "tones": [4, 2],
+      "hanViet": "đại môn",
+      "meaningVi": ["cổng chính", "cửa lớn"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "大门在前面。",
+        "pinyin": "Dà mén zài qián miàn.",
+        "vi": "Cổng chính ở phía trước."
+      },
+      "emoji": "🚪",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0695",
+      "hanzi": "院子",
+      "pinyin": "yuàn zi",
+      "tones": [4, 0],
+      "hanViet": "viện tử",
+      "meaningVi": ["sân", "sân nhà"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "院子里有一个小孩儿。",
+        "pinyin": "Yuàn zi lǐ yǒu yī ge xiǎo háir.",
+        "vi": "Trong sân có một đứa bé."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0233",
+      "hanzi": "花园",
+      "pinyin": "huā yuán",
+      "tones": [1, 2],
+      "hanViet": "hoa viên",
+      "meaningVi": ["vườn hoa", "vườn"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "花园里的花很好看。",
+        "pinyin": "Huā yuán lǐ de huā hěn hǎo kàn.",
+        "vi": "Hoa trong vườn rất đẹp."
+      },
+      "emoji": "🌷",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0004",
+      "hanzi": "安静",
+      "pinyin": "ān jìng",
+      "tones": [1, 4],
+      "hanViet": "an tĩnh",
+      "meaningVi": ["yên tĩnh", "yên lặng"],
+      "pos": "Adj/V",
+      "level": 2,
+      "example": {
+        "zh": "图书馆里很安静。",
+        "pinyin": "Tú shū guǎn lǐ hěn ān jìng.",
+        "vi": "Trong thư viện rất yên tĩnh."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0005",
+      "hanzi": "安全",
+      "pinyin": "ān quán",
+      "tones": [1, 2],
+      "hanViet": "an toàn",
+      "meaningVi": ["an toàn"],
+      "pos": "Adj/N",
+      "level": 2,
+      "example": {
+        "zh": "这里很安全。",
+        "pinyin": "Zhè lǐ hěn ān quán.",
+        "vi": "Ở đây rất an toàn."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0705",
+      "hanzi": "脏",
+      "pinyin": "zāng",
+      "tones": [1],
+      "hanViet": "tang",
+      "meaningVi": ["bẩn", "dơ"],
+      "pos": "Adj",
+      "level": 2,
+      "example": {
+        "zh": "我的衣服很脏。",
+        "pinyin": "Wǒ de yī fu hěn zāng.",
+        "vi": "Quần áo của tôi rất bẩn."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0588",
+      "hanzi": "洗澡",
+      "pinyin": "xǐ zǎo",
+      "tones": [3, 3],
+      "hanViet": "tẩy tháo",
+      "meaningVi": ["tắm"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "我晚上洗澡。",
+        "pinyin": "Wǒ wǎn shang xǐ zǎo.",
+        "vi": "Buổi tối tôi tắm."
+      },
+      "emoji": "🛁",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0157",
+      "hanzi": "方便",
+      "pinyin": "fāng biàn",
+      "tones": [1, 4],
+      "hanViet": "phương tiện",
+      "meaningVi": ["tiện", "thuận tiện"],
+      "pos": "Adj",
+      "level": 2,
+      "example": {
+        "zh": "这里买东西很方便。",
+        "pinyin": "Zhè lǐ mǎi dōng xi hěn fāng biàn.",
+        "vi": "Ở đây mua đồ rất tiện."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0163",
+      "hanzi": "放心",
+      "pinyin": "fàng xīn",
+      "tones": [4, 1],
+      "hanViet": "phóng tâm",
+      "meaningVi": ["yên tâm"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "你放心，我会来。",
+        "pinyin": "Nǐ fàng xīn, wǒ huì lái.",
+        "vi": "Bạn yên tâm, mình sẽ đến."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0162",
+      "hanzi": "放下",
+      "pinyin": "fàng xia",
+      "tones": [4, 0],
+      "hanViet": "phóng hạ",
+      "meaningVi": ["đặt xuống", "bỏ xuống"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "请你放下手机。",
+        "pinyin": "Qǐng nǐ fàng xia shǒu jī.",
+        "vi": "Mời bạn đặt điện thoại xuống."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0240",
+      "hanzi": "换",
+      "pinyin": "huàn",
+      "tones": [4],
+      "hanViet": "hoán",
+      "meaningVi": ["đổi", "thay"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "我要换衣服。",
+        "pinyin": "Wǒ yào huàn yī fu.",
+        "vi": "Tôi phải thay quần áo."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0402",
+      "hanzi": "弄",
+      "pinyin": "nòng",
+      "tones": [4],
+      "hanViet": "lộng",
+      "meaningVi": ["làm", "làm cho (khẩu ngữ)"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "我弄错了时间。",
+        "pinyin": "Wǒ nòng cuò le shí jiān.",
+        "vi": "Tôi nhầm giờ rồi."
+      },
+      "mnemonic": "Động từ khẩu ngữ rất rộng nghĩa: làm, xử lý; hay gặp trong 弄错 (làm nhầm).",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0334",
+      "hanzi": "拉",
+      "pinyin": "lā",
+      "tones": [1],
+      "hanViet": "lạp",
+      "meaningVi": ["kéo"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "请拉门。",
+        "pinyin": "Qǐng lā mén.",
+        "vi": "Làm ơn kéo cửa."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0553",
+      "hanzi": "推",
+      "pinyin": "tuī",
+      "tones": [1],
+      "hanViet": "thôi",
+      "meaningVi": ["đẩy"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "请推门，不要拉。",
+        "pinyin": "Qǐng tuī mén, bù yào lā.",
+        "vi": "Hãy đẩy cửa, đừng kéo."
+      },
+      "mnemonic": "Cặp đối lập thường thấy trên cửa: 推 (đẩy) và 拉 (kéo).",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0772",
+      "hanzi": "做饭",
+      "pinyin": "zuò fàn",
+      "tones": [4, 4],
+      "hanViet": "tố phạn",
+      "meaningVi": ["nấu cơm", "nấu ăn"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "妈妈在家做饭。",
+        "pinyin": "Mā ma zài jiā zuò fàn.",
+        "vi": "Mẹ nấu cơm ở nhà."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0012",
+      "hanzi": "帮助",
+      "pinyin": "bāng zhù",
+      "tones": [1, 4],
+      "hanViet": "bang trợ",
+      "meaningVi": ["giúp đỡ"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "老师常常帮助我们。",
+        "pinyin": "Lǎo shī cháng cháng bāng zhù wǒ men.",
+        "vi": "Thầy giáo thường giúp đỡ chúng tôi."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0180",
+      "hanzi": "干活儿",
+      "pinyin": "gàn huór",
+      "tones": [4, 2],
+      "hanViet": "cán hoạt nhi",
+      "meaningVi": ["làm việc", "làm việc chân tay"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "他们在院子里干活儿。",
+        "pinyin": "Tā men zài yuàn zi lǐ gàn huór.",
+        "vi": "Họ đang làm việc trong sân."
+      },
+      "reviewed": false
+    }
+  ],
+  "dialogue": {
+    "id": "h2-d03",
+    "episode": 28,
+    "title": "Căn hộ chung ở Ngũ Giác Trường",
+    "characters": ["minh", "xiaolin"],
+    "lines": [
+      {
+        "speaker": "xiaolin",
+        "zh": "阿明，到了，这就是我们租的住房。你看，大门在这里。",
+        "pinyin": "Ā Míng, dào le, zhè jiù shì wǒ men zū de zhù fáng. Nǐ kàn, dà mén zài zhè lǐ.",
+        "vi": "A Minh, đến nơi rồi, đây là nhà chúng ta thuê. Bạn xem, cổng chính ở đây."
+      },
+      {
+        "speaker": "minh",
+        "zh": "门口有一个院子！这个花园真好看。",
+        "pinyin": "Mén kǒu yǒu yī ge yuàn zi! Zhè ge huā yuán zhēn hǎo kàn.",
+        "vi": "Ở cửa có cả một cái sân! Vườn hoa này đẹp thật."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "对，这里很安静，也很安全。我们先拿东西进去吧。",
+        "pinyin": "Duì, zhè lǐ hěn ān jìng, yě hěn ān quán. Wǒ men xiān ná dōng xi jìn qù ba.",
+        "vi": "Ừ, ở đây rất yên tĩnh, cũng rất an toàn. Chúng ta mang đồ vào trước nhé."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好，我来推大门……啊，推不开！",
+        "pinyin": "Hǎo, wǒ lái tuī dà mén... A, tuī bù kāi!",
+        "vi": "Được, để mình đẩy cổng... Ơ, đẩy không mở!"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "别推了，这个门要拉。",
+        "pinyin": "Bié tuī le, zhè ge mén yào lā.",
+        "vi": "Đừng đẩy nữa, cái cửa này phải kéo."
+      },
+      {
+        "speaker": "minh",
+        "zh": "啊，我弄错了。",
+        "pinyin": "A, wǒ nòng cuò le.",
+        "vi": "À, mình làm nhầm rồi."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "你的房间在这边，里边有床、桌子和椅子。房间不大，但是很安静。",
+        "pinyin": "Nǐ de fáng jiān zài zhè biān, lǐ biān yǒu chuáng, zhuō zi hé yǐ zi. Fáng jiān bù dà, dàn shì hěn ān jìng.",
+        "vi": "Phòng của bạn ở bên này, bên trong có giường, bàn và ghế. Phòng không lớn nhưng rất yên tĩnh."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我喜欢！墙是白的，灯也很新。",
+        "pinyin": "Wǒ xǐ huan! Qiáng shì bái de, dēng yě hěn xīn.",
+        "vi": "Mình thích lắm! Tường màu trắng, đèn cũng mới."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "洗衣机在后边。衣服脏了，马上就能洗。洗澡的地方在你的房间旁边，很方便。",
+        "pinyin": "Xǐ yī jī zài hòu biān. Yī fu zāng le, mǎ shàng jiù néng xǐ. Xǐ zǎo de dì fang zài nǐ de fáng jiān páng biān, hěn fāng biàn.",
+        "vi": "Máy giặt ở phía sau. Quần áo bẩn là giặt được ngay. Chỗ tắm ở cạnh phòng bạn, rất tiện."
+      },
+      {
+        "speaker": "minh",
+        "zh": "太好了。这个住房一个月多少钱？",
+        "pinyin": "Tài hǎo le. Zhè ge zhù fáng yī ge yuè duō shao qián?",
+        "vi": "Tuyệt quá. Căn nhà này một tháng bao nhiêu tiền?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "我们一人一半，你放心，不贵。",
+        "pinyin": "Wǒ men yī rén yī bàn, nǐ fàng xīn, bù guì.",
+        "vi": "Chúng ta mỗi người một nửa, bạn yên tâm, không đắt đâu."
+      },
+      {
+        "speaker": "minh",
+        "zh": "谢谢你帮助我。我先放下东西，换衣服，再和你一起干活儿。",
+        "pinyin": "Xiè xie nǐ bāng zhù wǒ. Wǒ xiān fàng xia dōng xi, huàn yī fu, zài hé nǐ yī qǐ gàn huór.",
+        "vi": "Cảm ơn bạn đã giúp mình. Mình đặt đồ xuống, thay quần áo rồi sẽ cùng bạn làm việc."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "不用，今天你累了。今天晚上我做饭，你休息吧。",
+        "pinyin": "Bù yòng, jīn tiān nǐ lèi le. Jīn tiān wǎn shang wǒ zuò fàn, nǐ xiū xi ba.",
+        "vi": "Không cần đâu, hôm nay bạn mệt rồi. Tối nay mình nấu cơm, bạn nghỉ đi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "真的吗？太好了，这是我在上海的第一个家。",
+        "pinyin": "Zhēn de ma? Tài hǎo le, zhè shì wǒ zài Shàng hǎi de dì yī ge jiā.",
+        "vi": "Thật không? Tuyệt quá, đây là ngôi nhà đầu tiên của mình ở Thượng Hải."
+      }
+    ],
+    "properNouns": ["上海"]
+  }
+}
