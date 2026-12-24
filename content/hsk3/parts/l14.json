@@ -1,0 +1,541 @@
+{
+  "lesson": {
+    "id": "h3-l14",
+    "level": 3,
+    "order": 14,
+    "title": "Ngày đầu đi làm",
+    "topic": "Ngày đầu ở công ty",
+    "mapStop": "天府软件园",
+    "wordIds": [
+      "h3-0004",
+      "h3-0019",
+      "h3-0025",
+      "h3-0068",
+      "h3-0209",
+      "h3-0242",
+      "h3-0252",
+      "h3-0266",
+      "h3-0267",
+      "h3-0313",
+      "h3-0415",
+      "h3-0456",
+      "h3-0457",
+      "h3-0567",
+      "h3-0594",
+      "h3-0679",
+      "h3-0693",
+      "h3-0760",
+      "h3-0869",
+      "h3-0870",
+      "h3-0891",
+      "h3-0896",
+      "h3-0937",
+      "h3-0938"
+    ],
+    "dialogueId": "h3-d14",
+    "grammarNotes": [
+      "Mẫu 先……再……: làm việc này trước rồi mới làm việc kia. 先去二楼找管理人员，把你的身份证复印一下，再领你的员工卡 (trước hết lên tầng hai gặp người quản lý, photo thẻ căn cước, rồi mới nhận thẻ nhân viên).",
+      "Câu chữ 把: 把 + vật + động từ + thành phần khác, nhấn mạnh việc xử lý vật đó. 把你的身份证复印一下 (photo thẻ căn cước của bạn một chút). 一下 sau động từ làm hành động nhẹ nhàng, ngắn: 按一下保存.",
+      "Lượng từ 台 dùng cho máy móc: 一台新电脑, 一台电视. Mẫu V + 就能 + V chỉ điều kiện dễ đạt: 输入名字就能找到 (nhập tên là tìm được). 向 + người + 请教 là xin chỉ giáo ai: 我还要向你请教."
+    ]
+  },
+  "words": [
+    {
+      "id": "h3-0004",
+      "hanzi": "按",
+      "pinyin": "àn",
+      "tones": [4],
+      "hanViet": "án",
+      "meaningVi": ["ấn, bấm", "theo (quy định)"],
+      "pos": "V/Prep",
+      "level": 3,
+      "example": {
+        "zh": "你按这个，电脑就开了。",
+        "pinyin": "Nǐ àn zhè ge, diàn nǎo jiù kāi le.",
+        "vi": "Bạn ấn cái này là máy tính mở."
+      },
+      "mnemonic": "Còn dùng như giới từ \"theo\": 按要求 (theo yêu cầu).",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0019",
+      "hanzi": "保存",
+      "pinyin": "bǎo cún",
+      "tones": [3, 2],
+      "hanViet": "bảo tồn",
+      "meaningVi": ["lưu (tệp)", "giữ gìn"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "请先保存文件，再关电脑。",
+        "pinyin": "Qǐng xiān bǎo cún wén jiàn, zài guān diàn nǎo.",
+        "vi": "Hãy lưu tệp trước rồi hãy tắt máy tính."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0025",
+      "hanzi": "报到",
+      "pinyin": "bào dào",
+      "tones": [4, 4],
+      "hanViet": "báo đáo",
+      "meaningVi": ["báo danh", "trình diện"],
+      "pos": "",
+      "level": 3,
+      "example": {
+        "zh": "新同学明天上午来报到。",
+        "pinyin": "Xīn tóng xué míng tiān shàng wǔ lái bào dào.",
+        "vi": "Bạn học mới sáng mai đến báo danh."
+      },
+      "mnemonic": "Là động từ ly hợp: 报了到 (đã báo danh), không nói 报到他.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0068",
+      "hanzi": "部门",
+      "pinyin": "bù mén",
+      "tones": [4, 2],
+      "hanViet": "bộ môn",
+      "meaningVi": ["bộ phận", "phòng ban"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "她在服务部门工作。",
+        "pinyin": "Tā zài fú wù bù mén gōng zuò.",
+        "vi": "Cô ấy làm việc ở bộ phận dịch vụ."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0209",
+      "hanzi": "复印",
+      "pinyin": "fù yìn",
+      "tones": [4, 4],
+      "hanViet": "phục ấn",
+      "meaningVi": ["photo", "sao chụp"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "请帮我复印两份文件。",
+        "pinyin": "Qǐng bāng wǒ fù yìn liǎng fèn wén jiàn.",
+        "vi": "Làm ơn photo giúp tôi hai bản tài liệu."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0242",
+      "hanzi": "工具",
+      "pinyin": "gōng jù",
+      "tones": [1, 4],
+      "hanViet": "công cụ",
+      "meaningVi": ["công cụ", "dụng cụ"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "电脑是我们工作的重要工具。",
+        "pinyin": "Diàn nǎo shì wǒ men gōng zuò de zhòng yào gōng jù.",
+        "vi": "Máy tính là công cụ quan trọng trong công việc của chúng tôi."
+      },
+      "emoji": "🛠️",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0252",
+      "hanzi": "功能",
+      "pinyin": "gōng néng",
+      "tones": [1, 2],
+      "hanViet": "công năng",
+      "meaningVi": ["chức năng", "tính năng"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这个手机有很多功能。",
+        "pinyin": "Zhè ge shǒu jī yǒu hěn duō gōng néng.",
+        "vi": "Chiếc điện thoại này có rất nhiều chức năng."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0266",
+      "hanzi": "管",
+      "pinyin": "guǎn",
+      "tones": [3],
+      "hanViet": "quản",
+      "meaningVi": ["quản, phụ trách", "can thiệp"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "妈妈管我们学习。",
+        "pinyin": "Mā ma guǎn wǒ men xué xí.",
+        "vi": "Mẹ quản việc học của chúng tôi."
+      },
+      "mnemonic": "Chữ 管 còn nghĩa là ống, như trong 水管 (ống nước).",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0267",
+      "hanzi": "管理",
+      "pinyin": "guǎn lǐ",
+      "tones": [3, 3],
+      "hanViet": "quản lý",
+      "meaningVi": ["quản lý"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "他在学校管理图书馆。",
+        "pinyin": "Tā zài xué xiào guǎn lǐ tú shū guǎn.",
+        "vi": "Anh ấy quản lý thư viện ở trường."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0313",
+      "hanzi": "积极",
+      "pinyin": "jī jí",
+      "tones": [1, 2],
+      "hanViet": "tích cực",
+      "meaningVi": ["tích cực", "hăng hái"],
+      "pos": "Adj",
+      "level": 3,
+      "example": {
+        "zh": "他学习很积极。",
+        "pinyin": "Tā xué xí hěn jī jí.",
+        "vi": "Cậu ấy học rất hăng hái."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0415",
+      "hanzi": "可靠",
+      "pinyin": "kě kào",
+      "tones": [3, 4],
+      "hanViet": "khả kháo",
+      "meaningVi": ["đáng tin cậy", "chắc chắn"],
+      "pos": "Adj",
+      "level": 3,
+      "example": {
+        "zh": "他是一个很可靠的朋友。",
+        "pinyin": "Tā shì yī gè hěn kě kào de péng you.",
+        "vi": "Anh ấy là một người bạn rất đáng tin cậy."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0456",
+      "hanzi": "领",
+      "pinyin": "lǐng",
+      "tones": [3],
+      "hanViet": "lĩnh",
+      "meaningVi": ["nhận (thứ được phát)", "dẫn dắt"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "你可以去二楼领书。",
+        "pinyin": "Nǐ kě yǐ qù èr lóu lǐng shū.",
+        "vi": "Bạn có thể lên tầng hai nhận sách."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0457",
+      "hanzi": "领导",
+      "pinyin": "lǐng dǎo",
+      "tones": [3, 3],
+      "hanViet": "lãnh đạo",
+      "meaningVi": ["lãnh đạo", "người đứng đầu"],
+      "pos": "V/N",
+      "level": 3,
+      "example": {
+        "zh": "我们的领导对每个人都很好。",
+        "pinyin": "Wǒ men de lǐng dǎo duì měi gè rén dōu hěn hǎo.",
+        "vi": "Lãnh đạo của chúng tôi đối xử rất tốt với mọi người."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0567",
+      "hanzi": "请教",
+      "pinyin": "qǐng jiào",
+      "tones": [3, 4],
+      "hanViet": "thỉnh giáo",
+      "meaningVi": ["xin chỉ giáo", "hỏi người giỏi hơn"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "我想向老师请教一个问题。",
+        "pinyin": "Wǒ xiǎng xiàng lǎo shī qǐng jiào yī gè wèn tí.",
+        "vi": "Tôi muốn hỏi thầy giáo một câu."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0594",
+      "hanzi": "人员",
+      "pinyin": "rén yuán",
+      "tones": [2, 2],
+      "hanViet": "nhân viên",
+      "meaningVi": ["nhân viên", "nhân sự"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "工作人员在门口等我们。",
+        "pinyin": "Gōng zuò rén yuán zài mén kǒu děng wǒ men.",
+        "vi": "Nhân viên đang đợi chúng tôi ở cửa."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0679",
+      "hanzi": "输入",
+      "pinyin": "shū rù",
+      "tones": [1, 4],
+      "hanViet": "thâu nhập",
+      "meaningVi": ["nhập (dữ liệu)", "đưa vào"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "请在这里输入你的名字。",
+        "pinyin": "Qǐng zài zhè lǐ shū rù nǐ de míng zi.",
+        "vi": "Hãy nhập tên của bạn vào đây."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0693",
+      "hanzi": "台",
+      "pinyin": "tái",
+      "tones": [2],
+      "hanViet": "đài",
+      "meaningVi": ["cái, chiếc (máy móc)", "đài, bục"],
+      "pos": "N/M",
+      "level": 3,
+      "example": {
+        "zh": "我想买一台新电视。",
+        "pinyin": "Wǒ xiǎng mǎi yī tái xīn diàn shì.",
+        "vi": "Tôi muốn mua một chiếc tivi mới."
+      },
+      "mnemonic": "Lượng từ cho máy móc: 一台电脑, 一台电视.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0760",
+      "hanzi": "文件",
+      "pinyin": "wén jiàn",
+      "tones": [2, 4],
+      "hanViet": "văn kiện",
+      "meaningVi": ["tài liệu", "tệp (máy tính)"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这份文件很重要。",
+        "pinyin": "Zhè fèn wén jiàn hěn zhòng yào.",
+        "vi": "Tài liệu này rất quan trọng."
+      },
+      "emoji": "📄",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0869",
+      "hanzi": "员",
+      "pinyin": "yuán",
+      "tones": [2],
+      "hanViet": "viên",
+      "meaningVi": ["người (hậu tố)", "thành viên"],
+      "pos": "Suffix",
+      "level": 3,
+      "example": {
+        "zh": "我是这家书店的会员。",
+        "pinyin": "Wǒ shì zhè jiā shū diàn de huì yuán.",
+        "vi": "Tôi là hội viên của hiệu sách này."
+      },
+      "mnemonic": "Hậu tố chỉ người, ghép thành 员工, 人员, 会员, 演员.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0870",
+      "hanzi": "员工",
+      "pinyin": "yuán gōng",
+      "tones": [2, 1],
+      "hanViet": "viên công",
+      "meaningVi": ["nhân viên", "người lao động"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这家公司有三百名员工。",
+        "pinyin": "Zhè jiā gōng sī yǒu sān bǎi míng yuán gōng.",
+        "vi": "Công ty này có ba trăm nhân viên."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0891",
+      "hanzi": "整理",
+      "pinyin": "zhěng lǐ",
+      "tones": [3, 3],
+      "hanViet": "chỉnh lý",
+      "meaningVi": ["sắp xếp", "thu dọn"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "周末我要整理房间。",
+        "pinyin": "Zhōu mò wǒ yào zhěng lǐ fáng jiān.",
+        "vi": "Cuối tuần tôi phải dọn phòng."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0896",
+      "hanzi": "正",
+      "pinyin": "zhèng",
+      "tones": [4],
+      "hanViet": "chính",
+      "meaningVi": ["ngay ngắn", "đúng, chính"],
+      "pos": "Adj",
+      "level": 3,
+      "example": {
+        "zh": "那张画挂得不正。",
+        "pinyin": "Nà zhāng huà guà de bù zhèng.",
+        "vi": "Bức tranh đó treo không ngay ngắn."
+      },
+      "mnemonic": "Còn là phó từ trong 正在 (đang) và 正好 (vừa vặn).",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0937",
+      "hanzi": "主动",
+      "pinyin": "zhǔ dòng",
+      "tones": [3, 4],
+      "hanViet": "chủ động",
+      "meaningVi": ["chủ động"],
+      "pos": "Adj",
+      "level": 3,
+      "example": {
+        "zh": "他很主动，常常帮同事的忙。",
+        "pinyin": "Tā hěn zhǔ dòng, cháng cháng bāng tóng shì de máng.",
+        "vi": "Anh ấy rất chủ động, thường giúp đồng nghiệp."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0938",
+      "hanzi": "主任",
+      "pinyin": "zhǔ rèn",
+      "tones": [3, 4],
+      "hanViet": "chủ nhiệm",
+      "meaningVi": ["chủ nhiệm", "trưởng phòng"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "主任今天不在办公室。",
+        "pinyin": "Zhǔ rèn jīn tiān bù zài bàn gōng shì.",
+        "vi": "Hôm nay chủ nhiệm không có ở văn phòng."
+      },
+      "reviewed": false
+    }
+  ],
+  "dialogue": {
+    "id": "h3-d14",
+    "episode": 75,
+    "title": "Ngày đầu đi làm",
+    "characters": ["minh", "xiaozhou"],
+    "lines": [
+      {
+        "speaker": "xiaozhou",
+        "zh": "你是新来的吧？我是小周，主任让我在门口等你。",
+        "pinyin": "Nǐ shì xīn lái de ba? Wǒ shì Xiǎo Zhōu, zhǔ rèn ràng wǒ zài mén kǒu děng nǐ.",
+        "vi": "Bạn là người mới đến đúng không? Mình là Tiểu Chu, chủ nhiệm bảo mình đợi bạn ở cửa."
+      },
+      {
+        "speaker": "minh",
+        "zh": "对，我是阿明，今天来报到。我应该先去哪儿？",
+        "pinyin": "Duì, wǒ shì Ā Míng, jīn tiān lái bào dào. Wǒ yīng gāi xiān qù nǎr?",
+        "vi": "Đúng rồi, mình là A Minh, hôm nay đến báo danh. Mình nên đi đâu trước?"
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "先去二楼找管理人员，把你的身份证复印一下，再领你的员工卡。",
+        "pinyin": "Xiān qù èr lóu zhǎo guǎn lǐ rén yuán, bǎ nǐ de shēn fèn zhèng fù yìn yī xià, zài lǐng nǐ de yuán gōng kǎ.",
+        "vi": "Trước hết lên tầng hai gặp người quản lý, photo thẻ căn cước của bạn một chút, rồi nhận thẻ nhân viên."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好的。我们部门的领导今天在吗？",
+        "pinyin": "Hǎo de. Wǒ men bù mén de lǐng dǎo jīn tiān zài ma?",
+        "vi": "Vâng. Hôm nay lãnh đạo bộ phận mình có ở đây không?"
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "在，主任九点开会，十点以后你可以去见他。你的座位在我旁边，已经给你准备了一台新电脑。",
+        "pinyin": "Zài, zhǔ rèn jiǔ diǎn kāi huì, shí diǎn yǐ hòu nǐ kě yǐ qù jiàn tā. Nǐ de zuò wèi zài wǒ páng biān, yǐ jīng gěi nǐ zhǔn bèi le yī tái xīn diàn nǎo.",
+        "vi": "Có, chủ nhiệm chín giờ họp, sau mười giờ bạn có thể đến gặp ông ấy. Chỗ ngồi của bạn ở cạnh mình, đã chuẩn bị cho bạn một chiếc máy tính mới."
+      },
+      {
+        "speaker": "minh",
+        "zh": "谢谢。电脑上有哪些工具？有的功能我不一定都会用。",
+        "pinyin": "Xiè xie. Diàn nǎo shàng yǒu nǎ xiē gōng jù? Yǒu de gōng néng wǒ bù yī dìng dōu huì yòng.",
+        "vi": "Cảm ơn bạn. Trên máy có những công cụ nào? Có vài chức năng chưa chắc mình đều biết dùng."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "别紧张，有问题就问我。公司的文件都放在电脑里，输入名字就能找到。",
+        "pinyin": "Bié jǐn zhāng, yǒu wèn tí jiù wèn wǒ. Gōng sī de wén jiàn dōu fàng zài diàn nǎo lǐ, shū rù míng zi jiù néng zhǎo dào.",
+        "vi": "Đừng căng thẳng, có vấn đề cứ hỏi mình. Tài liệu của công ty đều để trong máy, nhập tên là tìm được."
+      },
+      {
+        "speaker": "minh",
+        "zh": "明白了。以后有不懂的地方，我还要向你请教。写完以后，我会按一下保存。",
+        "pinyin": "Míng bai le. Yǐ hòu yǒu bù dǒng de dì fang, wǒ hái yào xiàng nǐ qǐng jiào. Xiě wán yǐ hòu, wǒ huì àn yī xià bǎo cún.",
+        "vi": "Mình hiểu rồi. Sau này chỗ nào không hiểu, mình còn phải nhờ bạn chỉ giáo. Viết xong mình sẽ ấn lưu."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "没问题。我在这个部门三年了，管理文件、整理东西都是我做的，你可以放心。",
+        "pinyin": "Méi wèn tí. Wǒ zài zhè ge bù mén sān nián le, guǎn lǐ wén jiàn, zhěng lǐ dōng xi dōu shì wǒ zuò de, nǐ kě yǐ fàng xīn.",
+        "vi": "Không vấn đề gì. Mình ở bộ phận này ba năm rồi, quản lý tài liệu, sắp xếp đồ đạc đều là mình làm, bạn cứ yên tâm."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我听说你做事很积极，也很可靠。",
+        "pinyin": "Wǒ tīng shuō nǐ zuò shì hěn jī jí, yě hěn kě kào.",
+        "vi": "Mình nghe nói bạn làm việc rất tích cực, lại đáng tin cậy."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "谢谢。你也一样，要主动一点儿，不懂就问，别不好意思。",
+        "pinyin": "Xiè xie. Nǐ yě yī yàng, yào zhǔ dòng yī diǎnr, bù dǒng jiù wèn, bié bù hǎo yì si.",
+        "vi": "Cảm ơn bạn. Bạn cũng vậy, phải chủ động một chút, không hiểu thì hỏi, đừng ngại."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我会的。对了，我还不知道中午去哪儿吃饭。",
+        "pinyin": "Wǒ huì de. Duì le, wǒ hái bù zhī dào zhōng wǔ qù nǎr chī fàn.",
+        "vi": "Mình sẽ vậy. À này, mình vẫn chưa biết trưa nay đi đâu ăn cơm."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "楼下有一家饭馆，做的四川菜很好吃。中午我们一起去，我请客。",
+        "pinyin": "Lóu xià yǒu yī jiā fàn guǎn, zuò de Sì chuān cài hěn hǎo chī. Zhōng wǔ wǒ men yī qǐ qù, wǒ qǐng kè.",
+        "vi": "Dưới lầu có một quán cơm, món Tứ Xuyên làm rất ngon. Trưa nay chúng ta đi cùng nhau, mình mời."
+      },
+      {
+        "speaker": "minh",
+        "zh": "那太不好意思了，第一天就让你请客。",
+        "pinyin": "Nà tài bù hǎo yì si le, dì yī tiān jiù ràng nǐ qǐng kè.",
+        "vi": "Vậy ngại quá, ngày đầu đã để bạn mời."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "没关系，下次你请我。我们是同事，也是朋友，对吧？",
+        "pinyin": "Méi guān xi, xià cì nǐ qǐng wǒ. Wǒ men shì tóng shì, yě shì péng you, duì ba?",
+        "vi": "Không sao, lần sau bạn mời mình. Chúng ta là đồng nghiệp, cũng là bạn, đúng không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "对！那十二点我在门口等你。",
+        "pinyin": "Duì! Nà shí èr diǎn wǒ zài mén kǒu děng nǐ.",
+        "vi": "Đúng vậy! Vậy mười hai giờ mình đợi bạn ở cửa."
+      }
+    ],
+    "properNouns": ["天府软件园", "四川"]
+  }
+}

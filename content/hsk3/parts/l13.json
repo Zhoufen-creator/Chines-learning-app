@@ -1,0 +1,504 @@
+{
+  "lesson": {
+    "id": "h3-l13",
+    "level": 3,
+    "order": 13,
+    "title": "Đi tìm việc",
+    "topic": "Tìm việc và phỏng vấn",
+    "mapStop": "成都高新区",
+    "wordIds": [
+      "h3-0070",
+      "h3-0119",
+      "h3-0153",
+      "h3-0230",
+      "h3-0244",
+      "h3-0375",
+      "h3-0382",
+      "h3-0383",
+      "h3-0395",
+      "h3-0499",
+      "h3-0509",
+      "h3-0587",
+      "h3-0597",
+      "h3-0598",
+      "h3-0660",
+      "h3-0663",
+      "h3-0837",
+      "h3-0845",
+      "h3-0897",
+      "h3-0901",
+      "h3-0912",
+      "h3-0955"
+    ],
+    "dialogueId": "h3-d13",
+    "grammarNotes": [
+      "Mẫu 自从……以来 nghĩa là từ khi… đến nay: 自从来成都以来，我一直想留在这里 (từ khi đến Thành Đô, tôi luôn muốn ở lại đây). Phần giữa 自从 và 以来 là mốc thời gian bắt đầu, vế sau thường có 一直 hoặc 都.",
+      "Câu kiêm ngữ 让 + người + động từ: 那封邮件让他们对我有了好印象 (email khiến họ có ấn tượng tốt về tôi). 对 + người + 有印象 là cách nói có ấn tượng về ai. Còn 证明 + câu nghĩa là chứng minh rằng: 证明我有做这份工作的资格.",
+      "Mẫu giả thiết V + 得 + tính từ + 的话: 做得好的话 (nếu làm tốt thì…), vế sau thường có 可以 hoặc 就. Thêm 调到 + nơi/nhóm (chuyển đến) và 任 + chức vụ (giữ chức): 可以调到别的组，还可以任组长."
+    ]
+  },
+  "words": [
+    {
+      "id": "h3-0070",
+      "hanzi": "才能",
+      "pinyin": "cái néng",
+      "tones": [2, 2],
+      "hanViet": "tài năng",
+      "meaningVi": ["tài năng", "năng khiếu"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "她很有音乐才能。",
+        "pinyin": "Tā hěn yǒu yīn yuè cái néng.",
+        "vi": "Cô ấy rất có tài năng âm nhạc."
+      },
+      "mnemonic": "Đây là danh từ 才能 (tài năng), khác với 才 + 能 (mới có thể) trong câu như 你才能去.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0119",
+      "hanzi": "从事",
+      "pinyin": "cóng shì",
+      "tones": [2, 4],
+      "hanViet": "tùng sự",
+      "meaningVi": ["làm (nghề, công việc)", "theo đuổi"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "他从事教育工作已经十年了。",
+        "pinyin": "Tā cóng shì jiào yù gōng zuò yǐ jīng shí nián le.",
+        "vi": "Anh ấy làm công việc giáo dục đã mười năm rồi."
+      },
+      "mnemonic": "Từ trang trọng, thường đi với 工作, 研究, 教育: 从事 + lĩnh vực.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0153",
+      "hanzi": "调",
+      "pinyin": "diào",
+      "tones": [4],
+      "hanViet": "điều",
+      "meaningVi": ["chuyển, điều động", "điều chỉnh"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "他被调到北京工作了。",
+        "pinyin": "Tā bèi diào dào Běi jīng gōng zuò le.",
+        "vi": "Anh ấy được điều đến Bắc Kinh làm việc."
+      },
+      "mnemonic": "Chữ này có hai âm: diào (điều động) và tiáo (điều hòa); trong bài đọc diào.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0230",
+      "hanzi": "个人",
+      "pinyin": "gè rén",
+      "tones": [4, 2],
+      "hanViet": "cá nhân",
+      "meaningVi": ["cá nhân", "riêng tư"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这是我个人的看法。",
+        "pinyin": "Zhè shì wǒ gè rén de kàn fǎ.",
+        "vi": "Đây là cách nhìn của riêng tôi."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0244",
+      "hanzi": "工资",
+      "pinyin": "gōng zī",
+      "tones": [1, 1],
+      "hanViet": "công tư",
+      "meaningVi": ["lương", "tiền công"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "他每个月的工资是八千块。",
+        "pinyin": "Tā měi gè yuè de gōng zī shì bā qiān kuài.",
+        "vi": "Lương mỗi tháng của anh ấy là tám nghìn tệ."
+      },
+      "emoji": "💰",
+      "mnemonic": "工 (việc làm) + 资 (tiền của) = tiền trả cho công việc.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0375",
+      "hanzi": "紧张",
+      "pinyin": "jǐn zhāng",
+      "tones": [3, 1],
+      "hanViet": "khẩn trương",
+      "meaningVi": ["căng thẳng", "hồi hộp", "khan hiếm"],
+      "pos": "Adj",
+      "level": 3,
+      "example": {
+        "zh": "考试以前，我有点儿紧张。",
+        "pinyin": "Kǎo shì yǐ qián, wǒ yǒu diǎnr jǐn zhāng.",
+        "vi": "Trước kỳ thi tôi hơi hồi hộp."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0382",
+      "hanzi": "经历",
+      "pinyin": "jīng lì",
+      "tones": [1, 4],
+      "hanViet": "kinh lịch",
+      "meaningVi": ["trải qua", "trải nghiệm"],
+      "pos": "V/N",
+      "level": 3,
+      "example": {
+        "zh": "这是一次很特别的经历。",
+        "pinyin": "Zhè shì yī cì hěn tè bié de jīng lì.",
+        "vi": "Đây là một trải nghiệm rất đặc biệt."
+      },
+      "mnemonic": "经历 là điều đã trải qua; 经验 là bài học rút ra từ đó.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0383",
+      "hanzi": "经验",
+      "pinyin": "jīng yàn",
+      "tones": [1, 4],
+      "hanViet": "kinh nghiệm",
+      "meaningVi": ["kinh nghiệm"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "他有很多教学经验。",
+        "pinyin": "Tā yǒu hěn duō jiào xué jīng yàn.",
+        "vi": "Anh ấy có rất nhiều kinh nghiệm giảng dạy."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0395",
+      "hanzi": "就业",
+      "pinyin": "jiù yè",
+      "tones": [4, 4],
+      "hanViet": "tựu nghiệp",
+      "meaningVi": ["có việc làm", "đi làm"],
+      "pos": "",
+      "level": 3,
+      "example": {
+        "zh": "今年大学生就业不太难。",
+        "pinyin": "Jīn nián dà xué shēng jiù yè bù tài nán.",
+        "vi": "Năm nay sinh viên tìm được việc không quá khó."
+      },
+      "mnemonic": "Đừng nhầm với \"tựu nghiệp\" trong tiếng Việt: 就业 là bắt đầu có việc làm, không phải tốt nghiệp.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0499",
+      "hanzi": "目前",
+      "pinyin": "mù qián",
+      "tones": [4, 2],
+      "hanViet": "mục tiền",
+      "meaningVi": ["hiện nay", "lúc này"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "目前我住在朋友家。",
+        "pinyin": "Mù qián wǒ zhù zài péng you jiā.",
+        "vi": "Hiện giờ tôi ở nhà bạn."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0509",
+      "hanzi": "能力",
+      "pinyin": "néng lì",
+      "tones": [2, 4],
+      "hanViet": "năng lực",
+      "meaningVi": ["năng lực", "khả năng"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "她的工作能力很强。",
+        "pinyin": "Tā de gōng zuò néng lì hěn qiáng.",
+        "vi": "Năng lực làm việc của cô ấy rất mạnh."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0587",
+      "hanzi": "人才",
+      "pinyin": "rén cái",
+      "tones": [2, 2],
+      "hanViet": "nhân tài",
+      "meaningVi": ["nhân tài", "người giỏi"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "公司正在找新的人才。",
+        "pinyin": "Gōng sī zhèng zài zhǎo xīn de rén cái.",
+        "vi": "Công ty đang tìm nhân tài mới."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0597",
+      "hanzi": "认可",
+      "pinyin": "rèn kě",
+      "tones": [4, 3],
+      "hanViet": "nhận khả",
+      "meaningVi": ["công nhận", "chấp nhận"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "老师认可了他的想法。",
+        "pinyin": "Lǎo shī rèn kě le tā de xiǎng fǎ.",
+        "vi": "Thầy giáo đã công nhận ý tưởng của cậu ấy."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0598",
+      "hanzi": "任",
+      "pinyin": "rèn",
+      "tones": [4],
+      "hanViet": "nhiệm",
+      "meaningVi": ["đảm nhiệm", "giữ chức"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "他在公司任经理。",
+        "pinyin": "Tā zài gōng sī rèn jīng lǐ.",
+        "vi": "Anh ấy giữ chức giám đốc ở công ty."
+      },
+      "mnemonic": "Khi là họ Nhậm thì đọc Rén (thanh 2); khi là động từ đọc rèn (thanh 4).",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0660",
+      "hanzi": "事业",
+      "pinyin": "shì yè",
+      "tones": [4, 4],
+      "hanViet": "sự nghiệp",
+      "meaningVi": ["sự nghiệp"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "他把一生都给了教育事业。",
+        "pinyin": "Tā bǎ yī shēng dōu gěi le jiào yù shì yè.",
+        "vi": "Anh ấy dành cả đời cho sự nghiệp giáo dục."
+      },
+      "mnemonic": "职业 là nghề kiếm sống; 事业 là sự nghiệp lớn, lâu dài.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0663",
+      "hanzi": "适合",
+      "pinyin": "shì hé",
+      "tones": [4, 2],
+      "hanViet": "thích hợp",
+      "meaningVi": ["hợp với", "phù hợp"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "这件衣服很适合你。",
+        "pinyin": "Zhè jiàn yī fu hěn shì hé nǐ.",
+        "vi": "Bộ đồ này rất hợp với bạn."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0837",
+      "hanzi": "以来",
+      "pinyin": "yǐ lái",
+      "tones": [3, 2],
+      "hanViet": "dĩ lai",
+      "meaningVi": ["từ… đến nay"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "去年以来，他一直在学汉语。",
+        "pinyin": "Qù nián yǐ lái, tā yī zhí zài xué Hàn yǔ.",
+        "vi": "Từ năm ngoái đến nay, anh ấy vẫn luôn học tiếng Trung."
+      },
+      "mnemonic": "Hay đi với 自从: 自从……以来 (từ khi… đến nay).",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0845",
+      "hanzi": "印象",
+      "pinyin": "yìn xiàng",
+      "tones": [4, 4],
+      "hanViet": "ấn tượng",
+      "meaningVi": ["ấn tượng"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "北京给我留下了很好的印象。",
+        "pinyin": "Běi jīng gěi wǒ liú xià le hěn hǎo de yìn xiàng.",
+        "vi": "Bắc Kinh để lại cho tôi ấn tượng rất tốt."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0897",
+      "hanzi": "正式",
+      "pinyin": "zhèng shì",
+      "tones": [4, 4],
+      "hanViet": "chính thức",
+      "meaningVi": ["chính thức", "trang trọng"],
+      "pos": "Adj",
+      "level": 3,
+      "example": {
+        "zh": "明天我们正式开会。",
+        "pinyin": "Míng tiān wǒ men zhèng shì kāi huì.",
+        "vi": "Ngày mai chúng ta chính thức họp."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0901",
+      "hanzi": "证明",
+      "pinyin": "zhèng míng",
+      "tones": [4, 2],
+      "hanViet": "chứng minh",
+      "meaningVi": ["chứng minh", "giấy chứng nhận"],
+      "pos": "V/N",
+      "level": 3,
+      "example": {
+        "zh": "我可以证明他说的是真的。",
+        "pinyin": "Wǒ kě yǐ zhèng míng tā shuō de shì zhēn de.",
+        "vi": "Tôi có thể chứng minh điều anh ấy nói là thật."
+      },
+      "mnemonic": "Làm danh từ nghĩa là giấy chứng nhận: 开证明 (cấp giấy chứng nhận).",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0912",
+      "hanzi": "职业",
+      "pinyin": "zhí yè",
+      "tones": [2, 4],
+      "hanViet": "chức nghiệp",
+      "meaningVi": ["nghề nghiệp", "nghề"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "你想做什么职业？",
+        "pinyin": "Nǐ xiǎng zuò shén me zhí yè?",
+        "vi": "Bạn muốn làm nghề gì?"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0955",
+      "hanzi": "资格",
+      "pinyin": "zī gé",
+      "tones": [1, 2],
+      "hanViet": "tư cách",
+      "meaningVi": ["tư cách", "điều kiện được làm"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "她有当老师的资格。",
+        "pinyin": "Tā yǒu dāng lǎo shī de zī gé.",
+        "vi": "Cô ấy có tư cách làm giáo viên."
+      },
+      "reviewed": false
+    }
+  ],
+  "dialogue": {
+    "id": "h3-d13",
+    "episode": 74,
+    "title": "Đi tìm việc",
+    "characters": ["minh", "he-laoban"],
+    "lines": [
+      {
+        "speaker": "he-laoban",
+        "zh": "阿明，你来了。那天谈了以后，你去找工作了吗？",
+        "pinyin": "Ā Míng, nǐ lái le. Nà tiān tán le yǐ hòu, nǐ qù zhǎo gōng zuò le ma?",
+        "vi": "Cháu Minh, cháu đến rồi. Sau hôm nói chuyện ấy, cháu đã đi tìm việc chưa?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "找了。今天我去了成都高新区的蜀云科技公司，他们正式认可了我的能力，下个月我就能上班了。",
+        "pinyin": "Zhǎo le. Jīn tiān wǒ qù le Chéng dū Gāo xīn qū de Shǔ yún kē jì gōng sī, tā men zhèng shì rèn kě le wǒ de néng lì, xià ge yuè wǒ jiù néng shàng bān le.",
+        "vi": "Rồi ạ. Hôm nay cháu đến công ty Thục Vân ở khu Cao Tân Thành Đô, họ chính thức công nhận năng lực của cháu, tháng sau cháu có thể đi làm rồi."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "太好了！你紧张吗？他们一定问了你很多问题。",
+        "pinyin": "Tài hǎo le! Nǐ jǐn zhāng ma? Tā men yī dìng wèn le nǐ hěn duō wèn tí.",
+        "vi": "Tốt quá! Cháu có hồi hộp không? Chắc họ hỏi cháu nhiều câu lắm."
+      },
+      {
+        "speaker": "minh",
+        "zh": "一开始很紧张。他们先问我目前有什么工作经历，我就说了在上海实习的经验。",
+        "pinyin": "Yī kāi shǐ hěn jǐn zhāng. Tā men xiān wèn wǒ mù qián yǒu shén me gōng zuò jīng lì, wǒ jiù shuō le zài Shàng hǎi shí xí de jīng yàn.",
+        "vi": "Lúc đầu cháu rất hồi hộp. Họ hỏi trước hết hiện nay cháu có quá trình làm việc thế nào, cháu liền kể kinh nghiệm thực tập ở Thượng Hải."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "你在陈经理那儿从事什么工作？",
+        "pinyin": "Nǐ zài Chén jīng lǐ nàr cóng shì shén me gōng zuò?",
+        "vi": "Cháu làm công việc gì ở chỗ quản lý Trần?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "我从事的是网上服务工作，每天要和各种人联系。",
+        "pinyin": "Wǒ cóng shì de shì wǎng shàng fú wù gōng zuò, měi tiān yào hé gè zhǒng rén lián xì.",
+        "vi": "Cháu làm dịch vụ trên mạng, mỗi ngày phải liên lạc với đủ loại người."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "他们还要别的证明吗？",
+        "pinyin": "Tā men hái yào bié de zhèng míng ma?",
+        "vi": "Họ còn cần giấy tờ chứng nhận nào khác không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "要。陈经理从上海给我发了一封电子邮件，证明我有做这份工作的资格。",
+        "pinyin": "Yào. Chén jīng lǐ cóng Shàng hǎi gěi wǒ fā le yī fēng diàn zǐ yóu jiàn, zhèng míng wǒ yǒu zuò zhè fèn gōng zuò de zī gé.",
+        "vi": "Có ạ. Quản lý Trần từ Thượng Hải gửi cho cháu một lá thư điện tử, chứng minh cháu đủ tư cách làm công việc này."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "陈经理对你的印象一定很好。",
+        "pinyin": "Chén jīng lǐ duì nǐ de yìn xiàng yī dìng hěn hǎo.",
+        "vi": "Chắc quản lý Trần có ấn tượng rất tốt về cháu."
+      },
+      {
+        "speaker": "minh",
+        "zh": "对。公司的人说，那封邮件让他们对我有了好印象。他们还说，现在公司很需要人才。",
+        "pinyin": "Duì. Gōng sī de rén shuō, nà fēng yóu jiàn ràng tā men duì wǒ yǒu le hǎo yìn xiàng. Tā men hái shuō, xiàn zài gōng sī hěn xū yào rén cái.",
+        "vi": "Vâng. Người trong công ty bảo email ấy làm họ có ấn tượng tốt về cháu. Họ còn nói bây giờ công ty rất cần nhân tài."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "现在就业很难，你要认真做。工资怎么样？",
+        "pinyin": "Xiàn zài jiù yè hěn nán, nǐ yào rèn zhēn zuò. Gōng zī zěn me yàng?",
+        "vi": "Bây giờ tìm việc rất khó, cháu phải làm cho nghiêm túc. Lương thế nào?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "开始的工资不算高，不过他们说，做得好的话，半年以后可以调到别的组，还可以任组长。",
+        "pinyin": "Kāi shǐ de gōng zī bù suàn gāo, bù guò tā men shuō, zuò de hǎo de huà, bàn nián yǐ hòu kě yǐ diào dào bié de zǔ, hái kě yǐ rèn zǔ zhǎng.",
+        "vi": "Lúc đầu lương không tính là cao, nhưng họ nói nếu làm tốt, nửa năm sau có thể chuyển sang nhóm khác, còn có thể làm nhóm trưởng."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "那你要想清楚，这份工作适合你吗？它会是你的职业，也会是你的事业。",
+        "pinyin": "Nà nǐ yào xiǎng qīng chu, zhè fèn gōng zuò shì hé nǐ ma? Tā huì shì nǐ de zhí yè, yě huì shì nǐ de shì yè.",
+        "vi": "Vậy cháu phải nghĩ cho kỹ, công việc này có hợp với cháu không? Nó sẽ là nghề của cháu, cũng là sự nghiệp của cháu."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我想清楚了。自从来成都以来，我一直想留在这里。这是我个人的决定。",
+        "pinyin": "Wǒ xiǎng qīng chu le. Zì cóng lái Chéng dū yǐ lái, wǒ yī zhí xiǎng liú zài zhè lǐ. Zhè shì wǒ gè rén de jué dìng.",
+        "vi": "Cháu nghĩ kỹ rồi. Từ khi đến Thành Đô, cháu luôn muốn ở lại đây. Đây là quyết định riêng của cháu."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "好。你有才能，也有机会，今天我请你喝最好的茶。",
+        "pinyin": "Hǎo. Nǐ yǒu cái néng, yě yǒu jī huì, jīn tiān wǒ qǐng nǐ hē zuì hǎo de chá.",
+        "vi": "Được. Cháu có tài, lại có cơ hội, hôm nay ta mời cháu uống loại trà ngon nhất."
+      }
+    ],
+    "properNouns": ["成都高新区", "蜀云科技", "上海", "成都"]
+  }
+}

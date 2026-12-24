@@ -1,0 +1,529 @@
+{
+  "lesson": {
+    "id": "h3-l18",
+    "level": 3,
+    "order": 18,
+    "title": "Tăng ca vì hạn chót",
+    "topic": "Áp lực và vượt khó",
+    "mapStop": "天府大道",
+    "wordIds": [
+      "h3-0061",
+      "h3-0062",
+      "h3-0071",
+      "h3-0099",
+      "h3-0108",
+      "h3-0123",
+      "h3-0202",
+      "h3-0210",
+      "h3-0237",
+      "h3-0294",
+      "h3-0317",
+      "h3-0329",
+      "h3-0366",
+      "h3-0413",
+      "h3-0417",
+      "h3-0426",
+      "h3-0427",
+      "h3-0488",
+      "h3-0532",
+      "h3-0580",
+      "h3-0600",
+      "h3-0822",
+      "h3-0823",
+      "h3-0908"
+    ],
+    "dialogueId": "h3-d18",
+    "grammarNotes": [
+      "Mẫu 不得不 + V: đành phải, buộc phải làm gì dù không muốn. 今天晚上我们不得不留在公司 (tối nay chúng ta đành phải ở lại công ty). Mức độ bắt buộc mạnh hơn 只好 đã học.",
+      "Mẫu 直到……(为止/才……): cho đến khi… 我们要一直做，直到把问题解决 (chúng ta cứ làm mãi cho đến khi giải quyết xong vấn đề). Thường đi với 一直 ở vế trước để nhấn mạnh sự kéo dài.",
+      "Mẫu 任何……都……: bất cứ… cũng…. 任何困难都要克服 (bất cứ khó khăn nào cũng phải vượt qua). Đại từ 任何 luôn đứng trước danh từ và hay đi với 都 hoặc 也. Còn 根本 + phủ định nghĩa là hoàn toàn không: 根本找不到 (hoàn toàn không tìm ra)."
+    ]
+  },
+  "words": [
+    {
+      "id": "h3-0061",
+      "hanzi": "不安",
+      "pinyin": "bù ān",
+      "tones": [4, 1],
+      "hanViet": "bất an",
+      "meaningVi": ["bất an", "lo lắng"],
+      "pos": "Adj",
+      "level": 3,
+      "example": {
+        "zh": "考试以前，他心里有点儿不安。",
+        "pinyin": "Kǎo shì yǐ qián, tā xīn lǐ yǒu diǎnr bù ān.",
+        "vi": "Trước kỳ thi, trong lòng anh ấy hơi bất an."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0062",
+      "hanzi": "不得不",
+      "pinyin": "bù dé bù",
+      "tones": [4, 2, 4],
+      "hanViet": "bất đắc bất",
+      "meaningVi": ["đành phải", "buộc phải"],
+      "pos": "",
+      "level": 3,
+      "example": {
+        "zh": "雨太大了，我们不得不回家。",
+        "pinyin": "Yǔ tài dà le, wǒ men bù dé bù huí jiā.",
+        "vi": "Mưa quá to, chúng tôi đành phải về nhà."
+      },
+      "mnemonic": "Ba chữ: không + được + không = buộc phải.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0071",
+      "hanzi": "采取",
+      "pinyin": "cǎi qǔ",
+      "tones": [3, 3],
+      "hanViet": "thái thủ",
+      "meaningVi": ["áp dụng (biện pháp)", "chọn"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "公司采取了新的办法。",
+        "pinyin": "Gōng sī cǎi qǔ le xīn de bàn fǎ.",
+        "vi": "Công ty đã áp dụng biện pháp mới."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0099",
+      "hanzi": "持续",
+      "pinyin": "chí xù",
+      "tones": [2, 4],
+      "hanViet": "trì tục",
+      "meaningVi": ["kéo dài", "liên tục"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "这场雨持续了三天。",
+        "pinyin": "Zhè chǎng yǔ chí xù le sān tiān.",
+        "vi": "Trận mưa này kéo dài ba ngày."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0108",
+      "hanzi": "处理",
+      "pinyin": "chǔ lǐ",
+      "tones": [3, 3],
+      "hanViet": "xử lý",
+      "meaningVi": ["xử lý", "giải quyết"],
+      "pos": "V/N",
+      "level": 3,
+      "example": {
+        "zh": "这件事他处理得很好。",
+        "pinyin": "Zhè jiàn shì tā chǔ lǐ de hěn hǎo.",
+        "vi": "Việc này anh ấy xử lý rất tốt."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0123",
+      "hanzi": "错误",
+      "pinyin": "cuò wù",
+      "tones": [4, 4],
+      "hanViet": "thác ngộ",
+      "meaningVi": ["lỗi", "sai lầm"],
+      "pos": "Adj/N",
+      "level": 3,
+      "example": {
+        "zh": "这个字写得不对，是一个错误。",
+        "pinyin": "Zhè ge zì xiě de bù duì, shì yī gè cuò wù.",
+        "vi": "Chữ này viết không đúng, là một lỗi."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0202",
+      "hanzi": "否认",
+      "pinyin": "fǒu rèn",
+      "tones": [3, 4],
+      "hanViet": "phủ nhận",
+      "meaningVi": ["phủ nhận", "chối"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "他否认自己拿了我的书。",
+        "pinyin": "Tā fǒu rèn zì jǐ ná le wǒ de shū.",
+        "vi": "Anh ta phủ nhận mình đã lấy sách của tôi."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0210",
+      "hanzi": "复杂",
+      "pinyin": "fù zá",
+      "tones": [4, 2],
+      "hanViet": "phức tạp",
+      "meaningVi": ["phức tạp"],
+      "pos": "Adj",
+      "level": 3,
+      "example": {
+        "zh": "这个问题太复杂了。",
+        "pinyin": "Zhè ge wèn tí tài fù zá le.",
+        "vi": "Vấn đề này phức tạp quá."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0237",
+      "hanzi": "根本",
+      "pinyin": "gēn běn",
+      "tones": [1, 3],
+      "hanViet": "căn bản",
+      "meaningVi": ["hoàn toàn (không)", "căn bản"],
+      "pos": "Adv/Adj/N",
+      "level": 3,
+      "example": {
+        "zh": "我根本不认识他。",
+        "pinyin": "Wǒ gēn běn bù rèn shi tā.",
+        "vi": "Tôi hoàn toàn không quen anh ấy."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0294",
+      "hanzi": "后果",
+      "pinyin": "hòu guǒ",
+      "tones": [4, 3],
+      "hanViet": "hậu quả",
+      "meaningVi": ["hậu quả"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "不好好休息，后果会很大。",
+        "pinyin": "Bù hǎo hǎo xiū xi, hòu guǒ huì hěn dà.",
+        "vi": "Không nghỉ ngơi cho tốt thì hậu quả sẽ rất lớn."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0317",
+      "hanzi": "及时",
+      "pinyin": "jí shí",
+      "tones": [2, 2],
+      "hanViet": "cập thời",
+      "meaningVi": ["kịp thời"],
+      "pos": "Adj",
+      "level": 3,
+      "example": {
+        "zh": "他及时送我去了医院。",
+        "pinyin": "Tā jí shí sòng wǒ qù le yī yuàn.",
+        "vi": "Anh ấy đã kịp thời đưa tôi đến bệnh viện."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0329",
+      "hanzi": "加快",
+      "pinyin": "jiā kuài",
+      "tones": [1, 4],
+      "hanViet": "gia khoái",
+      "meaningVi": ["tăng tốc", "làm nhanh lên"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "我们要加快走，要不就晚了。",
+        "pinyin": "Wǒ men yào jiā kuài zǒu, yào bù jiù wǎn le.",
+        "vi": "Chúng ta phải đi nhanh lên, không thì muộn mất."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0366",
+      "hanzi": "解决",
+      "pinyin": "jiě jué",
+      "tones": [3, 2],
+      "hanViet": "giải quyết",
+      "meaningVi": ["giải quyết"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "这个问题很快就解决了。",
+        "pinyin": "Zhè ge wèn tí hěn kuài jiù jiě jué le.",
+        "vi": "Vấn đề này nhanh chóng được giải quyết."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0413",
+      "hanzi": "考验",
+      "pinyin": "kǎo yàn",
+      "tones": [3, 4],
+      "hanViet": "khảo nghiệm",
+      "meaningVi": ["thử thách", "kiểm nghiệm"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "这次考试是对我们的考验。",
+        "pinyin": "Zhè cì kǎo shì shì duì wǒ men de kǎo yàn.",
+        "vi": "Kỳ thi lần này là một thử thách đối với chúng tôi."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0417",
+      "hanzi": "克服",
+      "pinyin": "kè fú",
+      "tones": [4, 2],
+      "hanViet": "khắc phục",
+      "meaningVi": ["khắc phục", "vượt qua"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "他克服了很多困难。",
+        "pinyin": "Tā kè fú le hěn duō kùn nan.",
+        "vi": "Anh ấy đã vượt qua nhiều khó khăn."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0426",
+      "hanzi": "困",
+      "pinyin": "kùn",
+      "tones": [4],
+      "hanViet": "khốn",
+      "meaningVi": ["buồn ngủ", "mệt"],
+      "pos": "Adj/V",
+      "level": 3,
+      "example": {
+        "zh": "我昨天睡得太晚，今天很困。",
+        "pinyin": "Wǒ zuó tiān shuì de tài wǎn, jīn tiān hěn kùn.",
+        "vi": "Hôm qua tôi ngủ quá muộn, hôm nay rất buồn ngủ."
+      },
+      "mnemonic": "Nghĩa \"buồn ngủ\" khác với \"khốn\" trong \"khốn khó\" (困难).",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0427",
+      "hanzi": "困难",
+      "pinyin": "kùn nan",
+      "tones": [4, 0],
+      "hanViet": "khốn nan",
+      "meaningVi": ["khó khăn"],
+      "pos": "N/Adj",
+      "level": 3,
+      "example": {
+        "zh": "他生活上有一些困难。",
+        "pinyin": "Tā shēng huó shàng yǒu yī xiē kùn nan.",
+        "vi": "Anh ấy có một số khó khăn trong cuộc sống."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0488",
+      "hanzi": "面对",
+      "pinyin": "miàn duì",
+      "tones": [4, 4],
+      "hanViet": "diện đối",
+      "meaningVi": ["đối mặt"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "我们要面对现实。",
+        "pinyin": "Wǒ men yào miàn duì xiàn shí.",
+        "vi": "Chúng ta phải đối mặt với hiện thực."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0532",
+      "hanzi": "批评",
+      "pinyin": "pī píng",
+      "tones": [1, 2],
+      "hanViet": "phê bình",
+      "meaningVi": ["phê bình", "chê trách"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "老师批评了他，因为他没做作业。",
+        "pinyin": "Lǎo shī pī píng le tā, yīn wèi tā méi zuò zuò yè.",
+        "vi": "Thầy giáo phê bình cậu ấy vì cậu ấy không làm bài tập."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0580",
+      "hanzi": "确保",
+      "pinyin": "què bǎo",
+      "tones": [4, 3],
+      "hanViet": "xác bảo",
+      "meaningVi": ["đảm bảo", "bảo đảm"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "我们要确保大家的安全。",
+        "pinyin": "Wǒ men yào què bǎo dà jiā de ān quán.",
+        "vi": "Chúng ta phải đảm bảo an toàn cho mọi người."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0600",
+      "hanzi": "任何",
+      "pinyin": "rèn hé",
+      "tones": [4, 2],
+      "hanViet": "nhậm hà",
+      "meaningVi": ["bất cứ", "bất kỳ"],
+      "pos": "Pron",
+      "level": 3,
+      "example": {
+        "zh": "任何人都可以来参加。",
+        "pinyin": "Rèn hé rén dōu kě yǐ lái cān jiā.",
+        "vi": "Bất cứ ai cũng có thể đến tham gia."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0822",
+      "hanzi": "压",
+      "pinyin": "yā",
+      "tones": [1],
+      "hanViet": "áp",
+      "meaningVi": ["đè", "ép"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "桌子上压着很多书。",
+        "pinyin": "Zhuō zi shàng yā zhe hěn duō shū.",
+        "vi": "Trên bàn có rất nhiều sách đè lên."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0823",
+      "hanzi": "压力",
+      "pinyin": "yā lì",
+      "tones": [1, 4],
+      "hanViet": "áp lực",
+      "meaningVi": ["áp lực"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "工作太多，他的压力很大。",
+        "pinyin": "Gōng zuò tài duō, tā de yā lì hěn dà.",
+        "vi": "Công việc quá nhiều, áp lực của anh ấy rất lớn."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0908",
+      "hanzi": "直到",
+      "pinyin": "zhí dào",
+      "tones": [2, 4],
+      "hanViet": "trực đáo",
+      "meaningVi": ["cho đến khi", "mãi đến"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "他一直工作，直到晚上十二点。",
+        "pinyin": "Tā yī zhí gōng zuò, zhí dào wǎn shang shí èr diǎn.",
+        "vi": "Anh ấy cứ làm việc mãi cho đến mười hai giờ đêm."
+      },
+      "reviewed": false
+    }
+  ],
+  "dialogue": {
+    "id": "h3-d18",
+    "episode": 79,
+    "title": "Tăng ca vì hạn chót",
+    "characters": ["minh", "xiaozhou"],
+    "lines": [
+      {
+        "speaker": "xiaozhou",
+        "zh": "阿明，出大问题了！我们做的东西出了一个很大的错误，明天就要交了。",
+        "pinyin": "Ā Míng, chū dà wèn tí le! Wǒ men zuò de dōng xi chū le yī gè hěn dà de cuò wù, míng tiān jiù yào jiāo le.",
+        "vi": "A Minh, có chuyện lớn rồi! Thứ chúng ta làm bị một lỗi rất lớn, mà ngày mai là phải nộp."
+      },
+      {
+        "speaker": "minh",
+        "zh": "什么？昨天不是还很好吗？",
+        "pinyin": "Shén me? Zuó tiān bú shì hái hěn hǎo ma?",
+        "vi": "Gì cơ? Hôm qua chẳng phải vẫn tốt sao?"
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "我也不知道原因。问题很复杂，我根本找不到在哪里。",
+        "pinyin": "Wǒ yě bù zhī dào yuán yīn. Wèn tí hěn fù zá, wǒ gēn běn zhǎo bu dào zài nǎ lǐ.",
+        "vi": "Mình cũng không biết nguyên nhân. Vấn đề rất phức tạp, mình hoàn toàn không tìm ra nó ở đâu."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我心里很不安。如果不能及时处理，后果会很大。",
+        "pinyin": "Wǒ xīn lǐ hěn bù ān. Rú guǒ bù néng jí shí chǔ lǐ, hòu guǒ huì hěn dà.",
+        "vi": "Trong lòng mình rất bất an. Nếu không xử lý kịp thời, hậu quả sẽ rất lớn."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "所以今天晚上我们不得不留在公司，一直做。",
+        "pinyin": "Suǒ yǐ jīn tiān wǎn shang wǒ men bù dé bù liú zài gōng sī, yī zhí zuò.",
+        "vi": "Cho nên tối nay chúng ta đành phải ở lại công ty, cứ làm mãi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好。压力真大，但是我们要面对。我们先分开找，再一起看。",
+        "pinyin": "Hǎo. Yā lì zhēn dà, dàn shì wǒ men yào miàn duì. Wǒ men xiān fēn kāi zhǎo, zài yī qǐ kàn.",
+        "vi": "Được. Áp lực thật lớn, nhưng chúng ta phải đối mặt. Mình tách ra tìm trước, rồi cùng xem sau."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "对，任何困难都要克服。你去检查文件，我去看机器那边。",
+        "pinyin": "Duì, rèn hé kùn nan dōu yào kè fú. Nǐ qù jiǎn chá wén jiàn, wǒ qù kàn jī qì nà biān.",
+        "vi": "Đúng, bất cứ khó khăn nào cũng phải vượt qua. Bạn đi kiểm tra tài liệu, mình sang xem phía máy."
+      },
+      {
+        "speaker": "minh",
+        "zh": "已经半夜了，我很困。有咖啡吗？",
+        "pinyin": "Yǐ jīng bàn yè le, wǒ hěn kùn. Yǒu kā fēi ma?",
+        "vi": "Đã nửa đêm rồi, mình buồn ngủ lắm. Có cà phê không?"
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "给你。工作还要持续一会儿，你再坚持一下。我们要一直做，直到把问题解决。",
+        "pinyin": "Gěi nǐ. Gōng zuò hái yào chí xù yī huì er, nǐ zài jiān chí yī xià. Wǒ men yào yī zhí zuò, zhí dào bǎ wèn tí jiě jué.",
+        "vi": "Đưa bạn đây. Công việc còn kéo dài một lúc nữa, bạn cố thêm chút. Chúng ta cứ làm mãi cho đến khi giải quyết xong vấn đề."
+      },
+      {
+        "speaker": "minh",
+        "zh": "找到了！是我昨天写错的一个地方。我不会否认，这是我的错误。",
+        "pinyin": "Zhǎo dào le! Shì wǒ zuó tiān xiě cuò de yī gè dì fang. Wǒ bú huì fǒu rèn, zhè shì wǒ de cuò wù.",
+        "vi": "Tìm thấy rồi! Là một chỗ hôm qua mình viết sai. Mình không chối đâu, đây là lỗi của mình."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "没关系，现在我们采取新的办法，把它改过来。",
+        "pinyin": "Méi guān xi, xiàn zài wǒ men cǎi qǔ xīn de bàn fǎ, bǎ tā gǎi guò lái.",
+        "vi": "Không sao, bây giờ chúng ta dùng cách mới, sửa nó lại."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我们加快做，确保明天早上能交给领导。",
+        "pinyin": "Wǒ men jiā kuài zuò, què bǎo míng tiān zǎo shang néng jiāo gěi lǐng dǎo.",
+        "vi": "Chúng ta làm nhanh lên, đảm bảo sáng mai nộp được cho lãnh đạo."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "好了，做完了！领导刚才打电话来，批评了我们几句，说不能再有这样的错误。",
+        "pinyin": "Hǎo le, zuò wán le! Lǐng dǎo gāng cái dǎ diàn huà lái, pī píng le wǒ men jǐ jù, shuō bù néng zài yǒu zhè yàng de cuò wù.",
+        "vi": "Xong rồi! Lãnh đạo vừa gọi điện đến, phê bình chúng ta vài câu, nói không được để có lỗi như vậy nữa."
+      },
+      {
+        "speaker": "minh",
+        "zh": "他说得对。不过我们在明天以前做好了，这也是一次考验。",
+        "pinyin": "Tā shuō de duì. Bú guò wǒ men zài míng tiān yǐ qián zuò hǎo le, zhè yě shì yī cì kǎo yàn.",
+        "vi": "Ông ấy nói đúng. Có điều chúng ta đã làm xong trước ngày mai, đây cũng là một thử thách."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "回家睡觉吧。明天我们都要多睡一会儿。",
+        "pinyin": "Huí jiā shuì jiào ba. Míng tiān wǒ men dōu yào duō shuì yī huì er.",
+        "vi": "Về nhà ngủ thôi. Ngày mai cả hai chúng ta đều phải ngủ thêm một lúc."
+      }
+    ],
+    "properNouns": ["天府大道"]
+  }
+}
