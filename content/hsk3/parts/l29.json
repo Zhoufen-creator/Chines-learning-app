@@ -28,7 +28,7 @@
     "dialogueId": "h3-d29",
     "grammarNotes": [
       "Mẫu 属 + con giáp nói tuổi theo 12 con giáp: 我属马 (mình tuổi Ngọ, tức con ngựa), 属龙的人 (người tuổi Thìn, tức con rồng). Dạng 是属……的 cũng dùng được: 我是属龙的.",
-      "Mẫu V + 在 + nơi chốn chỉ nơi đối tượng được đặt vào: 写在红色的卡片上，再挂在树上 (viết lên tấm thẻ đỏ, rồi treo lên cây). 再 nối hai việc theo thứ tự trước sau.",
+      "Mẫu V + 在 + nơi chốn chỉ nơi đối tượng được đặt vào: 写在红色的牌子上，再挂在树上 (viết lên tấm thẻ gỗ đỏ, rồi treo lên cây). 再 nối hai việc theo thứ tự trước sau.",
       "Mẫu 要……，也要……，这样才会…… nói điều kiện để đạt kết quả: 做事要努力，也要保住好心情，这样才会满足 (làm việc cần cố gắng, cũng cần giữ tâm trạng tốt, như vậy mới thấy mãn nguyện). 才 nhấn mạnh phải có điều kiện đó."
     ]
   },
@@ -264,7 +264,7 @@
         "pinyin": "Wǒ xìn nǐ shuō de huà.",
         "vi": "Mình tin lời bạn nói."
       },
-      "mnemonic": "Còn nghĩa \"lá thư\" ở HSK 2; ở đây là động từ \"tin\".",
+      "mnemonic": "Ở đây là động từ \"tin\", khác với 信 trong 写信 (lá thư).",
       "reviewed": false
     },
     {
@@ -337,9 +337,9 @@
       },
       {
         "speaker": "he-laoban",
-        "zh": "这个院子很古，有的房子已经很旧了，可是还有很多人来这里，想求个平安。",
-        "pinyin": "Zhè ge yuàn zi hěn gǔ, yǒu de fáng zi yǐ jīng hěn jiù le, kě shì hái yǒu hěn duō rén lái zhè lǐ, xiǎng qiú gè píng ān.",
-        "vi": "Sân chùa này rất cổ, có ngôi nhà đã rất cũ, nhưng vẫn có nhiều người đến đây cầu bình an."
+        "zh": "这个院子很古，有的房子已经很旧了，可是还有很多人来这里，想求个平安。你看，前面有人在上香。",
+        "pinyin": "Zhè ge yuàn zi hěn gǔ, yǒu de fáng zi yǐ jīng hěn jiù le, kě shì hái yǒu hěn duō rén lái zhè lǐ, xiǎng qiú gè píng ān. Nǐ kàn, qián miàn yǒu rén zài shàng xiāng.",
+        "vi": "Sân chùa này rất cổ, có ngôi nhà đã rất cũ, nhưng vẫn có nhiều người đến đây cầu bình an. Cháu nhìn kìa, phía trước có người đang thắp hương."
       },
       {
         "speaker": "minh",
@@ -385,9 +385,9 @@
       },
       {
         "speaker": "he-laoban",
-        "zh": "他们在写愿望。写在红色的卡片上，再挂在树上。你也写一个吧。",
-        "pinyin": "Tā men zài xiě yuàn wàng. Xiě zài hóng sè de kǎ piàn shàng, zài guà zài shù shàng. Nǐ yě xiě yī gè ba.",
-        "vi": "Họ đang viết điều ước. Viết lên tấm thẻ đỏ rồi treo lên cây. Cháu cũng viết một cái đi."
+        "zh": "他们在写愿望。写在红色的牌子上，再挂在树上。你也写一个吧。",
+        "pinyin": "Tā men zài xiě yuàn wàng. Xiě zài hóng sè de pái zi shàng, zài guà zài shù shàng. Nǐ yě xiě yī gè ba.",
+        "vi": "Họ đang viết điều ước. Viết lên tấm thẻ gỗ đỏ rồi treo lên cây. Cháu cũng viết một cái đi."
       },
       {
         "speaker": "minh",

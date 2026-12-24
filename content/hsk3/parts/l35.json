@@ -481,9 +481,9 @@
       },
       {
         "speaker": "minh",
-        "zh": "北京队的对手很有实力，不过他们的选手跑得也很快。",
-        "pinyin": "Běi jīng duì de duì shǒu hěn yǒu shí lì, bù guò tā men de xuǎn shǒu pǎo de yě hěn kuài.",
-        "vi": "Đối thủ của đội Bắc Kinh rất có thực lực, nhưng tuyển thủ của họ cũng chạy rất nhanh."
+        "zh": "北京队的对手很有实力，不过北京队的选手跑得也很快。",
+        "pinyin": "Běi jīng duì de duì shǒu hěn yǒu shí lì, bù guò Běi jīng duì de xuǎn shǒu pǎo de yě hěn kuài.",
+        "vi": "Đối thủ của đội Bắc Kinh rất có thực lực, nhưng tuyển thủ đội Bắc Kinh cũng chạy rất nhanh."
       },
       {
         "speaker": "xiaozhou",
@@ -535,9 +535,9 @@
       },
       {
         "speaker": "minh",
-        "zh": "我也是第一次来球场，真开心。我们为这场胜利干杯吧！",
-        "pinyin": "Wǒ yě shì dì yī cì lái qiú chǎng, zhēn kāi xīn. Wǒ men wèi zhè chǎng shèng lì gān bēi ba!",
-        "vi": "Mình cũng là lần đầu đến sân, vui thật. Mình nâng ly mừng chiến thắng này nhé!"
+        "zh": "我也是第一次来球场，真开心。我们为这场精彩的比赛，也为成都队的胜利干杯吧！",
+        "pinyin": "Wǒ yě shì dì yī cì lái qiú chǎng, zhēn kāi xīn. Wǒ men wèi zhè chǎng jīng cǎi de bǐ sài, yě wèi Chéng dū duì de shèng lì gān bēi ba!",
+        "vi": "Mình cũng là lần đầu đến sân, vui thật. Mình nâng ly vì trận đấu hay này, và cả chiến thắng của đội Thành Đô nhé!"
       }
     ],
     "properNouns": ["东安湖体育公园", "成都队", "北京队", "小王", "小周"]

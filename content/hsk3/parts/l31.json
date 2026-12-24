@@ -30,7 +30,7 @@
     "grammarNotes": [
       "Mẫu 终于……了 nghĩa là \"cuối cùng cũng…\", diễn tả điều mong đợi từ lâu nay đã xảy ra: 你终于来了 (cuối cùng bạn cũng đến rồi). Thường có 了 ở cuối câu.",
       "Mẫu 认出 / 认得: 认出 là kết quả \"nhận ra được\" (một lần), còn 认得 là \"biết, quen mặt\" (trạng thái). Có thể nói 我一眼就认出你了 (mình nhìn một cái là nhận ra bạn ngay).",
-      "Mẫu 提前 + động từ chỉ làm việc gì đó sớm hơn dự định: 提前订旅馆 (đặt khách sạn trước). 大概 và 预计 đều đứng trước vị ngữ để nói ước chừng: 大概三天, 预计下午到."
+      "Mẫu 提前 + động từ chỉ làm việc gì đó sớm hơn dự định: 提前订旅馆 (đặt nhà nghỉ trước). 大概 và 预计 đều đứng trước vị ngữ để nói ước chừng: 大概三天, 预计下午到."
     ]
   },
   "words": [
@@ -77,9 +77,9 @@
       "pos": "N",
       "level": 3,
       "example": {
-        "zh": "他在北京住短期，不会住太久。",
-        "pinyin": "Tā zài Běi jīng zhù duǎn qī, bù huì zhù tài jiǔ.",
-        "vi": "Anh ấy chỉ ở Bắc Kinh ngắn hạn, không ở quá lâu."
+        "zh": "这是一份短期的工作，只做三个月。",
+        "pinyin": "Zhè shì yī fèn duǎn qī de gōng zuò, zhǐ zuò sān gè yuè.",
+        "vi": "Đây là một công việc ngắn hạn, chỉ làm ba tháng."
       },
       "mnemonic": "短 (ngắn) + 期 (kỳ hạn). Trái nghĩa với 长期 (dài hạn).",
       "reviewed": false
@@ -323,7 +323,7 @@
       "hanzi": "足够",
       "pinyin": "zú gòu",
       "tones": [2, 4],
-      "hanViet": "túc cú",
+      "hanViet": "túc cấu",
       "meaningVi": ["đủ"],
       "pos": "V",
       "level": 3,
@@ -373,15 +373,15 @@
       },
       {
         "speaker": "xiaowang",
-        "zh": "就是短期的，四天。我提前订了旅馆，在你家旁边。",
-        "pinyin": "Jiù shì duǎn qī de, sì tiān. Wǒ tí qián dìng le lǚ guǎn, zài nǐ jiā páng biān.",
-        "vi": "Chỉ là ngắn hạn thôi, bốn ngày. Mình đã đặt nhà nghỉ trước rồi, ở cạnh nhà bạn."
+        "zh": "这次是短期的，只有一个星期。我提前订了旅馆，在你家旁边。",
+        "pinyin": "Zhè cì shì duǎn qī de, zhǐ yǒu yī gè xīng qī. Wǒ tí qián dìng le lǚ guǎn, zài nǐ jiā páng biān.",
+        "vi": "Lần này là ngắn hạn thôi, chỉ có một tuần. Mình đã đặt nhà nghỉ trước rồi, ở cạnh nhà bạn."
       },
       {
         "speaker": "minh",
-        "zh": "太好了。四天足够了，我们把想去的地方都游一遍。",
-        "pinyin": "Tài hǎo le. Sì tiān zú gòu le, wǒ men bǎ xiǎng qù de dì fāng dōu yóu yī biàn.",
-        "vi": "Tốt quá. Bốn ngày đủ rồi, mình đi chơi hết những nơi muốn đi một lượt."
+        "zh": "太好了。一个星期足够了，我们把想去的地方都游一遍。",
+        "pinyin": "Tài hǎo le. Yī gè xīng qī zú gòu le, wǒ men bǎ xiǎng qù de dì fāng dōu yóu yī biàn.",
+        "vi": "Tốt quá. Một tuần là đủ rồi, mình đi chơi hết những nơi muốn đi một lượt."
       },
       {
         "speaker": "xiaowang",

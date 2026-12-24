@@ -47,7 +47,7 @@
         "pinyin": "Zhè ge yuè chū sān shì wǒ de shēng rì.",
         "vi": "Mùng ba tháng này là sinh nhật mình."
       },
-      "mnemonic": "Đứng trước số để chỉ ngày mùng 1-10 âm lịch, hoặc chỉ lúc đầu: 月初, 年初.",
+      "mnemonic": "Đứng trước số để chỉ mười ngày đầu tháng (mùng 1 đến mùng 10), hoặc chỉ lúc đầu: 月初, 年初.",
       "reviewed": false
     },
     {
@@ -162,7 +162,7 @@
         "pinyin": "Zhè lǐ de lǎo bǎi xìng hěn rè qíng.",
         "vi": "Người dân ở đây rất nhiệt tình."
       },
-      "mnemonic": "老 (cũ) + 百姓 (trăm họ): dân thường.",
+      "mnemonic": "老 (lâu đời) + 百姓 (trăm họ): dân thường.",
       "reviewed": false
     },
     {
@@ -224,9 +224,9 @@
       "pos": "N",
       "level": 3,
       "example": {
-        "zh": "广场上的人群很多。",
-        "pinyin": "Guǎng chǎng shàng de rén qún hěn duō.",
-        "vi": "Đám đông trên quảng trường rất đông."
+        "zh": "广场上的人群在唱歌。",
+        "pinyin": "Guǎng chǎng shàng de rén qún zài chàng gē.",
+        "vi": "Đám đông trên quảng trường đang hát."
       },
       "reviewed": false
     },
@@ -328,15 +328,15 @@
       },
       {
         "speaker": "minh",
-        "zh": "人群真多，路上都走不动了。",
-        "pinyin": "Rén qún zhēn duō, lù shàng dōu zǒu bu dòng le.",
-        "vi": "Đông người quá, trên đường đi không nổi luôn."
+        "zh": "人太多了，在人群里都走不动了。",
+        "pinyin": "Rén tài duō le, zài rén qún lǐ dōu zǒu bu dòng le.",
+        "vi": "Đông người quá, chen trong đám đông đi không nổi luôn."
       },
       {
         "speaker": "xiaozhou",
         "zh": "这里的老百姓很热情。你看，那边有人在表演，我们去那边看看。",
         "pinyin": "Zhè lǐ de lǎo bǎi xìng hěn rè qíng. Nǐ kàn, nà biān yǒu rén zài biǎo yǎn, wǒ men qù nà biān kàn kan.",
-        "vi": "Người dân ở đây rất nhiệt tình. Cậu xem, bên kia có người đang biểu diễn, mình sang đó xem thử."
+        "vi": "Người dân ở đây rất nhiệt tình. Bạn xem, bên kia có người đang biểu diễn, mình sang đó xem thử."
       },
       {
         "speaker": "minh",
@@ -358,9 +358,9 @@
       },
       {
         "speaker": "xiaozhou",
-        "zh": "他们在做集体表演，这是他们的民间文化，过节的时候大家一起乐一乐。",
-        "pinyin": "Tā men zài zuò jí tǐ biǎo yǎn, zhè shì tā men de mín jiān wén huà, guò jié de shí hou dà jiā yī qǐ lè yī lè.",
-        "vi": "Họ đang biểu diễn tập thể, đây là văn hóa dân gian của họ, dịp lễ mọi người cùng vui một chút."
+        "zh": "那是他们的集体表演，也是他们的民间文化，过节的时候大家一起乐一乐。",
+        "pinyin": "Nà shì tā men de jí tǐ biǎo yǎn, yě shì tā men de mín jiān wén huà, guò jié de shí hou dà jiā yī qǐ lè yī lè.",
+        "vi": "Đó là màn biểu diễn tập thể của họ, cũng là văn hóa dân gian của họ, dịp lễ mọi người cùng vui một chút."
       },
       {
         "speaker": "minh",
@@ -384,25 +384,37 @@
         "speaker": "xiaozhou",
         "zh": "你的手机响了，看看吧，可能是谁给你发消息了。",
         "pinyin": "Nǐ de shǒu jī xiǎng le, kàn kan ba, kě néng shì shéi gěi nǐ fā xiāo xi le.",
-        "vi": "Điện thoại cậu kêu kìa, xem đi, chắc ai đó nhắn tin cho cậu."
+        "vi": "Điện thoại bạn kêu kìa, xem đi, chắc ai đó nhắn tin cho bạn."
       },
       {
         "speaker": "minh",
         "zh": "是小王！他说下个月初要来成都看我！",
         "pinyin": "Shì Xiǎo Wáng! Tā shuō xià ge yuè chū yào lái Chéng dū kàn wǒ!",
-        "vi": "Là Tiểu Vương! Cậu ấy nói đầu tháng sau sẽ đến Thành Đô thăm mình!"
+        "vi": "Là Tiểu Vương! Bạn ấy nói đầu tháng sau sẽ đến Thành Đô thăm mình!"
       },
       {
         "speaker": "xiaozhou",
-        "zh": "太好了！到时候带他来这里，让他也看看这里的特色。祝你们玩儿得开心！",
+        "zh": "太好了！那边有人卖用手做的东西，你可以买一个送给他。",
+        "pinyin": "Tài hǎo le! Nà biān yǒu rén mài yòng shǒu zuò de dōng xi, nǐ kě yǐ mǎi yī gè sòng gěi tā.",
+        "vi": "Tuyệt quá! Bên kia có người bán đồ làm bằng tay, bạn có thể mua một món tặng bạn ấy."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好啊！我现在就去看看。",
+        "pinyin": "Hǎo a! Wǒ xiàn zài jiù qù kàn kan.",
+        "vi": "Hay quá! Mình đi xem ngay bây giờ."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "到时候带他来这里，让他也看看这里的特色。祝你们玩儿得开心！",
         "pinyin": "Tài hǎo le! Dào shí hou dài tā lái zhè lǐ, ràng tā yě kàn kan zhè lǐ de tè sè. Zhù nǐ men wánr de kāi xīn!",
-        "vi": "Tuyệt quá! Lúc đó dẫn cậu ấy đến đây, để cậu ấy cũng xem nét đặc sắc ở đây. Chúc hai cậu chơi vui!"
+        "vi": "Tuyệt quá! Lúc đó dẫn bạn ấy đến đây, để bạn ấy cũng xem nét đặc sắc ở đây. Chúc hai bạn chơi vui!"
       },
       {
         "speaker": "minh",
         "zh": "谢谢！也祝你国庆快乐！",
         "pinyin": "Xiè xie! Yě zhù nǐ guó qìng kuài lè!",
-        "vi": "Cảm ơn! Cũng chúc cậu Quốc khánh vui vẻ!"
+        "vi": "Cảm ơn! Cũng chúc bạn Quốc khánh vui vẻ!"
       }
     ],
     "properNouns": [

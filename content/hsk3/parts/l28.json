@@ -348,7 +348,7 @@
         "speaker": "minh",
         "zh": "好。你看这个图画，山和水画得多美！",
         "pinyin": "Hǎo. Nǐ kàn zhè ge tú huà, shān hé shuǐ huà de duō měi!",
-        "vi": "Được. Cậu xem bức tranh này, núi và nước vẽ đẹp biết bao!"
+        "vi": "Được. Bạn xem bức tranh này, núi và nước vẽ đẹp biết bao!"
       },
       {
         "speaker": "xiaozhou",
@@ -358,9 +358,9 @@
       },
       {
         "speaker": "minh",
-        "zh": "那边的是什么？表面像一块布，上面的图画是彩色的。",
-        "pinyin": "Nà biān de shì shén me? Biǎo miàn xiàng yī kuài bù, shàng miàn de tú huà shì cǎi sè de.",
-        "vi": "Cái bên kia là gì vậy? Bề mặt giống một tấm vải, hình vẽ trên đó nhiều màu."
+        "zh": "那边的是什么？它的表面像一块布，上面的图画是彩色的。",
+        "pinyin": "Nà biān de shì shén me? Tā de biǎo miàn xiàng yī kuài bù, shàng miàn de tú huà shì cǎi sè de.",
+        "vi": "Cái bên kia là gì vậy? Bề mặt của nó giống một tấm vải, hình vẽ trên đó nhiều màu."
       },
       {
         "speaker": "xiaozhou",
@@ -390,31 +390,31 @@
         "speaker": "xiaozhou",
         "zh": "对。你看，大家都到齐了，老师要讲下一个了，我们也去那边吧。",
         "pinyin": "Duì. Nǐ kàn, dà jiā dōu dào qí le, lǎo shī yào jiǎng xià yī gè le, wǒ men yě qù nà biān ba.",
-        "vi": "Đúng. Cậu xem, mọi người đều đến đủ rồi, thầy sắp giảng món tiếp theo, mình cũng sang bên đó đi."
+        "vi": "Đúng. Bạn xem, mọi người đều đến đủ rồi, thầy sắp giảng món tiếp theo, mình cũng sang bên đó đi."
       },
       {
         "speaker": "minh",
-        "zh": "等一下。我想买旁边那个小图画，挂在我的房间里。",
-        "pinyin": "Děng yī xià. Wǒ xiǎng mǎi páng biān nà ge xiǎo tú huà, guà zài wǒ de fáng jiān lǐ.",
+        "zh": "等一下。我想买旁边的小图画，挂在我的房间里。",
+        "pinyin": "Děng yī xià. Wǒ xiǎng mǎi páng biān de xiǎo tú huà, guà zài wǒ de fáng jiān lǐ.",
         "vi": "Đợi chút. Mình muốn mua bức tranh nhỏ bên cạnh, treo trong phòng."
       },
       {
         "speaker": "xiaozhou",
-        "zh": "好办法！不过房间不大，你选一个简单一点儿的吧。",
-        "pinyin": "Hǎo bàn fǎ! Bù guò fáng jiān bù dà, nǐ xuǎn yī gè jiǎn dān yī diǎnr de ba.",
-        "vi": "Cách hay đấy! Nhưng phòng không lớn, cậu chọn bức nào đơn giản một chút nhé."
+        "zh": "好啊！不过房间不大，你选一个简单一点儿的吧。",
+        "pinyin": "Hǎo a! Bù guò fáng jiān bù dà, nǐ xuǎn yī gè jiǎn dān yī diǎnr de ba.",
+        "vi": "Hay đấy! Nhưng phòng không lớn, bạn chọn bức nào đơn giản một chút nhé."
       },
       {
         "speaker": "minh",
         "zh": "就买这个吧。你看这座山的形状，像我家乡的山。",
         "pinyin": "Jiù mǎi zhè ge ba. Nǐ kàn zhè zuò shān de xíng zhuàng, xiàng wǒ jiā xiāng de shān.",
-        "vi": "Mua bức này đi. Cậu xem hình dạng ngọn núi này, giống núi quê mình."
+        "vi": "Mua bức này đi. Bạn xem hình dạng ngọn núi này, giống núi quê mình."
       },
       {
         "speaker": "xiaozhou",
         "zh": "好，我跟你一起去买。以后你每次看到它，就会想起今天。",
         "pinyin": "Hǎo, wǒ gēn nǐ yī qǐ qù mǎi. Yǐ hòu nǐ měi cì kàn dào tā, jiù huì xiǎng qǐ jīn tiān.",
-        "vi": "Được, mình đi mua cùng cậu. Sau này mỗi lần nhìn thấy nó, cậu sẽ nhớ đến hôm nay."
+        "vi": "Được, mình đi mua cùng bạn. Sau này mỗi lần nhìn thấy nó, bạn sẽ nhớ đến hôm nay."
       }
     ],
     "properNouns": ["四川博物院", "四川", "蜀绣"]

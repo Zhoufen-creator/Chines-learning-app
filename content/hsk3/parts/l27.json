@@ -385,13 +385,13 @@
         "speaker": "xiaozhou",
         "zh": "对，演员在舞台上很快就换了脸，你看得很清楚，可是不知道他是怎么做到的。",
         "pinyin": "Duì, yǎn yuán zài wǔ tái shàng hěn kuài jiù huàn le liǎn, nǐ kàn de hěn qīng chu, kě shì bù zhī dào tā shì zěn me zuò dào de.",
-        "vi": "Đúng, diễn viên trên sân khấu đổi mặt rất nhanh, cậu nhìn rất rõ mà vẫn không biết ông ấy làm thế nào."
+        "vi": "Đúng, diễn viên trên sân khấu đổi mặt rất nhanh, bạn nhìn rất rõ mà vẫn không biết ông ấy làm thế nào."
       },
       {
         "speaker": "minh",
         "zh": "你看！演员出来了，他的脸变红了，又变黑了！太快了！",
         "pinyin": "Nǐ kàn! Yǎn yuán chū lái le, tā de liǎn biàn hóng le, yòu biàn hēi le! Tài kuài le!",
-        "vi": "Cậu nhìn kìa! Diễn viên ra rồi, mặt ông ấy đỏ lên, rồi lại đen đi! Nhanh quá!"
+        "vi": "Bạn nhìn kìa! Diễn viên ra rồi, mặt ông ấy đỏ lên, rồi lại đen đi! Nhanh quá!"
       },
       {
         "speaker": "xiaozhou",
@@ -403,7 +403,7 @@
         "speaker": "minh",
         "zh": "你听，观众都在笑，大家的手一直没有停。他刚才的表现真精彩！",
         "pinyin": "Nǐ tīng, guān zhòng dōu zài xiào, dà jiā de shǒu yī zhí méi yǒu tíng. Tā gāng cái de biǎo xiàn zhēn jīng cǎi!",
-        "vi": "Cậu nghe kìa, khán giả đều đang cười, tay mọi người vỗ mãi không ngừng. Màn thể hiện vừa rồi của ông ấy thật đặc sắc!"
+        "vi": "Bạn nghe kìa, khán giả đều đang cười, tay mọi người vỗ mãi không ngừng. Màn thể hiện vừa rồi của ông ấy thật đặc sắc!"
       },
       {
         "speaker": "xiaozhou",
@@ -421,19 +421,19 @@
         "speaker": "xiaozhou",
         "zh": "导演说，这个作品他们一起练习了一年才做好。阿明，你的感受怎么样？",
         "pinyin": "Dǎo yǎn shuō, zhè ge zuò pǐn tā men yī qǐ liàn xí le yī nián cái zuò hǎo. Ā Míng, nǐ de gǎn shòu zěn me yàng?",
-        "vi": "Đạo diễn nói, tác phẩm này họ cùng luyện cả năm mới làm xong. A Minh, cảm nhận của cậu thế nào?"
+        "vi": "Đạo diễn nói, tác phẩm này họ cùng luyện cả năm mới làm xong. A Minh, cảm nhận của bạn thế nào?"
       },
       {
         "speaker": "minh",
-        "zh": "我觉得又好看又动人，最后的故事我有点儿想哭。下次有朋友来成都，我一定请他们来看这个演出。",
-        "pinyin": "Wǒ jué de yòu hǎo kàn yòu dòng rén, zuì hòu de gù shi wǒ yǒu diǎnr xiǎng kū. Xià cì yǒu péng you lái Chéng dū, wǒ yī dìng qǐng tā men lái kàn zhè ge yǎn chū.",
-        "vi": "Mình thấy vừa đẹp mắt vừa lay động, câu chuyện ở cuối làm mình hơi muốn khóc. Lần sau có bạn đến Thành Đô, mình nhất định mời họ đến xem buổi diễn này."
+        "zh": "我觉得又好看又动人，最后那一段我有点儿想哭。下次有朋友来成都，我一定请他们来看这个演出。",
+        "pinyin": "Wǒ jué de yòu hǎo kàn yòu dòng rén, zuì hòu nà yī duàn wǒ yǒu diǎnr xiǎng kū. Xià cì yǒu péng you lái Chéng dū, wǒ yī dìng qǐng tā men lái kàn zhè ge yǎn chū.",
+        "vi": "Mình thấy vừa đẹp mắt vừa lay động, đoạn cuối làm mình hơi muốn khóc. Lần sau có bạn đến Thành Đô, mình nhất định mời họ đến xem buổi diễn này."
       },
       {
         "speaker": "xiaozhou",
         "zh": "好啊，到时候我给你们介绍这个剧场。",
         "pinyin": "Hǎo a, dào shí hou wǒ gěi nǐ men jiè shào zhè ge jù chǎng.",
-        "vi": "Được thôi, lúc đó mình sẽ giới thiệu nhà hát này cho các cậu."
+        "vi": "Được thôi, lúc đó mình sẽ giới thiệu nhà hát này cho các bạn."
       }
     ],
     "properNouns": ["蜀风雅韵", "川剧", "成都"]
