@@ -7,7 +7,8 @@ import {
 import { vi } from '../../../src/i18n/vi';
 import { getSpokenUtterances } from './speechMock';
 
-const CONTENT_URL = '/content/hsk1.json';
+/** The levels that have a content bundle. */
+export type ContentLevel = 1 | 2 | 3;
 
 /** The fields of a built-content word that the solvers need. */
 export interface ContentWord {
@@ -46,14 +47,37 @@ const hanvietText = vi.games.hanviet;
 const flashcardText = vi.games.flashcard;
 const feedbackText = vi.gameCommon.feedback;
 
-let contentCache: Promise<ContentFile> | null = null;
+const contentCache = new Map<ContentLevel, Promise<ContentFile>>();
 
-function loadContent(request: APIRequestContext): Promise<ContentFile> {
-  contentCache ??= request.get(CONTENT_URL).then(async (response) => {
-    if (!response.ok()) throw new Error(`Cannot load ${CONTENT_URL}`);
-    return (await response.json()) as ContentFile;
-  });
-  return contentCache;
+function loadContent(
+  request: APIRequestContext,
+  level: ContentLevel,
+): Promise<ContentFile> {
+  let cached = contentCache.get(level);
+  if (cached === undefined) {
+    const url = `/content/hsk${level}.json`;
+    cached = request.get(url).then(async (response) => {
+      if (!response.ok()) throw new Error(`Cannot load ${url}`);
+      return (await response.json()) as ContentFile;
+    });
+    contentCache.set(level, cached);
+  }
+  return cached;
+}
+
+/** The level a lesson id such as "h2-l01" belongs to. */
+function levelOfLesson(lessonId: string): ContentLevel {
+  const match = /^h([123])-l\d+$/.exec(lessonId);
+  if (match === null) throw new Error(`Unknown lesson ${lessonId}`);
+  return Number(match[1]) as ContentLevel;
+}
+
+/** The bundle of the level that a lesson belongs to. */
+function loadLessonContent(
+  request: APIRequestContext,
+  lessonId: string,
+): Promise<ContentFile> {
+  return loadContent(request, levelOfLesson(lessonId));
 }
 
 /** Words of one lesson from the built content, keyed by hanzi. */
@@ -61,7 +85,7 @@ export async function loadLessonWordsByHanzi(
   request: APIRequestContext,
   lessonId: string,
 ): Promise<ReadonlyMap<string, ContentWord>> {
-  const content = await loadContent(request);
+  const content = await loadLessonContent(request, lessonId);
   const lesson = content.lessons.find((l) => l.id === lessonId);
   if (lesson === undefined) throw new Error(`Unknown lesson ${lessonId}`);
   const ids = new Set(lesson.wordIds);
@@ -148,11 +172,12 @@ export async function toneAnswerKey(
   return tone === 0 ? '5' : String(tone);
 }
 
-/** Every word of the built content (all levels in the file). */
+/** Every word of the built content of one level (HSK 1 by default). */
 export async function loadAllWords(
   request: APIRequestContext,
+  level: ContentLevel = 1,
 ): Promise<readonly ContentWord[]> {
-  return (await loadContent(request)).words;
+  return (await loadContent(request, level)).words;
 }
 
 /** Lines of the dialogue that belongs to one lesson. */
@@ -160,7 +185,7 @@ export async function loadLessonDialogueLines(
   request: APIRequestContext,
   lessonId: string,
 ): Promise<readonly ContentDialogueLine[]> {
-  const content = await loadContent(request);
+  const content = await loadLessonContent(request, lessonId);
   const lesson = content.lessons.find((l) => l.id === lessonId);
   if (lesson === undefined) throw new Error(`Unknown lesson ${lessonId}`);
   const dialogue = content.dialogues.find((d) => d.id === lesson.dialogueId);
@@ -172,12 +197,14 @@ export async function loadLessonDialogueLines(
 
 /**
  * Every sentence the fill and build games can quote: all dialogue lines and
- * all word examples. They are looked up by their Vietnamese meaning.
+ * all word examples of one level (HSK 1 by default). They are looked up by
+ * their Vietnamese meaning.
  */
 export async function loadSentences(
   request: APIRequestContext,
+  level: ContentLevel = 1,
 ): Promise<readonly ContentSentence[]> {
-  const content = await loadContent(request);
+  const content = await loadContent(request, level);
   return [
     ...content.dialogues.flatMap((d) => d.lines),
     ...content.words.map((w) => w.example),
