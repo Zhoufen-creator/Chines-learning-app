@@ -1,0 +1,476 @@
+{
+  "lesson": {
+    "id": "h2-l28",
+    "level": 2,
+    "order": 28,
+    "title": "Một ngày ở sở thú",
+    "topic": "Động vật và cảm xúc",
+    "mapStop": "上海动物园",
+    "dialogueId": "h2-d28",
+    "grammarNotes": [
+      "Các phó từ chỉ mức độ: 挺 (khá, hơi thân mật), 十分 (rất, hơi trang trọng), 特别 (đặc biệt), 有点儿 (hơi, thường dùng với điều không vừa ý) đứng trước tính từ hoặc động từ chỉ cảm xúc: 我有点儿怕大鸟 (mình hơi sợ chim lớn), 十分可怕 (rất đáng sợ), 特别喜欢动物 (đặc biệt thích động vật). 挺 hay đi với 的 ở cuối câu: 挺好玩儿的.",
+      "这么 và 那么 + tính từ chỉ mức độ: 这么 nói về điều ở gần người nói, 那么 nói về điều ở xa: 这个动物园这么大 (sở thú này rộng thế này), 那些鸟那么大 (những con chim kia to đến thế). 多么 + tính từ dùng để cảm thán: 多么可爱的小狗！ (chú chó con mới đáng yêu làm sao!).",
+      "老 và 小 đặt trước một chữ để gọi tên hoặc chỉ loại: 老黑 (anh Đen, con chó già tên Đen), 小白 (bé Trắng), 小动物 (động vật nhỏ). Hậu tố 头 không có nghĩa riêng, giúp tạo danh từ chỉ vị trí như 里头 (bên trong). 大大的 là dạng láy của 大, nhấn mạnh mức độ: 大大的眼睛 (đôi mắt to tròn)."
+    ],
+    "wordIds": [
+      "h2-0136",
+      "h2-0137",
+      "h2-0196",
+      "h2-0375",
+      "h2-0401",
+      "h2-0636",
+      "h2-0195",
+      "h2-0340",
+      "h2-0602",
+      "h2-0550",
+      "h2-0687",
+      "h2-0686",
+      "h2-0541",
+      "h2-0542",
+      "h2-0483",
+      "h2-0522",
+      "h2-0150",
+      "h2-0721",
+      "h2-0389",
+      "h2-0090",
+      "h2-0523"
+    ]
+  },
+  "words": [
+    {
+      "id": "h2-0136",
+      "hanzi": "动物",
+      "pinyin": "dòng wù",
+      "tones": [4, 4],
+      "hanViet": "động vật",
+      "meaningVi": ["động vật"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "你喜欢什么动物？",
+        "pinyin": "Nǐ xǐ huan shén me dòng wù?",
+        "vi": "Bạn thích con vật nào?"
+      },
+      "emoji": "🐾",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0137",
+      "hanzi": "动物园",
+      "pinyin": "dòng wù yuán",
+      "tones": [4, 4, 2],
+      "hanViet": "động vật viên",
+      "meaningVi": ["sở thú", "vườn thú"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "周末我想去动物园。",
+        "pinyin": "Zhōu mò wǒ xiǎng qù dòng wù yuán.",
+        "vi": "Cuối tuần mình muốn đi sở thú."
+      },
+      "emoji": "🦁",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0196",
+      "hanzi": "狗",
+      "pinyin": "gǒu",
+      "tones": [3],
+      "hanViet": "cẩu",
+      "meaningVi": ["chó"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "这条狗很喜欢跑。",
+        "pinyin": "Zhè tiáo gǒu hěn xǐ huan pǎo.",
+        "vi": "Con chó này rất thích chạy."
+      },
+      "emoji": "🐶",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0375",
+      "hanzi": "猫",
+      "pinyin": "māo",
+      "tones": [1],
+      "hanViet": "miêu",
+      "meaningVi": ["mèo"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "我的猫很爱睡觉。",
+        "pinyin": "Wǒ de māo hěn ài shuì jiào.",
+        "vi": "Con mèo của mình rất thích ngủ."
+      },
+      "emoji": "🐱",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0401",
+      "hanzi": "鸟",
+      "pinyin": "niǎo",
+      "tones": [3],
+      "hanViet": "điểu",
+      "meaningVi": ["chim"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "树上有很多鸟。",
+        "pinyin": "Shù shàng yǒu hěn duō niǎo.",
+        "vi": "Trên cây có rất nhiều chim."
+      },
+      "emoji": "🐦",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0636",
+      "hanzi": "养",
+      "pinyin": "yǎng",
+      "tones": [3],
+      "hanViet": "dưỡng",
+      "meaningVi": ["nuôi", "chăm sóc"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "她家养了一条狗。",
+        "pinyin": "Tā jiā yǎng le yī tiáo gǒu.",
+        "vi": "Nhà cô ấy nuôi một con chó."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0195",
+      "hanzi": "公园",
+      "pinyin": "gōng yuán",
+      "tones": [1, 2],
+      "hanViet": "công viên",
+      "meaningVi": ["công viên"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "我们在公园里走路。",
+        "pinyin": "Wǒ men zài gōng yuán lǐ zǒu lù.",
+        "vi": "Chúng mình đi dạo trong công viên."
+      },
+      "emoji": "🌳",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0340",
+      "hanzi": "老",
+      "pinyin": "lǎo",
+      "tones": [3],
+      "hanViet": "lão",
+      "meaningVi": ["lão", "bác (đặt trước tên)"],
+      "pos": "Prefix",
+      "level": 2,
+      "example": {
+        "zh": "我家的狗叫老黑。",
+        "pinyin": "Wǒ jiā de gǒu jiào lǎo Hēi.",
+        "vi": "Con chó nhà mình tên là Đen."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0602",
+      "hanzi": "小",
+      "pinyin": "xiǎo",
+      "tones": [3],
+      "hanViet": "tiểu",
+      "meaningVi": ["bé", "nhỏ (đặt trước tên hoặc danh từ)"],
+      "pos": "Prefix",
+      "level": 2,
+      "example": {
+        "zh": "小猫在椅子下睡觉。",
+        "pinyin": "Xiǎo māo zài yǐ zi xià shuì jiào.",
+        "vi": "Mèo con ngủ dưới ghế."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0550",
+      "hanzi": "头",
+      "pinyin": "tou",
+      "tones": [0],
+      "hanViet": "đầu",
+      "meaningVi": ["hậu tố danh từ"],
+      "pos": "Suffix",
+      "level": 2,
+      "example": {
+        "zh": "房间里头很干净。",
+        "pinyin": "Fáng jiān lǐ tou hěn gān jìng.",
+        "vi": "Bên trong phòng rất sạch."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0687",
+      "hanzi": "有意思",
+      "pinyin": "yǒu yì si",
+      "tones": [3, 4, 0],
+      "hanViet": "hữu ý tứ",
+      "meaningVi": ["thú vị", "hay"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "这本书很有意思。",
+        "pinyin": "Zhè běn shū hěn yǒu yì si.",
+        "vi": "Cuốn sách này rất thú vị."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0686",
+      "hanzi": "有点儿",
+      "pinyin": "yǒu diǎnr",
+      "tones": [3, 3],
+      "hanViet": "hữu điểm nhi",
+      "meaningVi": ["hơi", "có chút"],
+      "pos": "Adv",
+      "level": 2,
+      "example": {
+        "zh": "今天有点儿冷。",
+        "pinyin": "Jīn tiān yǒu diǎnr lěng.",
+        "vi": "Hôm nay hơi lạnh."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0541",
+      "hanzi": "挺",
+      "pinyin": "tǐng",
+      "tones": [3],
+      "hanViet": "đĩnh",
+      "meaningVi": ["khá", "rất (thân mật)"],
+      "pos": "Adv",
+      "level": 2,
+      "example": {
+        "zh": "这个菜挺好吃的。",
+        "pinyin": "Zhè ge cài tǐng hǎo chī de.",
+        "vi": "Món này khá ngon."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0542",
+      "hanzi": "挺好",
+      "pinyin": "tǐng hǎo",
+      "tones": [3, 3],
+      "hanViet": "đĩnh hảo",
+      "meaningVi": ["khá tốt", "rất ổn"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "你的汉语挺好。",
+        "pinyin": "Nǐ de Hàn yǔ tǐng hǎo.",
+        "vi": "Tiếng Trung của bạn khá tốt."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0483",
+      "hanzi": "十分",
+      "pinyin": "shí fēn",
+      "tones": [2, 1],
+      "hanViet": "thập phân",
+      "meaningVi": ["rất", "vô cùng"],
+      "pos": "Adv",
+      "level": 2,
+      "example": {
+        "zh": "他十分努力。",
+        "pinyin": "Tā shí fēn nǔ lì.",
+        "vi": "Anh ấy vô cùng chăm chỉ."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0522",
+      "hanzi": "特别",
+      "pinyin": "tè bié",
+      "tones": [4, 2],
+      "hanViet": "đặc biệt",
+      "meaningVi": ["đặc biệt", "hết sức"],
+      "pos": "Adj/Adv",
+      "level": 2,
+      "example": {
+        "zh": "我特别喜欢唱歌。",
+        "pinyin": "Wǒ tè bié xǐ huan chàng gē.",
+        "vi": "Mình đặc biệt thích hát."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0150",
+      "hanzi": "多么",
+      "pinyin": "duō me",
+      "tones": [1, 0],
+      "hanViet": "đa ma",
+      "meaningVi": ["biết bao", "làm sao"],
+      "pos": "Adv",
+      "level": 2,
+      "example": {
+        "zh": "多么漂亮的花啊！",
+        "pinyin": "Duō me piào liang de huā a!",
+        "vi": "Hoa đẹp biết bao!"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0721",
+      "hanzi": "这么",
+      "pinyin": "zhè me",
+      "tones": [4, 0],
+      "hanViet": "giá ma",
+      "meaningVi": ["thế này", "như thế này"],
+      "pos": "Pron",
+      "level": 2,
+      "example": {
+        "zh": "你怎么这么早？",
+        "pinyin": "Nǐ zěn me zhè me zǎo?",
+        "vi": "Sao bạn đến sớm thế?"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0389",
+      "hanzi": "那么",
+      "pinyin": "nà me",
+      "tones": [4, 0],
+      "hanViet": "na ma",
+      "meaningVi": ["thế kia", "như thế kia"],
+      "pos": "Pron",
+      "level": 2,
+      "example": {
+        "zh": "这个房间那么大！",
+        "pinyin": "Zhè ge fáng jiān nà me dà!",
+        "vi": "Căn phòng này rộng thế kia!"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0090",
+      "hanzi": "大大",
+      "pinyin": "dà dà",
+      "tones": [4, 4],
+      "hanViet": "đại đại",
+      "meaningVi": ["rất lớn", "to"],
+      "pos": "Adv",
+      "level": 2,
+      "example": {
+        "zh": "她的眼睛大大的，很漂亮。",
+        "pinyin": "Tā de yǎn jing dà dà de, hěn piào liang.",
+        "vi": "Mắt cô ấy to tròn, rất đẹp."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0523",
+      "hanzi": "特点",
+      "pinyin": "tè diǎn",
+      "tones": [4, 3],
+      "hanViet": "đặc điểm",
+      "meaningVi": ["đặc điểm", "nét riêng"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "这个地方的特点是安静。",
+        "pinyin": "Zhè ge dì fang de tè diǎn shì ān jìng.",
+        "vi": "Đặc điểm của nơi này là yên tĩnh."
+      },
+      "reviewed": false
+    }
+  ],
+  "dialogue": {
+    "id": "h2-d28",
+    "episode": 53,
+    "title": "Một ngày ở sở thú",
+    "characters": ["minh", "xiaowang", "xiaolin"],
+    "lines": [
+      {
+        "speaker": "xiaolin",
+        "zh": "我们到动物园了！我特别喜欢动物。",
+        "pinyin": "Wǒ men dào dòng wù yuán le! Wǒ tè bié xǐ huan dòng wù.",
+        "vi": "Chúng mình đến sở thú rồi! Mình đặc biệt thích động vật."
+      },
+      {
+        "speaker": "minh",
+        "zh": "这个动物园这么大，像一个公园。路很平，草也很绿。",
+        "pinyin": "Zhè ge dòng wù yuán zhè me dà, xiàng yī ge gōng yuán. Lù hěn píng, cǎo yě hěn lǜ.",
+        "vi": "Sở thú này rộng thế, giống như một công viên. Đường rất bằng phẳng, cỏ cũng rất xanh."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "对，里头的动物也很多。你们看，那边是小动物的地方，有猫，也有狗。",
+        "pinyin": "Duì, lǐ tou de dòng wù yě hěn duō. Nǐ men kàn, nà biān shì xiǎo dòng wù de dì fang, yǒu māo, yě yǒu gǒu.",
+        "vi": "Đúng, bên trong cũng có nhiều động vật. Các bạn xem, bên kia là khu động vật nhỏ, có mèo và cũng có chó."
+      },
+      {
+        "speaker": "minh",
+        "zh": "小林，你家里有狗和猫吗？",
+        "pinyin": "Xiǎo Lín, nǐ jiā lǐ yǒu gǒu hé māo ma?",
+        "vi": "Tiểu Lâm, nhà bạn có chó và mèo không?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "有，我家养了狗，也养了猫。狗叫老黑，猫叫小白，挺好玩儿的。我现在特别想老黑和小白。",
+        "pinyin": "Yǒu, wǒ jiā yǎng le gǒu, yě yǎng le māo. Gǒu jiào lǎo Hēi, māo jiào xiǎo Bái, tǐng hǎo wánr de. Wǒ xiàn zài tè bié xiǎng lǎo Hēi hé xiǎo Bái.",
+        "vi": "Có, nhà mình nuôi chó và cũng nuôi mèo. Chó tên Đen, mèo tên Bé Trắng, chơi khá vui. Bây giờ mình đặc biệt nhớ Đen và Bé Trắng."
+      },
+      {
+        "speaker": "minh",
+        "zh": "老黑和小白，这两个名字很有意思！",
+        "pinyin": "Lǎo Hēi hé xiǎo Bái, zhè liǎng ge míng zi hěn yǒu yì si!",
+        "vi": "Đen và Bé Trắng, hai cái tên này thú vị quá!"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "我不一样，我有点儿怕大鸟。你们看，那些鸟那么大！",
+        "pinyin": "Wǒ bù yī yàng, wǒ yǒu diǎnr pà dà niǎo. Nǐ men kàn, nà xiē niǎo nà me dà!",
+        "vi": "Mình thì khác, mình hơi sợ chim lớn. Các bạn xem, mấy con chim kia to quá!"
+      },
+      {
+        "speaker": "minh",
+        "zh": "别怕，鸟在里头，不会过来。",
+        "pinyin": "Bié pà, niǎo zài lǐ tou, bù huì guò lái.",
+        "vi": "Đừng sợ, chim ở bên trong, không bay qua đây đâu."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "我知道，但是有些鸟的样子十分可怕。",
+        "pinyin": "Wǒ zhī dào, dàn shì yǒu xiē niǎo de yàng zi shí fēn kě pà.",
+        "vi": "Mình biết, nhưng dáng vẻ của vài con chim rất đáng sợ."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "没关系，我们去看别的。你看，多么可爱的小狗！",
+        "pinyin": "Méi guān xi, wǒ men qù kàn bié de. Nǐ kàn, duō me kě ài de xiǎo gǒu!",
+        "vi": "Không sao, chúng mình đi xem cái khác. Xem này, chú chó con đáng yêu biết bao!"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "说到动物，成都的大熊猫十分有名，我想你们也喜欢。",
+        "pinyin": "Shuō dào dòng wù, Chéng dū de dà xióng māo shí fēn yǒu míng, wǒ xiǎng nǐ men yě xǐ huan.",
+        "vi": "Nói đến động vật thì gấu trúc lớn ở Thành Đô rất nổi tiếng, mình nghĩ các bạn cũng sẽ thích."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我没见过大熊猫，有机会，我想去看一次。",
+        "pinyin": "Wǒ méi jiàn guo dà xióng māo, yǒu jī huì, wǒ xiǎng qù kàn yī cì.",
+        "vi": "Mình chưa từng thấy gấu trúc lớn, có dịp mình muốn đi xem một lần."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "大熊猫的特点是黑色和白色的，眼睛大大的，样子特别可爱。",
+        "pinyin": "Dà xióng māo de tè diǎn shì hēi sè hé bái sè de, yǎn jing dà dà de, yàng zi tè bié kě ài.",
+        "vi": "Đặc điểm của gấu trúc lớn là màu đen và màu trắng, mắt to tròn, dáng vẻ đặc biệt đáng yêu."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "好，下次咱们一起去成都。这个动物园也挺好的，今天我们再多看看。",
+        "pinyin": "Hǎo, xià cì zán men yī qǐ qù Chéng dū. Zhè ge dòng wù yuán yě tǐng hǎo de, jīn tiān wǒ men zài duō kàn kan.",
+        "vi": "Được, lần sau chúng mình cùng đi Thành Đô. Sở thú này cũng khá tốt, hôm nay chúng mình xem thêm chút nữa."
+      }
+    ],
+    "properNouns": ["上海动物园", "成都", "大熊猫"]
+  }
+}

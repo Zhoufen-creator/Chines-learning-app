@@ -1,0 +1,472 @@
+{
+  "lesson": {
+    "id": "h2-l26",
+    "level": 2,
+    "order": 26,
+    "title": "Bạn ở Bắc Kinh xuống thăm",
+    "topic": "Đón bạn và gia đình",
+    "mapStop": "上海火车站",
+    "dialogueId": "h2-d26",
+    "grammarNotes": [
+      "来自 + nơi chốn nghĩa là đến từ đâu: 我来自北京，你来自上海 (mình đến từ Bắc Kinh, bạn đến từ Thượng Hải). Đây là cách giới thiệu quê quán lịch sự hơn 从……来.",
+      "Động từ + 过 diễn tả đã từng trải qua; phủ định dùng 没 + động từ + 过: 我们以前没见过 (trước đây chúng ta chưa từng gặp). Trong khi đó 了 chỉ hành động đã hoàn thành: 我带来了护照 (mình đã mang hộ chiếu đến).",
+      "咱们 gồm cả người nói và người nghe, còn 我们 có thể không gồm người nghe: 咱们都是阿明的朋友 (chúng ta đều là bạn của A Minh). 咱 là dạng ngắn, hay dùng khi rủ rê: 咱坐地铁吧 (mình đi tàu điện ngầm nhé). 大家 chỉ mọi người trong nhóm: 大家好!"
+    ],
+    "wordIds": [
+      "h2-0335",
+      "h2-0264",
+      "h2-0231",
+      "h2-0244",
+      "h2-0069",
+      "h2-0093",
+      "h2-0703",
+      "h2-0704",
+      "h2-0202",
+      "h2-0179",
+      "h2-0258",
+      "h2-0259",
+      "h2-0455",
+      "h2-0096",
+      "h2-0517",
+      "h2-0003",
+      "h2-0257",
+      "h2-0716",
+      "h2-0737",
+      "h2-0185",
+      "h2-0400"
+    ]
+  },
+  "words": [
+    {
+      "id": "h2-0335",
+      "hanzi": "来自",
+      "pinyin": "lái zì",
+      "tones": [2, 4],
+      "hanViet": "lai tự",
+      "meaningVi": ["đến từ", "xuất thân từ"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "这位老师来自北京。",
+        "pinyin": "Zhè wèi lǎo shī lái zì Běi jīng.",
+        "vi": "Vị thầy này đến từ Bắc Kinh."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0264",
+      "hanzi": "见过",
+      "pinyin": "jiàn guo",
+      "tones": [4, 0],
+      "hanViet": "kiến quá",
+      "meaningVi": ["từng gặp", "đã từng thấy"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "我没见过这个人。",
+        "pinyin": "Wǒ méi jiàn guo zhè ge rén.",
+        "vi": "Mình chưa từng gặp người này."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0231",
+      "hanzi": "护照",
+      "pinyin": "hù zhào",
+      "tones": [4, 4],
+      "hanViet": "hộ chiếu",
+      "meaningVi": ["hộ chiếu"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "出国要带护照。",
+        "pinyin": "Chū guó yào dài hù zhào.",
+        "vi": "Ra nước ngoài phải mang hộ chiếu."
+      },
+      "emoji": "🛂",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0244",
+      "hanzi": "回国",
+      "pinyin": "huí guó",
+      "tones": [2, 2],
+      "hanViet": "hồi quốc",
+      "meaningVi": ["về nước"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "他下个月回国。",
+        "pinyin": "Tā xià ge yuè huí guó.",
+        "vi": "Tháng sau anh ấy về nước."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0069",
+      "hanzi": "出国",
+      "pinyin": "chū guó",
+      "tones": [1, 2],
+      "hanViet": "xuất quốc",
+      "meaningVi": ["ra nước ngoài", "xuất ngoại"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "我想明年出国学习。",
+        "pinyin": "Wǒ xiǎng míng nián chū guó xué xí.",
+        "vi": "Sang năm mình muốn ra nước ngoài học."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0093",
+      "hanzi": "大家",
+      "pinyin": "dà jiā",
+      "tones": [4, 1],
+      "hanViet": "đại gia",
+      "meaningVi": ["mọi người", "các bạn"],
+      "pos": "Pron",
+      "level": 2,
+      "example": {
+        "zh": "大家好，欢迎来到我们的班。",
+        "pinyin": "Dà jiā hǎo, huān yíng lái dào wǒ men de bān.",
+        "vi": "Chào mọi người, chào mừng đến với lớp chúng mình."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0703",
+      "hanzi": "咱",
+      "pinyin": "zán",
+      "tones": [2],
+      "hanViet": "",
+      "meaningVi": ["mình", "chúng ta"],
+      "pos": "Pron",
+      "level": 2,
+      "example": {
+        "zh": "咱去喝杯茶吧。",
+        "pinyin": "Zán qù hē bēi chá ba.",
+        "vi": "Mình đi uống tách trà nhé."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0704",
+      "hanzi": "咱们",
+      "pinyin": "zán men",
+      "tones": [2, 0],
+      "hanViet": "",
+      "meaningVi": ["chúng ta", "chúng mình"],
+      "pos": "Pron",
+      "level": 2,
+      "example": {
+        "zh": "咱们一起去看电影吧。",
+        "pinyin": "Zán men yī qǐ qù kàn diàn yǐng ba.",
+        "vi": "Chúng mình cùng đi xem phim nhé."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0202",
+      "hanzi": "关心",
+      "pinyin": "guān xīn",
+      "tones": [1, 1],
+      "hanViet": "quan tâm",
+      "meaningVi": ["quan tâm", "lo lắng cho"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "谢谢你关心我。",
+        "pinyin": "Xiè xie nǐ guān xīn wǒ.",
+        "vi": "Cảm ơn bạn đã quan tâm mình."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0179",
+      "hanzi": "感谢",
+      "pinyin": "gǎn xiè",
+      "tones": [3, 4],
+      "hanViet": "cảm tạ",
+      "meaningVi": ["cảm ơn", "biết ơn"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "我很感谢你的帮助。",
+        "pinyin": "Wǒ hěn gǎn xiè nǐ de bāng zhù.",
+        "vi": "Mình rất biết ơn sự giúp đỡ của bạn."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0258",
+      "hanzi": "家庭",
+      "pinyin": "jiā tíng",
+      "tones": [1, 2],
+      "hanViet": "gia đình",
+      "meaningVi": ["gia đình"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "他的家庭有三口人。",
+        "pinyin": "Tā de jiā tíng yǒu sān kǒu rén.",
+        "vi": "Gia đình anh ấy có ba người."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0259",
+      "hanzi": "家长",
+      "pinyin": "jiā zhǎng",
+      "tones": [1, 3],
+      "hanViet": "gia trưởng",
+      "meaningVi": ["phụ huynh", "người nhà của học sinh"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "孩子的家长都来学校了。",
+        "pinyin": "Hái zi de jiā zhǎng dōu lái xué xiào le.",
+        "vi": "Phụ huynh của bọn trẻ đều đến trường rồi."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0455",
+      "hanzi": "全家",
+      "pinyin": "quán jiā",
+      "tones": [2, 1],
+      "hanViet": "toàn gia",
+      "meaningVi": ["cả nhà"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "我们全家都喜欢吃饺子。",
+        "pinyin": "Wǒ men quán jiā dōu xǐ huan chī jiǎo zi.",
+        "vi": "Cả nhà mình đều thích ăn sủi cảo."
+      },
+      "emoji": "👨‍👩‍👧‍👦",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0096",
+      "hanzi": "大人",
+      "pinyin": "dà ren",
+      "tones": [4, 0],
+      "hanViet": "đại nhân",
+      "meaningVi": ["người lớn"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "这个电影大人和孩子都喜欢。",
+        "pinyin": "Zhè ge diàn yǐng dà ren hé hái zi dōu xǐ huan.",
+        "vi": "Bộ phim này cả người lớn lẫn trẻ em đều thích."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0517",
+      "hanzi": "太太",
+      "pinyin": "tài tai",
+      "tones": [4, 0],
+      "hanViet": "thái thái",
+      "meaningVi": ["bà (vợ)", "phu nhân"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "老师和他太太住在楼上。",
+        "pinyin": "Lǎo shī hé tā tài tai zhù zài lóu shàng.",
+        "vi": "Thầy giáo và vợ thầy ở trên lầu."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0003",
+      "hanzi": "爱人",
+      "pinyin": "ài ren",
+      "tones": [4, 0],
+      "hanViet": "ái nhân",
+      "meaningVi": ["vợ hoặc chồng"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "我爱人在银行工作。",
+        "pinyin": "Wǒ ài ren zài yín háng gōng zuò.",
+        "vi": "Vợ mình làm việc ở ngân hàng."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0257",
+      "hanzi": "家",
+      "pinyin": "jiā",
+      "tones": [1],
+      "hanViet": "gia",
+      "meaningVi": ["nhà chuyên môn", "người làm nghề (hậu tố)"],
+      "pos": "Suffix",
+      "level": 2,
+      "example": {
+        "zh": "他是一个有名的画家。",
+        "pinyin": "Tā shì yī ge yǒu míng de huà jiā.",
+        "vi": "Anh ấy là một họa sĩ nổi tiếng."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0716",
+      "hanzi": "长大",
+      "pinyin": "zhǎng dà",
+      "tones": [3, 4],
+      "hanViet": "trưởng đại",
+      "meaningVi": ["lớn lên", "trưởng thành"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "孩子长大了，也想学汉语。",
+        "pinyin": "Hái zi zhǎng dà le, yě xiǎng xué Hàn yǔ.",
+        "vi": "Đứa trẻ lớn rồi, cũng muốn học tiếng Trung."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0737",
+      "hanzi": "中小学",
+      "pinyin": "zhōng xiǎo xué",
+      "tones": [1, 3, 2],
+      "hanViet": "trung tiểu học",
+      "meaningVi": ["trường phổ thông cơ sở", "tiểu học và trung học"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "这个中小学在我家旁边。",
+        "pinyin": "Zhè ge zhōng xiǎo xué zài wǒ jiā páng biān.",
+        "vi": "Trường tiểu học và trung học này ở cạnh nhà mình."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0185",
+      "hanzi": "高中",
+      "pinyin": "gāo zhōng",
+      "tones": [1, 1],
+      "hanViet": "cao trung",
+      "meaningVi": ["trung học phổ thông"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "我哥哥在高中学习。",
+        "pinyin": "Wǒ gē ge zài gāo zhōng xué xí.",
+        "vi": "Anh trai mình học ở trường cấp ba."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0400",
+      "hanzi": "年轻",
+      "pinyin": "nián qīng",
+      "tones": [2, 1],
+      "hanViet": "niên khinh",
+      "meaningVi": ["trẻ", "trẻ trung"],
+      "pos": "Adj",
+      "level": 2,
+      "example": {
+        "zh": "她很年轻，也很漂亮。",
+        "pinyin": "Tā hěn nián qīng, yě hěn piào liang.",
+        "vi": "Cô ấy rất trẻ, cũng rất xinh."
+      },
+      "reviewed": false
+    }
+  ],
+  "dialogue": {
+    "id": "h2-d26",
+    "episode": 51,
+    "title": "Bạn ở Bắc Kinh xuống thăm",
+    "characters": ["minh", "xiaowang", "xiaolin"],
+    "lines": [
+      {
+        "speaker": "minh",
+        "zh": "小王，这里！我在这儿！",
+        "pinyin": "Xiǎo Wáng, zhè lǐ! Wǒ zài zhèr!",
+        "vi": "Tiểu Vương, ở đây! Mình ở đây nè!"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "阿明！好久不见！这位就是小林吧？",
+        "pinyin": "Ā Míng! Hǎo jiǔ bù jiàn! Zhè wèi jiù shì Xiǎo Lín ba?",
+        "vi": "A Minh! Lâu rồi không gặp! Vị này là Tiểu Lâm đúng không?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "对，我是小林。咱们以前没见过，今天见面了，真高兴。",
+        "pinyin": "Duì, wǒ shì Xiǎo Lín. Zán men yǐ qián méi jiàn guo, jīn tiān jiàn miàn le, zhēn gāo xìng.",
+        "vi": "Đúng, mình là Tiểu Lâm. Trước đây chúng mình chưa từng gặp, hôm nay gặp được rồi, mừng quá."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "我来自北京，你来自上海，咱们都是阿明的朋友。大家好！",
+        "pinyin": "Wǒ lái zì Běi jīng, nǐ lái zì Shàng hǎi, zán men dōu shì Ā Míng de péng you. Dà jiā hǎo!",
+        "vi": "Mình đến từ Bắc Kinh, bạn đến từ Thượng Hải, chúng mình đều là bạn của A Minh. Chào mọi người!"
+      },
+      {
+        "speaker": "minh",
+        "zh": "路上累不累？我来拿包。",
+        "pinyin": "Lù shàng lèi bù lèi? Wǒ lái ná bāo.",
+        "vi": "Đi đường có mệt không? Để mình xách túi."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "不累。对了，你的护照还放在房间的桌子上，我带来了。你以后回国要用，别忘了。",
+        "pinyin": "Bù lèi. Duì le, nǐ de hù zhào hái fàng zài fáng jiān de zhuō zi shàng, wǒ dài lái le. Nǐ yǐ hòu huí guó yào yòng, bié wàng le.",
+        "vi": "Không mệt. À đúng rồi, hộ chiếu của bạn còn để trên bàn trong phòng, mình mang đến rồi. Sau này bạn về nước sẽ cần dùng, đừng quên nhé."
+      },
+      {
+        "speaker": "minh",
+        "zh": "谢谢你。我出国以后，你和张阿姨都很关心我，真的很感谢。",
+        "pinyin": "Xiè xie nǐ. Wǒ chū guó yǐ hòu, nǐ hé Zhāng āyí dōu hěn guān xīn wǒ, zhēn de hěn gǎn xiè.",
+        "vi": "Cảm ơn bạn. Từ khi mình ra nước ngoài, bạn và dì Trương đều rất quan tâm mình, thật sự rất biết ơn."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "张阿姨让我给你带来一些吃的。她说你一个人在外国，全家人都会想你。",
+        "pinyin": "Zhāng āyí ràng wǒ gěi nǐ dài lái yī xiē chī de. Tā shuō nǐ yī ge rén zài wài guó, quán jiā rén dōu huì xiǎng nǐ.",
+        "vi": "Dì Trương nhờ mình mang cho bạn ít đồ ăn. Dì nói bạn ở một mình nơi nước ngoài, cả nhà chắc sẽ nhớ bạn."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "李老师也问你好。他以前在高中教书，现在教我们这些大人。",
+        "pinyin": "Lǐ lǎo shī yě wèn nǐ hǎo. Tā yǐ qián zài gāo zhōng jiāo shū, xiàn zài jiāo wǒ men zhè xiē dà ren.",
+        "vi": "Thầy Lý cũng gửi lời hỏi thăm bạn. Trước đây thầy dạy ở trường cấp ba, bây giờ dạy những người lớn như chúng mình."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "李老师年轻吗？",
+        "pinyin": "Lǐ lǎo shī nián qīng ma?",
+        "vi": "Thầy Lý có trẻ không?"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "不太年轻。他说他的孩子已经长大了，今年上大学。",
+        "pinyin": "Bù tài nián qīng. Tā shuō tā de hái zi yǐ jīng zhǎng dà le, jīn nián shàng dà xué.",
+        "vi": "Không trẻ lắm. Thầy nói con thầy đã lớn rồi, năm nay lên đại học."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "你这次住几天？",
+        "pinyin": "Nǐ zhè cì zhù jǐ tiān?",
+        "vi": "Lần này bạn ở mấy ngày?"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "住三天。我很忙，今年就来这一次，所以咱们要好好玩儿。",
+        "pinyin": "Zhù sān tiān. Wǒ hěn máng, jīn nián jiù lái zhè yī cì, suǒ yǐ zán men yào hǎo hǎo wánr.",
+        "vi": "Ở ba ngày. Mình bận lắm, năm nay chỉ đến lần này thôi, nên chúng mình phải chơi cho thật vui."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好！咱坐地铁回家吧，先放下包，再去吃饭。",
+        "pinyin": "Hǎo! Zán zuò dì tiě huí jiā ba, xiān fàng xià bāo, zài qù chī fàn.",
+        "vi": "Được! Mình đi tàu điện ngầm về nhà nhé, để túi xuống trước rồi đi ăn."
+      }
+    ],
+    "properNouns": ["上海火车站", "上海", "北京"]
+  }
+}

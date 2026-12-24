@@ -1,0 +1,465 @@
+{
+  "lesson": {
+    "id": "h2-l29",
+    "level": 2,
+    "order": 29,
+    "title": "Cuối tuần ở đảo Sùng Minh",
+    "topic": "Thiên nhiên và nghỉ ngơi",
+    "mapStop": "崇明岛",
+    "dialogueId": "h2-d29",
+    "grammarNotes": [
+      "全, 全部, 全体 và 所有 đều chỉ toàn bộ nhưng khác cách dùng: 全 đứng trước danh từ hoặc động từ (全家, 前面全是黄花); 全部 chỉ tất cả sự vật (今天要看的地方，我们全部看到了); 全体 chỉ mọi thành viên của một nhóm người (全体旅客); 所有 + 的 + danh từ nghĩa là mọi, tất cả: 所有的油菜花.",
+      "占 nghĩa là chiếm; 占 + danh từ + 的 + 大部分/一半 cho biết tỉ lệ: 大海占地球的大部分 (biển chiếm phần lớn Trái Đất). 差不多 + số lượng nghĩa là xấp xỉ: 差不多七十公里 (khoảng bảy mươi cây số); đứng sau chủ ngữ còn nghĩa là gần như nhau: 我和哥哥差不多高.",
+      "Chữ nhiều âm: 长 đọc zhǎng khi là động từ mọc, lớn lên (油菜花长得很好, 长大), đọc cháng khi là tính từ dài. 假 đọc jiǎ khi nghĩa là giả (像假的一样), nhưng trong 休假 (nghỉ phép) và 放假 thì đọc jià. Cấu trúc 像……一样 nghĩa là giống như: 像假的一样 (trông như đồ giả)."
+    ],
+    "wordIds": [
+      "h2-0211",
+      "h2-0212",
+      "h2-0092",
+      "h2-0100",
+      "h2-0124",
+      "h2-0191",
+      "h2-0378",
+      "h2-0123",
+      "h2-0681",
+      "h2-0431",
+      "h2-0054",
+      "h2-0712",
+      "h2-0715",
+      "h2-0260",
+      "h2-0628",
+      "h2-0255",
+      "h2-0452",
+      "h2-0453",
+      "h2-0458",
+      "h2-0514"
+    ]
+  },
+  "words": [
+    {
+      "id": "h2-0211",
+      "hanzi": "海",
+      "pinyin": "hǎi",
+      "tones": [3],
+      "hanViet": "hải",
+      "meaningVi": ["biển"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "海很大，也很蓝。",
+        "pinyin": "Hǎi hěn dà, yě hěn lán.",
+        "vi": "Biển rất rộng, cũng rất xanh."
+      },
+      "emoji": "🌊",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0212",
+      "hanzi": "海边",
+      "pinyin": "hǎi biān",
+      "tones": [3, 1],
+      "hanViet": "hải biên",
+      "meaningVi": ["bờ biển", "ven biển"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "夏天我们去海边玩儿。",
+        "pinyin": "Xià tiān wǒ men qù hǎi biān wánr.",
+        "vi": "Mùa hè chúng mình ra bờ biển chơi."
+      },
+      "emoji": "🏖️",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0092",
+      "hanzi": "大海",
+      "pinyin": "dà hǎi",
+      "tones": [4, 3],
+      "hanViet": "đại hải",
+      "meaningVi": ["biển lớn", "đại dương"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "我喜欢看大海。",
+        "pinyin": "Wǒ xǐ huan kàn dà hǎi.",
+        "vi": "Mình thích ngắm biển."
+      },
+      "emoji": "🌊",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0100",
+      "hanzi": "大自然",
+      "pinyin": "dà zì rán",
+      "tones": [4, 4, 2],
+      "hanViet": "đại tự nhiên",
+      "meaningVi": ["thiên nhiên"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "我们要爱大自然。",
+        "pinyin": "Wǒ men yào ài dà zì rán.",
+        "vi": "Chúng ta phải yêu thiên nhiên."
+      },
+      "emoji": "🌿",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0124",
+      "hanzi": "地球",
+      "pinyin": "dì qiú",
+      "tones": [4, 2],
+      "hanViet": "địa cầu",
+      "meaningVi": ["Trái Đất"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "地球上有很多人。",
+        "pinyin": "Dì qiú shàng yǒu hěn duō rén.",
+        "vi": "Trên Trái Đất có rất nhiều người."
+      },
+      "emoji": "🌍",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0191",
+      "hanzi": "公里",
+      "pinyin": "gōng lǐ",
+      "tones": [1, 3],
+      "hanViet": "công lý",
+      "meaningVi": ["ki-lô-mét", "cây số"],
+      "pos": "M",
+      "level": 2,
+      "example": {
+        "zh": "从我家到学校有三公里。",
+        "pinyin": "Cóng wǒ jiā dào xué xiào yǒu sān gōng lǐ.",
+        "vi": "Từ nhà mình đến trường là ba cây số."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0378",
+      "hanzi": "面",
+      "pinyin": "miàn",
+      "tones": [4],
+      "hanViet": "diện",
+      "meaningVi": ["mặt", "bề mặt"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "湖面上有一条小船。",
+        "pinyin": "Hú miàn shàng yǒu yī tiáo xiǎo chuán.",
+        "vi": "Trên mặt hồ có một chiếc thuyền nhỏ."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0123",
+      "hanzi": "低",
+      "pinyin": "dī",
+      "tones": [1],
+      "hanViet": "đê",
+      "meaningVi": ["thấp", "cúi xuống"],
+      "pos": "Adj/V",
+      "level": 2,
+      "example": {
+        "zh": "这个桌子太低了。",
+        "pinyin": "Zhè ge zhuō zi tài dī le.",
+        "vi": "Cái bàn này thấp quá."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0681",
+      "hanzi": "油",
+      "pinyin": "yóu",
+      "tones": [2],
+      "hanViet": "du",
+      "meaningVi": ["dầu", "mỡ"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "这个菜里的油很多。",
+        "pinyin": "Zhè ge cài lǐ de yóu hěn duō.",
+        "vi": "Món này có nhiều dầu mỡ."
+      },
+      "emoji": "🛢️",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0431",
+      "hanzi": "气",
+      "pinyin": "qì",
+      "tones": [4],
+      "hanViet": "khí",
+      "meaningVi": ["tức giận", "hơi, khí"],
+      "pos": "V/N",
+      "level": 2,
+      "example": {
+        "zh": "别气了，我们去吃饭吧。",
+        "pinyin": "Bié qì le, wǒ men qù chī fàn ba.",
+        "vi": "Đừng giận nữa, chúng mình đi ăn cơm nhé."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0054",
+      "hanzi": "差不多",
+      "pinyin": "chà bu duō",
+      "tones": [4, 0, 1],
+      "hanViet": "sai bất đa",
+      "meaningVi": ["gần như", "xấp xỉ"],
+      "pos": "Adj/Adv",
+      "level": 2,
+      "example": {
+        "zh": "我和哥哥差不多高。",
+        "pinyin": "Wǒ hé gē ge chà bu duō gāo.",
+        "vi": "Mình và anh trai cao gần bằng nhau."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0712",
+      "hanzi": "占",
+      "pinyin": "zhàn",
+      "tones": [4],
+      "hanViet": "chiếm",
+      "meaningVi": ["chiếm"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "学生占了教室的大部分座位。",
+        "pinyin": "Xué sheng zhàn le jiào shì de dà bù fen zuò wèi.",
+        "vi": "Học sinh chiếm phần lớn chỗ ngồi trong lớp."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0715",
+      "hanzi": "长",
+      "pinyin": "zhǎng",
+      "tones": [3],
+      "hanViet": "trưởng",
+      "meaningVi": ["mọc", "lớn lên"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "春天，草长得很快。",
+        "pinyin": "Chūn tiān, cǎo zhǎng de hěn kuài.",
+        "vi": "Mùa xuân, cỏ mọc rất nhanh."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0260",
+      "hanzi": "假",
+      "pinyin": "jiǎ",
+      "tones": [3],
+      "hanViet": "giả",
+      "meaningVi": ["giả", "không thật"],
+      "pos": "Adj",
+      "level": 2,
+      "example": {
+        "zh": "这个包是假的，不是真的。",
+        "pinyin": "Zhè ge bāo shì jiǎ de, bú shì zhēn de.",
+        "vi": "Cái túi này là hàng giả, không phải thật."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0628",
+      "hanzi": "休假",
+      "pinyin": "xiū jià",
+      "tones": [1, 4],
+      "hanViet": "hưu giả",
+      "meaningVi": ["nghỉ phép"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "休假三天，我想去北京。",
+        "pinyin": "Xiū jià sān tiān, wǒ xiǎng qù Běi jīng.",
+        "vi": "Nghỉ phép ba ngày, mình muốn đi Bắc Kinh."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0255",
+      "hanzi": "加",
+      "pinyin": "jiā",
+      "tones": [1],
+      "hanViet": "gia",
+      "meaningVi": ["thêm", "cộng"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "请再加一点儿水。",
+        "pinyin": "Qǐng zài jiā yī diǎnr shuǐ.",
+        "vi": "Xin thêm một chút nước."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0452",
+      "hanzi": "全",
+      "pinyin": "quán",
+      "tones": [2],
+      "hanViet": "toàn",
+      "meaningVi": ["toàn bộ", "cả"],
+      "pos": "Adv/Adj",
+      "level": 2,
+      "example": {
+        "zh": "全班同学都来了。",
+        "pinyin": "Quán bān tóng xué dōu lái le.",
+        "vi": "Cả lớp đều đến rồi."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0453",
+      "hanzi": "全部",
+      "pinyin": "quán bù",
+      "tones": [2, 4],
+      "hanViet": "toàn bộ",
+      "meaningVi": ["toàn bộ", "tất cả"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "这些书我全部都读了。",
+        "pinyin": "Zhè xiē shū wǒ quán bù dōu dú le.",
+        "vi": "Những cuốn sách này mình đã đọc hết."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0458",
+      "hanzi": "全体",
+      "pinyin": "quán tǐ",
+      "tones": [2, 3],
+      "hanViet": "toàn thể",
+      "meaningVi": ["toàn thể", "tất cả mọi người"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "全体同学都参加了晚会。",
+        "pinyin": "Quán tǐ tóng xué dōu cān jiā le wǎn huì.",
+        "vi": "Toàn thể các bạn học đều tham gia buổi tiệc tối."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0514",
+      "hanzi": "所有",
+      "pinyin": "suǒ yǒu",
+      "tones": [3, 3],
+      "hanViet": "sở hữu",
+      "meaningVi": ["tất cả", "mọi"],
+      "pos": "Adj",
+      "level": 2,
+      "example": {
+        "zh": "所有的人都很高兴。",
+        "pinyin": "Suǒ yǒu de rén dōu hěn gāo xìng.",
+        "vi": "Tất cả mọi người đều rất vui."
+      },
+      "reviewed": false
+    }
+  ],
+  "dialogue": {
+    "id": "h2-d29",
+    "episode": 54,
+    "title": "Cuối tuần ở đảo Sùng Minh",
+    "characters": ["minh", "xiaowang", "xiaolin"],
+    "lines": [
+      {
+        "speaker": "xiaolin",
+        "zh": "阿明休假了，今天我们三个人去崇明岛玩儿。",
+        "pinyin": "Ā Míng xiū jià le, jīn tiān wǒ men sān ge rén qù Chóng míng dǎo wánr.",
+        "vi": "A Minh được nghỉ phép rồi, hôm nay ba người chúng mình ra đảo Sùng Minh chơi."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "崇明岛离这里远吗？",
+        "pinyin": "Chóng míng dǎo lí zhè lǐ yuǎn ma?",
+        "vi": "Đảo Sùng Minh cách đây có xa không?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "差不多七十公里，我们先坐车，再坐船，到了那边骑自行车。",
+        "pinyin": "Chà bu duō qī shí gōng lǐ, wǒ men xiān zuò chē, zài zuò chuán, dào le nà biān qí zì xíng chē.",
+        "vi": "Khoảng bảy mươi cây số, chúng mình đi xe trước, rồi đi thuyền, đến bên đó thì đạp xe."
+      },
+      {
+        "speaker": "minh",
+        "zh": "你们看，我们到海边了！大海真大，海面也很平。",
+        "pinyin": "Nǐ men kàn, wǒ men dào hǎi biān le! Dà hǎi zhēn dà, hǎi miàn yě hěn píng.",
+        "vi": "Các bạn xem, chúng mình đến bờ biển rồi! Biển thật rộng, mặt biển cũng rất phẳng lặng."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "这里的空气真好。海边的风有点儿冷，我想加一件衣服。",
+        "pinyin": "Zhè lǐ de kōng qì zhēn hǎo. Hǎi biān de fēng yǒu diǎnr lěng, wǒ xiǎng jiā yī jiàn yī fu.",
+        "vi": "Không khí ở đây thật trong lành. Gió ven biển hơi lạnh, mình muốn mặc thêm một cái áo."
+      },
+      {
+        "speaker": "minh",
+        "zh": "在越南，我家也靠着海。小时候，我常常和爸爸去海边玩儿。",
+        "pinyin": "Zài Yuè nán, wǒ jiā yě kào zhe hǎi. Xiǎo shí hou, wǒ cháng cháng hé bà ba qù hǎi biān wánr.",
+        "vi": "Ở Việt Nam, nhà mình cũng gần biển. Hồi nhỏ, mình thường cùng bố ra bờ biển chơi."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "大海占地球的大部分，真是大自然给我们的礼物。",
+        "pinyin": "Dà hǎi zhàn dì qiú de dà bù fen, zhēn shì dà zì rán gěi wǒ men de lǐ wù.",
+        "vi": "Biển chiếm phần lớn Trái Đất, đúng là món quà thiên nhiên dành cho chúng ta."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "我们去骑车吧。你们看，前边全是黄花，那是油菜花吧？",
+        "pinyin": "Wǒ men qù qí chē ba. Nǐ men kàn, qián biān quán shì huáng huā, nà shì yóu cài huā ba?",
+        "vi": "Chúng mình đi đạp xe nhé. Các bạn xem, phía trước toàn là hoa vàng, đó là hoa cải dầu phải không?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "对，春天到了，所有的油菜花都长得很好。",
+        "pinyin": "Duì, chūn tiān dào le, suǒ yǒu de yóu cài huā dōu zhǎng de hěn hǎo.",
+        "vi": "Đúng, xuân đến rồi, tất cả hoa cải đều lớn rất tốt."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "这些花这么黄，我看像假的一样！",
+        "pinyin": "Zhè xiē huā zhè me huáng, wǒ kàn xiàng jiǎ de yī yàng!",
+        "vi": "Những bông hoa này vàng thế, mình thấy cứ như giả vậy!"
+      },
+      {
+        "speaker": "minh",
+        "zh": "你低头看，路边的草里也有小花，是真的。",
+        "pinyin": "Nǐ dī tóu kàn, lù biān de cǎo lǐ yě yǒu xiǎo huā, shì zhēn de.",
+        "vi": "Bạn cúi đầu nhìn xem, trong cỏ bên đường cũng có hoa nhỏ, là hoa thật đấy."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "我们骑了二十公里，今天要看的地方，全部都看到了。累吗？",
+        "pinyin": "Wǒ men qí le èr shí gōng lǐ, jīn tiān yào kàn de dì fang, quán bù dōu kàn dào le. Lèi ma?",
+        "vi": "Chúng mình đã đạp hai mươi cây số, những nơi cần xem hôm nay đều xem hết rồi. Có mệt không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "不累。我觉得离大自然很近，船上的全体旅客也都很高兴。",
+        "pinyin": "Bù lèi. Wǒ jué de lí dà zì rán hěn jìn, chuán shàng de quán tǐ lǚ kè yě dōu hěn gāo xìng.",
+        "vi": "Không mệt. Mình thấy gần với thiên nhiên lắm, toàn thể hành khách trên thuyền cũng đều rất vui."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "是啊。这次旅行，我永远不会忘记。",
+        "pinyin": "Shì a. Zhè cì lǚ xíng, wǒ yǒng yuǎn bú huì wàng jì.",
+        "vi": "Đúng vậy. Chuyến đi này, mình sẽ mãi không quên."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "我们也是！今天的海和花，我们都要记住。",
+        "pinyin": "Wǒ men yě shì! Jīn tiān de hǎi hé huā, wǒ men dōu yào jì zhù.",
+        "vi": "Chúng mình cũng vậy! Biển và hoa hôm nay, chúng mình đều phải ghi nhớ."
+      }
+    ],
+    "properNouns": ["崇明岛", "越南"]
+  }
+}
