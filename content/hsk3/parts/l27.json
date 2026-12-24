@@ -1,0 +1,441 @@
+{
+  "lesson": {
+    "id": "h3-l27",
+    "level": 3,
+    "order": 27,
+    "title": "Một buổi tối xem kịch",
+    "topic": "Kịch và nghệ thuật biểu diễn",
+    "mapStop": "蜀风雅韵",
+    "wordIds": [
+      "h3-0050",
+      "h3-0051",
+      "h3-0142",
+      "h3-0159",
+      "h3-0222",
+      "h3-0265",
+      "h3-0302",
+      "h3-0380",
+      "h3-0385",
+      "h3-0399",
+      "h3-0531",
+      "h3-0744",
+      "h3-0769",
+      "h3-0805",
+      "h3-0806",
+      "h3-0826",
+      "h3-0829",
+      "h3-0830",
+      "h3-0971"
+    ],
+    "dialogueId": "h3-d27",
+    "grammarNotes": [
+      "Mẫu 又……又…… nối hai tính từ hoặc hai việc cùng đúng một lúc: 又好看又动人 (vừa đẹp mắt vừa cảm động). Hai vế nên cùng loại, cùng tốt hoặc cùng xấu.",
+      "Mẫu 一点儿也不…… nhấn mạnh phủ định hoàn toàn: 一点儿也不能错 (không được sai một chút nào). Sau 也 luôn là hình thức phủ định như 不, 没.",
+      "Mẫu V + 了 + thời gian + 才 + kết quả nói việc phải mất nhiều thời gian mới xong: 练习了一年才做好 (luyện cả năm mới làm tốt). 才 ở đây mang ý \"mãi mới\", khác với 就 là \"ngay, sớm\"."
+    ]
+  },
+  "words": [
+    {
+      "id": "h3-0050",
+      "hanzi": "表现",
+      "pinyin": "biǎo xiàn",
+      "tones": [3, 4],
+      "hanViet": "biểu hiện",
+      "meaningVi": ["biểu hiện", "thể hiện"],
+      "pos": "V/N",
+      "level": 3,
+      "example": {
+        "zh": "他今天的表现很好。",
+        "pinyin": "Tā jīn tiān de biǎo xiàn hěn hǎo.",
+        "vi": "Hôm nay anh ấy thể hiện rất tốt."
+      },
+      "mnemonic": "Là danh từ (sự thể hiện, màn thể hiện) hoặc động từ (thể hiện ra).",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0051",
+      "hanzi": "表演",
+      "pinyin": "biǎo yǎn",
+      "tones": [3, 3],
+      "hanViet": "biểu diễn",
+      "meaningVi": ["biểu diễn", "trình diễn"],
+      "pos": "V/N",
+      "level": 3,
+      "example": {
+        "zh": "孩子们在台上表演唱歌。",
+        "pinyin": "Hái zi men zài tái shàng biǎo yǎn chàng gē.",
+        "vi": "Bọn trẻ đang biểu diễn hát trên sân khấu."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0142",
+      "hanzi": "导演",
+      "pinyin": "dǎo yǎn",
+      "tones": [3, 3],
+      "hanViet": "đạo diễn",
+      "meaningVi": ["đạo diễn", "làm đạo diễn"],
+      "pos": "V/N",
+      "level": 3,
+      "example": {
+        "zh": "这个电影的导演是谁？",
+        "pinyin": "Zhè ge diàn yǐng de dǎo yǎn shì shéi?",
+        "vi": "Đạo diễn của bộ phim này là ai?"
+      },
+      "mnemonic": "导 (dẫn) + 演 (diễn): người dẫn dắt việc diễn.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0159",
+      "hanzi": "动人",
+      "pinyin": "dòng rén",
+      "tones": [4, 2],
+      "hanViet": "động nhân",
+      "meaningVi": ["cảm động", "lay động lòng người"],
+      "pos": "Adj",
+      "level": 3,
+      "example": {
+        "zh": "她唱的歌很动人。",
+        "pinyin": "Tā chàng de gē hěn dòng rén.",
+        "vi": "Bài hát cô ấy hát rất lay động lòng người."
+      },
+      "mnemonic": "动 (làm động lòng) + 人 (người).",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0222",
+      "hanzi": "感受",
+      "pinyin": "gǎn shòu",
+      "tones": [3, 4],
+      "hanViet": "cảm thụ",
+      "meaningVi": ["cảm nhận", "cảm giác"],
+      "pos": "N/V",
+      "level": 3,
+      "example": {
+        "zh": "你来说说你的感受。",
+        "pinyin": "Nǐ lái shuō shuo nǐ de gǎn shòu.",
+        "vi": "Bạn kể xem cảm nhận của bạn đi."
+      },
+      "mnemonic": "感 (cảm) + 受 (nhận): điều cảm thấy trong lòng.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0265",
+      "hanzi": "观众",
+      "pinyin": "guān zhòng",
+      "tones": [1, 4],
+      "hanViet": "quan chúng",
+      "meaningVi": ["khán giả"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "今天晚上的观众很多。",
+        "pinyin": "Jīn tiān wǎn shang de guān zhòng hěn duō.",
+        "vi": "Khán giả tối nay rất đông."
+      },
+      "mnemonic": "观 (xem) + 众 (đông người): những người xem.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0302",
+      "hanzi": "话剧",
+      "pinyin": "huà jù",
+      "tones": [4, 4],
+      "hanViet": "thoại kịch",
+      "meaningVi": ["kịch nói"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "我昨天看了一场话剧。",
+        "pinyin": "Wǒ zuó tiān kàn le yī chǎng huà jù.",
+        "vi": "Hôm qua mình xem một vở kịch nói."
+      },
+      "mnemonic": "话 (lời nói) + 剧 (kịch): kịch chỉ nói, không hát.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0380",
+      "hanzi": "京剧",
+      "pinyin": "jīng jù",
+      "tones": [1, 4],
+      "hanViet": "kinh kịch",
+      "meaningVi": ["Kinh kịch"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "爷爷最爱听京剧。",
+        "pinyin": "Yé ye zuì ài tīng jīng jù.",
+        "vi": "Ông nội thích nghe Kinh kịch nhất."
+      },
+      "mnemonic": "京 (Bắc Kinh) + 剧: loại kịch hát nổi tiếng của Bắc Kinh.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0385",
+      "hanzi": "精彩",
+      "pinyin": "jīng cǎi",
+      "tones": [1, 3],
+      "hanViet": "tinh thái",
+      "meaningVi": ["hay", "đặc sắc"],
+      "pos": "Adj",
+      "level": 3,
+      "example": {
+        "zh": "这个电影太精彩了。",
+        "pinyin": "Zhè ge diàn yǐng tài jīng cǎi le.",
+        "vi": "Bộ phim này hay quá."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0399",
+      "hanzi": "剧场",
+      "pinyin": "jù chǎng",
+      "tones": [4, 3],
+      "hanViet": "kịch trường",
+      "meaningVi": ["nhà hát", "rạp"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "剧场就在地铁站旁边。",
+        "pinyin": "Jù chǎng jiù zài dì tiě zhàn páng biān.",
+        "vi": "Nhà hát ở ngay cạnh ga tàu điện ngầm."
+      },
+      "emoji": "🎭",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0531",
+      "hanzi": "配合",
+      "pinyin": "pèi hé",
+      "tones": [4, 2],
+      "hanViet": "phối hợp",
+      "meaningVi": ["phối hợp", "ăn ý"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "我们两个人配合得很好。",
+        "pinyin": "Wǒ men liǎng gè rén pèi hé de hěn hǎo.",
+        "vi": "Hai chúng mình phối hợp rất ăn ý."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0744",
+      "hanzi": "完美",
+      "pinyin": "wán měi",
+      "tones": [2, 3],
+      "hanViet": "hoàn mỹ",
+      "meaningVi": ["hoàn hảo", "trọn vẹn"],
+      "pos": "Adj",
+      "level": 3,
+      "example": {
+        "zh": "这次的菜做得很完美。",
+        "pinyin": "Zhè cì de cài zuò de hěn wán měi.",
+        "vi": "Lần này món ăn nấu rất hoàn hảo."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0769",
+      "hanzi": "舞台",
+      "pinyin": "wǔ tái",
+      "tones": [3, 2],
+      "hanViet": "vũ đài",
+      "meaningVi": ["sân khấu"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "他第一次站在舞台上。",
+        "pinyin": "Tā dì yī cì zhàn zài wǔ tái shàng.",
+        "vi": "Lần đầu tiên anh ấy đứng trên sân khấu."
+      },
+      "mnemonic": "舞 (múa) + 台 (bục): nơi biểu diễn.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0805",
+      "hanzi": "形式",
+      "pinyin": "xíng shì",
+      "tones": [2, 4],
+      "hanViet": "hình thức",
+      "meaningVi": ["hình thức", "kiểu"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "学汉语的形式有很多，可以上课，也可以上网。",
+        "pinyin": "Xué Hàn yǔ de xíng shì yǒu hěn duō, kě yǐ shàng kè, yě kě yǐ shàng wǎng.",
+        "vi": "Có nhiều hình thức học tiếng Trung, có thể đến lớp, cũng có thể học trên mạng."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0806",
+      "hanzi": "形象",
+      "pinyin": "xíng xiàng",
+      "tones": [2, 4],
+      "hanViet": "hình tượng",
+      "meaningVi": ["hình ảnh", "hình tượng", "sinh động"],
+      "pos": "N/Adj",
+      "level": 3,
+      "example": {
+        "zh": "这个人在大家心中的形象很好。",
+        "pinyin": "Zhè ge rén zài dà jiā xīn zhōng de xíng xiàng hěn hǎo.",
+        "vi": "Người này có hình ảnh rất tốt trong lòng mọi người."
+      },
+      "mnemonic": "Là danh từ (hình ảnh, nhân vật) hoặc tính từ (sinh động, dễ hình dung).",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0826",
+      "hanzi": "演",
+      "pinyin": "yǎn",
+      "tones": [3],
+      "hanViet": "diễn",
+      "meaningVi": ["diễn", "đóng"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "他在电影里演一个老师。",
+        "pinyin": "Tā zài diàn yǐng lǐ yǎn yī gè lǎo shī.",
+        "vi": "Anh ấy đóng vai một thầy giáo trong phim."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0829",
+      "hanzi": "演出",
+      "pinyin": "yǎn chū",
+      "tones": [3, 1],
+      "hanViet": "diễn xuất",
+      "meaningVi": ["buổi diễn", "biểu diễn"],
+      "pos": "V/N",
+      "level": 3,
+      "example": {
+        "zh": "今天晚上的演出八点开始。",
+        "pinyin": "Jīn tiān wǎn shang de yǎn chū bā diǎn kāi shǐ.",
+        "vi": "Buổi diễn tối nay bắt đầu lúc tám giờ."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0830",
+      "hanzi": "演员",
+      "pinyin": "yǎn yuán",
+      "tones": [3, 2],
+      "hanViet": "diễn viên",
+      "meaningVi": ["diễn viên"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "他是一个很有名的演员。",
+        "pinyin": "Tā shì yī gè hěn yǒu míng de yǎn yuán.",
+        "vi": "Anh ấy là một diễn viên rất nổi tiếng."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0971",
+      "hanzi": "作品",
+      "pinyin": "zuò pǐn",
+      "tones": [4, 3],
+      "hanViet": "tác phẩm",
+      "meaningVi": ["tác phẩm"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这是他最新的作品。",
+        "pinyin": "Zhè shì tā zuì xīn de zuò pǐn.",
+        "vi": "Đây là tác phẩm mới nhất của anh ấy."
+      },
+      "mnemonic": "作 (làm ra) + 品 (món): thứ do người sáng tác làm ra.",
+      "reviewed": false
+    }
+  ],
+  "dialogue": {
+    "id": "h3-d27",
+    "episode": 88,
+    "title": "Một buổi tối xem kịch",
+    "characters": ["minh", "xiaozhou"],
+    "lines": [
+      {
+        "speaker": "xiaozhou",
+        "zh": "阿明，快坐下，今天晚上的演出马上就要开始了。这个剧场不大，可是很有名。",
+        "pinyin": "Ā Míng, kuài zuò xià, jīn tiān wǎn shang de yǎn chū mǎ shàng jiù yào kāi shǐ le. Zhè ge jù chǎng bù dà, kě shì hěn yǒu míng.",
+        "vi": "A Minh, ngồi xuống nhanh đi, buổi diễn tối nay sắp bắt đầu rồi. Nhà hát này không lớn nhưng rất nổi tiếng."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我第一次来这里看川剧。以前我看过电影，没看过京剧，也没看过话剧。",
+        "pinyin": "Wǒ dì yī cì lái zhè lǐ kàn Chuān jù. Yǐ qián wǒ kàn guo diàn yǐng, méi kàn guo jīng jù, yě méi kàn guo huà jù.",
+        "vi": "Mình lần đầu đến đây xem Xuyên kịch. Trước đây mình chỉ xem phim, chưa xem Kinh kịch, cũng chưa xem kịch nói."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "川剧和京剧是不同的形式。川剧里最有名的是变脸。",
+        "pinyin": "Chuān jù hé jīng jù shì bù tóng de xíng shì. Chuān jù lǐ zuì yǒu míng de shì biàn liǎn.",
+        "vi": "Xuyên kịch và Kinh kịch là hai hình thức khác nhau. Điều nổi tiếng nhất của Xuyên kịch là đổi mặt."
+      },
+      {
+        "speaker": "minh",
+        "zh": "变脸？是把脸变成别的样子吗？",
+        "pinyin": "Biàn liǎn? Shì bǎ liǎn biàn chéng bié de yàng zi ma?",
+        "vi": "Đổi mặt? Là biến khuôn mặt thành một dạng khác sao?"
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "对，演员在舞台上很快就换了脸，你看得很清楚，可是不知道他是怎么做到的。",
+        "pinyin": "Duì, yǎn yuán zài wǔ tái shàng hěn kuài jiù huàn le liǎn, nǐ kàn de hěn qīng chu, kě shì bù zhī dào tā shì zěn me zuò dào de.",
+        "vi": "Đúng, diễn viên trên sân khấu đổi mặt rất nhanh, cậu nhìn rất rõ mà vẫn không biết ông ấy làm thế nào."
+      },
+      {
+        "speaker": "minh",
+        "zh": "你看！演员出来了，他的脸变红了，又变黑了！太快了！",
+        "pinyin": "Nǐ kàn! Yǎn yuán chū lái le, tā de liǎn biàn hóng le, yòu biàn hēi le! Tài kuài le!",
+        "vi": "Cậu nhìn kìa! Diễn viên ra rồi, mặt ông ấy đỏ lên, rồi lại đen đi! Nhanh quá!"
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "这要演员和音乐配合得很好，一点儿也不能错。",
+        "pinyin": "Zhè yào yǎn yuán hé yīn yuè pèi hé de hěn hǎo, yī diǎnr yě bù néng cuò.",
+        "vi": "Việc này cần diễn viên và nhạc phối hợp thật ăn ý, không được sai chút nào."
+      },
+      {
+        "speaker": "minh",
+        "zh": "你听，观众都在笑，大家的手一直没有停。他刚才的表现真精彩！",
+        "pinyin": "Nǐ tīng, guān zhòng dōu zài xiào, dà jiā de shǒu yī zhí méi yǒu tíng. Tā gāng cái de biǎo xiàn zhēn jīng cǎi!",
+        "vi": "Cậu nghe kìa, khán giả đều đang cười, tay mọi người vỗ mãi không ngừng. Màn thể hiện vừa rồi của ông ấy thật đặc sắc!"
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "他已经演了二十年，每天都要练习，所以做得这么完美。",
+        "pinyin": "Tā yǐ jīng yǎn le èr shí nián, měi tiān dōu yào liàn xí, suǒ yǐ zuò de zhè me wán měi.",
+        "vi": "Ông ấy đã diễn hai mươi năm, ngày nào cũng luyện tập, nên mới làm được hoàn hảo như vậy."
+      },
+      {
+        "speaker": "minh",
+        "zh": "他演的那个人形象很特别，我一直在看他的脸。",
+        "pinyin": "Tā yǎn de nà ge rén xíng xiàng hěn tè bié, wǒ yī zhí zài kàn tā de liǎn.",
+        "vi": "Nhân vật ông ấy đóng có hình tượng rất đặc biệt, mình cứ nhìn mãi vào mặt ông."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "导演说，这个作品他们一起练习了一年才做好。阿明，你的感受怎么样？",
+        "pinyin": "Dǎo yǎn shuō, zhè ge zuò pǐn tā men yī qǐ liàn xí le yī nián cái zuò hǎo. Ā Míng, nǐ de gǎn shòu zěn me yàng?",
+        "vi": "Đạo diễn nói, tác phẩm này họ cùng luyện cả năm mới làm xong. A Minh, cảm nhận của cậu thế nào?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "我觉得又好看又动人，最后的故事我有点儿想哭。下次有朋友来成都，我一定请他们来看这个演出。",
+        "pinyin": "Wǒ jué de yòu hǎo kàn yòu dòng rén, zuì hòu de gù shi wǒ yǒu diǎnr xiǎng kū. Xià cì yǒu péng you lái Chéng dū, wǒ yī dìng qǐng tā men lái kàn zhè ge yǎn chū.",
+        "vi": "Mình thấy vừa đẹp mắt vừa lay động, câu chuyện ở cuối làm mình hơi muốn khóc. Lần sau có bạn đến Thành Đô, mình nhất định mời họ đến xem buổi diễn này."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "好啊，到时候我给你们介绍这个剧场。",
+        "pinyin": "Hǎo a, dào shí hou wǒ gěi nǐ men jiè shào zhè ge jù chǎng.",
+        "vi": "Được thôi, lúc đó mình sẽ giới thiệu nhà hát này cho các cậu."
+      }
+    ],
+    "properNouns": ["蜀风雅韵", "川剧", "成都"]
+  }
+}

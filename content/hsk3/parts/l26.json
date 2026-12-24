@@ -1,0 +1,410 @@
+{
+  "lesson": {
+    "id": "h3-l26",
+    "level": 3,
+    "order": 26,
+    "title": "Dấu chân thi nhân",
+    "topic": "Văn học và sáng tác",
+    "mapStop": "杜甫草堂",
+    "wordIds": [
+      "h3-0046",
+      "h3-0063",
+      "h3-0116",
+      "h3-0160",
+      "h3-0171",
+      "h3-0283",
+      "h3-0514",
+      "h3-0631",
+      "h3-0687",
+      "h3-0704",
+      "h3-0762",
+      "h3-0763",
+      "h3-0764",
+      "h3-0797",
+      "h3-0814",
+      "h3-0886",
+      "h3-0972"
+    ],
+    "dialogueId": "h3-d26",
+    "grammarNotes": [
+      "Mẫu 不光……也…… nghĩa là \"không chỉ… mà còn…\", gần với 不仅……而且……: 他不光写有名的人，也写普通人的生活 (ông ấy không chỉ viết về người nổi tiếng mà còn viết về cuộc sống của người bình thường). Vế sau thường có 也 hoặc 还.",
+      "Mẫu 把……写出来 đưa đối tượng lên trước động từ để nói việc làm với nó: 我想把每天的生活写出来 (mình muốn viết cuộc sống mỗi ngày ra giấy). 出来 sau động từ cho thấy kết quả được đưa ra, hiện lên giấy.",
+      "行 đọc háng là lượng từ chỉ \"dòng\" của chữ: 几行文字 (mấy dòng chữ). Cấu trúc là số + 行 + danh từ. Khi 行 đọc xíng thì có nghĩa khác (được, đi), nên cần nhìn ngữ cảnh."
+    ]
+  },
+  "words": [
+    {
+      "id": "h3-0046",
+      "hanzi": "表达",
+      "pinyin": "biǎo dá",
+      "tones": [3, 2],
+      "hanViet": "biểu đạt",
+      "meaningVi": ["diễn đạt", "bày tỏ"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "他不太会表达自己的想法。",
+        "pinyin": "Tā bù tài huì biǎo dá zì jǐ de xiǎng fǎ.",
+        "vi": "Anh ấy không giỏi diễn đạt suy nghĩ của mình."
+      },
+      "mnemonic": "表 (biểu lộ) + 达 (đạt tới): nói cho người khác hiểu.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0063",
+      "hanzi": "不光",
+      "pinyin": "bù guāng",
+      "tones": [4, 1],
+      "hanViet": "bất quang",
+      "meaningVi": ["không chỉ", "không những"],
+      "pos": "Adv/Conj",
+      "level": 3,
+      "example": {
+        "zh": "不光他会说汉语，他妹妹也会。",
+        "pinyin": "Bù guāng tā huì shuō Hàn yǔ, tā mèi mei yě huì.",
+        "vi": "Không chỉ anh ấy biết nói tiếng Trung, em gái anh ấy cũng biết."
+      },
+      "mnemonic": "Dùng như 不仅, hay đi với 也 hoặc 还 ở vế sau.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0116",
+      "hanzi": "创作",
+      "pinyin": "chuàng zuò",
+      "tones": [4, 4],
+      "hanViet": "sáng tác",
+      "meaningVi": ["sáng tác"],
+      "pos": "V/N",
+      "level": 3,
+      "example": {
+        "zh": "他一直在创作新的故事。",
+        "pinyin": "Tā yī zhí zài chuàng zuò xīn de gù shi.",
+        "vi": "Anh ấy luôn sáng tác những câu chuyện mới."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0160",
+      "hanzi": "读者",
+      "pinyin": "dú zhě",
+      "tones": [2, 3],
+      "hanViet": "độc giả",
+      "meaningVi": ["độc giả", "người đọc"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这本书有很多读者。",
+        "pinyin": "Zhè běn shū yǒu hěn duō dú zhě.",
+        "vi": "Cuốn sách này có rất nhiều độc giả."
+      },
+      "mnemonic": "Đuôi 者 chỉ người: 读者, 作者, 记者.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0171",
+      "hanzi": "发表",
+      "pinyin": "fā biǎo",
+      "tones": [1, 3],
+      "hanViet": "phát biểu",
+      "meaningVi": ["đăng", "phát biểu"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "请你发表一下自己的看法。",
+        "pinyin": "Qǐng nǐ fā biǎo yī xià zì jǐ de kàn fǎ.",
+        "vi": "Mời bạn nêu ý kiến của mình."
+      },
+      "mnemonic": "Vừa là phát biểu ý kiến, vừa là đăng bài lên báo hoặc mạng.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0283",
+      "hanzi": "行",
+      "pinyin": "háng",
+      "tones": [2],
+      "hanViet": "hàng",
+      "meaningVi": ["dòng", "hàng"],
+      "pos": "M",
+      "level": 3,
+      "example": {
+        "zh": "这页纸上有二十行字。",
+        "pinyin": "Zhè yè zhǐ shàng yǒu èr shí háng zì.",
+        "vi": "Trang giấy này có hai mươi dòng chữ."
+      },
+      "mnemonic": "Đọc háng khi là lượng từ (dòng, hàng); đọc xíng khi là \"được, đi\".",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0514",
+      "hanzi": "念",
+      "pinyin": "niàn",
+      "tones": [4],
+      "hanViet": "niệm",
+      "meaningVi": ["đọc thành tiếng", "nhớ nhung"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "请你给大家念一下这句话。",
+        "pinyin": "Qǐng nǐ gěi dà jiā niàn yī xià zhè jù huà.",
+        "vi": "Mời bạn đọc câu này cho mọi người nghe."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0631",
+      "hanzi": "生动",
+      "pinyin": "shēng dòng",
+      "tones": [1, 4],
+      "hanViet": "sinh động",
+      "meaningVi": ["sinh động"],
+      "pos": "Adj",
+      "level": 3,
+      "example": {
+        "zh": "老师讲得很生动。",
+        "pinyin": "Lǎo shī jiǎng de hěn shēng dòng.",
+        "vi": "Cô giáo giảng rất sinh động."
+      },
+      "mnemonic": "生 (sống) + 动 (động): như đang sống và chuyển động.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0687",
+      "hanzi": "思想",
+      "pinyin": "sī xiǎng",
+      "tones": [1, 3],
+      "hanViet": "tư tưởng",
+      "meaningVi": ["tư tưởng", "suy nghĩ"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "每个人都有自己的思想。",
+        "pinyin": "Měi gè rén dōu yǒu zì jǐ de sī xiǎng.",
+        "vi": "Mỗi người đều có tư tưởng riêng của mình."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0704",
+      "hanzi": "体现",
+      "pinyin": "tǐ xiàn",
+      "tones": [3, 4],
+      "hanViet": "thể hiện",
+      "meaningVi": ["thể hiện", "cho thấy"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "这个故事体现了朋友的重要。",
+        "pinyin": "Zhè ge gù shi tǐ xiàn le péng you de zhòng yào.",
+        "vi": "Câu chuyện này cho thấy tầm quan trọng của bạn bè."
+      },
+      "mnemonic": "Chủ ngữ thường là sự việc hay tác phẩm, không phải người.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0762",
+      "hanzi": "文学",
+      "pinyin": "wén xué",
+      "tones": [2, 2],
+      "hanViet": "văn học",
+      "meaningVi": ["văn học"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "她在大学学文学。",
+        "pinyin": "Tā zài dà xué xué wén xué.",
+        "vi": "Cô ấy học văn học ở đại học."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0763",
+      "hanzi": "文章",
+      "pinyin": "wén zhāng",
+      "tones": [2, 1],
+      "hanViet": "văn chương",
+      "meaningVi": ["bài viết", "bài văn"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这篇文章写得很好。",
+        "pinyin": "Zhè piān wén zhāng xiě de hěn hǎo.",
+        "vi": "Bài viết này viết rất hay."
+      },
+      "mnemonic": "Lượng từ thường dùng là 篇.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0764",
+      "hanzi": "文字",
+      "pinyin": "wén zì",
+      "tones": [2, 4],
+      "hanViet": "văn tự",
+      "meaningVi": ["chữ viết", "văn tự"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "汉字是中国的文字。",
+        "pinyin": "Hàn zì shì Zhōng guó de wén zì.",
+        "vi": "Chữ Hán là chữ viết của Trung Quốc."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0797",
+      "hanzi": "写作",
+      "pinyin": "xiě zuò",
+      "tones": [3, 4],
+      "hanViet": "tả tác",
+      "meaningVi": ["viết văn", "sáng tác"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "我每天都练习写作。",
+        "pinyin": "Wǒ měi tiān dōu liàn xí xiě zuò.",
+        "vi": "Ngày nào mình cũng luyện viết văn."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0814",
+      "hanzi": "修改",
+      "pinyin": "xiū gǎi",
+      "tones": [1, 3],
+      "hanViet": "tu cải",
+      "meaningVi": ["sửa", "chỉnh sửa"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "请帮我修改一下作文。",
+        "pinyin": "Qǐng bāng wǒ xiū gǎi yī xià zuò wén.",
+        "vi": "Làm ơn giúp mình sửa bài văn."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0886",
+      "hanzi": "真实",
+      "pinyin": "zhēn shí",
+      "tones": [1, 2],
+      "hanViet": "chân thực",
+      "meaningVi": ["chân thực", "có thật"],
+      "pos": "Adj",
+      "level": 3,
+      "example": {
+        "zh": "这个故事是真实的。",
+        "pinyin": "Zhè ge gù shi shì zhēn shí de.",
+        "vi": "Câu chuyện này là có thật."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0972",
+      "hanzi": "作者",
+      "pinyin": "zuò zhě",
+      "tones": [4, 3],
+      "hanViet": "tác giả",
+      "meaningVi": ["tác giả"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这本书的作者是谁？",
+        "pinyin": "Zhè běn shū de zuò zhě shì shéi?",
+        "vi": "Tác giả của cuốn sách này là ai?"
+      },
+      "reviewed": false
+    }
+  ],
+  "dialogue": {
+    "id": "h3-d26",
+    "episode": 87,
+    "title": "Dấu chân thi nhân",
+    "characters": ["minh", "xiaozhou"],
+    "lines": [
+      {
+        "speaker": "xiaozhou",
+        "zh": "阿明，这里就是杜甫草堂。你看，院子里的树和花多安静啊！",
+        "pinyin": "Ā Míng, zhè lǐ jiù shì Dù Fǔ Cǎo Táng. Nǐ kàn, yuàn zi lǐ de shù hé huā duō ān jìng a!",
+        "vi": "A Minh, đây chính là Thảo Đường Đỗ Phủ. Cậu xem, cây và hoa trong sân yên tĩnh biết bao!"
+      },
+      {
+        "speaker": "minh",
+        "zh": "杜甫我听过名字，可是不太知道他的事。他是什么样的人？",
+        "pinyin": "Dù Fǔ wǒ tīng guo míng zi, kě shì bù tài zhī dào tā de shì. Tā shì shén me yàng de rén?",
+        "vi": "Đỗ Phủ thì mình có nghe tên, nhưng chưa biết nhiều về ông. Ông là người thế nào?"
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "他是中国古代很有名的作者，在成都住过几年，在这里创作了不少文章。",
+        "pinyin": "Tā shì Zhōng guó gǔ dài hěn yǒu míng de zuò zhě, zài Chéng dū zhù guo jǐ nián, zài zhè lǐ chuàng zuò le bù shǎo wén zhāng.",
+        "vi": "Ông là một tác giả rất nổi tiếng của Trung Quốc thời xưa, từng ở Thành Đô mấy năm và sáng tác không ít bài viết ở đây."
+      },
+      {
+        "speaker": "minh",
+        "zh": "他写的都是有名的人吗？",
+        "pinyin": "Tā xiě de dōu shì yǒu míng de rén ma?",
+        "vi": "Ông ấy viết toàn về người nổi tiếng sao?"
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "不光写有名的人，也写普通人的生活，写得很真实。",
+        "pinyin": "Bù guāng xiě yǒu míng de rén, yě xiě pǔ tōng rén de shēng huó, xiě de hěn zhēn shí.",
+        "vi": "Không chỉ viết về người nổi tiếng, ông còn viết về cuộc sống của người bình thường, viết rất chân thực."
+      },
+      {
+        "speaker": "minh",
+        "zh": "墙上有几行文字，我来念一念。我能懂一半。",
+        "pinyin": "Qiáng shàng yǒu jǐ háng wén zì, wǒ lái niàn yī niàn. Wǒ néng dǒng yī bàn.",
+        "vi": "Trên tường có mấy dòng chữ, để mình đọc thử. Mình hiểu được một nửa."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "你念得不错！这几行体现了他的思想：他很关心普通人，想让大家都能过好日子。",
+        "pinyin": "Nǐ niàn de bù cuò! Zhè jǐ háng tǐ xiàn le tā de sī xiǎng: tā hěn guān xīn pǔ tōng rén, xiǎng ràng dà jiā dōu néng guò hǎo rì zi.",
+        "vi": "Cậu đọc không tệ! Mấy dòng này thể hiện tư tưởng của ông: ông rất quan tâm người bình thường, muốn mọi người đều sống được những ngày tốt đẹp."
+      },
+      {
+        "speaker": "minh",
+        "zh": "文字不多，可是很生动，我好像看到了那个时代的人。",
+        "pinyin": "Wén zì bù duō, kě shì hěn shēng dòng, wǒ hǎo xiàng kàn dào le nà ge shí dài de rén.",
+        "vi": "Chữ không nhiều, nhưng rất sinh động, mình như nhìn thấy những con người của thời đó."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "其实我从小就喜欢文学，常常想自己也成为作者。",
+        "pinyin": "Qí shí wǒ cóng xiǎo jiù xǐ huan wén xué, cháng cháng xiǎng zì jǐ yě chéng wéi zuò zhě.",
+        "vi": "Thật ra mình thích văn học từ nhỏ, hay nghĩ mình cũng sẽ trở thành tác giả."
+      },
+      {
+        "speaker": "minh",
+        "zh": "真的吗？你也写作吗？",
+        "pinyin": "Zhēn de ma? Nǐ yě xiě zuò ma?",
+        "vi": "Thật sao? Bạn cũng viết văn à?"
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "我写过一点儿，还在网上发表过几篇，读者不多，可是我很高兴。",
+        "pinyin": "Wǒ xiě guo yī diǎnr, hái zài wǎng shàng fā biǎo guo jǐ piān, dú zhě bù duō, kě shì wǒ hěn gāo xìng.",
+        "vi": "Mình có viết chút ít, còn đăng vài bài trên mạng, độc giả không nhiều nhưng mình rất vui."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我也想试试。我的汉语不好，不过我想把每天的生活写出来，练习表达。",
+        "pinyin": "Wǒ yě xiǎng shì shi. Wǒ de Hàn yǔ bù hǎo, bù guò wǒ xiǎng bǎ měi tiān de shēng huó xiě chū lái, liàn xí biǎo dá.",
+        "vi": "Mình cũng muốn thử. Tiếng Trung của mình chưa tốt, nhưng mình muốn viết lại cuộc sống mỗi ngày để luyện cách diễn đạt."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "好办法！你可以用汉语写日记，写完给我看，我帮你修改。",
+        "pinyin": "Hǎo bàn fǎ! Nǐ kě yǐ yòng Hàn yǔ xiě rì jì, xiě wán gěi wǒ kàn, wǒ bāng nǐ xiū gǎi.",
+        "vi": "Cách hay đấy! Cậu có thể viết nhật ký bằng tiếng Trung, viết xong đưa mình xem, mình giúp cậu sửa."
+      },
+      {
+        "speaker": "minh",
+        "zh": "太好了！今天回去我就开始，一定要写得真实。",
+        "pinyin": "Tài hǎo le! Jīn tiān huí qù wǒ jiù kāi shǐ, yī dìng yào xiě de zhēn shí.",
+        "vi": "Tuyệt quá! Hôm nay về là mình bắt đầu ngay, nhất định phải viết cho chân thực."
+      }
+    ],
+    "properNouns": ["杜甫草堂", "杜甫", "成都"]
+  }
+}

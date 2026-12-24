@@ -1,0 +1,422 @@
+{
+  "lesson": {
+    "id": "h3-l28",
+    "level": 3,
+    "order": 28,
+    "title": "Triển lãm nghệ thuật",
+    "topic": "Mỹ thuật và thủ công",
+    "mapStop": "四川博物院",
+    "wordIds": [
+      "h3-0048",
+      "h3-0065",
+      "h3-0073",
+      "h3-0241",
+      "h3-0341",
+      "h3-0363",
+      "h3-0436",
+      "h3-0480",
+      "h3-0484",
+      "h3-0530",
+      "h3-0545",
+      "h3-0571",
+      "h3-0728",
+      "h3-0729",
+      "h3-0790",
+      "h3-0807",
+      "h3-0839",
+      "h3-0902"
+    ],
+    "dialogueId": "h3-d28",
+    "grammarNotes": [
+      "Mẫu 有的……有的…… chia một nhóm thành các phần khác nhau: 有的地方很简单，有的地方很复杂 (có chỗ rất đơn giản, có chỗ rất phức tạp). Mỗi 有的 là một phần của tập hợp, không phải toàn bộ.",
+      "Mẫu 一个是……，一个是…… đặt hai thứ cạnh nhau để so sánh: 一个是红色的，一个是黑色的 (một cái màu đỏ, một cái màu đen). Cũng có thể dùng với 一个……另一个……",
+      "Mẫu 就是……也…… nghĩa là \"ngay cả ... cũng ...\", nhấn mạnh ví dụ nhỏ nhất: 就是一个杯子也很美 (ngay cả một cái cốc cũng đẹp). Vế sau thường có 也 hoặc 都."
+    ]
+  },
+  "words": [
+    {
+      "id": "h3-0048",
+      "hanzi": "表面",
+      "pinyin": "biǎo miàn",
+      "tones": [3, 4],
+      "hanViet": "biểu diện",
+      "meaningVi": ["bề mặt", "bên ngoài"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "桌子表面很干净。",
+        "pinyin": "Zhuō zi biǎo miàn hěn gān jìng.",
+        "vi": "Bề mặt cái bàn rất sạch."
+      },
+      "mnemonic": "表 (ngoài) + 面 (mặt): lớp ngoài cùng.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0065",
+      "hanzi": "布",
+      "pinyin": "bù",
+      "tones": [4],
+      "hanViet": "bố",
+      "meaningVi": ["vải"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这块布是红色的。",
+        "pinyin": "Zhè kuài bù shì hóng sè de.",
+        "vi": "Mảnh vải này màu đỏ."
+      },
+      "emoji": "🧵",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0073",
+      "hanzi": "彩色",
+      "pinyin": "cǎi sè",
+      "tones": [3, 4],
+      "hanViet": "thải sắc",
+      "meaningVi": ["nhiều màu", "có màu"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "我喜欢彩色的照片。",
+        "pinyin": "Wǒ xǐ huan cǎi sè de zhào piàn.",
+        "vi": "Mình thích ảnh màu."
+      },
+      "mnemonic": "彩 (nhiều sắc) + 色 (màu).",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0241",
+      "hanzi": "工夫",
+      "pinyin": "gōng fu",
+      "tones": [1, 0],
+      "hanViet": "công phu",
+      "meaningVi": ["thời gian rảnh", "công sức"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "我今天没有工夫去买东西。",
+        "pinyin": "Wǒ jīn tiān méi yǒu gōng fu qù mǎi dōng xi.",
+        "vi": "Hôm nay mình không có thời gian đi mua đồ."
+      },
+      "mnemonic": "Nghĩa là thời gian hoặc công sức bỏ ra: 花工夫 (tốn công sức).",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0341",
+      "hanzi": "简单",
+      "pinyin": "jiǎn dān",
+      "tones": [3, 1],
+      "hanViet": "giản đơn",
+      "meaningVi": ["đơn giản"],
+      "pos": "Adj",
+      "level": 3,
+      "example": {
+        "zh": "这个问题很简单。",
+        "pinyin": "Zhè ge wèn tí hěn jiǎn dān.",
+        "vi": "Câu hỏi này rất đơn giản."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0363",
+      "hanzi": "结合",
+      "pinyin": "jié hé",
+      "tones": [2, 2],
+      "hanViet": "kết hợp",
+      "meaningVi": ["kết hợp", "gắn với"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "学习要和练习结合起来。",
+        "pinyin": "Xué xí yào hé liàn xí jié hé qǐ lái.",
+        "vi": "Học tập cần kết hợp với luyện tập."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0436",
+      "hanzi": "类似",
+      "pinyin": "lèi sì",
+      "tones": [4, 4],
+      "hanViet": "loại tự",
+      "meaningVi": ["giống nhau", "tương tự"],
+      "pos": "V/Adj",
+      "level": 3,
+      "example": {
+        "zh": "这两个字的意思类似。",
+        "pinyin": "Zhè liǎng gè zì de yì si lèi sì.",
+        "vi": "Nghĩa của hai chữ này tương tự nhau."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0480",
+      "hanzi": "美",
+      "pinyin": "měi",
+      "tones": [3],
+      "hanViet": "mỹ",
+      "meaningVi": ["đẹp"],
+      "pos": "Adj",
+      "level": 3,
+      "example": {
+        "zh": "这里的花开得很美。",
+        "pinyin": "Zhè lǐ de huā kāi de hěn měi.",
+        "vi": "Hoa ở đây nở rất đẹp."
+      },
+      "mnemonic": "Có trong 美丽, 美国, 美术, 美食.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0484",
+      "hanzi": "美术",
+      "pinyin": "měi shù",
+      "tones": [3, 4],
+      "hanViet": "mỹ thuật",
+      "meaningVi": ["mỹ thuật", "hội họa"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "她在学校学美术。",
+        "pinyin": "Tā zài xué xiào xué měi shù.",
+        "vi": "Cô ấy học mỹ thuật ở trường."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0530",
+      "hanzi": "配",
+      "pinyin": "pèi",
+      "tones": [4],
+      "hanViet": "phối",
+      "meaningVi": ["phối hợp", "hợp với"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "这条裤子配这件衣服很好看。",
+        "pinyin": "Zhè tiáo kù zi pèi zhè jiàn yī fu hěn hǎo kàn.",
+        "vi": "Chiếc quần này phối với chiếc áo này rất đẹp."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0545",
+      "hanzi": "齐",
+      "pinyin": "qí",
+      "tones": [2],
+      "hanViet": "tề",
+      "meaningVi": ["đủ", "đều"],
+      "pos": "Adj/V",
+      "level": 3,
+      "example": {
+        "zh": "同学们都到齐了。",
+        "pinyin": "Tóng xué men dōu dào qí le.",
+        "vi": "Các bạn học đều đến đủ rồi."
+      },
+      "mnemonic": "Hay đứng sau động từ làm bổ ngữ: 到齐 (đến đủ), 排齐 (xếp đều).",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0571",
+      "hanzi": "区别",
+      "pinyin": "qū bié",
+      "tones": [1, 2],
+      "hanViet": "khu biệt",
+      "meaningVi": ["khác biệt", "phân biệt"],
+      "pos": "N/V",
+      "level": 3,
+      "example": {
+        "zh": "这两个词有什么区别？",
+        "pinyin": "Zhè liǎng gè cí yǒu shén me qū bié?",
+        "vi": "Hai từ này khác nhau chỗ nào?"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0728",
+      "hanzi": "图",
+      "pinyin": "tú",
+      "tones": [2],
+      "hanViet": "đồ",
+      "meaningVi": ["tranh", "hình vẽ", "bản đồ"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "请看这页上的图。",
+        "pinyin": "Qǐng kàn zhè yè shàng de tú.",
+        "vi": "Xin hãy xem hình trên trang này."
+      },
+      "mnemonic": "Có trong 地图 (bản đồ), 图书馆, 图画.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0729",
+      "hanzi": "图画",
+      "pinyin": "tú huà",
+      "tones": [2, 4],
+      "hanViet": "đồ họa",
+      "meaningVi": ["tranh vẽ", "hình vẽ"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "孩子喜欢看图画书。",
+        "pinyin": "Hái zi xǐ huan kàn tú huà shū.",
+        "vi": "Trẻ con thích xem sách tranh."
+      },
+      "emoji": "🖼️",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0790",
+      "hanzi": "相似",
+      "pinyin": "xiāng sì",
+      "tones": [1, 4],
+      "hanViet": "tương tự",
+      "meaningVi": ["giống", "tương tự"],
+      "pos": "Adj",
+      "level": 3,
+      "example": {
+        "zh": "他们两个人长得很相似。",
+        "pinyin": "Tā men liǎng gè rén zhǎng de hěn xiāng sì.",
+        "vi": "Hai người họ trông rất giống nhau."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0807",
+      "hanzi": "形状",
+      "pinyin": "xíng zhuàng",
+      "tones": [2, 4],
+      "hanViet": "hình trạng",
+      "meaningVi": ["hình dạng"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这个杯子的形状很特别。",
+        "pinyin": "Zhè ge bēi zi de xíng zhuàng hěn tè bié.",
+        "vi": "Hình dạng của chiếc cốc này rất đặc biệt."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0839",
+      "hanzi": "艺术",
+      "pinyin": "yì shù",
+      "tones": [4, 4],
+      "hanViet": "nghệ thuật",
+      "meaningVi": ["nghệ thuật"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "他很喜欢音乐和艺术。",
+        "pinyin": "Tā hěn xǐ huan yīn yuè hé yì shù.",
+        "vi": "Anh ấy rất thích âm nhạc và nghệ thuật."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0902",
+      "hanzi": "支",
+      "pinyin": "zhī",
+      "tones": [1],
+      "hanViet": "chi",
+      "meaningVi": ["cây (bút)", "chiếc"],
+      "pos": "M",
+      "level": 3,
+      "example": {
+        "zh": "请给我一支笔。",
+        "pinyin": "Qǐng gěi wǒ yī zhī bǐ.",
+        "vi": "Làm ơn cho mình một cây bút."
+      },
+      "mnemonic": "Lượng từ cho vật nhỏ, dài, như 笔, 歌 (bài hát), 队 (đội).",
+      "reviewed": false
+    }
+  ],
+  "dialogue": {
+    "id": "h3-d28",
+    "episode": 89,
+    "title": "Triển lãm nghệ thuật",
+    "characters": ["minh", "xiaozhou"],
+    "lines": [
+      {
+        "speaker": "xiaozhou",
+        "zh": "阿明，这里就是四川博物院。今天要看的东西很多，我们先从美术开始吧。",
+        "pinyin": "Ā Míng, zhè lǐ jiù shì Sì chuān Bó wù Yuàn. Jīn tiān yào kàn de dōng xi hěn duō, wǒ men xiān cóng měi shù kāi shǐ ba.",
+        "vi": "A Minh, đây chính là Viện Bảo tàng Tứ Xuyên. Hôm nay có nhiều thứ để xem, mình bắt đầu từ mỹ thuật trước nhé."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好。你看这个图画，山和水画得多美！",
+        "pinyin": "Hǎo. Nǐ kàn zhè ge tú huà, shān hé shuǐ huà de duō měi!",
+        "vi": "Được. Cậu xem bức tranh này, núi và nước vẽ đẹp biết bao!"
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "刚才那位老师说，画家画它花了很多工夫，有的地方很简单，有的地方很复杂。",
+        "pinyin": "Gāng cái nà wèi lǎo shī shuō, huà jiā huà tā huā le hěn duō gōng fu, yǒu de dì fāng hěn jiǎn dān, yǒu de dì fāng hěn fù zá.",
+        "vi": "Lúc nãy thầy hướng dẫn nói, họa sĩ vẽ bức này tốn rất nhiều công sức, có chỗ rất đơn giản, có chỗ rất phức tạp."
+      },
+      {
+        "speaker": "minh",
+        "zh": "那边的是什么？表面像一块布，上面的图画是彩色的。",
+        "pinyin": "Nà biān de shì shén me? Biǎo miàn xiàng yī kuài bù, shàng miàn de tú huà shì cǎi sè de.",
+        "vi": "Cái bên kia là gì vậy? Bề mặt giống một tấm vải, hình vẽ trên đó nhiều màu."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "那是蜀绣，是用手做的。颜色和颜色要配得很好，所以更花工夫。",
+        "pinyin": "Nà shì Shǔ xiù, shì yòng shǒu zuò de. Yán sè hé yán sè yào pèi de hěn hǎo, suǒ yǐ gèng huā gōng fu.",
+        "vi": "Đó là thêu Thục, làm bằng tay. Màu này với màu kia phải phối thật hợp, nên càng tốn công sức."
+      },
+      {
+        "speaker": "minh",
+        "zh": "旁边这两个杯子看起来很相似，它们有什么区别？",
+        "pinyin": "Páng biān zhè liǎng gè bēi zi kàn qǐ lái hěn xiāng sì, tā men yǒu shén me qū bié?",
+        "vi": "Hai chiếc cốc bên cạnh trông rất giống nhau, chúng khác nhau chỗ nào?"
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "老师说，它们的形状类似，可是一个是红色的，一个是黑色的，是不同时代的东西。",
+        "pinyin": "Lǎo shī shuō, tā men de xíng zhuàng lèi sì, kě shì yī gè shì hóng sè de, yī gè shì hēi sè de, shì bù tóng shí dài de dōng xi.",
+        "vi": "Thầy nói hình dạng của chúng tương tự nhau, nhưng một cái màu đỏ, một cái màu đen, là đồ của hai thời đại khác nhau."
+      },
+      {
+        "speaker": "minh",
+        "zh": "原来这样。艺术和生活是结合在一起的，就是一个杯子也很美。",
+        "pinyin": "Yuán lái zhè yàng. Yì shù hé shēng huó shì jié hé zài yī qǐ de, jiù shì yī gè bēi zi yě hěn měi.",
+        "vi": "Hóa ra là vậy. Nghệ thuật và cuộc sống gắn liền với nhau, ngay cả một chiếc cốc cũng đẹp."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "对。你看，大家都到齐了，老师要讲下一个了，我们也去那边吧。",
+        "pinyin": "Duì. Nǐ kàn, dà jiā dōu dào qí le, lǎo shī yào jiǎng xià yī gè le, wǒ men yě qù nà biān ba.",
+        "vi": "Đúng. Cậu xem, mọi người đều đến đủ rồi, thầy sắp giảng món tiếp theo, mình cũng sang bên đó đi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "等一下。我想买旁边那个小图画，挂在我的房间里。",
+        "pinyin": "Děng yī xià. Wǒ xiǎng mǎi páng biān nà ge xiǎo tú huà, guà zài wǒ de fáng jiān lǐ.",
+        "vi": "Đợi chút. Mình muốn mua bức tranh nhỏ bên cạnh, treo trong phòng."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "好办法！不过房间不大，你选一个简单一点儿的吧。",
+        "pinyin": "Hǎo bàn fǎ! Bù guò fáng jiān bù dà, nǐ xuǎn yī gè jiǎn dān yī diǎnr de ba.",
+        "vi": "Cách hay đấy! Nhưng phòng không lớn, cậu chọn bức nào đơn giản một chút nhé."
+      },
+      {
+        "speaker": "minh",
+        "zh": "就买这个吧。你看这座山的形状，像我家乡的山。",
+        "pinyin": "Jiù mǎi zhè ge ba. Nǐ kàn zhè zuò shān de xíng zhuàng, xiàng wǒ jiā xiāng de shān.",
+        "vi": "Mua bức này đi. Cậu xem hình dạng ngọn núi này, giống núi quê mình."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "好，我跟你一起去买。以后你每次看到它，就会想起今天。",
+        "pinyin": "Hǎo, wǒ gēn nǐ yī qǐ qù mǎi. Yǐ hòu nǐ měi cì kàn dào tā, jiù huì xiǎng qǐ jīn tiān.",
+        "vi": "Được, mình đi mua cùng cậu. Sau này mỗi lần nhìn thấy nó, cậu sẽ nhớ đến hôm nay."
+      }
+    ],
+    "properNouns": ["四川博物院", "四川", "蜀绣"]
+  }
+}
