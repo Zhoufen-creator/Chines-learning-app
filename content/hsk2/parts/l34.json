@@ -1,0 +1,465 @@
+{
+  "lesson": {
+    "id": "h2-l34",
+    "level": 2,
+    "order": 34,
+    "title": "Ngày cuối thực tập",
+    "topic": "Tạm biệt đồng nghiệp",
+    "mapStop": "徐家汇",
+    "wordIds": [
+      "h2-0025",
+      "h2-0026",
+      "h2-0174",
+      "h2-0498",
+      "h2-0160",
+      "h2-0299",
+      "h2-0479",
+      "h2-0424",
+      "h2-0426",
+      "h2-0427",
+      "h2-0646",
+      "h2-0316",
+      "h2-0693",
+      "h2-0251",
+      "h2-0274",
+      "h2-0284",
+      "h2-0446",
+      "h2-0623",
+      "h2-0500",
+      "h2-0374",
+      "h2-0339"
+    ],
+    "dialogueId": "h2-d34",
+    "grammarNotes": [
+      "变, 变成, 改变: 变 là tự thay đổi (天气变冷了), 变成 + danh từ là biến thành (我从留学生变成了能做事的人), 改变 là làm thay đổi, có thể là động từ hoặc danh từ (生活改变了我 – cuộc sống đã thay đổi mình). 受到 + danh từ nghĩa là nhận, chịu: 受到大家很多帮助 (nhận được nhiều giúp đỡ của mọi người).",
+      "在……方面 nêu phạm vi nói tới: 在生活方面，我也改变了很多 (về mặt cuộc sống, mình cũng thay đổi nhiều). 从……角度看 nghĩa là nhìn từ góc độ nào: 从公司的角度看 (nhìn từ góc độ của công ty). 经过 + danh từ chỉ khoảng thời gian hay quá trình: 经过两个月 (trải qua hai tháng).",
+      "其中 chỉ một phần trong tổng số vừa nói: 其中我最满意的是你的行动 (trong đó tôi hài lòng nhất là hành động của bạn). 其他 là những cái còn lại: 其他的同事 (các đồng nghiệp còn lại). 一部分……，其他……: một phần là…, phần còn lại là…. 老 đứng trước động từ nghĩa là luôn luôn, thường nói về việc lặp lại: 你老是第一个来帮忙 (bạn lúc nào cũng là người đầu tiên đến giúp)."
+    ]
+  },
+  "words": [
+    {
+      "id": "h2-0025",
+      "hanzi": "变",
+      "pinyin": "biàn",
+      "tones": [4],
+      "hanViet": "biến",
+      "meaningVi": ["thay đổi", "biến"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "天气变冷了。",
+        "pinyin": "Tiān qì biàn lěng le.",
+        "vi": "Thời tiết trở lạnh rồi."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0026",
+      "hanzi": "变成",
+      "pinyin": "biàn chéng",
+      "tones": [4, 2],
+      "hanViet": "biến thành",
+      "meaningVi": ["trở thành", "biến thành"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "雪变成了水。",
+        "pinyin": "Xuě biàn chéng le shuǐ.",
+        "vi": "Tuyết đã biến thành nước."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0174",
+      "hanzi": "改变",
+      "pinyin": "gǎi biàn",
+      "tones": [3, 4],
+      "hanViet": "cải biến",
+      "meaningVi": ["thay đổi"],
+      "pos": "V/N",
+      "level": 2,
+      "example": {
+        "zh": "学汉语改变了我的生活。",
+        "pinyin": "Xué Hàn yǔ gǎi biàn le wǒ de shēng huó.",
+        "vi": "Học tiếng Trung đã thay đổi cuộc sống của mình."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0498",
+      "hanzi": "受到",
+      "pinyin": "shòu dào",
+      "tones": [4, 4],
+      "hanViet": "thụ đáo",
+      "meaningVi": ["nhận được", "chịu"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "他受到了老师的重视。",
+        "pinyin": "Tā shòu dào le lǎo shī de zhòng shì.",
+        "vi": "Anh ấy được thầy cô coi trọng."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0160",
+      "hanzi": "方面",
+      "pinyin": "fāng miàn",
+      "tones": [1, 4],
+      "hanViet": "phương diện",
+      "meaningVi": ["mặt", "phương diện"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "在学习方面，他很努力。",
+        "pinyin": "Zài xué xí fāng miàn, tā hěn nǔ lì.",
+        "vi": "Về việc học, anh ấy rất chăm chỉ."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0299",
+      "hanzi": "经过",
+      "pinyin": "jīng guò",
+      "tones": [1, 4],
+      "hanViet": "kinh quá",
+      "meaningVi": ["trải qua", "đi qua"],
+      "pos": "V/N",
+      "level": 2,
+      "example": {
+        "zh": "经过一年的练习，他说得很流利。",
+        "pinyin": "Jīng guò yī nián de liàn xí, tā shuō dé hěn liú lì.",
+        "vi": "Trải qua một năm luyện tập, anh ấy nói rất trôi chảy."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0479",
+      "hanzi": "生活",
+      "pinyin": "shēng huó",
+      "tones": [1, 2],
+      "hanViet": "sinh hoạt",
+      "meaningVi": ["cuộc sống", "sinh hoạt"],
+      "pos": "N/V",
+      "level": 2,
+      "example": {
+        "zh": "我喜欢这里的生活。",
+        "pinyin": "Wǒ xǐ huan zhè lǐ de shēng huó.",
+        "vi": "Mình thích cuộc sống ở đây."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0424",
+      "hanzi": "普通",
+      "pinyin": "pǔ tōng",
+      "tones": [3, 1],
+      "hanViet": "phổ thông",
+      "meaningVi": ["bình thường", "phổ thông"],
+      "pos": "Adj",
+      "level": 2,
+      "example": {
+        "zh": "我家是一个普通的家庭。",
+        "pinyin": "Wǒ jiā shì yī ge pǔ tōng de jiā tíng.",
+        "vi": "Nhà mình là một gia đình bình thường."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0426",
+      "hanzi": "其他",
+      "pinyin": "qí tā",
+      "tones": [2, 1],
+      "hanViet": "kỳ tha",
+      "meaningVi": ["khác", "những cái khác"],
+      "pos": "Pron",
+      "level": 2,
+      "example": {
+        "zh": "其他人都回家了。",
+        "pinyin": "Qí tā rén dōu huí jiā le.",
+        "vi": "Những người khác đều về nhà rồi."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0427",
+      "hanzi": "其中",
+      "pinyin": "qí zhōng",
+      "tones": [2, 1],
+      "hanViet": "kỳ trung",
+      "meaningVi": ["trong đó"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "我有五个朋友，其中三个是中国人。",
+        "pinyin": "Wǒ yǒu wǔ ge péng you, qí zhōng sān ge shì Zhōng guó rén.",
+        "vi": "Mình có năm người bạn, trong đó ba người là người Trung Quốc."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0646",
+      "hanzi": "一部分",
+      "pinyin": "yī bù fen",
+      "tones": [1, 4, 0],
+      "hanViet": "nhất bộ phận",
+      "meaningVi": ["một phần"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "他给了妈妈一部分钱。",
+        "pinyin": "Tā gěi le mā ma yī bù fen qián.",
+        "vi": "Anh ấy đưa cho mẹ một phần tiền."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0316",
+      "hanzi": "科",
+      "pinyin": "kē",
+      "tones": [1],
+      "hanViet": "khoa",
+      "meaningVi": ["khoa", "ngành"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "我妈妈在医院的眼科工作。",
+        "pinyin": "Wǒ mā ma zài yī yuàn de yǎn kē gōng zuò.",
+        "vi": "Mẹ mình làm việc ở khoa mắt của bệnh viện."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0693",
+      "hanzi": "院",
+      "pinyin": "yuàn",
+      "tones": [4],
+      "hanViet": "viện",
+      "meaningVi": ["viện", "học viện"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "我们的学院在北京。",
+        "pinyin": "Wǒ men de xué yuàn zài Běi jīng.",
+        "vi": "Học viện của chúng mình ở Bắc Kinh."
+      },
+      "mnemonic": "Chữ 院 thường đứng cuối tên nơi lớn như 医院, 学院.",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0251",
+      "hanzi": "级",
+      "pinyin": "jí",
+      "tones": [2],
+      "hanViet": "cấp",
+      "meaningVi": ["cấp", "lớp"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "我是三年级的学生。",
+        "pinyin": "Wǒ shì sān nián jí de xué sheng.",
+        "vi": "Mình là học sinh lớp ba."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0274",
+      "hanzi": "角度",
+      "pinyin": "jiǎo dù",
+      "tones": [3, 4],
+      "hanViet": "giác độ",
+      "meaningVi": ["góc độ"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "换一个角度看，问题就不难了。",
+        "pinyin": "Huàn yī ge jiǎo dù kàn, wèn tí jiù bù nán le.",
+        "vi": "Đổi một góc nhìn thì vấn đề không còn khó nữa."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0284",
+      "hanzi": "接受",
+      "pinyin": "jiē shòu",
+      "tones": [1, 4],
+      "hanViet": "tiếp thụ",
+      "meaningVi": ["chấp nhận", "nhận"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "我接受你的意见。",
+        "pinyin": "Wǒ jiē shòu nǐ de yì jiàn.",
+        "vi": "Mình chấp nhận ý kiến của bạn."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0446",
+      "hanzi": "求",
+      "pinyin": "qiú",
+      "tones": [2],
+      "hanViet": "cầu",
+      "meaningVi": ["xin", "nhờ"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "他来求我帮忙。",
+        "pinyin": "Tā lái qiú wǒ bāng máng.",
+        "vi": "Anh ấy đến nhờ mình giúp."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0623",
+      "hanzi": "行动",
+      "pinyin": "xíng dòng",
+      "tones": [2, 4],
+      "hanViet": "hành động",
+      "meaningVi": ["hành động", "việc làm"],
+      "pos": "V/N",
+      "level": 2,
+      "example": {
+        "zh": "想好了就马上行动。",
+        "pinyin": "Xiǎng hǎo le jiù mǎ shàng xíng dòng.",
+        "vi": "Nghĩ kỹ rồi thì hành động ngay."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0500",
+      "hanzi": "熟",
+      "pinyin": "shú",
+      "tones": [2],
+      "hanViet": "thục",
+      "meaningVi": ["quen", "thuộc"],
+      "pos": "Adj",
+      "level": 2,
+      "example": {
+        "zh": "我对这里的路很熟。",
+        "pinyin": "Wǒ duì zhè lǐ de lù hěn shú.",
+        "vi": "Mình rất thuộc đường ở đây."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0374",
+      "hanzi": "满意",
+      "pinyin": "mǎn yì",
+      "tones": [3, 4],
+      "hanViet": "mãn ý",
+      "meaningVi": ["hài lòng"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "老师对我的成绩很满意。",
+        "pinyin": "Lǎo shī duì wǒ de chéng jì hěn mǎn yì.",
+        "vi": "Thầy cô rất hài lòng với kết quả của mình."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0339",
+      "hanzi": "老",
+      "pinyin": "lǎo",
+      "tones": [3],
+      "hanViet": "lão",
+      "meaningVi": ["luôn", "cứ"],
+      "pos": "Adv",
+      "level": 2,
+      "example": {
+        "zh": "他老是忘记带书。",
+        "pinyin": "Tā lǎo shì wàng jì dài shū.",
+        "vi": "Anh ấy cứ hay quên mang sách."
+      },
+      "reviewed": false
+    }
+  ],
+  "dialogue": {
+    "id": "h2-d34",
+    "episode": 59,
+    "title": "Ngày cuối thực tập",
+    "characters": ["minh", "chen-jingli"],
+    "lines": [
+      {
+        "speaker": "chen-jingli",
+        "zh": "来，大家都坐。今天是阿明实习的最后一天，我请大家在徐家汇吃午饭。",
+        "pinyin": "Lái, dà jiā dōu zuò. Jīn tiān shì Ā Míng shí xí de zuì hòu yī tiān, wǒ qǐng dà jiā zài Xú jiā huì chī wǔ fàn.",
+        "vi": "Nào, mọi người ngồi đi. Hôm nay là ngày thực tập cuối cùng của A Minh, tôi mời mọi người ăn trưa ở 徐家汇."
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "阿明，这份给你。纸上写着你在我们公司实习了两个月。",
+        "pinyin": "Ā Míng, zhè fèn gěi nǐ. Zhǐ shàng xiě zhe nǐ zài wǒ men gōng sī shí xí le liǎng ge yuè.",
+        "vi": "A Minh, phần này cho bạn. Trên giấy ghi bạn đã thực tập hai tháng ở công ty chúng tôi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "谢谢陈经理！我会好好留着。",
+        "pinyin": "Xiè xie Chén jīng lǐ! Wǒ huì hǎo hǎo liú zhe.",
+        "vi": "Cảm ơn quản lý Trần! Cháu sẽ giữ cẩn thận."
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "经过两个月，你变了很多。你自己觉得呢？",
+        "pinyin": "Jīng guò liǎng ge yuè, nǐ biàn le hěn duō. Nǐ zì jǐ jué de ne?",
+        "vi": "Trải qua hai tháng, bạn đã thay đổi nhiều. Bản thân bạn thấy sao?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "是的。我从一个普通的留学生，变成了一个能做事的人。",
+        "pinyin": "Shì de. Wǒ cóng yī ge pǔ tōng de liú xué sheng, biàn chéng le yī ge néng zuò shì de rén.",
+        "vi": "Vâng ạ. Cháu từ một du học sinh bình thường đã trở thành một người làm được việc."
+      },
+      {
+        "speaker": "minh",
+        "zh": "在生活方面，我也改变了很多。以前我什么都不熟，现在上海的路我都很熟。",
+        "pinyin": "Zài shēng huó fāng miàn, wǒ yě gǎi biàn le hěn duō. Yǐ qián wǒ shén me dōu bù shú, xiàn zài Shàng hǎi de lù wǒ dōu hěn shú.",
+        "vi": "Về mặt cuộc sống, cháu cũng thay đổi nhiều. Trước đây cháu không quen gì cả, giờ đường ở Thượng Hải cháu đều rất thuộc."
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "在工作方面，你接受了很多新方法，也不怕问问题。其中我最满意的是你的行动：别人有事，你老是第一个来帮忙。",
+        "pinyin": "Zài gōng zuò fāng miàn, nǐ jiē shòu le hěn duō xīn fāng fǎ, yě bù pà wèn wen tí. Qí zhōng wǒ zuì mǎn yì de shì nǐ de xíng dòng: bié rén yǒu shì, nǐ lǎo shì dì yī ge lái bāng máng.",
+        "vi": "Về công việc, bạn đã tiếp nhận nhiều phương pháp mới và cũng không ngại hỏi. Trong đó tôi hài lòng nhất là hành động của bạn: người khác có việc, bạn luôn là người đầu tiên đến giúp."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我受到了大家很多帮助，一部分是同事，其他的是朋友。",
+        "pinyin": "Wǒ shòu dào le dà jiā hěn duō bāng zhù, yī bù fen shì tóng shì, qí tā de shì péng you.",
+        "vi": "Cháu nhận được nhiều giúp đỡ của mọi người, một phần là đồng nghiệp, còn lại là bạn bè."
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "从公司的角度看，我们很满意。但是我也有一个想法：你以后可以成为很好的经理。",
+        "pinyin": "Cóng gōng sī de jiǎo dù kàn, wǒ men hěn mǎn yì. Dàn shì wǒ yě yǒu yī ge xiǎng fa: nǐ yǐ hòu kě yǐ chéng wéi hěn hǎo de jīng lǐ.",
+        "vi": "Nhìn từ góc độ của công ty, chúng tôi rất hài lòng. Nhưng tôi cũng có một ý nghĩ: sau này bạn có thể trở thành một quản lý rất giỏi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "没有没有，我还要学很多。谢谢大家这两个月照顾我。",
+        "pinyin": "Méi yǒu méi yǒu, wǒ hái yào xué hěn duō. Xiè xie dà jiā zhè liǎng ge yuè zhào gu wǒ.",
+        "vi": "Đâu có ạ, cháu còn phải học nhiều. Cảm ơn mọi người đã chăm sóc cháu hai tháng qua."
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "你到了成都，要常常给我们打电话，或者发短信，说说你的生活。",
+        "pinyin": "Nǐ dào le Chéng dū, yào cháng cháng gěi wǒ men dǎ diàn huà, huò zhě fā duǎn xìn, shuō shuo nǐ de shēng huó.",
+        "vi": "Khi bạn đến Thành Đô, hãy thường gọi điện hoặc nhắn tin cho chúng tôi, kể về cuộc sống của bạn."
+      },
+      {
+        "speaker": "minh",
+        "zh": "一定！我们说好了，谁也不要忘记谁。",
+        "pinyin": "Yī dìng! Wǒ men shuō hǎo le, shuí yě bù yào wàng jì shuí.",
+        "vi": "Nhất định ạ! Chúng ta nói rồi nhé, ai cũng đừng quên ai."
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "好，来，干杯！一路顺风。",
+        "pinyin": "Hǎo, lái, gān bēi! Yī lù shùn fēng.",
+        "vi": "Được, nào, cạn ly! Thuận buồm xuôi gió nhé."
+      }
+    ],
+    "properNouns": ["徐家汇", "成都", "上海"]
+  }
+}

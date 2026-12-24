@@ -1,0 +1,436 @@
+{
+  "lesson": {
+    "id": "h2-l33",
+    "level": 2,
+    "order": 33,
+    "title": "Gọi điện báo tin",
+    "topic": "Gọi điện và nối chuyện",
+    "mapStop": "鲁迅公园",
+    "wordIds": [
+      "h2-0574",
+      "h2-0277",
+      "h2-0062",
+      "h2-0063",
+      "h2-0117",
+      "h2-0031",
+      "h2-0153",
+      "h2-0033",
+      "h2-0321",
+      "h2-0247",
+      "h2-0248",
+      "h2-0510",
+      "h2-0546",
+      "h2-0548",
+      "h2-0387",
+      "h2-0688",
+      "h2-0187",
+      "h2-0699",
+      "h2-0700"
+    ],
+    "dialogueId": "h2-d33",
+    "grammarNotes": [
+      "Cặp liên từ: 不但……，而且…… (không những… mà còn…): 你不但汉语越来越好，而且做事也更认真了. 虽然……，可是/不过…… (tuy… nhưng…): 虽然我有一点怕，可是我想去试试 (tuy mình hơi sợ, nhưng mình muốn thử). 或者 và 或 nối hai lựa chọn trong câu trần thuật: 饺子或者包子 (bánh chẻo hoặc bánh bao), còn câu hỏi lựa chọn dùng 还是.",
+      "越来越 + tính từ nghĩa là ngày càng: 汉语越来越好. 越……越…… nghĩa là càng… càng…: 越学越好，越走越远 (càng học càng giỏi, càng đi càng xa). 又……又…… nối hai tính chất hoặc hai việc cùng lúc: 又要做饭，又要开店 (vừa phải nấu ăn, vừa phải mở tiệm). 更 là phó từ nghĩa là hơn, càng: 更认真.",
+      "……的话 đứng cuối vế đầu, nghĩa là nếu như: 有问题的话，我可以给您打电话吗 (nếu có vấn đề, mình có thể gọi điện cho thầy không). 叫作 và 称……为 đều nghĩa là gọi là: 这样的学生叫作好学生 (những học sinh như vậy được gọi là học sinh giỏi). 成 sau động từ chỉ kết quả trở thành: 你已经成了一个真正的留学生. 同时 là liên từ nghĩa là đồng thời; 同样 nghĩa là giống như vậy: 到了成都，我同样关心你."
+    ]
+  },
+  "words": [
+    {
+      "id": "h2-0574",
+      "hanzi": "喂",
+      "pinyin": "wèi",
+      "tones": [4],
+      "hanViet": "",
+      "meaningVi": ["alô", "này"],
+      "pos": "Intj",
+      "level": 2,
+      "example": {
+        "zh": "喂，请问李老师在吗？",
+        "pinyin": "Wèi, qǐng wèn Lǐ lǎo shī zài ma?",
+        "vi": "Alô, xin hỏi thầy Lý có ở đó không?"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0277",
+      "hanzi": "叫作",
+      "pinyin": "jiào zuò",
+      "tones": [4, 4],
+      "hanViet": "khiếu tác",
+      "meaningVi": ["gọi là", "được gọi là"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "这条路叫作北京路。",
+        "pinyin": "Zhè tiáo lù jiào zuò Běi jīng lù.",
+        "vi": "Con đường này gọi là đường Bắc Kinh."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0062",
+      "hanzi": "称",
+      "pinyin": "chēng",
+      "tones": [1],
+      "hanViet": "xưng",
+      "meaningVi": ["gọi", "xưng là"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "同学们都称他为班长。",
+        "pinyin": "Tóng xué men dōu chēng tā wèi bān zhǎng.",
+        "vi": "Các bạn đều gọi cậu ấy là lớp trưởng."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0063",
+      "hanzi": "成",
+      "pinyin": "chéng",
+      "tones": [2],
+      "hanViet": "thành",
+      "meaningVi": ["thành", "trở thành"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "他已经成了一名老师。",
+        "pinyin": "Tā yǐ jīng chéng le yī míng lǎo shī.",
+        "vi": "Anh ấy đã trở thành một giáo viên."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0117",
+      "hanzi": "的话",
+      "pinyin": "de huà",
+      "tones": [0, 4],
+      "hanViet": "đích thoại",
+      "meaningVi": ["nếu như", "nếu"],
+      "pos": "Aux",
+      "level": 2,
+      "example": {
+        "zh": "明天下雨的话，我们就不去了。",
+        "pinyin": "Míng tiān xià yǔ de huà, wǒ men jiù bù qù le.",
+        "vi": "Nếu ngày mai mưa thì chúng mình không đi nữa."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0031",
+      "hanzi": "不但",
+      "pinyin": "bù dàn",
+      "tones": [4, 4],
+      "hanViet": "bất đãn",
+      "meaningVi": ["không những"],
+      "pos": "Conj",
+      "level": 2,
+      "example": {
+        "zh": "他不但会说汉语，而且会写汉字。",
+        "pinyin": "Tā bù dàn huì shuō Hàn yǔ, ér qiě huì xiě Hàn zì.",
+        "vi": "Anh ấy không những biết nói tiếng Trung mà còn biết viết chữ Hán."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0153",
+      "hanzi": "而且",
+      "pinyin": "ér qiě",
+      "tones": [2, 3],
+      "hanViet": "nhi thả",
+      "meaningVi": ["mà còn", "hơn nữa"],
+      "pos": "Conj",
+      "level": 2,
+      "example": {
+        "zh": "这个菜好吃，而且很便宜。",
+        "pinyin": "Zhè ge cài hǎo chī, ér qiě hěn pián yi.",
+        "vi": "Món này ngon, mà còn rất rẻ."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0033",
+      "hanzi": "不过",
+      "pinyin": "bù guò",
+      "tones": [4, 4],
+      "hanViet": "bất quá",
+      "meaningVi": ["nhưng", "có điều"],
+      "pos": "Conj",
+      "level": 2,
+      "example": {
+        "zh": "我想去，不过今天太累了。",
+        "pinyin": "Wǒ xiǎng qù, bù guò jīn tiān tài lèi le.",
+        "vi": "Mình muốn đi, có điều hôm nay mệt quá."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0321",
+      "hanzi": "可是",
+      "pinyin": "kě shì",
+      "tones": [3, 4],
+      "hanViet": "khả thị",
+      "meaningVi": ["nhưng", "song"],
+      "pos": "Conj",
+      "level": 2,
+      "example": {
+        "zh": "我很想去，可是没有时间。",
+        "pinyin": "Wǒ hěn xiǎng qù, kě shì méi yǒu shí jiān.",
+        "vi": "Mình rất muốn đi, nhưng không có thời gian."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0247",
+      "hanzi": "或",
+      "pinyin": "huò",
+      "tones": [4],
+      "hanViet": "hoặc",
+      "meaningVi": ["hoặc"],
+      "pos": "Conj",
+      "level": 2,
+      "example": {
+        "zh": "我想去北京或上海。",
+        "pinyin": "Wǒ xiǎng qù Běi jīng huò Shàng hǎi.",
+        "vi": "Mình muốn đi Bắc Kinh hoặc Thượng Hải."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0248",
+      "hanzi": "或者",
+      "pinyin": "huò zhě",
+      "tones": [4, 3],
+      "hanViet": "hoặc giả",
+      "meaningVi": ["hoặc", "hay là"],
+      "pos": "Conj",
+      "level": 2,
+      "example": {
+        "zh": "你可以坐地铁或者打车去。",
+        "pinyin": "Nǐ kě yǐ zuò dì tiě huò zhě dǎ chē qù.",
+        "vi": "Bạn có thể đi tàu điện ngầm hoặc bắt taxi."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0510",
+      "hanzi": "虽然",
+      "pinyin": "suī rán",
+      "tones": [1, 2],
+      "hanViet": "tuy nhiên",
+      "meaningVi": ["tuy", "mặc dù"],
+      "pos": "Conj",
+      "level": 2,
+      "example": {
+        "zh": "虽然今天很冷，但是我想出去玩儿。",
+        "pinyin": "Suī rán jīn tiān hěn lěng, dàn shì wǒ xiǎng chū qù wánr.",
+        "vi": "Tuy hôm nay rất lạnh, nhưng mình muốn ra ngoài chơi."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0546",
+      "hanzi": "同时",
+      "pinyin": "tóng shí",
+      "tones": [2, 2],
+      "hanViet": "đồng thời",
+      "meaningVi": ["đồng thời", "cùng lúc"],
+      "pos": "Conj/N",
+      "level": 2,
+      "example": {
+        "zh": "他听音乐，同时在写作业。",
+        "pinyin": "Tā tīng yīn yuè, tóng shí zài xiě zuò yè.",
+        "vi": "Anh ấy nghe nhạc, đồng thời làm bài tập."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0548",
+      "hanzi": "同样",
+      "pinyin": "tóng yàng",
+      "tones": [2, 4],
+      "hanViet": "đồng dạng",
+      "meaningVi": ["giống nhau", "tương tự"],
+      "pos": "Adj/Conj",
+      "level": 2,
+      "example": {
+        "zh": "我们同样喜欢唱歌。",
+        "pinyin": "Wǒ men tóng yàng xǐ huan chàng gē.",
+        "vi": "Chúng mình đều thích hát như nhau."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0387",
+      "hanzi": "那",
+      "pinyin": "nà",
+      "tones": [4],
+      "hanViet": "na",
+      "meaningVi": ["vậy thì", "thế thì"],
+      "pos": "Conj",
+      "level": 2,
+      "example": {
+        "zh": "你不想去的话，那我一个人去。",
+        "pinyin": "Nǐ bù xiǎng qù de huà, nà wǒ yī ge rén qù.",
+        "vi": "Nếu bạn không muốn đi thì mình đi một mình."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0688",
+      "hanzi": "又",
+      "pinyin": "yòu",
+      "tones": [4],
+      "hanViet": "hựu",
+      "meaningVi": ["lại", "vừa… vừa…"],
+      "pos": "Adv",
+      "level": 2,
+      "example": {
+        "zh": "这个房间又大又干净。",
+        "pinyin": "Zhè ge fáng jiān yòu dà yòu gān jìng.",
+        "vi": "Căn phòng này vừa rộng vừa sạch."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0187",
+      "hanzi": "更",
+      "pinyin": "gèng",
+      "tones": [4],
+      "hanViet": "cánh",
+      "meaningVi": ["hơn", "càng"],
+      "pos": "Adv",
+      "level": 2,
+      "example": {
+        "zh": "今天比昨天更冷。",
+        "pinyin": "Jīn tiān bǐ zuó tiān gèng lěng.",
+        "vi": "Hôm nay lạnh hơn hôm qua."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0699",
+      "hanzi": "越",
+      "pinyin": "yuè",
+      "tones": [4],
+      "hanViet": "việt",
+      "meaningVi": ["càng"],
+      "pos": "Adv",
+      "level": 2,
+      "example": {
+        "zh": "雨越下越大。",
+        "pinyin": "Yǔ yuè xià yuè dà.",
+        "vi": "Mưa càng lúc càng lớn."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0700",
+      "hanzi": "越来越",
+      "pinyin": "yuè lái yuè",
+      "tones": [4, 2, 4],
+      "hanViet": "việt lai việt",
+      "meaningVi": ["ngày càng"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "天气越来越热了。",
+        "pinyin": "Tiān qì yuè lái yuè rè le.",
+        "vi": "Thời tiết ngày càng nóng."
+      },
+      "reviewed": false
+    }
+  ],
+  "dialogue": {
+    "id": "h2-d33",
+    "episode": 58,
+    "title": "Gọi điện báo tin",
+    "characters": ["minh", "li-laoshi", "zhang-ayi"],
+    "lines": [
+      {
+        "speaker": "minh",
+        "zh": "今天鲁迅公园的人真多。我想先给李老师打个电话，再给张阿姨打。",
+        "pinyin": "Jīn tiān Lǔ xùn gōng yuán de rén zhēn duō. Wǒ xiǎng xiān gěi Lǐ lǎo shī dǎ ge diàn huà, zài gěi Zhāng ā yí dǎ.",
+        "vi": "Hôm nay công viên 鲁迅公园 đông người thật. Mình muốn gọi điện cho thầy Lý trước, rồi gọi dì Trương."
+      },
+      {
+        "speaker": "minh",
+        "zh": "喂，李老师，您好！我是阿明，您收到我的信了吗？",
+        "pinyin": "Wèi, Lǐ lǎo shī, nín hǎo! Wǒ shì Ā Míng, nín shōu dào wǒ de xìn le ma?",
+        "vi": "Alô, thầy Lý, em chào thầy! Em là A Minh, thầy nhận được thư của em chưa ạ?"
+      },
+      {
+        "speaker": "li-laoshi",
+        "zh": "收到了，阿明！你要去成都，我很高兴。",
+        "pinyin": "Shōu dào le, Ā Míng! Nǐ yào qù Chéng dū, wǒ hěn gāo xìng.",
+        "vi": "Nhận được rồi, A Minh! Em sắp đi Thành Đô, thầy rất vui."
+      },
+      {
+        "speaker": "minh",
+        "zh": "虽然我有一点怕，可是我想去试试。",
+        "pinyin": "Suī rán wǒ yǒu yī diǎn pà, kě shì wǒ xiǎng qù shì shi.",
+        "vi": "Tuy em hơi sợ, nhưng em muốn đi thử."
+      },
+      {
+        "speaker": "li-laoshi",
+        "zh": "你不但汉语越来越好，而且做事也更认真了。你已经成了一个真正的留学生。",
+        "pinyin": "Nǐ bù dàn Hàn yǔ yuè lái yuè hǎo, ér qiě zuò shì yě gèng rèn zhēn le. Nǐ yǐ jīng chéng le yī ge zhēn zhèng de liú xué sheng.",
+        "vi": "Em không những tiếng Trung ngày càng tốt, mà làm việc cũng nghiêm túc hơn. Em đã trở thành một du học sinh thật sự rồi."
+      },
+      {
+        "speaker": "li-laoshi",
+        "zh": "像你这样努力的学生，大家都叫作好学生。到了成都，你要好好学习，同时也要照顾好自己。",
+        "pinyin": "Xiàng nǐ zhè yàng nǔ lì de xué sheng, dà jiā dōu jiào zuò hǎo xué sheng. Dào le Chéng dū, nǐ yào hǎo hǎo xué xí, tóng shí yě yào zhào gu hǎo zì jǐ.",
+        "vi": "Những học sinh chăm chỉ như em, mọi người đều gọi là học sinh giỏi. Đến Thành Đô, em phải học thật tốt, đồng thời cũng phải chăm sóc bản thân."
+      },
+      {
+        "speaker": "minh",
+        "zh": "谢谢老师！有问题的话，我可以给您打电话吗？",
+        "pinyin": "Xiè xie lǎo shī! Yǒu wèn tí de huà, wǒ kě yǐ gěi nín dǎ diàn huà ma?",
+        "vi": "Cảm ơn thầy! Nếu có vấn đề, em có thể gọi điện cho thầy không ạ?"
+      },
+      {
+        "speaker": "li-laoshi",
+        "zh": "可以，你想打电话或者发短信都行。",
+        "pinyin": "Kě yǐ, nǐ xiǎng dǎ diàn huà huò zhě fā duǎn xìn dōu xíng.",
+        "vi": "Được chứ, em muốn gọi điện hay nhắn tin đều được."
+      },
+      {
+        "speaker": "minh",
+        "zh": "喂，张阿姨！我是阿明。我要去成都了。",
+        "pinyin": "Wèi, Zhāng ā yí! Wǒ shì Ā Míng. Wǒ yào qù Chéng dū le.",
+        "vi": "Alô, dì Trương! Cháu là A Minh. Cháu sắp đi Thành Đô rồi."
+      },
+      {
+        "speaker": "zhang-ayi",
+        "zh": "啊？去成都？我为你高兴，不过心里有一点难过。",
+        "pinyin": "A? Qù Chéng dū? Wǒ wèi nǐ gāo xìng, bù guò xīn lǐ yǒu yī diǎn nán guò.",
+        "vi": "Hả? Đi Thành Đô sao? Dì mừng cho cháu, có điều trong lòng hơi buồn."
+      },
+      {
+        "speaker": "zhang-ayi",
+        "zh": "你在北京的时候，我关心你；到了成都，我同样关心你。你想吃饺子或者包子？我做好了，就送到成都去。",
+        "pinyin": "Nǐ zài Běi jīng de shí hou, wǒ guān xīn nǐ; dào le Chéng dū, wǒ tóng yàng guān xīn nǐ. Nǐ xiǎng chī jiǎo zi huò zhě bāo zi? Wǒ zuò hǎo le, jiù sòng dào Chéng dū qù.",
+        "vi": "Lúc cháu ở Bắc Kinh dì quan tâm cháu, đến Thành Đô dì cũng quan tâm cháu như vậy. Cháu muốn ăn bánh chẻo hay bánh bao? Dì làm xong sẽ gửi đến Thành Đô."
+      },
+      {
+        "speaker": "minh",
+        "zh": "谢谢您！您又要做饭，又要开店，太忙了。",
+        "pinyin": "Xiè xie nín! Nín yòu yào zuò fàn, yòu yào kāi diàn, tài máng le.",
+        "vi": "Cảm ơn dì! Dì vừa phải nấu ăn vừa phải mở tiệm, bận quá."
+      },
+      {
+        "speaker": "zhang-ayi",
+        "zh": "不忙。你越学越好，越走越远，那我就越高兴。",
+        "pinyin": "Bù máng. Nǐ yuè xué yuè hǎo, yuè zǒu yuè yuǎn, nà wǒ jiù yuè gāo xìng.",
+        "vi": "Không bận đâu. Cháu càng học càng giỏi, càng đi càng xa thì dì càng vui."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好，我一定常常给您打电话！",
+        "pinyin": "Hǎo, wǒ yī dìng cháng cháng gěi nín dǎ diàn huà!",
+        "vi": "Vâng, cháu nhất định sẽ thường gọi điện cho dì!"
+      }
+    ],
+    "properNouns": ["鲁迅公园", "成都", "北京"]
+  }
+}

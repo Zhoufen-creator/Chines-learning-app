@@ -1,0 +1,449 @@
+{
+  "lesson": {
+    "id": "h2-l35",
+    "level": 2,
+    "order": 35,
+    "title": "Bữa tiệc chia tay",
+    "topic": "Kỷ niệm và bạn bè",
+    "mapStop": "上海博物馆",
+    "wordIds": [
+      "h2-0218",
+      "h2-0219",
+      "h2-0238",
+      "h2-0341",
+      "h2-0736",
+      "h2-0437",
+      "h2-0438",
+      "h2-0474",
+      "h2-0245",
+      "h2-0515",
+      "h2-0516",
+      "h2-0685",
+      "h2-0751",
+      "h2-0035",
+      "h2-0046",
+      "h2-0056",
+      "h2-0057",
+      "h2-0111",
+      "h2-0488"
+    ],
+    "dialogueId": "h2-d35",
+    "grammarNotes": [
+      "Nhóm từ chỉ lứa tuổi: 少年 (thiếu niên), 青少年 (thanh thiếu niên), 青年 (thanh niên), 中年 (trung niên), 老年 (lão niên). Thường thêm 人 phía sau để chỉ người: 老年人, 中年人, 青年人. Ví dụ trong bài: 有老年人，有中年人，也有青年和少年. 好人, 坏人 là người tốt, người xấu; 好事 là việc tốt: 做了不少好事.",
+      "它 (nó) chỉ đồ vật hoặc con vật, 它们 là số nhiều: 它们以前都是人们常用的东西 (chúng trước đây đều là đồ người ta hay dùng). 自己 nghĩa là tự mình, bản thân, đứng sau chủ ngữ hoặc sau 你 / 我: 我们自己来 (chúng mình tự làm). 不要 + động từ là đừng làm gì: 你不要忙 (bạn đừng bận rộn).",
+      "才 đứng trước số lượng thời gian để nhấn mạnh còn ít hoặc muộn: 我才来了两个月 (mình mới đến có hai tháng). 有人 nghĩa là có người, không chỉ rõ ai: 有人说坏人也不少. 倒 (dào) là rót: 我给大家倒茶. 常见, 常用 ghép 常 với động từ: thường thấy, thường dùng. 实在 (shí zai) là tính từ nghĩa là thật thà, khác với phó từ 实在 (shí zài) là thật sự: 你这个人很实在."
+    ]
+  },
+  "words": [
+    {
+      "id": "h2-0218",
+      "hanzi": "好人",
+      "pinyin": "hǎo rén",
+      "tones": [3, 2],
+      "hanViet": "hảo nhân",
+      "meaningVi": ["người tốt"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "他是一个好人。",
+        "pinyin": "Tā shì yī ge hǎo rén.",
+        "vi": "Anh ấy là một người tốt."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0219",
+      "hanzi": "好事",
+      "pinyin": "hǎo shì",
+      "tones": [3, 4],
+      "hanViet": "hảo sự",
+      "meaningVi": ["việc tốt", "chuyện tốt"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "他做了很多好事。",
+        "pinyin": "Tā zuò le hěn duō hǎo shì.",
+        "vi": "Anh ấy đã làm rất nhiều việc tốt."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0238",
+      "hanzi": "坏人",
+      "pinyin": "huài rén",
+      "tones": [4, 2],
+      "hanViet": "hoại nhân",
+      "meaningVi": ["người xấu", "kẻ xấu"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "路上有坏人，你要小心。",
+        "pinyin": "Lù shang yǒu huài rén, nǐ yào xiǎo xīn.",
+        "vi": "Trên đường có kẻ xấu, bạn phải cẩn thận."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0341",
+      "hanzi": "老年",
+      "pinyin": "lǎo nián",
+      "tones": [3, 2],
+      "hanViet": "lão niên",
+      "meaningVi": ["tuổi già", "người lớn tuổi"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "老年人坐车可以不买票。",
+        "pinyin": "Lǎo nián rén zuò chē kě yǐ bù mǎi piào.",
+        "vi": "Người lớn tuổi đi xe có thể không mua vé."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0736",
+      "hanzi": "中年",
+      "pinyin": "zhōng nián",
+      "tones": [1, 2],
+      "hanViet": "trung niên",
+      "meaningVi": ["trung niên"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "他爸爸是一个中年人。",
+        "pinyin": "Tā bà ba shì yī ge zhōng nián rén.",
+        "vi": "Bố anh ấy là một người trung niên."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0437",
+      "hanzi": "青年",
+      "pinyin": "qīng nián",
+      "tones": [1, 2],
+      "hanViet": "thanh niên",
+      "meaningVi": ["thanh niên"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "这些青年都是大学生。",
+        "pinyin": "Zhè xiē qīng nián dōu shì dà xué sheng.",
+        "vi": "Những thanh niên này đều là sinh viên đại học."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0438",
+      "hanzi": "青少年",
+      "pinyin": "qīng shào nián",
+      "tones": [1, 4, 2],
+      "hanViet": "thanh thiếu niên",
+      "meaningVi": ["thanh thiếu niên"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "青少年要多运动。",
+        "pinyin": "Qīng shào nián yào duō yùn dòng.",
+        "vi": "Thanh thiếu niên nên vận động nhiều."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0474",
+      "hanzi": "少年",
+      "pinyin": "shào nián",
+      "tones": [4, 2],
+      "hanViet": "thiếu niên",
+      "meaningVi": ["thiếu niên", "tuổi thiếu niên"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "他少年的时候住在北京。",
+        "pinyin": "Tā shào nián de shí hou zhù zài Běi jīng.",
+        "vi": "Hồi thiếu niên anh ấy sống ở Bắc Kinh."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0245",
+      "hanzi": "会",
+      "pinyin": "huì",
+      "tones": [4],
+      "hanViet": "hội",
+      "meaningVi": ["cuộc họp", "buổi họp mặt"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "今天下午有一个会。",
+        "pinyin": "Jīn tiān xià wǔ yǒu yī ge huì.",
+        "vi": "Chiều nay có một cuộc họp."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0515",
+      "hanzi": "它",
+      "pinyin": "tā",
+      "tones": [1],
+      "hanViet": "tha",
+      "meaningVi": ["nó (đồ vật, con vật)"],
+      "pos": "Pron",
+      "level": 2,
+      "example": {
+        "zh": "我家有一条狗，我很喜欢它。",
+        "pinyin": "Wǒ jiā yǒu yī tiáo gǒu, wǒ hěn xǐ huan tā.",
+        "vi": "Nhà mình có một con chó, mình rất thích nó."
+      },
+      "emoji": "🐶",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0516",
+      "hanzi": "它们",
+      "pinyin": "tā men",
+      "tones": [1, 0],
+      "hanViet": "tha môn",
+      "meaningVi": ["chúng", "chúng nó"],
+      "pos": "Pron",
+      "level": 2,
+      "example": {
+        "zh": "这些鸟很小，它们在树上唱歌。",
+        "pinyin": "Zhè xiē niǎo hěn xiǎo, tā men zài shù shàng chàng gē.",
+        "vi": "Những con chim này rất nhỏ, chúng hót trên cây."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0685",
+      "hanzi": "有人",
+      "pinyin": "yǒu rén",
+      "tones": [3, 2],
+      "hanViet": "hữu nhân",
+      "meaningVi": ["có người"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "有人在门口等你。",
+        "pinyin": "Yǒu rén zài mén kǒu děng nǐ.",
+        "vi": "Có người đang đợi bạn ở cửa."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0751",
+      "hanzi": "自己",
+      "pinyin": "zì jǐ",
+      "tones": [4, 3],
+      "hanViet": "tự kỷ",
+      "meaningVi": ["tự mình", "bản thân"],
+      "pos": "Pron",
+      "level": 2,
+      "example": {
+        "zh": "我自己做饭。",
+        "pinyin": "Wǒ zì jǐ zuò fàn.",
+        "vi": "Mình tự nấu cơm."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0035",
+      "hanzi": "不要",
+      "pinyin": "bù yào",
+      "tones": [4, 4],
+      "hanViet": "bất yếu",
+      "meaningVi": ["đừng", "không cần"],
+      "pos": "Adv",
+      "level": 2,
+      "example": {
+        "zh": "不要在教室里大声说话。",
+        "pinyin": "Bù yào zài jiào shì lǐ dà shēng shuō huà.",
+        "vi": "Đừng nói to trong lớp học."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0046",
+      "hanzi": "才",
+      "pinyin": "cái",
+      "tones": [2],
+      "hanViet": "tài",
+      "meaningVi": ["mới", "chỉ mới"],
+      "pos": "Adv",
+      "level": 2,
+      "example": {
+        "zh": "他八点才起床。",
+        "pinyin": "Tā bā diǎn cái qǐ chuáng.",
+        "vi": "Tám giờ anh ấy mới dậy."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0056",
+      "hanzi": "常见",
+      "pinyin": "cháng jiàn",
+      "tones": [2, 4],
+      "hanViet": "thường kiến",
+      "meaningVi": ["thường thấy", "phổ biến"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "这是一个很常见的名字。",
+        "pinyin": "Zhè shì yī ge hěn cháng jiàn de míng zì.",
+        "vi": "Đây là một cái tên rất phổ biến."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0057",
+      "hanzi": "常用",
+      "pinyin": "cháng yòng",
+      "tones": [2, 4],
+      "hanViet": "thường dụng",
+      "meaningVi": ["thường dùng"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "这个词很常用。",
+        "pinyin": "Zhè ge cí hěn cháng yòng.",
+        "vi": "Từ này rất hay dùng."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0111",
+      "hanzi": "倒",
+      "pinyin": "dào",
+      "tones": [4],
+      "hanViet": "đảo",
+      "meaningVi": ["rót", "đổ"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "请给我倒一杯水。",
+        "pinyin": "Qǐng gěi wǒ dǎo yī bēi shuǐ.",
+        "vi": "Làm ơn rót cho mình một cốc nước."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0488",
+      "hanzi": "实在",
+      "pinyin": "shí zai",
+      "tones": [2, 0],
+      "hanViet": "thực tại",
+      "meaningVi": ["thật thà", "chân thật"],
+      "pos": "Adj",
+      "level": 2,
+      "example": {
+        "zh": "他说话很实在。",
+        "pinyin": "Tā shuō huà hěn shí zài.",
+        "vi": "Anh ấy nói chuyện rất thật thà."
+      },
+      "reviewed": false
+    }
+  ],
+  "dialogue": {
+    "id": "h2-d35",
+    "episode": 60,
+    "title": "Bữa tiệc chia tay",
+    "characters": ["minh", "xiaolin"],
+    "lines": [
+      {
+        "speaker": "xiaolin",
+        "zh": "阿明，上海博物馆里的人真多。你看，有老年人，有中年人，也有青年和少年。",
+        "pinyin": "Ā Míng, Shàng hǎi bó wù guǎn lǐ de rén zhēn duō. Nǐ kàn, yǒu lǎo nián rén, yǒu zhōng nián rén, yě yǒu qīng nián hé shào nián.",
+        "vi": "A Minh, trong 上海博物馆 đông người thật. Bạn xem, có người lớn tuổi, có người trung niên, cũng có thanh niên và thiếu niên."
+      },
+      {
+        "speaker": "minh",
+        "zh": "是啊。你看这个杯子，它是几百年以前的。",
+        "pinyin": "Shì a. Nǐ kàn zhè ge bēi zi, tā shì jǐ bǎi nián yǐ qián de.",
+        "vi": "Đúng vậy. Bạn xem cái cốc này, nó có từ mấy trăm năm trước."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "它们以前都是人们常用的东西，现在在这里让大家看。",
+        "pinyin": "Tā men yǐ qián dōu shì rén men cháng yòng de dōng xi, xiàn zài zài zhè lǐ ràng dà jiā kàn.",
+        "vi": "Chúng trước đây đều là đồ người ta hay dùng, bây giờ để ở đây cho mọi người xem."
+      },
+      {
+        "speaker": "minh",
+        "zh": "真有意思！下次来上海，我还要来看。",
+        "pinyin": "Zhēn yǒu yì si! Xià cì lái Shàng hǎi, wǒ hái yào lái kàn.",
+        "vi": "Thú vị quá! Lần sau đến Thượng Hải, mình vẫn muốn đến xem."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "好，现在去饭馆吧。同学们已经在等我们了，晚上的会，大家都在。",
+        "pinyin": "Hǎo, xiàn zài qù fàn guǎn ba. Tóng xué men yǐ jīng zài děng wǒ men le, wǎn shàng de huì, dà jiā dōu zài.",
+        "vi": "Được, giờ đi đến quán ăn thôi. Các bạn đã đợi chúng mình rồi, buổi họp mặt buổi tối mọi người đều có mặt."
+      },
+      {
+        "speaker": "minh",
+        "zh": "大家好！谢谢你们来。我给大家倒茶吧。",
+        "pinyin": "Dà jiā hǎo! Xiè xie nǐ men lái. Wǒ gěi dà jiā dǎo chá ba.",
+        "vi": "Chào mọi người! Cảm ơn các bạn đã đến. Mình rót trà cho mọi người nhé."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "你不要忙，这几天你是客人，我们自己来。",
+        "pinyin": "Nǐ bù yào máng, zhè jǐ tiān nǐ shì kè rén, wǒ men zì jǐ lái.",
+        "vi": "Bạn đừng bận rộn, hôm nay bạn là khách, chúng mình tự làm."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我才来了两个月，就要离开了。",
+        "pinyin": "Wǒ cái lái le liǎng ge yuè, jiù yào lí kāi le.",
+        "vi": "Mình mới đến có hai tháng mà sắp phải đi rồi."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "你这个人很实在，所以大家都喜欢你。",
+        "pinyin": "Nǐ zhè ge rén hěn shí zài, suǒ yǐ dà jiā dōu xǐ huan nǐ.",
+        "vi": "Bạn là người rất thật thà, nên ai cũng quý bạn."
+      },
+      {
+        "speaker": "minh",
+        "zh": "在上海，我认识的都是好人，也做了不少好事。",
+        "pinyin": "Zài Shàng hǎi, wǒ rèn shi de dōu shì hǎo rén, yě zuò le bù shǎo hǎo shì.",
+        "vi": "Ở Thượng Hải, những người mình quen đều là người tốt, cũng làm được không ít việc tốt."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "有人说坏人也不少，可是你一个也没碰到，真好。",
+        "pinyin": "Yǒu rén shuō huài rén yě bù shǎo, kě shì nǐ yī ge yě méi pèng dào, zhēn hǎo.",
+        "vi": "Có người nói người xấu cũng không ít, nhưng bạn một người cũng không gặp, thật tốt."
+      },
+      {
+        "speaker": "minh",
+        "zh": "还有你。我找不到路的时候，是你来接我。",
+        "pinyin": "Hái yǒu nǐ. Wǒ zhǎo bù dào lù de shí hou, shì nǐ lái jiē wǒ.",
+        "vi": "Còn có bạn nữa. Lúc mình không tìm ra đường, là bạn đến đón mình."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "好了，我有东西给你。这是一本我自己做的书，里面都是我们的照片。",
+        "pinyin": "Hǎo le, wǒ yǒu dōng xi gěi nǐ. Zhè shì yī běn wǒ zì jǐ zuò de shū, lǐ miàn dōu shì wǒ men de zhào piàn.",
+        "vi": "Thôi nào, mình có thứ này cho bạn. Đây là một cuốn sách mình tự làm, bên trong toàn là ảnh của chúng mình."
+      },
+      {
+        "speaker": "minh",
+        "zh": "啊，我们第一次去外滩，还有崇明岛，这些都在里面！",
+        "pinyin": "A, wǒ men dì yī cì qù Wài tān, hái yǒu Chóng míng dǎo, zhè xiē dōu zài lǐ miàn!",
+        "vi": "A, lần đầu chúng mình ra 外滩, còn có đảo 崇明岛, tất cả đều ở trong đó!"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "你看到它们，就能想起上海了。",
+        "pinyin": "Nǐ kàn dào tā men, jiù néng xiǎng qǐ Shàng hǎi le.",
+        "vi": "Bạn nhìn thấy chúng thì sẽ nhớ đến Thượng Hải."
+      },
+      {
+        "speaker": "minh",
+        "zh": "谢谢你，小林。我永远不会忘记你们。",
+        "pinyin": "Xiè xie nǐ, Xiǎo Lín. Wǒ yǒng yuǎn bù huì wàng jì nǐ men.",
+        "vi": "Cảm ơn bạn, Tiểu Lâm. Mình sẽ mãi không quên các bạn."
+      }
+    ],
+    "properNouns": ["上海博物馆", "外滩", "崇明岛", "上海"]
+  }
+}
