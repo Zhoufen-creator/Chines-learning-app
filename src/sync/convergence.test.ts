@@ -64,6 +64,18 @@ function sorted(data: ProgressDataSet): ProgressDataSet {
   };
 }
 
+/** Small seeded generator (mulberry32), so a failing scenario can be replayed. */
+function seededRandom(seed: number): () => number {
+  let state = seed >>> 0;
+  return () => {
+    state = (state + 0x6d2b79f5) >>> 0;
+    let t = state;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
 describe.each(STORES)('two devices with %s (NFR-7)', (_name, createStore) => {
   function setup() {
     let time = START;
@@ -211,6 +223,80 @@ describe.each(STORES)('two devices with %s (NFR-7)', (_name, createStore) => {
     await a.engine.dispose();
     await b.engine.dispose();
   });
+
+  it.each([20261224, 7, 90210])(
+    'keeps every answer when two devices answer offline at random and sync in random order (seed %i)',
+    async (seed) => {
+      const random = seededRandom(seed);
+      const int = (below: number): number => Math.floor(random() * below);
+      const { remote, a, b, setOnline, wait } = setup();
+      const words = ['w1', 'w2', 'w3', 'w4', 'w5', 'w6'];
+      const devices = [a, b];
+      const answers: { card: CardRecord; log: ReviewLogRecord }[] = [];
+      const answerRandomly = async (): Promise<void> => {
+        const device = devices[int(2)] ?? a;
+        const word = words[int(words.length)] ?? 'w1';
+        answers.push(await device.answer(word, random() < 0.6));
+      };
+
+      void a.engine.setUser(USER);
+      void b.engine.setUser(USER);
+      await a.sync();
+      await b.sync();
+
+      for (let round = 0; round < 5; round += 1) {
+        // Offline: many answers on both devices, sometimes after a long pause.
+        setOnline(false);
+        const offlineAnswers = 10 + int(15);
+        for (let i = 0; i < offlineAnswers; i += 1) {
+          if (random() < 0.15) wait(int(20) * 60 * 1000);
+          await answerRandomly();
+        }
+        await a.engine.syncNow();
+        expect(a.lastStatus()).toEqual({ state: 'offline' });
+
+        // Online again: syncs in random order, with a few answers in between.
+        setOnline(true);
+        const syncs = 2 + int(5);
+        for (let i = 0; i < syncs; i += 1) {
+          if (random() < 0.3) await answerRandomly();
+          await (random() < 0.5 ? a : b).sync();
+        }
+      }
+      await a.sync();
+      await b.sync();
+      await a.sync();
+      await b.sync();
+
+      const logIds = answers.map(({ log }) => log.id).sort();
+      expect(new Set(logIds).size).toBe(answers.length);
+      expect(answers.length).toBeGreaterThan(50);
+      // The clock only moves forward, so the last answer to a word holds the newest card.
+      const newestCards = new Map<string, CardRecord>();
+      for (const { card } of answers) newestCards.set(card.wordId, card);
+      const expectedCards = [...newestCards.values()].sort((x, y) =>
+        x.wordId < y.wordId ? -1 : 1,
+      );
+
+      const states = [
+        await a.store.exportAll(),
+        await b.store.exportAll(),
+        remote.dataOf(USER.id),
+      ].map(sorted);
+      for (const state of states) {
+        expect(state.reviewLogs.map((log) => log.id).sort()).toEqual(logIds);
+        expect(
+          [...state.cards].sort((x, y) => (x.wordId < y.wordId ? -1 : 1)),
+        ).toEqual(expectedCards);
+        expect(state).toEqual(states[0]);
+      }
+      expect(await a.store.getOutbox()).toEqual([]);
+      expect(await b.store.getOutbox()).toEqual([]);
+      await a.engine.dispose();
+      await b.engine.dispose();
+    },
+    60_000,
+  );
 
   it('repairs the server when an older card is pushed over a newer one', async () => {
     const { remote, a, b } = setup();
