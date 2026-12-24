@@ -26,5 +26,19 @@
     "pinyin": "Zhāng āyí",
     "nameVi": "Dì Trương",
     "roleVi": "Chủ tiệm tạp hóa gần ký túc xá"
+  },
+  {
+    "id": "xiaolin",
+    "hanzi": "小林",
+    "pinyin": "Xiǎo Lín",
+    "nameVi": "Tiểu Lâm",
+    "roleVi": "Bạn cùng lớp và cùng nhà của Minh ở Thượng Hải, người Thượng Hải"
+  },
+  {
+    "id": "chen-jingli",
+    "hanzi": "陈经理",
+    "pinyin": "Chén jīnglǐ",
+    "nameVi": "Quản lý Trần",
+    "roleVi": "Quản lý nơi Minh thực tập ở Thượng Hải"
   }
 ]
