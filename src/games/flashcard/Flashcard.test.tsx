@@ -257,6 +257,32 @@ describe('Flashcard', () => {
     expect(onAnswer).not.toHaveBeenCalled();
   });
 
+  it('Enter on a link outside the card follows the link and does not flip', async () => {
+    const onAnswer = vi.fn();
+    const onLink = vi.fn((event: { preventDefault: () => void }) =>
+      event.preventDefault(),
+    );
+    render(
+      <ProgressProvider store={new MemoryProgressStore()}>
+        <SpeakerProvider speaker={new FakeSpeaker()}>
+          <a href="#tu-dien" onClick={onLink}>
+            Tra từ
+          </a>
+          <Flashcard question={question} word={word} onAnswer={onAnswer} />
+        </SpeakerProvider>
+      </ProgressProvider>,
+    );
+    const user = userEvent.setup();
+    screen.getByRole('link', { name: 'Tra từ' }).focus();
+    await user.keyboard('{Enter}');
+    expect(onLink).toHaveBeenCalledTimes(1);
+    expect(pinyinTexts()).toEqual([]);
+    screen.getByRole('button', { name: t.flip }).focus();
+    await user.keyboard('{Enter}');
+    expect(pinyinTexts()).not.toEqual([]);
+    expect(onAnswer).not.toHaveBeenCalled();
+  });
+
   it('Space or Enter on a listen button after flipping does not grade', async () => {
     const { onAnswer } = setup();
     const user = userEvent.setup();

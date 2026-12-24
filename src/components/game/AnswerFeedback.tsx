@@ -54,6 +54,16 @@ export default function AnswerFeedback({
       if (event.key !== 'Enter' || event.repeat || event.defaultPrevented) {
         return;
       }
+      // Another focused link or button keeps its own Enter, e.g. a navigation link (NFR-3).
+      const { target } = event;
+      if (
+        target instanceof HTMLElement &&
+        target !== buttonRef.current &&
+        target.closest('a[href], button, [role="button"], [role="link"]') !==
+          null
+      ) {
+        return;
+      }
       // Stops the focused button from also firing a click for this key press.
       event.preventDefault();
       proceed();

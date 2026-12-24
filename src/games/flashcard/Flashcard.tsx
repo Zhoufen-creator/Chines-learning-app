@@ -35,10 +35,16 @@ function isTypingTarget(target: EventTarget | null): boolean {
   );
 }
 
-/** Listen buttons keep their own Space/Enter behaviour (play, no flip). */
-function isListenButton(target: EventTarget | null): boolean {
+/**
+ * Links and buttons keep their own Space/Enter behaviour: a listen button
+ * plays, a navigation link leaves the lesson, the flip button flips (NFR-3).
+ */
+function isControl(target: EventTarget | null): boolean {
   return (
-    target instanceof HTMLElement && target.closest('[data-listen]') !== null
+    target instanceof HTMLElement &&
+    target.closest(
+      'a[href], button, summary, [role="button"], [role="link"]',
+    ) !== null
   );
 }
 
@@ -89,7 +95,7 @@ function FlashcardCard({
 
       if (!flipped) {
         if (event.key === ' ' || event.key === 'Enter') {
-          if (isListenButton(event.target)) return;
+          if (isControl(event.target)) return;
           event.preventDefault();
           setFlipped(true);
         }

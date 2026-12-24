@@ -68,6 +68,25 @@ describe('AnswerFeedback', () => {
     expect(onContinue).toHaveBeenCalledTimes(1);
   });
 
+  it('leaves Enter on another focused link to that link', async () => {
+    const onContinue = vi.fn();
+    const onLink = vi.fn((event: { preventDefault: () => void }) =>
+      event.preventDefault(),
+    );
+    render(
+      <>
+        <a href="#tu-dien" onClick={onLink}>
+          Tra từ
+        </a>
+        <AnswerFeedback correct correctAnswer="x" onContinue={onContinue} />
+      </>,
+    );
+    screen.getByRole('link', { name: 'Tra từ' }).focus();
+    await userEvent.keyboard('{Enter}');
+    expect(onLink).toHaveBeenCalledTimes(1);
+    expect(onContinue).not.toHaveBeenCalled();
+  });
+
   it('animates by default and not under prefers-reduced-motion', () => {
     stubMatchMedia(false);
     const { container, unmount } = render(
