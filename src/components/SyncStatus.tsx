@@ -8,15 +8,15 @@ const text = vi.sync;
 
 /** The label always carries the state; shape and colour of the mark only support it. */
 const MARKS: Record<Status['state'], { sign: string; className: string }> = {
-  synced: { sign: '✓', className: 'text-green-700 dark:text-green-400' },
-  syncing: { sign: '↻', className: 'text-blue-700 dark:text-blue-400' },
-  offline: { sign: '○', className: 'text-slate-600 dark:text-slate-300' },
-  error: { sign: '!', className: 'text-red-700 dark:text-red-400' },
-  signedOut: { sign: '–', className: 'text-slate-600 dark:text-slate-300' },
+  synced: { sign: '✓', className: 'text-success-ink' },
+  syncing: { sign: '↻', className: 'text-ink' },
+  offline: { sign: '○', className: 'text-ink-muted' },
+  error: { sign: '!', className: 'text-danger-ink' },
+  signedOut: { sign: '–', className: 'text-ink-muted' },
 };
 
 const actionClass =
-  'inline-flex min-h-11 items-center rounded-md bg-red-700 px-4 font-bold text-white hover:bg-red-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-600';
+  'inline-flex min-h-11 items-center rounded-md bg-primary px-4 font-bold text-on-primary hover:bg-primary/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-ink';
 
 function timeOf(iso: string): string {
   return new Date(iso).toLocaleTimeString('vi-VN', {
@@ -75,7 +75,7 @@ export default function SyncStatus() {
         aria-expanded={open}
         aria-controls={open ? panelId : undefined}
         onClick={() => setOpen((value) => !value)}
-        className="flex min-h-11 w-full items-center gap-2 px-4 text-left text-sm text-slate-700 hover:bg-slate-100 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-red-600 dark:text-slate-200 dark:hover:bg-slate-700"
+        className="flex min-h-11 w-full items-center gap-2 px-4 text-left text-sm text-ink-muted hover:bg-surface-muted focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-accent-ink"
       >
         <span aria-hidden="true" className={`font-bold ${mark.className}`}>
           {mark.sign}
@@ -87,7 +87,7 @@ export default function SyncStatus() {
           id={panelId}
           role="group"
           aria-label={text.buttonLabel}
-          className="absolute inset-x-2 top-full mt-1 flex max-h-[calc(100dvh-var(--nav-h)-4rem)] flex-col items-start gap-3 overflow-y-auto rounded-xl border border-slate-200 bg-white p-4 text-sm text-slate-900 shadow-lg lg:top-auto lg:right-auto lg:bottom-full lg:mt-0 lg:mb-1 lg:w-72 dark:border-slate-600 dark:bg-slate-800 dark:text-slate-100"
+          className="absolute inset-x-2 top-full mt-1 flex max-h-[calc(100dvh-var(--nav-h)-4rem)] flex-col items-start gap-3 overflow-y-auto rounded-xl border border-line bg-surface p-4 text-sm text-ink shadow-lg lg:top-auto lg:right-auto lg:bottom-full lg:mt-0 lg:mb-1 lg:w-72"
         >
           <p>
             {status.state === 'error'

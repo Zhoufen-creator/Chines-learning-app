@@ -81,7 +81,7 @@ export default function WordReportDialog({
 
   return (
     <div
-      className="fixed inset-0 z-40 flex items-end justify-center bg-black/50 sm:items-center"
+      className="fixed inset-0 z-40 flex items-end justify-center bg-[rgb(0_0_0/0.5)] sm:items-center"
       onKeyDown={handleKeyDown}
     >
       <div
@@ -89,7 +89,7 @@ export default function WordReportDialog({
         role="dialog"
         aria-modal="true"
         aria-labelledby={titleId}
-        className="flex max-h-full w-full flex-col gap-3 overflow-y-auto rounded-t-2xl bg-white p-4 text-slate-900 shadow-lg sm:max-w-md sm:rounded-2xl dark:bg-slate-800 dark:text-slate-100"
+        className="flex max-h-full w-full flex-col gap-3 overflow-y-auto rounded-t-2xl bg-surface p-4 text-ink shadow-lg sm:max-w-md sm:rounded-2xl"
       >
         <h2 id={titleId} className="text-lg font-bold">
           {fill(text.title, { hanzi })}
@@ -104,10 +104,10 @@ export default function WordReportDialog({
           rows={4}
           maxLength={1000}
           onChange={(event) => setNote(event.target.value)}
-          className="w-full rounded-md border border-slate-300 bg-white p-2 text-base text-slate-900 dark:border-slate-600 dark:bg-slate-900 dark:text-slate-100"
+          className="w-full rounded-md border border-line-strong bg-surface p-2 text-base text-ink"
         />
         {failed ? (
-          <p role="alert" className="text-sm text-red-700 dark:text-red-300">
+          <p role="alert" className="text-sm text-danger-ink">
             {text.failed}
           </p>
         ) : null}
@@ -115,7 +115,7 @@ export default function WordReportDialog({
           <button
             type="button"
             onClick={onClose}
-            className="min-h-11 rounded-md border border-slate-300 px-4 py-2 text-sm font-medium hover:bg-slate-100 dark:border-slate-600 dark:hover:bg-slate-700"
+            className="min-h-11 rounded-md border border-line-strong px-4 py-2 text-sm font-medium hover:bg-surface-muted"
           >
             {text.cancel}
           </button>
@@ -123,7 +123,7 @@ export default function WordReportDialog({
             type="button"
             disabled={saving}
             onClick={() => void submit()}
-            className="min-h-11 rounded-md bg-slate-900 px-4 py-2 text-sm font-medium text-white disabled:opacity-60 dark:bg-slate-100 dark:text-slate-900"
+            className="min-h-11 rounded-md bg-primary px-4 py-2 text-sm font-medium text-on-primary disabled:opacity-60"
           >
             {saving ? text.saving : text.submit}
           </button>

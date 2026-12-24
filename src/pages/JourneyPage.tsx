@@ -29,12 +29,12 @@ function LevelTabs({ current }: { current: Level }) {
             aria-current={level === current ? 'true' : undefined}
             className={`block rounded-lg border-2 px-3 py-2 focus-visible:outline-2 focus-visible:outline-offset-2 ${
               level === current
-                ? 'border-slate-900 font-semibold'
-                : 'border-slate-300'
+                ? 'border-ink font-semibold'
+                : 'border-line-strong'
             }`}
           >
             <span className="block">{`${text.levelLabel} ${level}`}</span>
-            <span className="block text-sm text-slate-600">
+            <span className="block text-sm text-ink-muted">
               {text.cities[level]}
             </span>
           </Link>
@@ -103,15 +103,15 @@ function JourneyLevel({ level }: { level: Level }) {
         {`${text.legTitle} ${text.cities[level]}`}
       </h2>
       {current === null ? (
-        <p role="status" className="mt-2 text-slate-600">
+        <p role="status" className="mt-2 text-ink-muted">
           {text.loading}
         </p>
       ) : current.kind === 'ready' ? (
         <JourneyMap stops={current.stops} />
       ) : current.kind === 'empty' ? (
-        <p className="mt-2 text-slate-600">{text.comingSoon}</p>
+        <p className="mt-2 text-ink-muted">{text.comingSoon}</p>
       ) : (
-        <p role="alert" className="mt-2 text-slate-600">
+        <p role="alert" className="mt-2 text-ink-muted">
           {text.loadError}
         </p>
       )}

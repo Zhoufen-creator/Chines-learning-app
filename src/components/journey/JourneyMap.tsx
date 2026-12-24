@@ -11,9 +11,9 @@ interface JourneyMapProps {
 export default function JourneyMap({ stops }: JourneyMapProps) {
   const text = vi.pages.journey;
   const statusClass = {
-    'not-started': 'border-slate-300',
-    'in-progress': 'border-amber-500',
-    completed: 'border-emerald-500',
+    'not-started': 'border-line-strong',
+    'in-progress': 'border-warning-ink',
+    completed: 'border-success-ink',
   } as const;
 
   return (
@@ -24,10 +24,12 @@ export default function JourneyMap({ stops }: JourneyMapProps) {
             to={`/bai/${lesson.id}`}
             aria-current={isNext ? 'step' : undefined}
             className={`block rounded-lg border-2 p-3 focus-visible:outline-2 focus-visible:outline-offset-2 ${statusClass[status]} ${
-              isNext ? 'bg-amber-50 text-slate-900 ring-2 ring-amber-400' : ''
+              isNext
+                ? 'bg-warning-soft text-ink ring-2 ring-warning-ink/60'
+                : ''
             }`}
           >
-            <span className="block text-sm text-slate-600">
+            <span className="block text-sm text-ink-muted">
               {lesson.mapStop}
             </span>
             <span className="block font-semibold">{lesson.title}</span>

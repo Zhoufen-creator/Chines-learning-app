@@ -3,8 +3,52 @@
 /* Dark mode follows the theme setting (the `dark` class on <html>), not the OS directly. */
 @custom-variant dark (&:where(.dark, .dark *));
 
-/* Tone colours (PROJECT_SPEC 5.5): tones 1-4 plus grey for the neutral tone. */
+/*
+ * Semantic colours. Components use only these (bg-surface, text-ink, ...);
+ * the theme is swapped by the `dark` class, never by dark: variants.
+ * src/theme/contrast.test.ts reads the values below and checks their contrast.
+ */
+@theme inline {
+  --color-page: var(--page);
+  --color-surface: var(--surface);
+  --color-surface-muted: var(--surface-muted);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-primary: var(--primary);
+  --color-on-primary: var(--on-primary);
+  --color-accent-ink: var(--accent-ink);
+  --color-accent-soft: var(--accent-soft);
+  --color-success-ink: var(--success-ink);
+  --color-success-soft: var(--success-soft);
+  --color-danger-ink: var(--danger-ink);
+  --color-danger-soft: var(--danger-soft);
+  --color-warning-ink: var(--warning-ink);
+  --color-warning-soft: var(--warning-soft);
+}
+
+/* Light theme: slate, red, emerald and amber. */
 :root {
+  --page: #f8fafc;
+  --surface: #ffffff;
+  --surface-muted: #f1f5f9;
+  --ink: #0f172a;
+  --ink-muted: #475569;
+  --line: #e2e8f0;
+  --line-strong: #cbd5e1;
+  --primary: #0f172a;
+  --on-primary: #ffffff;
+  --accent-ink: #b91c1c;
+  --accent-soft: #fef2f2;
+  --success-ink: #065f46;
+  --success-soft: #ecfdf5;
+  --danger-ink: #991b1b;
+  --danger-soft: #fef2f2;
+  --warning-ink: #78350f;
+  --warning-soft: #fffbeb;
+
+  /* Tone colours (PROJECT_SPEC 5.5): tones 1-4 plus grey for the neutral tone. */
   --tone-0: #6b7280;
   --tone-1: #dc2626;
   --tone-2: #15803d;
@@ -14,7 +58,26 @@
   --nav-h: 3.5rem;
 }
 
+/* Dark theme: the primary button turns light. */
 :root.dark {
+  --page: #0f172a;
+  --surface: #1e293b;
+  --surface-muted: #334155;
+  --ink: #f1f5f9;
+  --ink-muted: #cbd5e1;
+  --line: #334155;
+  --line-strong: #475569;
+  --primary: #f1f5f9;
+  --on-primary: #0f172a;
+  --accent-ink: #fca5a5;
+  --accent-soft: #450a0a;
+  --success-ink: #6ee7b7;
+  --success-soft: #022c22;
+  --danger-ink: #fca5a5;
+  --danger-soft: #450a0a;
+  --warning-ink: #fcd34d;
+  --warning-soft: #451a03;
+
   --tone-0: #9ca3af;
   --tone-1: #f87171;
   --tone-2: #4ade80;
@@ -22,9 +85,9 @@
   --tone-4: #c084fc;
 }
 
-/* Base colours so overscroll and unstyled areas match; screens are styled in M9. */
+/* Base colours so overscroll and unstyled areas match the theme. */
 html.dark {
   color-scheme: dark;
-  background-color: #0f172a;
-  color: #f1f5f9;
+  background-color: var(--page);
+  color: var(--ink);
 }

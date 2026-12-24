@@ -38,7 +38,7 @@ export function WordPopover({ word, onClose }: WordPopoverProps) {
     <div
       role="dialog"
       aria-label={word.hanzi}
-      className="fixed inset-x-0 bottom-(--nav-h) z-20 max-h-[60vh] overflow-y-auto rounded-t-2xl border border-slate-200 bg-white p-4 text-slate-900 shadow-lg lg:absolute lg:inset-x-auto lg:bottom-auto lg:left-0 lg:top-full lg:mt-2 lg:w-80 lg:rounded-2xl"
+      className="fixed inset-x-0 bottom-(--nav-h) z-20 max-h-[60vh] overflow-y-auto rounded-t-2xl border border-line bg-surface p-4 text-ink shadow-lg lg:absolute lg:inset-x-auto lg:bottom-auto lg:left-0 lg:top-full lg:mt-2 lg:w-80 lg:rounded-2xl"
     >
       <div className="flex items-start justify-between gap-2">
         <p lang="zh-CN" className="text-3xl font-bold">
@@ -48,7 +48,7 @@ export function WordPopover({ word, onClose }: WordPopoverProps) {
           ref={closeRef}
           type="button"
           onClick={() => onClose()}
-          className="rounded-md px-2 py-1 text-sm text-slate-700 hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-600"
+          className="rounded-md px-2 py-1 text-sm text-ink-muted hover:bg-surface-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-ink"
         >
           {t.close}
         </button>
@@ -74,7 +74,7 @@ export function WordPopover({ word, onClose }: WordPopoverProps) {
       <button
         type="button"
         onClick={() => void speaker.speak(word.hanzi)}
-        className="mt-3 rounded-md bg-red-600 px-3 py-1.5 text-sm font-semibold text-white hover:bg-red-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-600"
+        className="mt-3 rounded-md bg-primary px-3 py-1.5 text-sm font-semibold text-on-primary hover:bg-primary/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-ink"
       >
         {t.listen}
       </button>

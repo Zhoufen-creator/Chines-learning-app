@@ -63,8 +63,8 @@ export default function AnswerFeedback({
   }, [proceed]);
 
   const tone = correct
-    ? 'border-green-300 bg-green-50 text-green-900'
-    : 'border-red-300 bg-red-50 text-red-900';
+    ? 'border-success-ink/40 bg-success-soft text-success-ink'
+    : 'border-danger-ink/40 bg-danger-soft text-danger-ink';
 
   return (
     <motion.div
@@ -85,7 +85,7 @@ export default function AnswerFeedback({
         ref={buttonRef}
         type="button"
         onClick={proceed}
-        className="w-full rounded-lg bg-slate-900 px-4 py-3 font-medium text-white lg:w-auto lg:self-end"
+        className="w-full rounded-lg bg-primary px-4 py-3 font-medium text-on-primary lg:w-auto lg:self-end"
       >
         {t.continue}
       </button>
