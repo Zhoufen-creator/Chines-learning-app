@@ -62,6 +62,9 @@ function makeFetch(files: Record<string, unknown>) {
   });
 }
 
+const requested = (fetchFn: ReturnType<typeof makeFetch>): string[] =>
+  fetchFn.mock.calls.map(([u]) => String(u).split('/').pop() ?? '');
+
 describe('FetchContentRepository', () => {
   it('loads hsk1.json once for repeated and concurrent calls', async () => {
     const fetchFn = makeFetch({ 'hsk1.json': bundle(1) });
@@ -74,7 +77,7 @@ describe('FetchContentRepository', () => {
     expect(a?.id).toBe('h1-l01');
     expect(b).toEqual(a);
     expect(c).toEqual(a);
-    expect(fetchFn).toHaveBeenCalledTimes(1);
+    expect(requested(fetchFn)).toEqual(['lessons.json', 'hsk1.json']);
   });
 
   it('prefixes fetch URLs with the base URL', async () => {
@@ -87,6 +90,7 @@ describe('FetchContentRepository', () => {
     await repo.getSearchIndex();
     const urls = fetchFn.mock.calls.map(([u]) => String(u));
     expect(urls).toEqual([
+      '/app/content/lessons.json',
       '/app/content/hsk1.json',
       '/app/content/search-index.json',
     ]);
@@ -96,7 +100,7 @@ describe('FetchContentRepository', () => {
     const fetchFn = makeFetch({ 'hsk1.json': bundle(1) });
     const repo = new FetchContentRepository({ fetchFn });
     await repo.getLevel(1);
-    expect(String(fetchFn.mock.calls[0]?.[0])).toBe(
+    expect(String(fetchFn.mock.calls[1]?.[0])).toBe(
       `${import.meta.env.BASE_URL}content/hsk1.json`,
     );
   });
@@ -107,7 +111,7 @@ describe('FetchContentRepository', () => {
     expect(await repo.getLevel(2)).toBeNull();
     expect(await repo.getLesson('h2-l01')).toBeNull();
     expect(await repo.getLessons(2)).toEqual([]);
-    expect(fetchFn).toHaveBeenCalledTimes(1);
+    expect(requested(fetchFn)).toEqual(['lessons.json', 'hsk2.json']);
   });
 
   it('rejects with the file name when validation fails', async () => {
@@ -118,10 +122,18 @@ describe('FetchContentRepository', () => {
   });
 
   it('does not cache failures', async () => {
-    const fetchFn = vi
-      .fn()
-      .mockResolvedValueOnce(new Response('', { status: 500 }))
-      .mockResolvedValueOnce(jsonResponse(bundle(1)));
+    let bundleCalls = 0;
+    const fetchFn = vi.fn((url: RequestInfo | URL) => {
+      if (!String(url).endsWith('hsk1.json')) {
+        return Promise.resolve(new Response('', { status: 404 }));
+      }
+      bundleCalls += 1;
+      return Promise.resolve(
+        bundleCalls === 1
+          ? new Response('', { status: 500 })
+          : jsonResponse(bundle(1)),
+      );
+    });
     const repo = new FetchContentRepository({ baseUrl: '/', fetchFn });
     await expect(repo.getLevel(1)).rejects.toThrow(/hsk1\.json/);
     expect((await repo.getLevel(1))?.level).toBe(1);
@@ -138,5 +150,66 @@ describe('FetchContentRepository', () => {
     expect((await repo.getDialogue('h1-d01'))?.id).toBe('h1-d01');
     expect((await repo.getCharacters())[0]?.id).toBe('minh');
     expect(await repo.getLesson('nonsense')).toBeNull();
+  });
+
+  describe('lesson index', () => {
+    const lessonsOf = (...levels: (1 | 2 | 3)[]) =>
+      levels.flatMap((l) => bundle(l).lessons);
+
+    it('reads getLessons and getLesson from lessons.json, not a bundle', async () => {
+      const fetchFn = makeFetch({
+        'lessons.json': lessonsOf(1, 2),
+        'hsk1.json': bundle(1),
+        'hsk2.json': bundle(2),
+      });
+      const repo = new FetchContentRepository({ baseUrl: '/', fetchFn });
+      expect((await repo.getLessons(2)).map((l) => l.id)).toEqual(['h2-l01']);
+      expect((await repo.getLesson('h1-l01'))?.id).toBe('h1-l01');
+      expect(await repo.getLesson('h1-l09')).toBeNull();
+      expect(await repo.getLessons(3)).toEqual([]);
+      expect(requested(fetchFn)).toEqual(['lessons.json']);
+    });
+
+    it('resolves getLevel to null without the bundle when the index has no lesson of that level', async () => {
+      const fetchFn = makeFetch({
+        'lessons.json': lessonsOf(1),
+        'hsk1.json': bundle(1),
+        'hsk2.json': bundle(2),
+      });
+      const repo = new FetchContentRepository({ baseUrl: '/', fetchFn });
+      expect(await repo.getLevel(2)).toBeNull();
+      expect(requested(fetchFn)).toEqual(['lessons.json']);
+      expect((await repo.getLevel(1))?.level).toBe(1);
+      expect(requested(fetchFn)).toEqual(['lessons.json', 'hsk1.json']);
+    });
+
+    it('falls back to the level bundle when lessons.json is missing', async () => {
+      const fetchFn = makeFetch({ 'hsk1.json': bundle(1) });
+      const repo = new FetchContentRepository({ baseUrl: '/', fetchFn });
+      expect((await repo.getLevel(1))?.level).toBe(1);
+      expect((await repo.getLessons(1)).map((l) => l.id)).toEqual(['h1-l01']);
+      expect((await repo.getLesson('h1-l01'))?.id).toBe('h1-l01');
+      expect(requested(fetchFn)).toContain('hsk1.json');
+    });
+
+    it('falls back to the level bundle when lessons.json fails or is invalid', async () => {
+      for (const failure of [
+        new Response('', { status: 500 }),
+        new Response('not json', { status: 200 }),
+        jsonResponse([{ id: 'bad' }]),
+      ]) {
+        const fetchFn = vi.fn((url: RequestInfo | URL) =>
+          Promise.resolve(
+            String(url).endsWith('lessons.json')
+              ? failure.clone()
+              : jsonResponse(bundle(1)),
+          ),
+        );
+        const repo = new FetchContentRepository({ baseUrl: '/', fetchFn });
+        expect((await repo.getLevel(1))?.level).toBe(1);
+        expect((await repo.getLessons(1)).map((l) => l.id)).toEqual(['h1-l01']);
+        expect((await repo.getLesson('h1-l01'))?.id).toBe('h1-l01');
+      }
+    });
   });
 });

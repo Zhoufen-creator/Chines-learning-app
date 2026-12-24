@@ -8,14 +8,20 @@ import {
   within,
 } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
-import { afterEach, describe, expect, it } from 'vitest';
+import { afterEach, describe, expect, it, vi } from 'vitest';
 import type { Character, Dialogue, Word } from '../../data/schema';
 import { vi as viText } from '../../i18n/vi';
 import { FakeSpeaker } from '../../speech/FakeSpeaker';
 import type { Speaker, SpeechRate } from '../../speech/Speaker';
 import { SpeakerProvider } from '../../speech/SpeakerContext';
 import { DEFAULT_SETTINGS, useSettingsStore } from '../../state/settingsStore';
+import { buildDialogueView } from '../../lib/dialogue';
 import { DialogueReader } from './DialogueReader';
+
+vi.mock('../../lib/dialogue', async (importOriginal) => {
+  const actual = await importOriginal<typeof import('../../lib/dialogue')>();
+  return { ...actual, buildDialogueView: vi.fn(actual.buildDialogueView) };
+});
 
 afterEach(() => {
   cleanup();
@@ -139,6 +145,18 @@ describe('DialogueReader', () => {
     fireEvent.click(screen.getByRole('button', { name: t.meaning }));
     expect(pinyinRows()).toBe(3);
     expect(screen.getByText('Xin chào!')).toBeTruthy();
+  });
+
+  it('does not rebuild the dialogue view when toggling pinyin', () => {
+    const spy = vi.mocked(buildDialogueView);
+    spy.mockClear();
+    renderReader();
+    expect(spy).toHaveBeenCalledTimes(1);
+    fireEvent.click(screen.getByRole('button', { name: t.pinyin }));
+    fireEvent.click(screen.getByRole('button', { name: t.pinyin }));
+    fireEvent.click(screen.getByRole('button', { name: t.meaning }));
+    fireEvent.click(screen.getAllByRole('button', { name: '你好' })[0]);
+    expect(spy).toHaveBeenCalledTimes(1);
   });
 
   it('starts with pinyin hidden when settingsStore.showPinyin is false', () => {

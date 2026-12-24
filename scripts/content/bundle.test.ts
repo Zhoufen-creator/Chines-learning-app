@@ -4,9 +4,22 @@ import { buildContent } from './bundle';
 import { makeContent } from './fixtures';
 import { CONTENT_FILES, type ContentSet } from './rules';
 
-/** Fixture with HSK 1 (from makeContent) plus a small HSK 2 with lessons. */
+/** Marks a level complete or in progress in the fixture's levels manifest. */
+function setStatus(
+  content: ContentSet,
+  level: 1 | 2 | 3,
+  status: 'complete' | 'in-progress',
+): void {
+  const data = content.levels?.data ?? [];
+  const entry = data.find((e) => e.level === level);
+  if (entry) entry.status = status;
+  else data.push({ level, status });
+}
+
+/** Fixture with HSK 1 (from makeContent) plus a small, complete HSK 2. */
 function twoLevels(): ContentSet {
   const content = makeContent();
+  setStatus(content, 2, 'complete');
   const word: Word = {
     id: 'h2-0001',
     hanzi: '医院',
@@ -91,6 +104,40 @@ describe('buildContent bundles', () => {
     if (lc?.lessons) lc.lessons.data = [];
     const { bundles } = buildContent(content);
     expect(Object.keys(bundles)).toEqual(['hsk1.json']);
+  });
+});
+
+describe('buildContent level status', () => {
+  it('emits nothing for an in-progress level, and all of it once complete', () => {
+    const content = twoLevels();
+    setStatus(content, 2, 'in-progress');
+    const held = buildContent(content);
+    expect(Object.keys(held.bundles)).toEqual(['hsk1.json']);
+    expect(held.searchIndex.some((e) => e.level === 2)).toBe(false);
+    expect(held.lessons.some((l) => l.level === 2)).toBe(false);
+
+    setStatus(content, 2, 'complete');
+    const done = buildContent(content);
+    expect(Object.keys(done.bundles)).toEqual(['hsk1.json', 'hsk2.json']);
+    expect(done.searchIndex.map((e) => e.level)).toEqual([
+      ...Array<number>(10).fill(1),
+      2,
+    ]);
+    expect(done.lessons.map((l) => l.id)).toEqual([
+      'h1-l01',
+      'h1-l02',
+      'h1-l03',
+      'h1-l04',
+      'h1-l05',
+      'h2-l01',
+    ]);
+  });
+
+  it('treats a level missing from levels.json as in progress', () => {
+    const content = twoLevels();
+    if (content.levels)
+      content.levels.data = [{ level: 1, status: 'complete' }];
+    expect(Object.keys(buildContent(content).bundles)).toEqual(['hsk1.json']);
   });
 });
 

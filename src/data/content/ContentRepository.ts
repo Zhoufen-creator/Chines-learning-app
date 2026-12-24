@@ -36,7 +36,11 @@ export type SearchEntry = z.infer<typeof SearchEntrySchema>;
 
 export const SearchIndexSchema = z.array(SearchEntrySchema);
 
+/** Shape of public/content/lessons.json: the lessons of every complete level. */
+export const LessonIndexSchema = z.array(LessonSchema);
+
 const SEARCH_INDEX_FILE = 'search-index.json';
+const LESSONS_FILE = 'lessons.json';
 const ALL_LEVELS: readonly Level[] = [1, 2, 3];
 
 /** Read-only access to the static learning content. Never backed by Supabase. */
@@ -118,18 +122,40 @@ export class FetchContentRepository implements ContentRepository {
     return parsed.data;
   }
 
-  getLevel(level: Level): Promise<LevelBundle | null> {
+  /**
+   * The lesson index, or null when lessons.json is missing or cannot be
+   * loaded; callers then fall back to the level bundles.
+   */
+  private async loadLessonIndex(): Promise<Lesson[] | null> {
+    try {
+      return await this.loadFile(LESSONS_FILE, LessonIndexSchema);
+    } catch {
+      return null;
+    }
+  }
+
+  private loadBundle(level: Level): Promise<LevelBundle | null> {
     return this.loadFile(`hsk${level}.json`, LevelBundleSchema);
   }
 
+  async getLevel(level: Level): Promise<LevelBundle | null> {
+    const index = await this.loadLessonIndex();
+    if (index && !index.some((l) => l.level === level)) return null;
+    return this.loadBundle(level);
+  }
+
   async getLessons(level: Level): Promise<Lesson[]> {
-    return (await this.getLevel(level))?.lessons ?? [];
+    const index = await this.loadLessonIndex();
+    if (index) return index.filter((l) => l.level === level);
+    return (await this.loadBundle(level))?.lessons ?? [];
   }
 
   async getLesson(lessonId: string): Promise<Lesson | null> {
     const level = levelFromId(lessonId);
     if (level === null) return null;
-    const bundle = await this.getLevel(level);
+    const index = await this.loadLessonIndex();
+    if (index) return index.find((l) => l.id === lessonId) ?? null;
+    const bundle = await this.loadBundle(level);
     return bundle?.lessons.find((l) => l.id === lessonId) ?? null;
   }
 

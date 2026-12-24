@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { Character, Dialogue, Word } from '../../data/schema';
 import { vi } from '../../i18n/vi';
 import { buildDialogueView } from '../../lib/dialogue';
@@ -39,7 +39,10 @@ export function DialogueReader({
   const triggerRef = useRef<HTMLElement | null>(null);
   const playToken = useRef(0);
 
-  const view = buildDialogueView(dialogue, characters, words);
+  const view = useMemo(
+    () => buildDialogueView(dialogue, characters, words),
+    [dialogue, characters, words],
+  );
 
   useEffect(
     () => () => {
