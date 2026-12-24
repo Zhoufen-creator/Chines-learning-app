@@ -3,9 +3,8 @@ import { Link } from 'react-router';
 import { Pinyin } from '../components/Pinyin';
 import GoalRing from '../components/today/GoalRing';
 import { useContent } from '../data/content/ContentContext';
-import type { LevelBundle } from '../data/content/ContentRepository';
 import { useProgress } from '../data/progress/ProgressContext';
-import type { Level, Word } from '../data/schema';
+import type { Dialogue, Lesson, Level, Word } from '../data/schema';
 import { vi } from '../i18n/vi';
 import { buildJourneyStops } from '../lib/journey';
 import { computeStreak } from '../lib/rewards/streak';
@@ -59,7 +58,7 @@ const EMPTY_DATA: TodayData = {
 /** Sentence candidates deduped by zh and sorted so the daily pick is stable. */
 function sentenceCandidates(
   words: readonly Word[],
-  startedDialogues: readonly LevelBundle['dialogues'][number][],
+  startedDialogues: readonly Dialogue[],
 ): CandidateSentence[] {
   const byZh = new Map<string, CandidateSentence>();
   const add = (s: CandidateSentence) => {
@@ -79,12 +78,14 @@ async function loadToday(
   goalNow: Date,
   timeZone: string,
 ): Promise<TodayData> {
-  const [logs, cards, records, levelBundles] = await Promise.all([
+  const [logs, cards, records, lessonsByLevel] = await Promise.all([
     guarded(() => progress.getReviewLogs(), []),
     guarded(() => progress.getAllCards(), []),
     guarded(() => progress.getAllLessonProgress(), []),
     Promise.all(
-      LEVELS.map((level) => guarded(() => content.getLevel(level), null)),
+      LEVELS.map((level) =>
+        guarded(() => content.getLessons(level), [] as Lesson[]),
+      ),
     ),
   ]);
   const words = await guarded(
@@ -94,17 +95,14 @@ async function loadToday(
   const wordsById = new Map(words.map((word) => [word.id, word]));
 
   const totalXp = logs.reduce((sum, log) => sum + log.xp, 0);
-  const bundles = levelBundles.filter(
-    (bundle): bundle is LevelBundle =>
-      bundle !== null && bundle.lessons.length > 0,
-  );
 
   // First lesson not completed, in the lowest level that still has one.
   let continueTo = JOURNEY_PATH;
   let found = false;
   const startedDialogueIds = new Set<string>();
-  for (const bundle of bundles) {
-    const stops = buildJourneyStops(bundle.lessons, records, cards);
+  for (const lessons of lessonsByLevel) {
+    if (lessons.length === 0) continue;
+    const stops = buildJourneyStops(lessons, records, cards);
     for (const stop of stops) {
       if (stop.status !== 'not-started') {
         startedDialogueIds.add(stop.lesson.dialogueId);
@@ -117,8 +115,15 @@ async function loadToday(
     }
   }
 
-  const startedDialogues = bundles.flatMap((bundle) =>
-    bundle.dialogues.filter((dialogue) => startedDialogueIds.has(dialogue.id)),
+  // Only lessons already started need their dialogue, so a new learner
+  // downloads no level bundle on this page.
+  const dialogues = await Promise.all(
+    [...startedDialogueIds].map((id) =>
+      guarded(() => content.getDialogue(id), null),
+    ),
+  );
+  const startedDialogues = dialogues.filter(
+    (dialogue): dialogue is Dialogue => dialogue !== null,
   );
   const sentence = pickSentenceOfDay(
     sentenceCandidates(words, startedDialogues),

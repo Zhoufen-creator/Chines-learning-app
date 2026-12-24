@@ -30,14 +30,6 @@ createRoot(container).render(
   </StrictMode>,
 );
 
-/** Every content file the app reads (see ContentRepository); missing levels just 404. */
-const CONTENT_FILES = [
-  'hsk1.json',
-  'hsk2.json',
-  'hsk3.json',
-  'search-index.json',
-];
-
 /** Resolves once a service worker controls this page (clientsClaim), or after a timeout. */
 function waitForController(timeoutMs = 10_000): Promise<void> {
   if (navigator.serviceWorker.controller) return Promise.resolve();
@@ -53,22 +45,62 @@ function waitForController(timeoutMs = 10_000): Promise<void> {
 
 /**
  * On the first visit the content JSON is fetched before the service worker
- * controls the page, so its stale-while-revalidate cache stays empty. Refetch
- * every content file once the worker is in control so lessons work offline.
- * Errors are swallowed: this is best effort and never blocks rendering.
+ * controls the page, so its stale-while-revalidate cache stays empty. Once the
+ * worker is in control and the browser is idle, refetch lessons.json and the
+ * search index, then only the bundles of the levels lessons.json lists, one
+ * after another, so lessons work offline. Errors are swallowed: this is best
+ * effort and never blocks rendering.
  */
 async function warmContentCache(): Promise<void> {
   try {
     await waitForController();
+    await whenIdle();
     const base = import.meta.env.BASE_URL.endsWith('/')
       ? import.meta.env.BASE_URL
       : `${import.meta.env.BASE_URL}/`;
-    await Promise.allSettled(
-      CONTENT_FILES.map((file) => fetch(`${base}content/${file}`)),
-    );
+    const get = (file: string): Promise<Response> =>
+      fetch(`${base}content/${file}`);
+    const [lessonsResult] = await Promise.allSettled([
+      get('lessons.json').then(
+        (response) => response.json() as Promise<unknown>,
+      ),
+      get('search-index.json'),
+    ]);
+    if (lessonsResult.status !== 'fulfilled') return;
+    const levels = listedLevels(lessonsResult.value);
+    for (const level of levels) {
+      try {
+        await get(`hsk${level}.json`);
+      } catch {
+        // Keep going with the next level.
+      }
+    }
   } catch {
     // Best effort only.
   }
+}
+
+/** Resolves when the browser is idle (or soon after, where there is no idle callback). */
+function whenIdle(): Promise<void> {
+  return new Promise((resolve) => {
+    if (typeof requestIdleCallback === 'function') {
+      requestIdleCallback(() => resolve(), { timeout: 5_000 });
+    } else {
+      setTimeout(resolve, 1_000);
+    }
+  });
+}
+
+/** The distinct levels (1-3, ascending) that a parsed lessons.json lists. */
+function listedLevels(lessons: unknown): number[] {
+  if (!Array.isArray(lessons)) return [];
+  const found = new Set<number>();
+  for (const lesson of lessons as unknown[]) {
+    if (typeof lesson !== 'object' || lesson === null) continue;
+    const level = (lesson as { level?: unknown }).level;
+    if (level === 1 || level === 2 || level === 3) found.add(level);
+  }
+  return [...found].sort((a, b) => a - b);
 }
 
 // Register the service worker only in production builds (not dev server, not tests).

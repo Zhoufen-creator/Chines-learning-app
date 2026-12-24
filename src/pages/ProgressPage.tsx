@@ -3,9 +3,8 @@ import BadgeGrid from '../components/progress/BadgeGrid';
 import Heatmap from '../components/progress/Heatmap';
 import WeeklySummary from '../components/progress/WeeklySummary';
 import { useContent } from '../data/content/ContentContext';
-import type { LevelBundle } from '../data/content/ContentRepository';
 import { useProgress } from '../data/progress/ProgressContext';
-import type { Level } from '../data/schema';
+import type { Lesson, Level } from '../data/schema';
 import { vi } from '../i18n/vi';
 import { isMastered } from '../lib/rewards/badges';
 import { dayNumber, dateKeyOf, weekStartOf } from '../lib/rewards/streak';
@@ -76,12 +75,14 @@ async function loadProgress(
   now: Date,
   timeZone: string,
 ): Promise<ProgressData> {
-  const [logs, cards, achievements, bundles] = await Promise.all([
+  const [logs, cards, achievements, lessonsByLevel] = await Promise.all([
     guarded(() => progress.getReviewLogs(), []),
     guarded(() => progress.getAllCards(), []),
     guarded(() => progress.getAchievements(), []),
     Promise.all(
-      LEVELS.map((level) => guarded(() => content.getLevel(level), null)),
+      LEVELS.map((level) =>
+        guarded(() => content.getLessons(level), [] as Lesson[]),
+      ),
     ),
   ]);
   const masteredCards = cards.filter(isMastered);
@@ -95,9 +96,13 @@ async function loadProgress(
   }
 
   const mastery = LEVELS.map((level, index): LevelMastery => {
-    const bundle: LevelBundle | null = bundles[index] ?? null;
+    // Every word is in exactly one lesson, so the lessons give the word total
+    // without downloading the level bundle.
+    const lessons = lessonsByLevel[index] ?? [];
     const total =
-      bundle !== null && bundle.words.length > 0 ? bundle.words.length : null;
+      lessons.length > 0
+        ? new Set(lessons.flatMap((lesson) => lesson.wordIds)).size
+        : null;
     return { level, mastered: masteredByLevel.get(level) ?? 0, total };
   });
 

@@ -7,12 +7,9 @@ import {
 } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { MemoryRouter, Route, Routes } from 'react-router';
-import { afterEach, beforeEach, describe, expect, it } from 'vitest';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { ContentProvider } from '../data/content/ContentContext';
-import type {
-  ContentRepository,
-  LevelBundle,
-} from '../data/content/ContentRepository';
+import type { ContentRepository } from '../data/content/ContentRepository';
 import { MemoryProgressStore } from '../data/progress/MemoryProgressStore';
 import { ProgressProvider } from '../data/progress/ProgressContext';
 import type {
@@ -96,26 +93,25 @@ function makeContent(options: {
   fail?: boolean;
 }): ContentRepository {
   const words = options.words ?? [];
-  const bundle: LevelBundle = {
-    level: 1,
-    words,
-    lessons,
-    dialogues: options.dialogues ?? [],
-    characters: [],
-  };
+  const dialogues = options.dialogues ?? [];
   const fail = options.fail ?? false;
   return {
-    getLevel: async (level) => {
+    getLevel: vi.fn(async () => {
+      throw new Error('TodayPage must not load a level bundle');
+    }),
+    getLessons: vi.fn(async (level) => {
       if (fail) throw new Error('network');
-      return level === 1 ? bundle : null;
-    },
-    getLessons: async () => lessons,
+      return level === 1 ? lessons : [];
+    }),
     getLesson: async () => null,
     getWords: async (ids) => {
       if (fail) throw new Error('network');
       return ids.flatMap((id) => words.filter((w) => w.id === id));
     },
-    getDialogue: async () => null,
+    getDialogue: vi.fn(async (id: string) => {
+      if (fail) throw new Error('network');
+      return dialogues.find((d) => d.id === id) ?? null;
+    }),
     getCharacters: async () => [],
     getSearchIndex: async () => [],
   };
@@ -269,6 +265,33 @@ describe('FR-9: TodayPage', () => {
     renderToday(makeContent({ dialogues: [makeDialogue(1)] }), store);
     expect(await screen.findByText('对话1')).toBeInTheDocument();
     expect(screen.getByText('Lời thoại 1')).toBeInTheDocument();
+  });
+
+  it('NFR-2: it never calls getLevel and asks getDialogue only for started lessons', async () => {
+    const content = makeContent({
+      dialogues: [makeDialogue(1), makeDialogue(2), makeDialogue(3)],
+    });
+    const store = new MemoryProgressStore({
+      lessonProgress: [
+        lessonRecord('h1-l01', { completedAt: '2026-01-02T00:00:00Z' }),
+        lessonRecord('h1-l02', { completedParts: ['words'] }),
+      ],
+    });
+    renderToday(content, store);
+    expect(
+      await screen.findByRole('link', { name: text.continueLink }),
+    ).toHaveAttribute('href', '/bai/h1-l02');
+    expect(content.getLevel).not.toHaveBeenCalled();
+    const asked = vi.mocked(content.getDialogue).mock.calls.map(([id]) => id);
+    expect(asked.sort()).toEqual(['h1-d01', 'h1-d02']);
+  });
+
+  it('NFR-2: a new learner asks for no dialogue and no level bundle', async () => {
+    const content = makeContent({ dialogues: [makeDialogue(1)] });
+    renderToday(content, new MemoryProgressStore());
+    await screen.findByRole('link', { name: text.continueLink });
+    expect(content.getLevel).not.toHaveBeenCalled();
+    expect(content.getDialogue).not.toHaveBeenCalled();
   });
 
   it('FR-9: the sentence section is hidden when there is no candidate', async () => {

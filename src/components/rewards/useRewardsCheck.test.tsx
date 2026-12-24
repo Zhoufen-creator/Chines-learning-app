@@ -1,6 +1,6 @@
 import { renderHook } from '@testing-library/react';
 import type { ReactNode } from 'react';
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
 import { ContentProvider } from '../../data/content/ContentContext';
 import type { ContentRepository } from '../../data/content/ContentRepository';
 import { MemoryProgressStore } from '../../data/progress/MemoryProgressStore';
@@ -31,7 +31,7 @@ function makeLesson(id: string, level: 1 | 2 | 3): Lesson {
 
 function makeContent(lessons: Lesson[]): ContentRepository {
   return {
-    getLevel: async () => null,
+    getLevel: vi.fn(async () => null),
     getLessons: async (level) => lessons.filter((l) => l.level === level),
     getLesson: async () => null,
     getWords: async () => [],
@@ -60,12 +60,14 @@ function masteredCards(count: number): CardRecord[] {
 }
 
 function setup(store: MemoryProgressStore, lessons: Lesson[]) {
+  const content = makeContent(lessons);
   const wrapper = ({ children }: { children: ReactNode }) => (
-    <ContentProvider repository={makeContent(lessons)}>
+    <ContentProvider repository={content}>
       <ProgressProvider store={store}>{children}</ProgressProvider>
     </ContentProvider>
   );
-  return renderHook(() => useRewardsCheck(), { wrapper }).result.current;
+  const check = renderHook(() => useRewardsCheck(), { wrapper }).result.current;
+  return Object.assign(check, { content });
 }
 
 describe('useRewardsCheck', () => {
@@ -98,6 +100,15 @@ describe('useRewardsCheck', () => {
     const check = setup(store, []);
     expect(await check()).toEqual(['words-100']);
     expect(await check()).toEqual([]);
+  });
+
+  it('NFR-2: it reads lessons and never loads a level bundle', async () => {
+    const store = new MemoryProgressStore({
+      lessonProgress: [lessonDone('h1-l01')],
+    });
+    const check = setup(store, [makeLesson('h1-l01', 1)]);
+    await check();
+    expect(check.content.getLevel).not.toHaveBeenCalled();
   });
 
   it('unlocks nothing for a new learner', async () => {

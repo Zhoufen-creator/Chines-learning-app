@@ -2,14 +2,11 @@ import { cleanup, render, screen, within } from '@testing-library/react';
 import { MemoryRouter, Route, Routes } from 'react-router';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { ContentProvider } from '../data/content/ContentContext';
-import type {
-  ContentRepository,
-  LevelBundle,
-} from '../data/content/ContentRepository';
+import type { ContentRepository } from '../data/content/ContentRepository';
 import { MemoryProgressStore } from '../data/progress/MemoryProgressStore';
 import { ProgressProvider } from '../data/progress/ProgressContext';
 import type { CardRecord } from '../data/progress/ProgressStore';
-import type { Level, Word } from '../data/schema';
+import type { Lesson, Level, Word } from '../data/schema';
 import { vi as viText } from '../i18n/vi';
 import { BADGE_IDS } from '../lib/rewards/badges';
 import { SRS_RATING, SRS_STATE, type SrsState } from '../lib/srs';
@@ -44,29 +41,44 @@ function makeWord(level: Level, n: number): Word {
   };
 }
 
+function makeLesson(level: Level, order: number, wordIds: string[]): Lesson {
+  return {
+    id: `h${level}-l0${order}`,
+    level,
+    order,
+    title: `Bài ${order}`,
+    topic: 'Chủ đề',
+    mapStop: 'Điểm dừng',
+    wordIds,
+    dialogueId: `h${level}-d0${order}`,
+    grammarNotes: [],
+  };
+}
+
 function makeContent(fail = false): ContentRepository {
   const words: Record<Level, Word[]> = {
     1: [1, 2, 3, 4, 5].map((n) => makeWord(1, n)),
     2: [1, 2, 3].map((n) => makeWord(2, n)),
     3: [],
   };
+  // Level 1 words are split over two lessons; level 3 has no lessons.
+  const lessons: Record<Level, Lesson[]> = {
+    1: [
+      makeLesson(1, 1, ['h1-0001', 'h1-0002', 'h1-0003']),
+      makeLesson(1, 2, ['h1-0004', 'h1-0005']),
+    ],
+    2: [makeLesson(2, 1, ['h2-0001', 'h2-0002', 'h2-0003'])],
+    3: [],
+  };
   const all = [...words[1], ...words[2]];
-  const bundle = (level: Level): LevelBundle | null =>
-    words[level].length === 0
-      ? null
-      : {
-          level,
-          words: words[level],
-          lessons: [],
-          dialogues: [],
-          characters: [],
-        };
   return {
-    getLevel: async (level) => {
+    getLevel: vi.fn(async () => {
+      throw new Error('ProgressPage must not load a level bundle');
+    }),
+    getLessons: async (level) => {
       if (fail) throw new Error('network');
-      return bundle(level);
+      return lessons[level];
     },
-    getLessons: async () => [],
     getLesson: async () => null,
     getWords: async (ids) => {
       if (fail) throw new Error('network');
@@ -138,7 +150,8 @@ describe('FR-11: ProgressPage', () => {
       card('h1-0003', SRS_STATE.Learning),
       card('h2-0001', SRS_STATE.Review),
     ]);
-    renderPage(makeContent(), store);
+    const content = makeContent();
+    renderPage(content, store);
 
     const one = await screen.findByTestId('mastered-level-1');
     expect(one).toHaveTextContent(`${text.masteredLevel} 1`);
@@ -154,6 +167,7 @@ describe('FR-11: ProgressPage', () => {
     expect(
       screen.getByRole('heading', { level: 1, name: text.title }),
     ).toBeInTheDocument();
+    expect(content.getLevel).not.toHaveBeenCalled();
   });
 
   it('FR-11: total XP and player level come from the review logs', async () => {
