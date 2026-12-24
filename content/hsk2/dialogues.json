@@ -1,0 +1,3386 @@
+[
+  {
+    "id": "h2-d01",
+    "episode": 26,
+    "title": "Hạ cánh xuống Thượng Hải",
+    "characters": ["minh", "xiaolin"],
+    "lines": [
+      {
+        "speaker": "xiaolin",
+        "zh": "阿明，这里！欢迎你来上海！",
+        "pinyin": "Ā Míng, zhè lǐ! Huān yíng nǐ lái Shàng hǎi!",
+        "vi": "A Minh, ở đây này! Chào mừng bạn đến Thượng Hải!"
+      },
+      {
+        "speaker": "minh",
+        "zh": "小林！见到你真高兴。你等了好久吧？不好意思，因为飞机起飞晚了，所以我来晚了。",
+        "pinyin": "Xiǎo Lín! Jiàn dào nǐ zhēn gāo xìng. Nǐ děng le hǎo jiǔ ba? Bù hǎo yì si, yīn wèi fēi jī qǐ fēi wǎn le, suǒ yǐ wǒ lái wǎn le.",
+        "vi": "Tiểu Lâm! Gặp được bạn mình vui quá. Bạn đợi lâu lắm rồi nhỉ? Xin lỗi nhé, vì máy bay cất cánh muộn nên mình đến muộn."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "没关系。你的电话我接到了，我知道飞机晚了。",
+        "pinyin": "Méi guān xi. Nǐ de diàn huà wǒ jiē dào le, wǒ zhī dào fēi jī wǎn le.",
+        "vi": "Không sao. Mình nhận được điện thoại của bạn rồi, mình biết máy bay đến muộn."
+      },
+      {
+        "speaker": "minh",
+        "zh": "谢谢你来接我。啊，机场真大！我是第一次来上海。",
+        "pinyin": "Xiè xie nǐ lái jiē wǒ. A, jī chǎng zhēn dà! Wǒ shì dì yī cì lái Shàng hǎi.",
+        "vi": "Cảm ơn bạn đã ra đón mình. À, sân bay to thật! Đây là lần đầu mình đến Thượng Hải."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "来，我帮你拿东西。你带来了几个包？",
+        "pinyin": "Lái, wǒ bāng nǐ ná dōng xi. Nǐ dài lái le jǐ ge bāo?",
+        "vi": "Nào, mình giúp bạn xách đồ. Bạn mang đến mấy cái túi?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "三个。张阿姨让我给你带了一些北京的水果。",
+        "pinyin": "Sān ge. Zhāng ā yí ràng wǒ gěi nǐ dài le yī xiē Běi jīng de shuǐ guǒ.",
+        "vi": "Ba cái. Dì Trương nhờ mình mang cho bạn ít trái cây Bắc Kinh."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "太好了！快过来，出租车在那边。",
+        "pinyin": "Tài hǎo le! Kuài guò lái, chū zū chē zài nà biān.",
+        "vi": "Tuyệt quá! Mau lại đây, taxi ở bên kia."
+      },
+      {
+        "speaker": "minh",
+        "zh": "机场离五角场远吗？",
+        "pinyin": "Jī chǎng lí Wǔ jiǎo chǎng yuǎn ma?",
+        "vi": "Sân bay có xa khu Ngũ Giác Trường không?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "很远，要一个多小时。但是路上能看看上海。",
+        "pinyin": "Hěn yuǎn, yào yī ge duō xiǎo shí. Dàn shì lù shàng néng kàn kan Shàng hǎi.",
+        "vi": "Xa lắm, mất hơn một tiếng. Nhưng trên đường bạn được ngắm Thượng Hải."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好。我要给老朋友小王打个电话，告诉他我到了。",
+        "pinyin": "Hǎo. Wǒ yào gěi lǎo péng you Xiǎo Wáng dǎ ge diàn huà, gào su tā wǒ dào le.",
+        "vi": "Được. Mình phải gọi cho bạn cũ Tiểu Vương, báo là mình đến nơi rồi."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "好啊，他在等你的电话吧。",
+        "pinyin": "Hǎo a, tā zài děng nǐ de diàn huà ba.",
+        "vi": "Ừ, chắc cậu ấy đang chờ điện thoại của bạn."
+      },
+      {
+        "speaker": "minh",
+        "zh": "是的。我离开北京的时候，小王说一路顺风，李老师说一路平安。",
+        "pinyin": "Shì de. Wǒ lí kāi Běi jīng de shí hou, Xiǎo Wáng shuō yī lù shùn fēng, Lǐ lǎo shī shuō yī lù píng ān.",
+        "vi": "Đúng vậy. Lúc mình rời Bắc Kinh, Tiểu Vương chúc thuận buồm xuôi gió, thầy Lý chúc thượng lộ bình an."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "出门在外，有老朋友真好。我们要住在一起了，你想问什么就问我。",
+        "pinyin": "Chū mén zài wài, yǒu lǎo péng you zhēn hǎo. Wǒ men yào zhù zài yī qǐ le, nǐ xiǎng wèn shén me jiù wèn wǒ.",
+        "vi": "Đi xa nhà mà có bạn cũ thì thật tốt. Chúng ta sắp ở chung rồi, bạn muốn hỏi gì cứ hỏi mình."
+      },
+      {
+        "speaker": "minh",
+        "zh": "太好了！住在一起，我们还能一起学汉语。",
+        "pinyin": "Tài hǎo le! Zhù zài yī qǐ, wǒ men hái néng yī qǐ xué Hàn yǔ.",
+        "vi": "Tuyệt quá! Ở chung thì chúng ta còn cùng nhau học tiếng Trung nữa."
+      }
+    ],
+    "properNouns": ["上海", "五角场"]
+  },
+  {
+    "id": "h2-d02",
+    "episode": 27,
+    "title": "Lạc giữa quảng trường",
+    "characters": ["minh", "xiaolin"],
+    "lines": [
+      {
+        "speaker": "xiaolin",
+        "zh": "早，阿明！今天我们去人民广场。我们先坐公交车到地铁站，再坐地铁。",
+        "pinyin": "Zǎo, Ā Míng! Jīn tiān wǒ men qù Rén mín guǎng chǎng. Wǒ men xiān zuò gōng jiāo chē dào dì tiě zhàn, zài zuò dì tiě.",
+        "vi": "Chào buổi sáng, A Minh! Hôm nay chúng ta đi Quảng trường Nhân Dân. Mình đi xe buýt đến ga tàu điện ngầm trước, rồi đi tàu điện ngầm."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我已经看过地图了。上海的交通真好，公共汽车和地铁都能到人民广场。",
+        "pinyin": "Wǒ yǐ jīng kàn guo dì tú le. Shàng hǎi de jiāo tōng zhēn hǎo, gōng gòng qì chē hé dì tiě dōu néng dào Rén mín guǎng chǎng.",
+        "vi": "Mình đã xem bản đồ rồi. Giao thông Thượng Hải tốt thật, đi xe buýt hay tàu điện ngầm đều đến được Quảng trường Nhân Dân."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "人民广场到了。你先出去，在八号口等我，别走开。我去买水。",
+        "pinyin": "Rén mín guǎng chǎng dào le. Nǐ xiān chū qù, zài bā hào kǒu děng wǒ, bié zǒu kāi. Wǒ qù mǎi shuǐ.",
+        "vi": "Đến Quảng trường Nhân Dân rồi. Bạn ra trước, đợi mình ở cửa ra số tám, đừng đi đâu nhé. Mình đi mua nước."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好的，我在八号口等你。",
+        "pinyin": "Hǎo de, wǒ zài bā hào kǒu děng nǐ.",
+        "vi": "Ừ, mình đợi bạn ở cửa ra số tám."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "阿明，你在哪儿？我在八号口，没看到你！",
+        "pinyin": "Ā Míng, nǐ zài nǎr? Wǒ zài bā hào kǒu, méi kàn dào nǐ!",
+        "vi": "A Minh, bạn đang ở đâu vậy? Mình ở cửa ra số tám mà không thấy bạn! (Gọi điện)"
+      },
+      {
+        "speaker": "minh",
+        "zh": "小林，对不起！我从九号口出来了，还走过了一个路口。现在我在广场的路边，不知道往哪儿走。",
+        "pinyin": "Xiǎo Lín, duì bu qǐ! Wǒ cóng jiǔ hào kǒu chū lái le, hái zǒu guò le yī ge lù kǒu. Xiàn zài wǒ zài guǎng chǎng de lù biān, bù zhī dào wǎng nǎr zǒu.",
+        "vi": "Tiểu Lâm, xin lỗi bạn! Mình ra nhầm cửa số chín, còn đi qua một ngã tư nữa. Giờ mình đang ở ven đường cạnh quảng trường, không biết đi hướng nào."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "没关系。你问问路边的人吧。问路的时候，先说“请问”。",
+        "pinyin": "Méi guān xi. Nǐ wèn wen lù biān de rén ba. Wèn lù de shí hou, xiān shuō “qǐng wèn”.",
+        "vi": "Không sao. Bạn hỏi người bên đường đi. Lúc hỏi đường thì nói \"xin hỏi\" trước."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好。我问了一个人，他说往前走，地铁站就在马路对面。",
+        "pinyin": "Hǎo. Wǒ wèn le yī ge rén, tā shuō wǎng qián zǒu, dì tiě zhàn jiù zài mǎ lù duì miàn.",
+        "vi": "Ừ. Mình hỏi một người, anh ấy bảo cứ đi thẳng về phía trước, ga tàu điện ngầm ở ngay bên kia đường."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "对，走进地铁站，你就能看到我了。我在地铁站里等你。",
+        "pinyin": "Duì, zǒu jìn dì tiě zhàn, nǐ jiù néng kàn dào wǒ le. Wǒ zài dì tiě zhàn lǐ děng nǐ.",
+        "vi": "Đúng rồi, bước vào ga là bạn thấy mình ngay. Mình đang đợi bạn trong ga."
+      },
+      {
+        "speaker": "minh",
+        "zh": "找到你了！这个广场太大了，我走得太远了。",
+        "pinyin": "Zhǎo dào nǐ le! Zhè ge guǎng chǎng tài dà le, wǒ zǒu de tài yuǎn le.",
+        "vi": "Tìm được bạn rồi! Quảng trường này rộng quá, mình đi xa quá."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "没事儿。你要学会一个人走，先要学会看方向。",
+        "pinyin": "Méi shìr. Nǐ yào xué huì yī ge rén zǒu, xiān yào xué huì kàn fāng xiàng.",
+        "vi": "Không sao. Bạn phải học cách đi một mình, trước hết phải học xem hướng."
+      },
+      {
+        "speaker": "minh",
+        "zh": "方向怎么看呢？",
+        "pinyin": "Fāng xiàng zěn me kàn ne?",
+        "vi": "Xem hướng như thế nào đây?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "地图上北在上边，南在下边。如果你向北走，东边就在你的右边。",
+        "pinyin": "Dì tú shàng běi zài shàng biān, nán zài xià biān. Rú guǒ nǐ xiàng běi zǒu, dōng biān jiù zài nǐ de yòu biān.",
+        "vi": "Trên bản đồ, bắc ở phía trên, nam ở phía dưới. Nếu bạn đi về hướng bắc thì phía đông ở bên phải bạn."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我明白了。我会记住这里的道路。下次我先看看是几号口，再出来。",
+        "pinyin": "Wǒ míng bai le. Wǒ huì jì zhù zhè lǐ de dào lù. Xià cì wǒ xiān kàn kan shì jǐ hào kǒu, zài chū lái.",
+        "vi": "Mình hiểu rồi. Mình sẽ nhớ đường sá ở đây. Lần sau mình xem trước là cửa số mấy rồi mới đi ra."
+      }
+    ],
+    "properNouns": ["上海", "人民广场"]
+  },
+  {
+    "id": "h2-d03",
+    "episode": 28,
+    "title": "Căn hộ chung ở Ngũ Giác Trường",
+    "characters": ["minh", "xiaolin"],
+    "lines": [
+      {
+        "speaker": "xiaolin",
+        "zh": "阿明，我们到家了。昨天晚上太晚了，今天我带你看看我们租的房子。你看，大门在这里。",
+        "pinyin": "Ā Míng, wǒ men dào jiā le. Zuó tiān wǎn shang tài wǎn le, jīn tiān wǒ dài nǐ kàn kan wǒ men zū de fáng zi. Nǐ kàn, dà mén zài zhè lǐ.",
+        "vi": "A Minh, mình về đến nhà rồi. Tối qua muộn quá, hôm nay mình dẫn bạn xem căn nhà chúng ta thuê. Bạn xem, cổng chính ở đây."
+      },
+      {
+        "speaker": "minh",
+        "zh": "门口有一个院子，还有一个小花园，真好看！",
+        "pinyin": "Mén kǒu yǒu yī ge yuàn zi, hái yǒu yī ge xiǎo huā yuán, zhēn hǎo kàn!",
+        "vi": "Trước cửa có một cái sân, còn có một khu vườn nhỏ nữa, đẹp thật!"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "对，这里很安静，也很安全。我们进去吧。",
+        "pinyin": "Duì, zhè lǐ hěn ān jìng, yě hěn ān quán. Wǒ men jìn qù ba.",
+        "vi": "Ừ, ở đây rất yên tĩnh, cũng rất an toàn. Chúng ta vào thôi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好，我来推大门……啊，推不开！",
+        "pinyin": "Hǎo, wǒ lái tuī dà mén... A, tuī bù kāi!",
+        "vi": "Được, để mình đẩy cổng... Ơ, đẩy không mở!"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "别推了，这个门要拉。",
+        "pinyin": "Bié tuī le, zhè ge mén yào lā.",
+        "vi": "Đừng đẩy nữa, cái cửa này phải kéo."
+      },
+      {
+        "speaker": "minh",
+        "zh": "啊，我弄错了。",
+        "pinyin": "A, wǒ nòng cuò le.",
+        "vi": "À, mình làm nhầm rồi."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "你的房间在这边，里边有床、桌子和椅子。房间不大，但是很安静。",
+        "pinyin": "Nǐ de fáng jiān zài zhè biān, lǐ biān yǒu chuáng, zhuō zi hé yǐ zi. Fáng jiān bù dà, dàn shì hěn ān jìng.",
+        "vi": "Phòng của bạn ở bên này, bên trong có giường, bàn và ghế. Phòng không lớn nhưng rất yên tĩnh."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我喜欢！墙是白的，灯也很新。",
+        "pinyin": "Wǒ xǐ huan! Qiáng shì bái de, dēng yě hěn xīn.",
+        "vi": "Mình thích lắm! Tường màu trắng, đèn cũng mới."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "洗衣机在后边。衣服脏了，马上就能洗。洗澡的地方在你的房间旁边，很方便。",
+        "pinyin": "Xǐ yī jī zài hòu biān. Yī fu zāng le, mǎ shàng jiù néng xǐ. Xǐ zǎo de dì fang zài nǐ de fáng jiān páng biān, hěn fāng biàn.",
+        "vi": "Máy giặt ở phía sau. Quần áo bẩn là giặt được ngay. Chỗ tắm ở cạnh phòng bạn, rất tiện."
+      },
+      {
+        "speaker": "minh",
+        "zh": "太好了。上海的住房很贵吧？我们的房子一个月多少钱？",
+        "pinyin": "Tài hǎo le. Shàng hǎi de zhù fáng hěn guì ba? Wǒ men de fáng zi yī ge yuè duō shao qián?",
+        "vi": "Tuyệt quá. Nhà ở Thượng Hải đắt lắm nhỉ? Nhà của chúng ta một tháng bao nhiêu tiền?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "我们一人一半，你放心，不贵。",
+        "pinyin": "Wǒ men yī rén yī bàn, nǐ fàng xīn, bù guì.",
+        "vi": "Tiền nhà chúng ta chia đôi, mỗi người một nửa, bạn yên tâm, không đắt đâu."
+      },
+      {
+        "speaker": "minh",
+        "zh": "谢谢你帮助我。我先放下东西，换衣服，再和你一起干活儿。",
+        "pinyin": "Xiè xie nǐ bāng zhù wǒ. Wǒ xiān fàng xia dōng xi, huàn yī fu, zài hé nǐ yī qǐ gàn huór.",
+        "vi": "Cảm ơn bạn đã giúp mình. Mình đặt đồ xuống, thay quần áo rồi sẽ cùng bạn làm việc."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "不用，今天你走了很多路，累了吧。今天晚上我做饭，你休息吧。",
+        "pinyin": "Bù yòng, jīn tiān nǐ zǒu le hěn duō lù, lèi le ba. Jīn tiān wǎn shang wǒ zuò fàn, nǐ xiū xi ba.",
+        "vi": "Không cần đâu, hôm nay bạn đi bộ nhiều, mệt rồi nhỉ. Tối nay mình nấu cơm, bạn nghỉ đi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "真的吗？太好了，这是我在上海的第一个家。",
+        "pinyin": "Zhēn de ma? Tài hǎo le, zhè shì wǒ zài Shàng hǎi de dì yī ge jiā.",
+        "vi": "Thật không? Tuyệt quá, đây là ngôi nhà đầu tiên của mình ở Thượng Hải."
+      }
+    ],
+    "properNouns": ["上海"]
+  },
+  {
+    "id": "h2-d04",
+    "episode": 29,
+    "title": "Ngày nhập học",
+    "characters": ["minh", "xiaolin"],
+    "lines": [
+      {
+        "speaker": "xiaolin",
+        "zh": "阿明，这就是复旦大学的校园。我们先去办公室报名吧。",
+        "pinyin": "Ā Míng, zhè jiù shì Fù dàn dà xué de xiào yuán. Wǒ men xiān qù bàn gōng shì bào míng ba.",
+        "vi": "A Minh, đây là khuôn viên Đại học Phục Đán. Chúng ta đến văn phòng đăng ký trước nhé."
+      },
+      {
+        "speaker": "minh",
+        "zh": "这个校园真大，我不会走错路吧？",
+        "pinyin": "Zhè ge xiào yuán zhēn dà, wǒ bù huì zǒu cuò lù ba?",
+        "vi": "Khuôn viên này rộng thật, chắc mình không đi nhầm đường đâu nhỉ?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "不会，我跟你一起走。教学楼旁边就是办公室，我们班的学生都要去那里报名。",
+        "pinyin": "Bù huì, wǒ gēn nǐ yī qǐ zǒu. Jiào xué lóu páng biān jiù shì bàn gōng shì, wǒ men bān de xué sheng dōu yào qù nà lǐ bào míng.",
+        "vi": "Không đâu, mình đi cùng bạn. Văn phòng ở ngay cạnh tòa nhà giảng đường, sinh viên lớp mình đều phải đến đó đăng ký."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好的。报名要办什么事？我不知道。",
+        "pinyin": "Hǎo de. Bào míng yào bàn shén me shì? Wǒ bù zhī dào.",
+        "vi": "Ừ. Đăng ký thì phải làm những việc gì? Mình không biết."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "先写这个表。表上要写姓名、国家和电话。",
+        "pinyin": "Xiān xiě zhè ge biǎo. Biǎo shàng yào xiě xìng míng, guó jiā hé diàn huà.",
+        "vi": "Trước hết điền mẫu này. Trên mẫu phải ghi họ tên, quốc gia và số điện thoại."
+      },
+      {
+        "speaker": "minh",
+        "zh": "表上写着“姓名”。我姓阮，叫阮明，朋友都叫我阿明。",
+        "pinyin": "Biǎo shàng xiě zhe “xìng míng”. Wǒ xìng Ruǎn, jiào Ruǎn Míng, péng you dōu jiào wǒ Ā Míng.",
+        "vi": "Trên mẫu có ghi chữ \"họ tên\". Mình họ Nguyễn, tên là Nguyễn Minh, bạn bè đều gọi mình là A Minh."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "对，在国家那里写越南。",
+        "pinyin": "Duì, zài guó jiā nà lǐ xiě Yuè nán.",
+        "vi": "Đúng rồi, ở mục quốc gia bạn ghi Việt Nam."
+      },
+      {
+        "speaker": "minh",
+        "zh": "写好了。办公室里那个人是谁？",
+        "pinyin": "Xiě hǎo le. Bàn gōng shì lǐ nà ge rén shì shéi?",
+        "vi": "Điền xong rồi. Người trong văn phòng kia là ai vậy?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "他是我们班的班长，也是留学生。你可以问他教室在哪儿。",
+        "pinyin": "Tā shì wǒ men bān de bān zhǎng, yě shì liú xué shēng. Nǐ kě yǐ wèn tā jiào shì zài nǎr.",
+        "vi": "Anh ấy là lớp trưởng lớp mình, cũng là lưu học sinh. Bạn có thể hỏi anh ấy phòng học ở đâu."
+      },
+      {
+        "speaker": "minh",
+        "zh": "班长给了我一个通知。下个星期一开学，校长和院长都会来说话，我们要去参加。",
+        "pinyin": "Bān zhǎng gěi le wǒ yī ge tōng zhī. Xià ge xīng qī yī kāi xué, xiào zhǎng hé yuàn zhǎng dōu huì lái shuō huà, wǒ men yào qù cān jiā.",
+        "vi": "Lớp trưởng đưa mình một tờ thông báo. Thứ Hai tuần sau khai giảng, hiệu trưởng và viện trưởng đều sẽ đến phát biểu, chúng ta phải đi dự."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "这个学期我们是一个年级、一个班的同学，在一个教室上课，我很高兴。",
+        "pinyin": "Zhè ge xué qī wǒ men shì yī ge nián jí, yī ge bān de tóng xué, zài yī ge jiào shì shàng kè, wǒ hěn gāo xìng.",
+        "vi": "Học kỳ này chúng ta là bạn cùng khối, cùng lớp, học chung một phòng, mình vui lắm."
+      },
+      {
+        "speaker": "minh",
+        "zh": "太好了。我们的教师是谁？教学都用汉语吗？",
+        "pinyin": "Tài hǎo le. Wǒ men de jiào shī shì shéi? Jiào xué dōu yòng Hàn yǔ ma?",
+        "vi": "Tuyệt quá. Giảng viên của chúng ta là ai? Việc dạy học đều bằng tiếng Trung à?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "对，都用汉语。在中国学汉语，要多说多听。",
+        "pinyin": "Duì, dōu yòng Hàn yǔ. Zài Zhōng guó xué Hàn yǔ, yào duō shuō duō tīng.",
+        "vi": "Ừ, đều dùng tiếng Trung. Học tiếng Trung ở Trung Quốc thì phải nói nhiều, nghe nhiều."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我知道，李老师也说过。下个星期，我就是复旦大学的学生了！",
+        "pinyin": "Wǒ zhī dào, Lǐ lǎo shī yě shuō guo. Xià ge xīng qī, wǒ jiù shì Fù dàn dà xué de xué sheng le!",
+        "vi": "Mình biết, thầy Lý cũng từng nói vậy. Tuần sau mình sẽ là sinh viên Đại học Phục Đán rồi!"
+      }
+    ],
+    "properNouns": ["复旦大学", "越南", "阮", "阮明"]
+  },
+  {
+    "id": "h2-d05",
+    "episode": 30,
+    "title": "Mua sắm ở phố Nam Kinh",
+    "characters": ["minh", "xiaolin"],
+    "lines": [
+      {
+        "speaker": "xiaolin",
+        "zh": "阿明，今天星期六，我们去南京路步行街的超市买东西吧。",
+        "pinyin": "Ā Míng, jīn tiān xīng qī liù, wǒ men qù Nán jīng Lù bù xíng jiē de chāo shì mǎi dōng xi ba.",
+        "vi": "A Minh, hôm nay là thứ bảy, chúng ta đến siêu thị ở phố đi bộ đường Nam Kinh mua đồ nhé."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好。我要买一个杯子，还要一个本子，上课用。",
+        "pinyin": "Hǎo. Wǒ yào mǎi yī ge bēi zi, hái yào yī ge běn zi, shàng kè yòng.",
+        "vi": "Ừ. Mình muốn mua một cái cốc, thêm một cuốn sổ để dùng khi đi học."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "这个超市卖很多东西，纸和瓶子都在那边。",
+        "pinyin": "Zhè ge chāo shì mài hěn duō dōng xi, zhǐ hé píng zi dōu zài nà biān.",
+        "vi": "Siêu thị này bán rất nhiều đồ, giấy và bình đều ở bên kia."
+      },
+      {
+        "speaker": "minh",
+        "zh": "这个瓶子真好看。一瓶水多少钱？",
+        "pinyin": "Zhè ge píng zi zhēn hǎo kàn. Yī píng shuǐ duō shao qián?",
+        "vi": "Cái bình này đẹp quá. Một chai nước bao nhiêu tiền?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "三块钱。水不贵，但是这个瓶子不便宜，我们看看别的。",
+        "pinyin": "Sān kuài qián. Shuǐ bù guì, dàn shì zhè ge píng zi bù pián yi, wǒ men kàn kan bié de.",
+        "vi": "Ba đồng. Nước không đắt nhưng cái bình này không rẻ, chúng ta xem cái khác."
+      },
+      {
+        "speaker": "minh",
+        "zh": "水果八块一斤。一公斤是多少钱？",
+        "pinyin": "Shuǐ guǒ bā kuài yī jīn. Yī gōng jīn shì duō shao qián?",
+        "vi": "Trái cây tám đồng một cân. Một ki-lô-gam là bao nhiêu tiền?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "一公斤就是两斤，十六块。公斤也叫千克，五百克就是一斤。",
+        "pinyin": "Yī gōng jīn jiù shì liǎng jīn, shí liù kuài. Gōng jīn yě jiào qiān kè, wǔ bǎi kè jiù shì yī jīn.",
+        "vi": "Một ki-lô-gam là hai cân, mười sáu đồng. 公斤 cũng gọi là 千克, năm trăm gam là một cân."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我明白了。买两斤吧，再买一些菜，晚上做饭。",
+        "pinyin": "Wǒ míng bai le. Mǎi liǎng jīn ba, zài mǎi yī xiē cài, wǎn shang zuò fàn.",
+        "vi": "Mình hiểu rồi. Mua hai cân đi, mua thêm ít rau, tối nấu cơm."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "好。这里有一套杯子，六个，比一个一个买便宜。",
+        "pinyin": "Hǎo. Zhè lǐ yǒu yī tào bēi zi, liù ge, bǐ yī ge yī ge mǎi pián yi.",
+        "vi": "Được. Ở đây có một bộ cốc sáu cái, rẻ hơn mua từng cái một."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我一个就够了。家里已经有杯子了。",
+        "pinyin": "Wǒ yī ge jiù gòu le. Jiā lǐ yǐ jīng yǒu bēi zi le.",
+        "vi": "Một cái là đủ với mình. Trong nhà đã có cốc rồi."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "在超市不能说“便宜一点儿”。外边那个商人也卖杯子，二十块一个。我们是顾客，可以跟他说。",
+        "pinyin": "Zài chāo shì bù néng shuō “pián yi yī diǎnr”. Wài bian nà ge shāng rén yě mài bēi zi, èr shí kuài yī ge. Wǒ men shì gù kè, kě yǐ gēn tā shuō.",
+        "vi": "Ở siêu thị thì không mặc cả được. Ông bán hàng ngoài kia cũng bán cốc, hai mươi đồng một cái. Chúng ta là khách, có thể nói với ông ấy: \"Rẻ một chút đi!\""
+      },
+      {
+        "speaker": "minh",
+        "zh": "您好，便宜一点儿吧！……啊，他说十五块！太好了。",
+        "pinyin": "Nín hǎo, pián yi yī diǎnr ba! …… A, tā shuō shí wǔ kuài! Tài hǎo le.",
+        "vi": "Chào ông, bớt cho cháu một chút đi ạ! … A, ông ấy nói mười lăm đồng! Tuyệt quá."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "好，我们买吧。杯子十五块，本子八块，你数数，一共多少钱？",
+        "pinyin": "Hǎo, wǒ men mǎi ba. Bēi zi shí wǔ kuài, běn zi bā kuài, nǐ shǔ shu, yī gòng duō shao qián?",
+        "vi": "Được, mua thôi. Cốc mười lăm đồng, sổ tám đồng, bạn đếm xem tổng cộng bao nhiêu tiền?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "十五块和八块是二十三块。还有水果十六块，菜三十块……我花得太多了吧？钱够不够？",
+        "pinyin": "Shí wǔ kuài hé bā kuài shì èr shí sān kuài. Hái yǒu shuǐ guǒ shí liù kuài, cài sān shí kuài …… Wǒ huā de tài duō le ba? Qián gòu bu gòu?",
+        "vi": "Mười lăm đồng với tám đồng là hai mươi ba đồng. Còn trái cây mười sáu đồng, rau ba mươi đồng… Mình tiêu nhiều quá rồi nhỉ? Tiền có đủ không?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "放心，这个数字不大，一共六十九块，你的钱够了。我们回家做饭吧。",
+        "pinyin": "Fàng xīn, zhè ge shù zì bù dà, yī gòng liù shí jiǔ kuài, nǐ de qián gòu le. Wǒ men huí jiā zuò fàn ba.",
+        "vi": "Yên tâm, con số này không lớn đâu, tổng cộng sáu mươi chín đồng, tiền của bạn đủ rồi. Chúng ta về nhà nấu cơm thôi."
+      }
+    ],
+    "properNouns": ["南京路步行街"]
+  },
+  {
+    "id": "h2-d06",
+    "episode": 31,
+    "title": "Bữa cơm đầu tiên",
+    "characters": ["minh", "xiaolin", "zhang-ayi"],
+    "lines": [
+      {
+        "speaker": "xiaolin",
+        "zh": "阿明，我们还没有一起在外边吃过饭。今天我请客！这个饭馆在城隍庙，上海人都喜欢来。",
+        "pinyin": "Ā Míng, wǒ men hái méi yǒu yī qǐ zài wài bian chī guo fàn. Jīn tiān wǒ qǐng kè! Zhè ge fàn guǎn zài Chéng huáng miào, Shàng hǎi rén dōu xǐ huan lái.",
+        "vi": "A Minh, chúng ta chưa đi ăn ngoài cùng nhau lần nào. Hôm nay mình mời! Quán này ở khu Thành Hoàng Miếu, người Thượng Hải ai cũng thích đến."
+      },
+      {
+        "speaker": "minh",
+        "zh": "谢谢你请客！菜单上的字很多，我看不明白。",
+        "pinyin": "Xiè xie nǐ qǐng kè! Cài dān shàng de zì hěn duō, wǒ kàn bù míng bai.",
+        "vi": "Cảm ơn bạn đã mời! Chữ trên thực đơn nhiều quá, mình đọc không hiểu."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "我来告诉你。菜单上边是饺子和面，下边是鱼和鸡。这是中餐饭馆，没有西餐，也没有快餐。",
+        "pinyin": "Wǒ lái gào su nǐ. Cài dān shàng bian shì jiǎo zi hé miàn, xià bian shì yú hé jī. Zhè shì zhōng cān fàn guǎn, méi yǒu xī cān, yě méi yǒu kuài cān.",
+        "vi": "Để mình chỉ cho. Phía trên thực đơn là sủi cảo và mì, phía dưới là cá và gà. Đây là quán món Trung, không có món Tây, cũng không có đồ ăn nhanh."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我想吃饺子。北京的饺子很好吃。",
+        "pinyin": "Wǒ xiǎng chī jiǎo zi. Běi jīng de jiǎo zi hěn hǎo chī.",
+        "vi": "Mình muốn ăn sủi cảo. Sủi cảo ở Bắc Kinh rất ngon."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "好，我们要一份饺子，一碗面和一条鱼。",
+        "pinyin": "Hǎo, wǒ men yào yī fèn jiǎo zi, yī wǎn miàn hé yī tiáo yú.",
+        "vi": "Được, chúng ta gọi một phần sủi cảo, một bát mì và một con cá."
+      },
+      {
+        "speaker": "minh",
+        "zh": "面里有蛋吗？我也想吃鸡。",
+        "pinyin": "Miàn lǐ yǒu dàn ma? Wǒ yě xiǎng chī jī.",
+        "vi": "Trong mì có trứng không? Mình cũng muốn ăn gà."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "有蛋。再要一份鸡，你要喝酒吗？",
+        "pinyin": "Yǒu dàn. Zài yào yī fèn jī, nǐ yào hē jiǔ ma?",
+        "vi": "Có trứng. Gọi thêm một phần gà, bạn có uống rượu không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "我不喝酒，我们用茶干杯吧！",
+        "pinyin": "Wǒ bù hē jiǔ, wǒ men yòng chá gān bēi ba!",
+        "vi": "Mình không uống rượu, chúng ta cạn ly bằng trà nhé!"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "好，干杯！鱼来了，筷子在你的碗旁边，你吃吧。",
+        "pinyin": "Hǎo, gān bēi! Yú lái le, kuài zi zài nǐ de wǎn páng biān, nǐ chī ba.",
+        "vi": "Được, cạn ly! Cá đến rồi, đũa ở cạnh bát của bạn, bạn ăn đi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好吃！这个味道和北京的不一样，我很喜欢。",
+        "pinyin": "Hǎo chī! Zhè ge wèi dào hé Běi jīng de bù yī yàng, wǒ hěn xǐ huan.",
+        "vi": "Ngon quá! Vị này khác với ở Bắc Kinh, mình rất thích."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "对，上海菜和北京菜不一样。你吃饱了吗？",
+        "pinyin": "Duì, Shàng hǎi cài hé Běi jīng cài bù yī yàng. Nǐ chī bǎo le ma?",
+        "vi": "Ừ, món Thượng Hải và món Bắc Kinh không giống nhau. Bạn ăn no chưa?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "饱了，谢谢你请客。我想给张阿姨打个电话。",
+        "pinyin": "Bǎo le, xiè xie nǐ qǐng kè. Wǒ xiǎng gěi Zhāng ā yí dǎ ge diàn huà.",
+        "vi": "No rồi, cảm ơn bạn đã mời. Mình muốn gọi điện cho dì Trương."
+      },
+      {
+        "speaker": "zhang-ayi",
+        "zh": "阿明？你吃饭了吗？今天吃什么了？",
+        "pinyin": "Ā Míng? Nǐ chī fàn le ma? Jīn tiān chī shén me le?",
+        "vi": "A Minh à? Cháu ăn cơm chưa? Hôm nay cháu ăn gì thế? (qua điện thoại)"
+      },
+      {
+        "speaker": "minh",
+        "zh": "张阿姨好！我和小林在饭馆，吃了饺子和鱼，上海的食物很好吃。",
+        "pinyin": "Zhāng ā yí hǎo! Wǒ hé Xiǎo Lín zài fàn guǎn, chī le jiǎo zi hé yú, Shàng hǎi de shí wù hěn hǎo chī.",
+        "vi": "Cháu chào dì Trương! Cháu với Tiểu Lâm đang ở quán ăn, ăn sủi cảo và cá, đồ ăn Thượng Hải rất ngon ạ."
+      },
+      {
+        "speaker": "zhang-ayi",
+        "zh": "那就好。你要吃饱，不能天天吃方便面和外卖。",
+        "pinyin": "Nà jiù hǎo. Nǐ yào chī bǎo, bù néng tiān tiān chī fāng biàn miàn hé wài mài.",
+        "vi": "Vậy thì tốt. Cháu phải ăn cho no, đừng ngày nào cũng ăn mì ăn liền với đồ đặt ngoài."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我知道，张阿姨放心。",
+        "pinyin": "Wǒ zhī dào, Zhāng ā yí fàng xīn.",
+        "vi": "Cháu biết rồi, dì Trương cứ yên tâm ạ."
+      }
+    ],
+    "properNouns": ["城隍庙", "上海"]
+  },
+  {
+    "id": "h2-d07",
+    "episode": 32,
+    "title": "Thư viện lớn",
+    "characters": ["minh", "xiaolin"],
+    "lines": [
+      {
+        "speaker": "xiaolin",
+        "zh": "阿明，这就是上海图书馆。里边很大，有很多书和报纸。",
+        "pinyin": "Ā Míng, zhè jiù shì Shàng hǎi tú shū guǎn. Lǐ bian hěn dà, yǒu hěn duō shū hé bào zhǐ.",
+        "vi": "A Minh, đây chính là Thư viện Thượng Hải. Bên trong rất rộng, có nhiều sách và báo."
+      },
+      {
+        "speaker": "minh",
+        "zh": "太大了！我想借书，但是我不知道怎么借。",
+        "pinyin": "Tài dà le! Wǒ xiǎng jiè shū, dàn shì wǒ bù zhī dào zěn me jiè.",
+        "vi": "Rộng quá! Mình muốn mượn sách, nhưng mình không biết mượn thế nào."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "没关系，我带你去办借书的事。你要写名字和电话。",
+        "pinyin": "Méi guān xi, wǒ dài nǐ qù bàn jiè shū de shì. Nǐ yào xiě míng zi hé diàn huà.",
+        "vi": "Không sao, mình dẫn bạn đi làm thẻ mượn sách. Bạn phải ghi tên và số điện thoại."
+      },
+      {
+        "speaker": "minh",
+        "zh": "办好了！我想借一本小说，先在电脑上查一查吧。",
+        "pinyin": "Bàn hǎo le! Wǒ xiǎng jiè yī běn xiǎo shuō, xiān zài diàn nǎo shàng chá yī chá ba.",
+        "vi": "Làm xong rồi! Mình muốn mượn một cuốn tiểu thuyết, tra thử trên máy tính trước đã."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "这个作家写了很多故事，很好看，你可以看看。",
+        "pinyin": "Zhè ge zuò jiā xiě le hěn duō gù shi, hěn hǎo kàn, nǐ kě yǐ kàn kan.",
+        "vi": "Nhà văn này viết nhiều truyện, rất hay, bạn có thể đọc thử."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好，我借这本。第一句里就有三个生词，我要查词典。",
+        "pinyin": "Hǎo, wǒ jiè zhè běn. Dì yī jù lǐ jiù yǒu sān ge shēng cí, wǒ yào chá cí diǎn.",
+        "vi": "Được, mình mượn cuốn này. Ngay câu đầu đã có ba từ mới, mình phải tra từ điển."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "字典也可以用。这些词语都要写出来，用笔写在笔记本上。",
+        "pinyin": "Zì diǎn yě kě yǐ yòng. Zhè xiē cí yǔ dōu yào xiě chū lái, yòng bǐ xiě zài bǐ jì běn shàng.",
+        "vi": "Dùng từ điển chữ cũng được. Những từ ngữ này đều phải viết ra, dùng bút ghi vào sổ."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我在南京路买了笔记本，生词我都写在上边。",
+        "pinyin": "Wǒ zài Nán jīng lù mǎi le bǐ jì běn, shēng cí wǒ dōu xiě zài shàng bian.",
+        "vi": "Mình đã mua sổ ở đường Nam Kinh, từ mới mình đều ghi lên đó."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "现在去看报纸吧。这是今天的日报，旁边是昨天的晚报。",
+        "pinyin": "Xiàn zài qù kàn bào zhǐ ba. Zhè shì jīn tiān de rì bào, páng biān shì zuó tiān de wǎn bào.",
+        "vi": "Giờ đi đọc báo nhé. Đây là nhật báo hôm nay, bên cạnh là báo chiều hôm qua."
+      },
+      {
+        "speaker": "minh",
+        "zh": "报纸上的新闻很难，我看不明白。",
+        "pinyin": "Bào zhǐ shàng de xīn wén hěn nán, wǒ kàn bù míng bai.",
+        "vi": "Tin tức trên báo khó quá, mình đọc không hiểu."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "慢慢看，一天读一篇，很快就能看明白了。",
+        "pinyin": "Màn man kàn, yī tiān dú yī piān, hěn kuài jiù néng kàn míng bai le.",
+        "vi": "Cứ đọc từ từ, mỗi ngày một bài, chẳng mấy chốc bạn sẽ đọc hiểu được thôi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "谢谢你。我们一个星期来一次，一起看报纸，好吗？",
+        "pinyin": "Xiè xie nǐ. Wǒ men yī ge xīng qī lái yī cì, yī qǐ kàn bào zhǐ, hǎo ma?",
+        "vi": "Cảm ơn bạn. Mỗi tuần chúng ta đến đây một lần, cùng đọc báo nhé?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "好啊！就星期六吧，我们一起来这里看书。",
+        "pinyin": "Hǎo a! Jiù xīng qī liù ba, wǒ men yī qǐ lái zhè lǐ kàn shū.",
+        "vi": "Được chứ! Cứ thứ Bảy nhé, chúng ta cùng đến đây đọc sách."
+      }
+    ],
+    "properNouns": ["上海图书馆", "南京路"]
+  },
+  {
+    "id": "h2-d08",
+    "episode": 33,
+    "title": "Giờ nói chuyện",
+    "characters": ["minh", "xiaolin"],
+    "lines": [
+      {
+        "speaker": "xiaolin",
+        "zh": "阿明，到了，这就是上海外国语大学。今天这里可以讲英语，也可以讲普通话。",
+        "pinyin": "Ā Míng, dào le, zhè jiù shì Shàng hǎi wài guó yǔ dà xué. Jīn tiān zhè lǐ kě yǐ jiǎng Yīng yǔ, yě kě yǐ jiǎng pǔ tōng huà.",
+        "vi": "A Minh, đến rồi, đây chính là Đại học Ngoại ngữ Thượng Hải. Hôm nay ở đây có thể nói tiếng Anh, cũng có thể nói tiếng phổ thông."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我的普通话还不流利，英语也不好。",
+        "pinyin": "Wǒ de pǔ tōng huà hái bù liú lì, Yīng yǔ yě bù hǎo.",
+        "vi": "Tiếng phổ thông của mình còn chưa lưu loát, tiếng Anh cũng không giỏi."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "没关系，这里和课堂上不一样，说错也没关系。我先读，你重复。你看黑板，这个词有三个音节。",
+        "pinyin": "Méi guān xi, zhè lǐ hé kè táng shàng bù yī yàng, shuō cuò yě méi guān xi. Wǒ xiān dú, nǐ chóng fù. Nǐ kàn hēi bǎn, zhè ge cí yǒu sān ge yīn jié.",
+        "vi": "Không sao, ở đây không giống trong giờ học, nói sai cũng không sao. Mình đọc trước, bạn nhắc lại. Bạn nhìn bảng đen, từ này có ba âm tiết."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我再读一次，我的读音准确吗？",
+        "pinyin": "Wǒ zài dú yī cì, wǒ de dú yīn zhǔn què ma?",
+        "vi": "Mình đọc lại lần nữa, phát âm của mình chuẩn chưa?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "第二个音节不准确，要读得再清楚一点儿。",
+        "pinyin": "Dì èr ge yīn jié bù zhǔn què, yào dú de zài qīng chu yī diǎnr.",
+        "vi": "Âm tiết thứ hai chưa chuẩn, phải đọc rõ hơn một chút."
+      },
+      {
+        "speaker": "minh",
+        "zh": "现在对不对？",
+        "pinyin": "Xiàn zài duì bu duì?",
+        "vi": "Giờ thì đúng chưa?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "对了，这次很正确！现在有一个人在前边讲话，很多人都在听讲。你想说，就举手吧。",
+        "pinyin": "Duì le, zhè cì hěn zhèng què! Xiàn zài yǒu yī ge rén zài qián bian jiǎng huà, hěn duō rén dōu zài tīng jiǎng. Nǐ xiǎng shuō, jiù jǔ shǒu ba.",
+        "vi": "Đúng rồi, lần này rất chính xác! Bây giờ có một người đang nói ở phía trước, nhiều người đang nghe. Bạn muốn nói thì giơ tay nhé."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好，我举手了。你们好，我叫阿明，我在上海学习汉语。我也想学英语。",
+        "pinyin": "Hǎo, wǒ jǔ shǒu le. Nǐ men hǎo, wǒ jiào Ā Míng, wǒ zài Shàng hǎi xué xí Hàn yǔ. Wǒ yě xiǎng xué Yīng yǔ.",
+        "vi": "Được, mình giơ tay. Chào mọi người, mình là A Minh, mình đang học tiếng Hán ở Thượng Hải. Mình cũng muốn học tiếng Anh."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "你讲得很流利，他们都听懂了。",
+        "pinyin": "Nǐ jiǎng de hěn liú lì, tā men dōu tīng dǒng le.",
+        "vi": "Bạn nói rất lưu loát, họ đều nghe hiểu cả rồi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "但是旁边的人在说什么，我听不懂，这不是普通话吧？",
+        "pinyin": "Dàn shì páng biān de rén zài shuō shén me, wǒ tīng bù dǒng, zhè bù shì pǔ tōng huà ba?",
+        "vi": "Nhưng người bên cạnh nói gì mình nghe không hiểu, đây không phải tiếng phổ thông nhỉ?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "对，他们讲的是上海话，是上海人在家里说的语言。我在家里也说上海话。",
+        "pinyin": "Duì, tā men jiǎng de shì Shàng hǎi huà, shì Shàng hǎi rén zài jiā lǐ shuō de yǔ yán. Wǒ zài jiā lǐ yě shuō Shàng hǎi huà.",
+        "vi": "Ừ, họ nói tiếng Thượng Hải, là thứ tiếng người Thượng Hải nói ở nhà. Ở nhà mình cũng nói tiếng Thượng Hải."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我懂了：上海人在家说上海话，所以他们说普通话和北京人不一样。",
+        "pinyin": "Wǒ dǒng le: Shàng hǎi rén zài jiā shuō Shàng hǎi huà, suǒ yǐ tā men shuō pǔ tōng huà hé Běi jīng rén bù yī yàng.",
+        "vi": "Mình hiểu rồi: người Thượng Hải ở nhà nói tiếng Thượng Hải, nên họ nói tiếng phổ thông khác người Bắc Kinh."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "对。学语言要懂得多听多说。回去要复习，还要背今天的生词。",
+        "pinyin": "Duì. Xué yǔ yán yào dǒng de duō tīng duō shuō. Huí qù yào fù xí, hái yào bèi jīn tiān de shēng cí.",
+        "vi": "Đúng vậy. Học ngôn ngữ phải biết nghe nhiều nói nhiều. Về nhà phải ôn bài, còn phải học thuộc từ mới hôm nay."
+      }
+    ],
+    "properNouns": ["上海外国语大学", "上海"]
+  },
+  {
+    "id": "h2-d09",
+    "episode": 34,
+    "title": "Bài kiểm tra giữa kỳ",
+    "characters": ["minh", "xiaolin", "li-laoshi"],
+    "lines": [
+      {
+        "speaker": "xiaolin",
+        "zh": "阿明，这里是上海交通大学。快考试了，今天我们和同学一起复习。",
+        "pinyin": "Ā Míng, zhè lǐ shì Shàng hǎi jiāo tōng dà xué. Kuài kǎo shì le, jīn tiān wǒ men hé tóng xué yī qǐ fù xí.",
+        "vi": "A Minh, đây là Đại học Giao thông Thượng Hải. Sắp thi rồi, hôm nay chúng ta cùng các bạn học ôn bài."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我的作业还有三个题不会做，这次考试的重点是什么？",
+        "pinyin": "Wǒ de zuò yè hái yǒu sān ge tí bù huì zuò, zhè cì kǎo shì de zhòng diǎn shì shén me?",
+        "vi": "Bài tập của mình còn ba câu chưa biết làm, trọng điểm kỳ thi này là gì vậy?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "重点是第三课的词语和句子。你先检查作业，写错的地方要改。",
+        "pinyin": "Zhòng diǎn shì dì sān kè de cí yǔ hé jù zi. Nǐ xiān jiǎn chá zuò yè, xiě cuò de dì fang yào gǎi.",
+        "vi": "Trọng điểm là từ ngữ và câu của bài ba. Bạn kiểm tra bài tập trước, chỗ viết sai thì phải sửa."
+      },
+      {
+        "speaker": "minh",
+        "zh": "有一个难题，要写出一个数字。我做了三次，也找不出错在哪儿。",
+        "pinyin": "Yǒu yī ge nán tí, yào xiě chū yī ge shù zì. Wǒ zuò le sān cì, yě zhǎo bù chū cuò zài nǎr.",
+        "vi": "Có một bài khó phải tìm ra một con số. Mình làm ba lần mà vẫn không tìm ra sai ở đâu."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "没关系，我们一起想一想，就能得出这个数字。",
+        "pinyin": "Méi guān xi, wǒ men yī qǐ xiǎng yī xiǎng, jiù néng dé chū zhè ge shù zì.",
+        "vi": "Không sao, chúng ta cùng nghĩ thử, sẽ ra được con số này."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我还要写一篇作文，我的水平还不高。",
+        "pinyin": "Wǒ hái yào xiě yī piān zuò wén, wǒ de shuǐ píng hái bù gāo.",
+        "vi": "Mình còn phải viết một bài văn, trình độ của mình còn chưa cao."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "你可以通过练习提高水平，写错没关系。",
+        "pinyin": "Nǐ kě yǐ tōng guò liàn xí tí gāo shuǐ píng, xiě cuò méi guān xi.",
+        "vi": "Bạn có thể nâng cao trình độ nhờ luyện tập, viết sai cũng không sao."
+      },
+      {
+        "speaker": "li-laoshi",
+        "zh": "阿明，我是李老师，现在在北京。你们快考试了，学习顺利吗？",
+        "pinyin": "Ā Míng, wǒ shì Lǐ lǎo shī, xiàn zài zài Běi jīng. Nǐ men kuài kǎo shì le, xué xí shùn lì ma?",
+        "vi": "A Minh, thầy Lý đây, bây giờ thầy đang ở Bắc Kinh. Các em sắp thi rồi, việc học có suôn sẻ không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "李老师好！我很努力，但是有些难题还不会做。",
+        "pinyin": "Lǐ lǎo shī hǎo! Wǒ hěn nǔ lì, dàn shì yǒu xiē nán tí hái bù huì zuò.",
+        "vi": "Em chào thầy Lý! Em rất cố gắng, nhưng còn một số bài khó em chưa biết làm ạ."
+      },
+      {
+        "speaker": "li-laoshi",
+        "zh": "你已经是中级班的学生了，要努力练习，加油！",
+        "pinyin": "Nǐ yǐ jīng shì zhōng jí bān de xué sheng le, yào nǔ lì liàn xí, jiā yóu!",
+        "vi": "Em đã là học sinh lớp trung cấp rồi, phải cố gắng luyện tập, cố lên nhé!"
+      },
+      {
+        "speaker": "minh",
+        "zh": "谢谢老师！我会加油的！",
+        "pinyin": "Xiè xie lǎo shī! Wǒ huì jiā yóu de!",
+        "vi": "Em cảm ơn thầy! Em sẽ cố gắng ạ!"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "阿明，成绩出来了！你的分数是八十八分。",
+        "pinyin": "Ā Míng, chéng jì chū lái le! Nǐ de fēn shù shì bā shí bā fēn.",
+        "vi": "A Minh, có điểm rồi! Điểm của bạn là tám mươi tám."
+      },
+      {
+        "speaker": "minh",
+        "zh": "真的吗？上次是七十八分，这次比上次高很多！我可以去高级班了吗？",
+        "pinyin": "Zhēn de ma? Shàng cì shì qī shí bā fēn, zhè cì bǐ shàng cì gāo hěn duō! Wǒ kě yǐ qù gāo jí bān le ma?",
+        "vi": "Thật không? Lần trước là bảy mươi tám, lần này cao hơn lần trước nhiều! Mình có thể lên lớp cao cấp được chưa?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "这次有很多考生，你的成绩很好。你看，努力练习，水平就提高了。",
+        "pinyin": "Zhè cì yǒu hěn duō kǎo shēng, nǐ de chéng jì hěn hǎo. Nǐ kàn, nǔ lì liàn xí, shuǐ píng jiù tí gāo le.",
+        "vi": "Lần này có nhiều thí sinh, thành tích của bạn rất tốt. Bạn thấy đấy, cố gắng luyện tập thì trình độ sẽ lên."
+      }
+    ],
+    "properNouns": ["上海交通大学", "上海"]
+  },
+  {
+    "id": "h2-d10",
+    "episode": 35,
+    "title": "Một ngày của Minh",
+    "characters": ["minh", "xiaolin"],
+    "lines": [
+      {
+        "speaker": "xiaolin",
+        "zh": "阿明，这个地方在静安寺旁边，周末人很多。今天我们来做一个时间表吧。",
+        "pinyin": "Ā Míng, zhè ge dì fang zài Jìng ān sì páng biān, zhōu mò rén hěn duō. Jīn tiān wǒ men lái zuò yī ge shí jiān biǎo ba.",
+        "vi": "A Minh, chỗ này ở cạnh chùa Tĩnh An, cuối tuần rất đông người. Hôm nay chúng ta làm một thời gian biểu nhé."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好，先写早晨。我平时六点起床，但是上周经常睡到七点。",
+        "pinyin": "Hǎo, xiān xiě zǎo chen. Wǒ píng shí liù diǎn qǐ chuáng, dàn shì shàng zhōu jīng cháng shuì dào qī diǎn.",
+        "vi": "Được, viết buổi sáng trước. Ngày thường mình dậy lúc sáu giờ, nhưng tuần trước thường ngủ đến bảy giờ."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "我一般七点吃早餐。你要习惯早一点儿起床。",
+        "pinyin": "Wǒ yī bān qī diǎn chī zǎo cān. Nǐ yào xí guàn zǎo yī diǎnr qǐ chuáng.",
+        "vi": "Mình thường ăn sáng lúc bảy giờ. Bạn phải tập dậy sớm hơn."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好，我想慢慢习惯。上午八点上课，午餐几点？",
+        "pinyin": "Hǎo, wǒ xiǎng màn man xí guàn. Shàng wǔ bā diǎn shàng kè, wǔ cān jǐ diǎn?",
+        "vi": "Được, mình sẽ tập dần cho quen. Buổi sáng tám giờ vào học, còn bữa trưa lúc mấy giờ?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "午餐十二点，吃了饭可以午睡一会儿。晚餐你平常几点吃？",
+        "pinyin": "Wǔ cān shí èr diǎn, chī le fàn kě yǐ wǔ shuì yī huìr. Wǎn cān nǐ píng cháng jǐ diǎn chī?",
+        "vi": "Bữa trưa mười hai giờ, ăn xong có thể ngủ trưa một lát. Bữa tối bạn thường ăn lúc mấy giờ?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "我平常六点吃晚餐。周末呢，我们可以去哪儿玩儿？",
+        "pinyin": "Wǒ píng cháng liù diǎn chī wǎn cān. Zhōu mò ne, wǒ men kě yǐ qù nǎr wánr?",
+        "vi": "Mình thường ăn tối lúc sáu giờ. Còn cuối tuần thì chúng ta đi chơi đâu?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "下周六晚上有一个晚会，你想去吗？",
+        "pinyin": "Xià zhōu liù wǎn shang yǒu yī ge wǎn huì, nǐ xiǎng qù ma?",
+        "vi": "Tối thứ Bảy tuần sau có một buổi liên hoan, bạn muốn đi không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "想去！晚会到夜里几点？",
+        "pinyin": "Xiǎng qù! Wǎn huì dào yè lǐ jǐ diǎn?",
+        "vi": "Muốn đi! Buổi liên hoan kéo dài đến mấy giờ đêm?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "到夜里十一点。你经常半夜看书，我早就想说了，这个习惯不好。",
+        "pinyin": "Dào yè lǐ shí yī diǎn. Nǐ jīng cháng bàn yè kàn shū, wǒ zǎo jiù xiǎng shuō le, zhè ge xí guàn bù hǎo.",
+        "vi": "Đến mười một giờ đêm. Bạn hay đọc sách lúc nửa đêm, mình đã muốn nói từ lâu rồi, thói quen này không tốt."
+      },
+      {
+        "speaker": "minh",
+        "zh": "对，上周半夜我还在看书，早晨很累。我想十点就睡。",
+        "pinyin": "Duì, shàng zhōu bàn yè wǒ hái zài kàn shū, zǎo chen hěn lèi. Wǒ xiǎng shí diǎn jiù shuì.",
+        "vi": "Ừ, tuần trước nửa đêm mình còn đọc sách, sáng ra rất mệt. Mình muốn mười giờ là đi ngủ."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "好。我们也要休息，一周有一个晚上，我们不学习，出去玩儿，好吗？",
+        "pinyin": "Hǎo. Wǒ men yě yào xiū xi, yī zhōu yǒu yī ge wǎn shang, wǒ men bù xué xí, chū qù wánr, hǎo ma?",
+        "vi": "Được. Chúng ta cũng cần nghỉ ngơi, mỗi tuần có một buổi tối không học, ra ngoài chơi, được không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "太好了，就星期五晚上吧。你看，不一会儿我们就写好了。",
+        "pinyin": "Tài hǎo le, jiù xīng qī wǔ wǎn shang ba. Nǐ kàn, bù yī huìr wǒ men jiù xiě hǎo le.",
+        "vi": "Hay quá, vậy tối thứ Sáu nhé. Bạn xem, chỉ lát sau chúng ta đã viết xong rồi."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "时间不早了，我们回家吧。今天你要早一点儿睡。",
+        "pinyin": "Shí jiān bù zǎo le, wǒ men huí jiā ba. Jīn tiān nǐ yào zǎo yī diǎnr shuì.",
+        "vi": "Muộn rồi, chúng ta về nhà thôi. Hôm nay bạn phải ngủ sớm một chút nhé."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好，今天十点我就对你说晚安！",
+        "pinyin": "Hǎo, jīn tiān shí diǎn wǒ jiù duì nǐ shuō wǎn ān!",
+        "vi": "Được, hôm nay mười giờ là mình chúc bạn ngủ ngon luôn!"
+      }
+    ],
+    "properNouns": ["静安寺"]
+  },
+  {
+    "id": "h2-d11",
+    "episode": 36,
+    "title": "Dự án nhóm ở bảo tàng",
+    "characters": ["minh", "xiaolin"],
+    "lines": [
+      {
+        "speaker": "xiaolin",
+        "zh": "阿明，我们小组有四个人，老师让我做组长。",
+        "pinyin": "Ā Míng, wǒ men xiǎo zǔ yǒu sì ge rén, lǎo shī ràng wǒ zuò zǔ zhǎng.",
+        "vi": "A Minh, nhóm mình có bốn người, thầy giáo để mình làm nhóm trưởng."
+      },
+      {
+        "speaker": "minh",
+        "zh": "太好了！今天我们来上海科技馆，做科学作业。",
+        "pinyin": "Tài hǎo le! Jīn tiān wǒ men lái Shàng hǎi kē jì guǎn, zuò kē xué zuò yè.",
+        "vi": "Hay quá! Hôm nay chúng ta đến Bảo tàng Khoa học Kỹ thuật Thượng Hải để làm bài tập khoa học."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "我们先讨论，再选一个计划。你有什么想法？",
+        "pinyin": "Wǒ men xiān tǎo lùn, zài xuǎn yī ge jì huà. Nǐ yǒu shén me xiǎng fǎ?",
+        "vi": "Chúng ta thảo luận trước, rồi chọn một kế hoạch. Bạn có ý gì không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "我的想法是写电脑，因为这里有很多新电脑。",
+        "pinyin": "Wǒ de xiǎng fǎ shì xiě diàn nǎo, yīn wèi zhè lǐ yǒu hěn duō xīn diàn nǎo.",
+        "vi": "Ý của mình là viết về máy tính, vì ở đây có rất nhiều máy tính mới."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "我的看法不同，我想写天气。别人提出什么意见，我们也听一听。",
+        "pinyin": "Wǒ de kàn fǎ bù tóng, wǒ xiǎng xiě tiān qì. Bié rén tí chū shén me yì jiàn, wǒ men yě tīng yī tīng.",
+        "vi": "Cách nhìn của mình khác, mình muốn viết về thời tiết. Người khác nêu ý kiến gì, chúng ta cũng nghe thử."
+      },
+      {
+        "speaker": "minh",
+        "zh": "那两个同学表示，电脑和天气都可以写。",
+        "pinyin": "Nà liǎng ge tóng xué biǎo shì, diàn nǎo hé tiān qì dōu kě yǐ xiě.",
+        "vi": "Hai bạn kia bày tỏ là viết máy tính hay thời tiết đều được."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "这两个想法都很好。我们不用选了，两个都写吧。",
+        "pinyin": "Zhè liǎng ge xiǎng fǎ dōu hěn hǎo. Wǒ men bù yòng xuǎn le, liǎng ge dōu xiě ba.",
+        "vi": "Hai ý này đều hay. Chúng ta không cần chọn nữa, viết cả hai đi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "这个办法好！我们四个人组成一个小组，一个人做一件事。",
+        "pinyin": "Zhè ge bàn fǎ hǎo! Wǒ men sì ge rén zǔ chéng yī ge xiǎo zǔ, yī ge rén zuò yī jiàn shì.",
+        "vi": "Cách này hay! Bốn người chúng ta lập thành một nhóm, mỗi người làm một việc."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "我来说明计划：他们两个去看、去问，你用汉语写，我讲给老师听。",
+        "pinyin": "Wǒ lái shuō míng jì huà: tā men liǎng ge qù kàn, qù wèn, nǐ yòng Hàn yǔ xiě, wǒ jiǎng gěi lǎo shī tīng.",
+        "vi": "Mình nói về kế hoạch: hai bạn ấy đi xem và đi hỏi, bạn viết bằng tiếng Hán, mình trình bày cho thầy nghe."
+      },
+      {
+        "speaker": "minh",
+        "zh": "你让我写吗？好，我答应你，但是写错的地方，请你们帮我改。",
+        "pinyin": "Nǐ ràng wǒ xiě ma? Hǎo, wǒ dā ying nǐ, dàn shì xiě cuò de dì fang, qǐng nǐ men bāng wǒ gǎi.",
+        "vi": "Bạn để mình viết à? Được, mình nhận lời, nhưng chỗ nào viết sai thì nhờ các bạn sửa giúp mình."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "放心，我们小组都会帮你。",
+        "pinyin": "Fàng xīn, wǒ men xiǎo zǔ dōu huì bāng nǐ.",
+        "vi": "Yên tâm, cả nhóm sẽ giúp bạn."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我想问你，你提到“想法”和“看法”，这两个词是一个意思吗？",
+        "pinyin": "Wǒ xiǎng wèn nǐ, nǐ tí dào “xiǎng fǎ” hé “kàn fǎ”, zhè liǎng ge cí shì yī ge yì si ma?",
+        "vi": "Mình muốn hỏi bạn, bạn nhắc đến “想法” và “看法”, hai từ này có cùng nghĩa không?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "意思不相同。想法是你想做什么，看法是你觉得这件事好不好。",
+        "pinyin": "Yì si bù xiāng tóng. Xiǎng fǎ shì nǐ xiǎng zuò shén me, kàn fǎ shì nǐ jué de zhè jiàn shì hǎo bu hǎo.",
+        "vi": "Nghĩa không giống nhau. 想法 là bạn muốn làm gì, 看法 là bạn thấy việc này tốt hay không."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我懂了！我们去看电脑吧。",
+        "pinyin": "Wǒ dǒng le! Wǒ men qù kàn diàn nǎo ba.",
+        "vi": "Mình hiểu rồi! Chúng ta đi xem máy tính thôi."
+      }
+    ],
+    "properNouns": ["上海科技馆", "上海"]
+  },
+  {
+    "id": "h2-d12",
+    "episode": 37,
+    "title": "Trận bóng rổ",
+    "characters": ["minh", "xiaolin"],
+    "lines": [
+      {
+        "speaker": "xiaolin",
+        "zh": "阿明，我是我们班篮球队的队长。你想不想进我们球队？",
+        "pinyin": "Ā Míng, wǒ shì wǒ men bān lán qiú duì de duì zhǎng. Nǐ xiǎng bu xiǎng jìn wǒ men qiú duì?",
+        "vi": "A Minh, mình là đội trưởng đội bóng rổ của lớp. Bạn có muốn vào đội của bọn mình không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "我？我跑得很慢，打得也不好。",
+        "pinyin": "Wǒ? Wǒ pǎo de hěn màn, dǎ de yě bù hǎo.",
+        "vi": "Mình á? Mình chạy rất chậm, chơi cũng không giỏi."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "没关系。星期六我们在上海体育场练习，你来看看吧。",
+        "pinyin": "Méi guān xi. Xīng qī liù wǒ men zài Shàng hǎi tǐ yù chǎng liàn xí, nǐ lái kàn kan ba.",
+        "vi": "Không sao. Thứ bảy bọn mình tập ở Sân vận động Thượng Hải, bạn đến xem thử đi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好，我穿球鞋去。体育场远吗？",
+        "pinyin": "Hǎo, wǒ chuān qiú xié qù. Tǐ yù chǎng yuǎn ma?",
+        "vi": "Được, mình đi giày thể thao đến. Sân vận động có xa không?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "不远，我们骑自行车去，很快就到。",
+        "pinyin": "Bù yuǎn, wǒ men qí zì xíng chē qù, hěn kuài jiù dào.",
+        "vi": "Không xa, bọn mình đạp xe đi, một lát là đến."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我们到了！球场上已经有很多人在运动。",
+        "pinyin": "Wǒ men dào le! Qiú chǎng shàng yǐ jīng yǒu hěn duō rén zài yùn dòng.",
+        "vi": "Bọn mình đến rồi! Trên sân bóng đã có rất nhiều người đang tập luyện."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "对，那是我们的球队。我们先练习，下午和别的班打球，一起玩儿。",
+        "pinyin": "Duì, nà shì wǒ men de qiú duì. Wǒ men xiān liàn xí, xià wǔ hé bié de bān dǎ qiú, yī qǐ wánr.",
+        "vi": "Ừ, đó là đội bóng của bọn mình. Bọn mình tập trước, buổi chiều đấu một trận giao hữu với lớp khác cho vui."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我站在球场旁边看。他们跑得真快！",
+        "pinyin": "Wǒ zhàn zài qiú chǎng páng biān kàn. Tā men pǎo de zhēn kuài!",
+        "vi": "Mình đứng cạnh sân xem. Họ chạy nhanh thật!"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "阿明，你也来！先跑一跑，再打球。",
+        "pinyin": "Ā Míng, nǐ yě lái! Xiān pǎo yī pǎo, zài dǎ qiú.",
+        "vi": "A Minh, bạn cũng vào đi! Chạy một chút trước, rồi chơi bóng."
+      },
+      {
+        "speaker": "minh",
+        "zh": "啊！我坐在地上了……我的腿和脚都很累。",
+        "pinyin": "A! Wǒ zuò zài dì shàng le…… Wǒ de tuǐ hé jiǎo dōu hěn lèi.",
+        "vi": "Á! Mình ngã ngồi xuống đất rồi… Chân mình mỏi hết cả."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "站起来，加油！我们都在看你。",
+        "pinyin": "Zhàn qǐ lái, jiā yóu! Wǒ men dōu zài kàn nǐ.",
+        "vi": "Đứng dậy nào, cố lên! Bọn mình đều đang nhìn bạn."
+      },
+      {
+        "speaker": "minh",
+        "zh": "对不起，我站起来跑，还是坐在地上了。",
+        "pinyin": "Duì bu qǐ, wǒ zhàn qǐ lái pǎo, hái shi zuò zài dì shàng le.",
+        "vi": "Xin lỗi, mình đứng dậy chạy tiếp mà vẫn ngã ngồi xuống đất."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "没事儿，队里的人都对你说：加油！下次我们还要一起去爬山。",
+        "pinyin": "Méi shìr, duì lǐ de rén dōu duì nǐ shuō: jiā yóu! Xià cì wǒ men hái yào yī qǐ qù pá shān.",
+        "vi": "Không sao, mọi người trong đội đều nói với bạn: cố lên! Lần sau bọn mình còn cùng đi leo núi nữa."
+      },
+      {
+        "speaker": "minh",
+        "zh": "谢谢你们！现在我有很多新朋友了。",
+        "pinyin": "Xiè xie nǐ men! Xiàn zài wǒ yǒu hěn duō xīn péng you le.",
+        "vi": "Cảm ơn mọi người! Bây giờ mình có thêm nhiều bạn mới rồi."
+      }
+    ],
+    "properNouns": ["上海体育场", "上海"]
+  },
+  {
+    "id": "h2-d13",
+    "episode": 38,
+    "title": "Gió thu bên sông",
+    "characters": ["minh", "xiaolin"],
+    "lines": [
+      {
+        "speaker": "xiaolin",
+        "zh": "阿明，你看，今天多云，太阳有时候出来，有时候不出来。",
+        "pinyin": "Ā Míng, nǐ kàn, jīn tiān duō yún, tài yáng yǒu shí hou chū lái, yǒu shí hou bù chū lái.",
+        "vi": "A Minh, bạn xem, hôm nay trời nhiều mây, mặt trời lúc ló ra, lúc không."
+      },
+      {
+        "speaker": "minh",
+        "zh": "外滩的风吹在身上，有一点儿凉。今天的气温是多少度？",
+        "pinyin": "Wài tān de fēng chuī zài shēn shàng, yǒu yī diǎnr liáng. Jīn tiān de qì wēn shì duō shao dù?",
+        "vi": "Gió ở Ngoại Than thổi lên người, hơi lạnh. Nhiệt độ hôm nay là bao nhiêu độ?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "我看看手机……十二度。现在是秋天，冬天很快就来了。",
+        "pinyin": "Wǒ kàn kan shǒu jī…… shí èr dù. Xiàn zài shì qiū tiān, dōng tiān hěn kuài jiù lái le.",
+        "vi": "Để mình xem điện thoại… mười hai độ. Bây giờ là mùa thu, mùa đông sắp đến rồi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "十二度？河内的冬天最冷也有十几度，所以不下雪。",
+        "pinyin": "Shí èr dù? Hé nèi de dōng tiān zuì lěng yě yǒu shí jǐ dù, suǒ yǐ bù xià xuě.",
+        "vi": "Mười hai độ á? Mùa đông Hà Nội lạnh nhất cũng mười mấy độ, nên không có tuyết."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "真的？你在北京住过，北京的冬天冷不冷？",
+        "pinyin": "Zhēn de? Nǐ zài Běi jīng zhù guo, Běi jīng de dōng tiān lěng bu lěng?",
+        "vi": "Thật à? Bạn từng ở Bắc Kinh, mùa đông Bắc Kinh có lạnh không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "很冷。常常是零下十度，路上有很多雪，空气很干。",
+        "pinyin": "Hěn lěng. Cháng cháng shì líng xià shí dù, lù shàng yǒu hěn duō xuě, kōng qì hěn gān.",
+        "vi": "Rất lạnh. Thường là âm mười độ, trên đường có nhiều tuyết, không khí rất khô."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "上海的冬天不一样。很少下雪，但是空气里水很多，风一吹，冷得很。",
+        "pinyin": "Shàng hǎi de dōng tiān bù yī yàng. Hěn shǎo xià xuě, dàn shì kōng qì lǐ shuǐ hěn duō, fēng yī chuī, lěng de hěn.",
+        "vi": "Mùa đông Thượng Hải thì khác. Ít có tuyết, nhưng trong không khí nhiều hơi nước, gió vừa thổi là lạnh buốt."
+      },
+      {
+        "speaker": "minh",
+        "zh": "河内、北京和上海，天气都不一样！",
+        "pinyin": "Hé nèi, Běi jīng hé Shàng hǎi, tiān qì dōu bù yī yàng!",
+        "vi": "Hà Nội, Bắc Kinh và Thượng Hải, thời tiết đều khác nhau!"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "对。你最喜欢哪个？春天、夏天、秋天还是冬天？",
+        "pinyin": "Duì. Nǐ zuì xǐ huan nǎ ge? Chūn tiān, xià tiān, qiū tiān hái shi dōng tiān?",
+        "vi": "Đúng vậy. Bạn thích mùa nào nhất? Xuân, hạ, thu hay đông?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "我喜欢春天，但是上海的春天常常下雨。夏天太热，晚上在这儿吹吹风，就凉快了。",
+        "pinyin": "Wǒ xǐ huan chūn tiān, dàn shì Shàng hǎi de chūn tiān cháng cháng xià yǔ. Xià tiān tài rè, wǎn shang zài zhèr chuī chui fēng, jiù liáng kuai le.",
+        "vi": "Mình thích mùa xuân, nhưng xuân Thượng Hải hay mưa. Mùa hè nóng quá, tối ra đây hóng gió là mát ngay."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "夏天的晚上我也喜欢，天上有月亮，还有很多星星，真好看。",
+        "pinyin": "Xià tiān de wǎn shang wǒ yě xǐ huan, tiān shàng yǒu yuè liang, hái yǒu hěn duō xīng xing, zhēn hǎo kàn.",
+        "vi": "Tối mùa hè mình cũng thích, trên trời có trăng, lại có thật nhiều sao, đẹp thật."
+      },
+      {
+        "speaker": "minh",
+        "zh": "现在天上都是云，没有月亮，也看不到星星。是阴天了吧？",
+        "pinyin": "Xiàn zài tiān shàng dōu shì yún, méi yǒu yuè liang, yě kàn bu dào xīng xing. Shì yīn tiān le ba?",
+        "vi": "Bây giờ trên trời toàn mây, không có trăng, cũng không thấy sao. Trời âm u rồi phải không?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "对，天阴了，晚上要下雨。我们回去吧，你穿得也不多。",
+        "pinyin": "Duì, tiān yīn le, wǎn shang yào xià yǔ. Wǒ men huí qù ba, nǐ chuān de yě bù duō.",
+        "vi": "Ừ, trời âm u rồi, tối sẽ mưa. Mình về thôi, bạn mặc cũng không nhiều."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好。如果明天是晴天，我们再来。下雪的时候，我们也要来看看。",
+        "pinyin": "Hǎo. Rú guǒ míng tiān shì qíng tiān, wǒ men zài lái. Xià xuě de shí hou, wǒ men yě yào lái kàn kan.",
+        "vi": "Được. Nếu mai trời nắng, mình lại đến. Lúc có tuyết, mình cũng sẽ đến xem."
+      }
+    ],
+    "properNouns": ["外滩", "河内", "上海"]
+  },
+  {
+    "id": "h2-d14",
+    "episode": 39,
+    "title": "Tết xa nhà",
+    "characters": ["minh", "xiaolin", "xiaowang", "zhang-ayi"],
+    "lines": [
+      {
+        "speaker": "xiaolin",
+        "zh": "阿明，春节快到了，你不回家过年吗？",
+        "pinyin": "Ā Míng, chūn jié kuài dào le, nǐ bù huí jiā guò nián ma?",
+        "vi": "A Minh, Tết sắp đến rồi, bạn không về nhà ăn Tết sao?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "不回了。今年我想在上海过年。这是我第一次不在家里过节日，有一点儿想家。",
+        "pinyin": "Bù huí le. Jīn nián wǒ xiǎng zài Shàng hǎi guò nián. Zhè shì wǒ dì yī cì bù zài jiā lǐ guò jié rì, yǒu yī diǎnr xiǎng jiā.",
+        "vi": "Không về đâu. Năm nay mình muốn ăn Tết ở Thượng Hải. Đây là lần đầu mình đón lễ không ở nhà, hơi nhớ nhà."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "别想家。今天晚上我带你去新天地，那儿有春节音乐会，有很多好听的节目。",
+        "pinyin": "Bié xiǎng jiā. Jīn tiān wǎn shang wǒ dài nǐ qù Xīn tiān dì, nàr yǒu chūn jié yīn yuè huì, yǒu hěn duō hǎo tīng de jié mù.",
+        "vi": "Đừng nhớ nhà. Tối nay mình đưa bạn đến Tân Thiên Địa, ở đó có buổi hòa nhạc đón xuân, nhiều tiết mục hay lắm."
+      },
+      {
+        "speaker": "minh",
+        "zh": "太好了！新天地的人真多，他们都很热情，音乐也很好听，我很开心。",
+        "pinyin": "Tài hǎo le! Xīn tiān dì de rén zhēn duō, tā men dōu hěn rè qíng, yīn yuè yě hěn hǎo tīng, wǒ hěn kāi xīn.",
+        "vi": "Tuyệt quá! Ở Tân Thiên Địa đông người thật, họ đều nhiệt tình, nhạc cũng hay, mình rất vui."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "阿明，再去一个地方吧，那儿有很多客人在等你。",
+        "pinyin": "Ā Míng, zài qù yī ge dì fang ba, nàr yǒu hěn duō kè rén zài děng nǐ.",
+        "vi": "A Minh, mình đến một nơi nữa đi, ở đó có nhiều khách đang đợi bạn."
+      },
+      {
+        "speaker": "minh",
+        "zh": "客人？等我？",
+        "pinyin": "Kè rén? Děng wǒ?",
+        "vi": "Khách? Đợi mình á?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "对，今天是你出生的日子。我们给你举行了一个生日晚会。",
+        "pinyin": "Duì, jīn tiān shì nǐ chū shēng de rì zi. Wǒ men gěi nǐ jǔ xíng le yī ge shēng rì wǎn huì.",
+        "vi": "Ừ, hôm nay là ngày bạn ra đời. Bọn mình tổ chức cho bạn một buổi tiệc sinh nhật."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "来，我们一起喊：阿明，生日快乐！",
+        "pinyin": "Lái, wǒ men yī qǐ hǎn: Ā Míng, shēng rì kuài lè!",
+        "vi": "Nào, cùng hô to: A Minh, chúc mừng sinh nhật!"
+      },
+      {
+        "speaker": "minh",
+        "zh": "我真的忘了！你们对我真友好。今天我是主人，你们是客人，请坐。",
+        "pinyin": "Wǒ zhēn de wàng le! Nǐ men duì wǒ zhēn yǒu hǎo. Jīn tiān wǒ shì zhǔ rén, nǐ men shì kè rén, qǐng zuò.",
+        "vi": "Mình quên thật mà! Các bạn thân thiện với mình quá. Hôm nay mình là chủ nhà, các bạn là khách, mời ngồi."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "阿明，生日快乐！春节快乐！我在北京给你打电话，我很想你。",
+        "pinyin": "Ā Míng, shēng rì kuài lè! Chūn jié kuài lè! Wǒ zài Běi jīng gěi nǐ dǎ diàn huà, wǒ hěn xiǎng nǐ.",
+        "vi": "A Minh, sinh nhật vui vẻ! Chúc mừng năm mới! Mình gọi điện cho bạn từ Bắc Kinh, mình nhớ bạn lắm."
+      },
+      {
+        "speaker": "minh",
+        "zh": "是小王吗？你也记得今天，谢谢你！",
+        "pinyin": "Shì Xiǎo Wáng ma? Nǐ yě jì de jīn tiān, xiè xie nǐ!",
+        "vi": "Là Tiểu Vương à? Bạn cũng nhớ ngày hôm nay, cảm ơn bạn!"
+      },
+      {
+        "speaker": "zhang-ayi",
+        "zh": "阿明，新年快乐！我也给你打电话了。在上海要多交朋友，别一个人。",
+        "pinyin": "Ā Míng, xīn nián kuài lè! Wǒ yě gěi nǐ dǎ diàn huà le. Zài Shàng hǎi yào duō jiāo péng you, bié yī ge rén.",
+        "vi": "A Minh, chúc mừng năm mới! Dì cũng gọi điện cho cháu đây. Ở Thượng Hải nhớ kết thêm bạn, đừng ở một mình."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "阿明，这是朋友们给你的礼物。再过几个月，就是你来上海一周年了。",
+        "pinyin": "Ā Míng, zhè shì péng you men gěi nǐ de lǐ wù. Zài guò jǐ ge yuè, jiù shì nǐ lái Shàng hǎi yī zhōu nián le.",
+        "vi": "A Minh, đây là quà mọi người tặng bạn. Vài tháng nữa là tròn một năm bạn đến Thượng Hải."
+      },
+      {
+        "speaker": "minh",
+        "zh": "有朋友，有电话，还有礼物，我真感动。",
+        "pinyin": "Yǒu péng you, yǒu diàn huà, hái yǒu lǐ wù, wǒ zhēn gǎn dòng.",
+        "vi": "Có bạn bè, có điện thoại, lại có quà, mình xúc động quá."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "明年春节，你和我一起过年吧。",
+        "pinyin": "Míng nián chūn jié, nǐ hé wǒ yī qǐ guò nián ba.",
+        "vi": "Tết năm sau, bạn ăn Tết cùng mình nhé."
+      }
+    ],
+    "properNouns": ["新天地", "上海"]
+  },
+  {
+    "id": "h2-d15",
+    "episode": 40,
+    "title": "Đi khám bệnh",
+    "characters": ["minh", "xiaolin", "zhang-ayi"],
+    "lines": [
+      {
+        "speaker": "xiaolin",
+        "zh": "阿明，你的脸很白，头发也没洗，哪儿不舒服吗？",
+        "pinyin": "Ā Míng, nǐ de liǎn hěn bái, tóu fa yě méi xǐ, nǎr bù shū fu ma?",
+        "vi": "A Minh, mặt bạn trắng bệch, tóc cũng chưa gội, bạn khó chịu ở đâu à?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "我头疼，眼睛也疼，全身都难受。",
+        "pinyin": "Wǒ tóu téng, yǎn jing yě téng, quán shēn dōu nán shòu.",
+        "vi": "Mình đau đầu, mắt cũng đau, cả người khó chịu."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "你生病了。我们去华山医院看病吧。",
+        "pinyin": "Nǐ shēng bìng le. Wǒ men qù Huá shān yī yuàn kàn bìng ba.",
+        "vi": "Bạn bị bệnh rồi. Mình đến Bệnh viện Hoa Sơn khám đi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我们看西医还是中医？",
+        "pinyin": "Wǒ men kàn xī yī hái shi zhōng yī?",
+        "vi": "Mình khám tây y hay đông y?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "看西医吧，快一点儿。我跟你一起去。",
+        "pinyin": "Kàn xī yī ba, kuài yī diǎnr. Wǒ gēn nǐ yī qǐ qù.",
+        "vi": "Khám tây y đi, nhanh hơn. Mình đi cùng bạn."
+      },
+      {
+        "speaker": "minh",
+        "zh": "医生看了我的眼睛和嘴，说我不用住院，吃药就行。",
+        "pinyin": "Yī shēng kàn le wǒ de yǎn jing hé zuǐ, shuō wǒ bù yòng zhù yuàn, chī yào jiù xíng.",
+        "vi": "Bác sĩ xem mắt và miệng mình, bảo mình không phải nằm viện, uống thuốc là được."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "太好了！吃药片还是喝药水？",
+        "pinyin": "Tài hǎo le! Chī yào piàn hái shi hē yào shuǐ?",
+        "vi": "Tốt quá! Uống viên hay uống thuốc nước?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "都要。一天三次。医院旁边有药店，我们去拿药吧。",
+        "pinyin": "Dōu yào. Yī tiān sān cì. Yī yuàn páng biān yǒu yào diàn, wǒ men qù ná yào ba.",
+        "vi": "Cả hai. Một ngày ba lần. Cạnh bệnh viện có hiệu thuốc, mình đi lấy thuốc đi."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "好。拿了药你回去休息，这几天不用上课，我给老师请假。",
+        "pinyin": "Hǎo. Ná le yào nǐ huí qù xiū xi, zhè jǐ tiān bù yòng shàng kè, wǒ gěi lǎo shī qǐng jià.",
+        "vi": "Được. Lấy thuốc xong bạn về nghỉ, mấy ngày này không phải đi học, mình xin phép thầy cô cho."
+      },
+      {
+        "speaker": "zhang-ayi",
+        "zh": "阿明，小林告诉我你生病了，所以我给你打电话。你要照顾好身体，多喝水，多休息。",
+        "pinyin": "Ā Míng, Xiǎo Lín gào su wǒ nǐ shēng bìng le, suǒ yǐ wǒ gěi nǐ dǎ diàn huà. Nǐ yào zhào gù hǎo shēn tǐ, duō hē shuǐ, duō xiū xi.",
+        "vi": "A Minh, Tiểu Lâm bảo dì là cháu bị ốm nên dì gọi điện cho cháu. Cháu phải chăm sóc sức khỏe cho tốt, uống nhiều nước, nghỉ ngơi nhiều."
+      },
+      {
+        "speaker": "minh",
+        "zh": "谢谢您。我一天吃三次药，现在感觉好一点儿了，头也不疼了。",
+        "pinyin": "Xiè xie nín. Wǒ yī tiān chī sān cì yào, xiàn zài gǎn jué hǎo yī diǎnr le, tóu yě bù téng le.",
+        "vi": "Cháu cảm ơn dì. Một ngày cháu uống thuốc ba lần, giờ thấy đỡ hơn rồi, đầu cũng hết đau."
+      },
+      {
+        "speaker": "zhang-ayi",
+        "zh": "吃药有好处，但是吃得太多也有坏处。生病的时候，吃一点儿面条儿和米饭就行，别吃太多。",
+        "pinyin": "Chī yào yǒu hǎo chù, dàn shì chī de tài duō yě yǒu huài chù. Shēng bìng de shí hou, chī yī diǎnr miàn tiáor hé mǐ fàn jiù xíng, bié chī tài duō.",
+        "vi": "Uống thuốc có lợi, nhưng uống quá nhiều cũng có hại. Lúc ốm, ăn một chút mì với cơm là được, đừng ăn nhiều quá."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我知道了。小林也很照顾我，天天给我买吃的。",
+        "pinyin": "Wǒ zhī dào le. Xiǎo Lín yě hěn zhào gù wǒ, tiān tiān gěi wǒ mǎi chī de.",
+        "vi": "Cháu biết rồi ạ. Tiểu Lâm cũng chăm sóc cháu lắm, ngày nào cũng mua đồ ăn cho cháu."
+      },
+      {
+        "speaker": "zhang-ayi",
+        "zh": "身体健康最重要。你好了，有时间就来北京坐坐。",
+        "pinyin": "Shēn tǐ jiàn kāng zuì zhòng yào. Nǐ hǎo le, yǒu shí jiān jiù lái Běi jīng zuò zuo.",
+        "vi": "Sức khỏe là quan trọng nhất. Cháu khỏi rồi thì có thời gian đến Bắc Kinh chơi nhé."
+      }
+    ],
+    "properNouns": ["华山医院", "上海"]
+  },
+  {
+    "id": "h2-d16",
+    "episode": 41,
+    "title": "Chọn áo ở phố Hoài Hải",
+    "characters": ["minh", "xiaolin"],
+    "lines": [
+      {
+        "speaker": "xiaolin",
+        "zh": "阿明，你的病好了，天还很冷，我们去淮海路买一件大衣吧。",
+        "pinyin": "Ā Míng, nǐ de bìng hǎo le, tiān hái hěn lěng, wǒ men qù Huái hǎi lù mǎi yī jiàn dà yī ba.",
+        "vi": "A Minh, bạn khỏi bệnh rồi, trời vẫn còn lạnh, mình đến đường Hoài Hải mua một chiếc áo khoác đi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好啊。我的大衣是去年买的，样子难看，也有一点儿短了。",
+        "pinyin": "Hǎo a. Wǒ de dà yī shì qù nián mǎi de, yàng zi nán kàn, yě yǒu yī diǎnr duǎn le.",
+        "vi": "Được chứ. Áo khoác của mình mua từ năm ngoái, kiểu xấu, lại hơi ngắn rồi."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "你的个子很高，要买长一点儿的。你喜欢什么颜色？",
+        "pinyin": "Nǐ de gè zi hěn gāo, yào mǎi cháng yī diǎnr de. Nǐ xǐ huan shén me yán sè?",
+        "vi": "Bạn cao nên phải mua cái dài hơn một chút. Bạn thích màu gì?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "我想看看红色的。",
+        "pinyin": "Wǒ xiǎng kàn kan hóng sè de.",
+        "vi": "Mình muốn xem cái màu đỏ."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "你看，这件红色的很漂亮，去试试吧。",
+        "pinyin": "Nǐ kàn, zhè jiàn hóng sè de hěn piào liang, qù shì shi ba.",
+        "vi": "Bạn xem, chiếc màu đỏ này đẹp lắm, đi thử đi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "太短了，穿上样子也不好看。有没有长一点儿的？",
+        "pinyin": "Tài duǎn le, chuān shàng yàng zi yě bù hǎo kàn. Yǒu méi yǒu cháng yī diǎnr de?",
+        "vi": "Ngắn quá, mặc vào dáng cũng không đẹp. Có cái dài hơn một chút không?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "这几件都长。有黑色、白色、黄色和绿色的，你喜欢哪个？",
+        "pinyin": "Zhè jǐ jiàn dōu cháng. Yǒu hēi sè, bái sè, huáng sè hé lǜ sè de, nǐ xǐ huan nǎ ge?",
+        "vi": "Mấy chiếc này đều dài. Có màu đen, trắng, vàng và xanh lá, bạn thích cái nào?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "黑色和白色的我都有了，黄色和绿色我不喜欢。",
+        "pinyin": "Hēi sè hé bái sè de wǒ dōu yǒu le, huáng sè hé lǜ sè wǒ bù xǐ huan.",
+        "vi": "Màu đen và màu trắng mình có hết rồi, màu vàng và xanh lá thì mình không thích."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "那这件蓝色的呢？样子很可爱，你试试。",
+        "pinyin": "Nà zhè jiàn lán sè de ne? Yàng zi hěn kě ài, nǐ shì shi.",
+        "vi": "Vậy chiếc màu xanh lam này thì sao? Kiểu rất xinh, bạn thử đi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我穿上了。大小合适吗？",
+        "pinyin": "Wǒ chuān shàng le. Dà xiǎo hé shì ma?",
+        "vi": "Mình mặc vào rồi. Cỡ có vừa không?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "很合适。你的个子高，穿这件大衣很好看。",
+        "pinyin": "Hěn hé shì. Nǐ de gè zi gāo, chuān zhè jiàn dà yī hěn hǎo kàn.",
+        "vi": "Rất vừa. Bạn cao, mặc chiếc áo khoác này rất đẹp."
+      },
+      {
+        "speaker": "minh",
+        "zh": "你觉得蓝色好看吗？",
+        "pinyin": "Nǐ jué de lán sè hǎo kàn ma?",
+        "vi": "Bạn thấy màu xanh lam đẹp không?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "很漂亮！你穿蓝色，像上海的大学生。",
+        "pinyin": "Hěn piào liang! Nǐ chuān lán sè, xiàng Shàng hǎi de dà xué shēng.",
+        "vi": "Đẹp lắm! Bạn mặc màu xanh lam, trông như sinh viên Thượng Hải."
+      },
+      {
+        "speaker": "minh",
+        "zh": "真的吗？那我就买这件蓝色的大衣。",
+        "pinyin": "Zhēn de ma? Nà wǒ jiù mǎi zhè jiàn lán sè de dà yī.",
+        "vi": "Thật không? Vậy mình mua chiếc áo khoác màu xanh lam này."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "好。你的鞋也不新了，我们再去看看鞋吧。",
+        "pinyin": "Hǎo. Nǐ de xié yě bù xīn le, wǒ men zài qù kàn kan xié ba.",
+        "vi": "Được. Giày của bạn cũng không còn mới nữa, mình đi xem giày tiếp nhé."
+      }
+    ],
+    "properNouns": ["淮海路", "上海"]
+  },
+  {
+    "id": "h2-d17",
+    "episode": 42,
+    "title": "Ngõ nghệ thuật",
+    "characters": ["minh", "xiaolin"],
+    "lines": [
+      {
+        "speaker": "xiaolin",
+        "zh": "阿明，这是田子坊，很多画家在这儿画画儿。你带相机了吗？",
+        "pinyin": "Ā Míng, zhè shì Tián zǐ fāng, hěn duō huà jiā zài zhèr huà huàr. Nǐ dài xiàng jī le ma?",
+        "vi": "A Minh, đây là Điền Tử Phường, có rất nhiều họa sĩ vẽ tranh ở đây. Bạn mang máy ảnh chưa?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "没带，我用手机照相。你看，这条小路真好看，墙上还有很多广告。",
+        "pinyin": "Méi dài, wǒ yòng shǒu jī zhào xiàng. Nǐ kàn, zhè tiáo xiǎo lù zhēn hǎo kàn, qiáng shàng hái yǒu hěn duō guǎng gào.",
+        "vi": "Chưa mang, mình dùng điện thoại chụp ảnh. Bạn xem, con ngõ nhỏ này đẹp thật, trên tường còn có nhiều quảng cáo."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "我们去那边看看，那个画家在卖画儿。",
+        "pinyin": "Wǒ men qù nà bian kàn kan, nà ge huà jiā zài mài huàr.",
+        "vi": "Mình qua bên kia xem, người họa sĩ đó đang bán tranh."
+      },
+      {
+        "speaker": "minh",
+        "zh": "这个画儿真漂亮，画的是下雨天的上海。",
+        "pinyin": "Zhè ge huàr zhēn piào liang, huà de shì xià yǔ tiān de Shàng hǎi.",
+        "vi": "Bức tranh này đẹp thật, vẽ Thượng Hải trong ngày mưa."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "您好，我们可以给您的画儿照相吗？",
+        "pinyin": "Nín hǎo, wǒ men kě yǐ gěi nín de huàr zhào xiàng ma?",
+        "vi": "Chào chú, bọn cháu chụp ảnh bức tranh của chú được không ạ?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "他笑了，说可以。太好了！我有了很多照片，我最喜欢这个。",
+        "pinyin": "Tā xiào le, shuō kě yǐ. Tài hǎo le! Wǒ yǒu le hěn duō zhào piàn, wǒ zuì xǐ huan zhè ge.",
+        "vi": "Chú ấy cười, nói được. Tốt quá! Mình có nhiều ảnh rồi, mình thích nhất tấm này."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "你想打印出来吗？",
+        "pinyin": "Nǐ xiǎng dǎ yìn chū lái ma?",
+        "vi": "Bạn có muốn in ra không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "想。我还想让小王看看。他在北京，我给他写短信。",
+        "pinyin": "Xiǎng. Wǒ hái xiǎng ràng Xiǎo Wáng kàn kan. Tā zài Běi jīng, wǒ gěi tā xiě duǎn xìn.",
+        "vi": "Có. Mình còn muốn cho Tiểu Vương xem nữa. Cậu ấy ở Bắc Kinh, mình nhắn tin cho cậu ấy."
+      },
+      {
+        "speaker": "minh",
+        "zh": "啊，没有信号！手机上不了网。",
+        "pinyin": "A, méi yǒu xìn hào! Shǒu jī shàng bu liǎo wǎng.",
+        "vi": "Ôi, không có sóng! Điện thoại không vào mạng được."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "先关机，再开机，看看有没有信号。",
+        "pinyin": "Xiān guān jī, zài kāi jī, kàn kan yǒu méi yǒu xìn hào.",
+        "vi": "Tắt máy trước, rồi bật lại, xem có sóng không."
+      },
+      {
+        "speaker": "minh",
+        "zh": "开机了。有信号了！我写：小王，我在田子坊，这是我们的照片。",
+        "pinyin": "Kāi jī le. Yǒu xìn hào le! Wǒ xiě: Xiǎo Wáng, wǒ zài Tián zǐ fāng, zhè shì wǒ men de zhào piàn.",
+        "vi": "Bật máy rồi. Có sóng rồi! Mình viết: Tiểu Vương, mình đang ở Điền Tử Phường, đây là ảnh của bọn mình."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "好。有一个网站，可以看很多影片，还有明星的照片。你回去看看。",
+        "pinyin": "Hǎo. Yǒu yī ge wǎng zhàn, kě yǐ kàn hěn duō yǐng piàn, hái yǒu míng xīng de zhào piàn. Nǐ huí qù kàn kan.",
+        "vi": "Được. Có một trang web xem được nhiều phim, còn có cả ảnh của các ngôi sao. Bạn về xem thử nhé."
+      },
+      {
+        "speaker": "minh",
+        "zh": "小王来信息了：他说画儿很漂亮，也想要一个。",
+        "pinyin": "Xiǎo Wáng lái xìn xī le: tā shuō huàr hěn piào liang, yě xiǎng yào yī ge.",
+        "vi": "Tiểu Vương nhắn lại rồi: cậu ấy bảo tranh rất đẹp, cũng muốn có một bức."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "那我们买一个小的，下次见面你再给他。",
+        "pinyin": "Nà wǒ men mǎi yī ge xiǎo de, xià cì jiàn miàn nǐ zài gěi tā.",
+        "vi": "Vậy mình mua một bức nhỏ, lần sau gặp nhau bạn đưa cho cậu ấy."
+      }
+    ],
+    "properNouns": ["田子坊", "上海"]
+  },
+  {
+    "id": "h2-d18",
+    "episode": 43,
+    "title": "Mở thẻ ở Lục Gia Chủy",
+    "characters": ["minh", "xiaolin"],
+    "lines": [
+      {
+        "speaker": "xiaolin",
+        "zh": "阿明，这是陆家嘴，银行很多。你想办哪个银行的卡？",
+        "pinyin": "Ā Míng, zhè shì Lù jiā zuǐ, yín háng hěn duō. Nǐ xiǎng bàn nǎ ge yín háng de kǎ?",
+        "vi": "A Minh, đây là Lục Gia Chủy, có rất nhiều ngân hàng. Bạn muốn làm thẻ của ngân hàng nào?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "哪个都可以。我想办银行卡，家里给我的钱要送到卡里，学校的钱我也要收到。",
+        "pinyin": "Nǎ ge dōu kě yǐ. Wǒ xiǎng bàn yín háng kǎ, jiā lǐ gěi wǒ de qián yào sòng dào kǎ lǐ, xué xiào de qián wǒ yě yào shōu dào.",
+        "vi": "Ngân hàng nào cũng được. Mình muốn làm thẻ ngân hàng, tiền nhà gửi cho mình sẽ chuyển vào thẻ, tiền của trường mình cũng phải nhận được."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "那你要拿出学校给你的通知，交给银行的人。",
+        "pinyin": "Nà nǐ yào ná chū xué xiào gěi nǐ de tōng zhī, jiāo gěi yín háng de rén.",
+        "vi": "Vậy bạn phải lấy giấy thông báo của trường ra, đưa cho nhân viên ngân hàng."
+      },
+      {
+        "speaker": "minh",
+        "zh": "银行的人说，我可以办银行卡，但是信用卡要有收入，我现在不能办。",
+        "pinyin": "Yín háng de rén shuō, wǒ kě yǐ bàn yín háng kǎ, dàn shì xìn yòng kǎ yào yǒu shōu rù, wǒ xiàn zài bù néng bàn.",
+        "vi": "Nhân viên ngân hàng bảo mình làm được thẻ ngân hàng, nhưng thẻ tín dụng phải có thu nhập, bây giờ mình chưa làm được."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "没关系，先办银行卡吧。",
+        "pinyin": "Méi guān xi, xiān bàn yín háng kǎ ba.",
+        "vi": "Không sao, cứ làm thẻ ngân hàng trước đi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好了！我拿到卡了。银行的人说，两三天，家里的钱就可以送到。",
+        "pinyin": "Hǎo le! Wǒ ná dào kǎ le. Yín háng de rén shuō, liǎng sān tiān, jiā lǐ de qián jiù kě yǐ sòng dào.",
+        "vi": "Xong rồi! Mình lấy được thẻ rồi. Nhân viên bảo hai ba ngày là tiền nhà gửi tới."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "收到钱，你就可以去取了。今天银行里的人超过一百个，真多！",
+        "pinyin": "Shōu dào qián, nǐ jiù kě yǐ qù qǔ le. Jīn tiān yín háng lǐ de rén chāo guò yī bǎi ge, zhēn duō!",
+        "vi": "Nhận được tiền là bạn có thể đi rút. Hôm nay trong ngân hàng có hơn một trăm người, đông thật!"
+      },
+      {
+        "speaker": "minh",
+        "zh": "中国有十几亿人，很多人都有银行卡吧？",
+        "pinyin": "Zhōng guó yǒu shí jǐ yì rén, hěn duō rén dōu yǒu yín háng kǎ ba?",
+        "vi": "Trung Quốc có hơn một tỉ người, chắc nhiều người có thẻ ngân hàng nhỉ?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "对。你在上海一个月要用多少钱？你算一算。",
+        "pinyin": "Duì. Nǐ zài Shàng hǎi yī ge yuè yào yòng duō shao qián? Nǐ suàn yī suàn.",
+        "vi": "Đúng vậy. Ở Thượng Hải một tháng bạn tiêu hết bao nhiêu tiền? Bạn thử tính xem."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我算一算：住房一千二，吃饭一千，买东西五百，一共两千七。",
+        "pinyin": "Wǒ suàn yī suàn: zhù fáng yī qiān èr, chī fàn yī qiān, mǎi dōng xi wǔ bǎi, yī gòng liǎng qiān qī.",
+        "vi": "Để mình tính: tiền nhà 1200, tiền ăn 1000, mua đồ 500, tổng cộng 2700."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "一个月两千七，一年三万多。你要省一点儿。",
+        "pinyin": "Yī ge yuè liǎng qiān qī, yī nián sān wàn duō. Nǐ yào shěng yī diǎnr.",
+        "vi": "Một tháng 2700, một năm hơn ba vạn. Bạn phải tiết kiệm một chút."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好，我会省。一杯茶六块五角，我在家喝水。",
+        "pinyin": "Hǎo, wǒ huì shěng. Yī bēi chá liù kuài wǔ jiǎo, wǒ zài jiā hē shuǐ.",
+        "vi": "Được, mình sẽ tiết kiệm. Một cốc trà sáu đồng rưỡi, mình ở nhà uống nước."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "对了，我有一个好朋友在这个楼里工作，他们那儿想找一个学生，来工作几个月。",
+        "pinyin": "Duì le, wǒ yǒu yī ge hǎo péng you zài zhè ge lóu lǐ gōng zuò, tā men nàr xiǎng zhǎo yī ge xué sheng, lái gōng zuò jǐ ge yuè.",
+        "vi": "À này, mình có một người bạn thân làm việc trong tòa nhà này, chỗ họ muốn tìm một sinh viên đến làm vài tháng."
+      },
+      {
+        "speaker": "minh",
+        "zh": "几个月？我也想试试。我想用第一个月的钱，送给爸爸妈妈一个礼物。",
+        "pinyin": "Jǐ ge yuè? Wǒ yě xiǎng shì shi. Wǒ xiǎng yòng dì yī ge yuè de qián, sòng gěi bà ba mā ma yī ge lǐ wù.",
+        "vi": "Vài tháng á? Mình cũng muốn thử. Mình muốn dùng tiền tháng đầu để tặng bố mẹ một món quà."
+      }
+    ],
+    "properNouns": ["陆家嘴", "上海"]
+  },
+  {
+    "id": "h2-d19",
+    "episode": 44,
+    "title": "Buổi phỏng vấn",
+    "characters": ["minh", "chen-jingli"],
+    "lines": [
+      {
+        "speaker": "chen-jingli",
+        "zh": "你好，请坐。你是阿明吧？我听小林的朋友说过你。我是陈经理。",
+        "pinyin": "Nǐ hǎo, qǐng zuò. Nǐ shì Ā Míng ba? Wǒ tīng Xiǎo Lín de péng you shuō guo nǐ. Wǒ shì Chén jīng lǐ.",
+        "vi": "Chào bạn, mời ngồi. Bạn là A Minh phải không? Tôi nghe bạn của Tiểu Lâm nhắc đến bạn rồi. Tôi là quản lý Trần."
+      },
+      {
+        "speaker": "minh",
+        "zh": "陈经理，您好！谢谢您给我这个实习的机会。",
+        "pinyin": "Chén jīng lǐ, nín hǎo! Xiè xie nín gěi wǒ zhè ge shí xí de jī huì.",
+        "vi": "Chào quản lý Trần ạ! Cảm ơn bác đã cho cháu cơ hội thực tập này."
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "你现在在哪儿学习？",
+        "pinyin": "Nǐ xiàn zài zài nǎr xué xí?",
+        "vi": "Bây giờ bạn đang học ở đâu?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "我在复旦大学学汉语，已经学了半年多。我的汉语还不太好，但是我愿意认真学。",
+        "pinyin": "Wǒ zài Fù dàn dà xué xué Hàn yǔ, yǐ jīng xué le bàn nián duō. Wǒ de Hàn yǔ hái bù tài hǎo, dàn shì wǒ yuàn yì rèn zhēn xué.",
+        "vi": "Cháu học tiếng Trung ở Đại học Phục Đán, đã học hơn nửa năm. Tiếng Trung của cháu chưa tốt lắm, nhưng cháu sẵn lòng học nghiêm túc."
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "你现在打工吗？你想来我们公司实习，是因为什么？",
+        "pinyin": "Nǐ xiàn zài dǎ gōng ma? Nǐ xiǎng lái wǒ men gōng sī shí xí, shì yīn wèi shén me?",
+        "vi": "Bây giờ bạn có đi làm thêm không? Bạn muốn đến công ty chúng tôi thực tập là vì điều gì?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "我不打工，我是学生。我想用汉语工作，也想成为一个能够帮助别人的人。",
+        "pinyin": "Wǒ bù dǎ gōng, wǒ shì xué sheng. Wǒ xiǎng yòng Hàn yǔ gōng zuò, yě xiǎng chéng wéi yī ge néng gòu bāng zhù bié rén de rén.",
+        "vi": "Cháu không đi làm thêm, cháu là sinh viên. Cháu muốn dùng tiếng Trung để làm việc, và cũng muốn trở thành người có thể giúp đỡ người khác."
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "我们公司服务从越南来的客人，所以我们要找会说汉语，也会说越南话的人。",
+        "pinyin": "Wǒ men gōng sī fú wù cóng Yuè nán lái de kè rén, suǒ yǐ wǒ men yào zhǎo huì shuō Hàn yǔ, yě huì shuō Yuè nán huà de rén.",
+        "vi": "Công ty chúng tôi phục vụ khách từ Việt Nam đến, nên chúng tôi cần tìm người biết nói cả tiếng Trung lẫn tiếng Việt."
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "在这里实习有条件：第一，天天必须八点到公司；第二，我们很重视工作态度。",
+        "pinyin": "Zài zhè lǐ shí xí yǒu tiáo jiàn: dì yī, tiān tiān bì xū bā diǎn dào gōng sī; dì èr, wǒ men hěn zhòng shì gōng zuò tài dù.",
+        "vi": "Thực tập ở đây có điều kiện: thứ nhất, ngày nào cũng phải đến công ty lúc tám giờ; thứ hai, chúng tôi rất coi trọng thái độ làm việc."
+      },
+      {
+        "speaker": "minh",
+        "zh": "没问题。我认为态度很重要，我应该比同事早一点儿到。",
+        "pinyin": "Méi wèn tí. Wǒ rèn wéi tài dù hěn zhòng yào, wǒ yīng gāi bǐ tóng shì zǎo yī diǎnr dào.",
+        "vi": "Không thành vấn đề ạ. Cháu cho rằng thái độ rất quan trọng, cháu nên đến sớm hơn đồng nghiệp một chút."
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "不错！我们对你的要求不多，就一点：有问题就问。我们这个单位的同事都很热情。",
+        "pinyin": "Bù cuò! Wǒ men duì nǐ de yāo qiú bù duō, jiù yī diǎn: yǒu wèn tí jiù wèn. Wǒ men zhè ge dān wèi de tóng shì dōu hěn rè qíng.",
+        "vi": "Tốt lắm! Chúng tôi không đòi hỏi nhiều ở bạn, chỉ một điều: có thắc mắc thì cứ hỏi. Đồng nghiệp ở đơn vị chúng tôi đều rất nhiệt tình."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好的。我还有一个请求：星期五下午我想去学校上课，可以吗？",
+        "pinyin": "Hǎo de. Wǒ hái yǒu yī ge qǐng qiú: Xīng qī wǔ xià wǔ wǒ xiǎng qù xué xiào shàng kè, kě yǐ ma?",
+        "vi": "Vâng ạ. Cháu còn một đề nghị: chiều thứ sáu cháu muốn về trường học, được không ạ?"
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "没问题。你五月一号来，实习到六月，可以吗？",
+        "pinyin": "Méi wèn tí. Nǐ wǔ yuè yī hào lái, shí xí dào liù yuè, kě yǐ ma?",
+        "vi": "Không thành vấn đề. Ngày một tháng năm bạn đến, thực tập đến hết tháng sáu, được không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "可以！谢谢陈经理，我会努力的。",
+        "pinyin": "Kě yǐ! Xiè xie Chén jīng lǐ, wǒ huì nǔ lì de.",
+        "vi": "Được ạ! Cảm ơn quản lý Trần, cháu sẽ cố gắng."
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "欢迎你，阿明！",
+        "pinyin": "Huān yíng nǐ, Ā Míng!",
+        "vi": "Chào mừng bạn, A Minh!"
+      }
+    ],
+    "properNouns": ["上海中心大厦", "复旦", "越南"]
+  },
+  {
+    "id": "h2-d20",
+    "episode": 45,
+    "title": "Ngày đầu đi làm",
+    "characters": ["minh", "chen-jingli"],
+    "lines": [
+      {
+        "speaker": "minh",
+        "zh": "陈经理，早上好！我八点就到了。",
+        "pinyin": "Chén jīng lǐ, zǎo shang hǎo! Wǒ bā diǎn jiù dào le.",
+        "vi": "Chào quản lý Trần ạ! Cháu đến lúc tám giờ rồi ạ."
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "早，阿明。欢迎来到金茂大厦。上次我们在上海中心大厦见面，平时我们在这里工作，办公室在五十楼。",
+        "pinyin": "Zǎo, Ā Míng. Huān yíng lái dào Jīn mào dà shà. Shàng cì wǒ men zài Shàng hǎi Zhōng xīn dà shà jiàn miàn. Píng shí wǒ men zài zhè lǐ gōng zuò, bàn gōng shì zài wǔ shí lóu.",
+        "vi": "Chào A Minh. Chào mừng đến Tòa nhà Kim Mậu. Lần trước chúng ta gặp nhau ở Tòa nhà Trung tâm Thượng Hải. Ngày thường chúng tôi làm việc ở đây, văn phòng ở tầng năm mươi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "这个楼真高！我进入大门的时候，看见很多人。",
+        "pinyin": "Zhè ge lóu zhēn gāo! Wǒ jìn rù dà mén de shí hou, kàn jiàn hěn duō rén.",
+        "vi": "Tòa nhà này cao thật! Lúc cháu đi vào cổng, cháu thấy rất đông người."
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "先说今天的事情。你的电脑我已经装好了，网站也可以使用了。你今天的主要工作是给客人发信息，告诉他们明天几点到。你先完成这部分。",
+        "pinyin": "Xiān shuō jīn tiān de shì qing. Nǐ de diàn nǎo wǒ yǐ jīng zhuāng hǎo le, wǎng zhàn yě kě yǐ shǐ yòng le. Nǐ jīn tiān de zhǔ yào gōng zuò shì gěi kè rén fā xìn xī, gào su tā men míng tiān jǐ diǎn dào. Nǐ xiān wán chéng zhè bù fen.",
+        "vi": "Trước hết nói chuyện hôm nay. Máy tính của bạn tôi đã cài xong, trang web cũng dùng được rồi. Công việc chính hôm nay của bạn là gửi tin nhắn cho khách, báo cho họ mai mấy giờ đến. Bạn hoàn thành phần này trước nhé."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好的。发信息的时候，要用什么方法？这件事我想做到最好。",
+        "pinyin": "Hǎo de. Fā xìn xī de shí hou, yào yòng shén me fāng fǎ? Zhè jiàn shì wǒ xiǎng zuò dào zuì hǎo.",
+        "vi": "Vâng ạ. Lúc gửi tin nhắn thì cần dùng cách nào ạ? Việc này cháu muốn làm cho thật tốt."
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "方法不难：先进入网站，再写客人的姓名和时间。做法就是这些，你试试吧。旁边的同事都做了很多年，你随时可以问他们。",
+        "pinyin": "Fāng fǎ bù nán: xiān jìn rù wǎng zhàn, zài xiě kè rén de xìng míng hé shí jiān. Zuò fǎ jiù shì zhè xiē, nǐ shì shi ba. Páng biān de tóng shì dōu zuò le hěn duō nián, nǐ suí shí kě yǐ wèn tā men.",
+        "vi": "Cách làm không khó: vào trang web trước, rồi ghi tên khách và giờ. Cách làm chỉ có những bước này thôi, bạn thử đi. Các đồng nghiệp bên cạnh đều làm nhiều năm rồi, bạn có thể hỏi họ bất cứ lúc nào."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我正在进行这部分的工作……啊，我发现有一个名字写错了，我重新写一次。",
+        "pinyin": "Wǒ zhèng zài jìn xíng zhè bù fen de gōng zuò…… A, wǒ fā xiàn yǒu yī ge míng zi xiě cuò le, wǒ chóng xīn xiě yī cì.",
+        "vi": "Cháu đang làm phần việc này… Á, cháu phát hiện có một cái tên viết sai rồi, cháu viết lại một lần nữa."
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "做得好。别随便改，有问题随时问我，也可以问旁边的同事。",
+        "pinyin": "Zuò de hǎo. Bié suí biàn gǎi, yǒu wèn tí suí shí wèn wǒ, yě kě yǐ wèn páng biān de tóng shì.",
+        "vi": "Làm tốt lắm. Đừng tự ý sửa, có thắc mắc thì cứ hỏi tôi bất cứ lúc nào, hoặc hỏi đồng nghiệp bên cạnh."
+      },
+      {
+        "speaker": "minh",
+        "zh": "陈经理，这件事我还不太清楚，我可以再问一次吗？",
+        "pinyin": "Chén jīng lǐ, zhè jiàn shì wǒ hái bù tài qīng chu, wǒ kě yǐ zài wèn yī cì ma?",
+        "vi": "Quản lý Trần, việc này cháu vẫn chưa rõ lắm, cháu hỏi lại một lần nữa được không ạ?"
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "可以。你提的问题很好。你留下电话，明天有空儿，我带你去楼下的体育中心看看。",
+        "pinyin": "Kě yǐ. Nǐ tí de wèn tí hěn hǎo. Nǐ liú xia diàn huà, míng tiān yǒu kòngr, wǒ dài nǐ qù lóu xià de tǐ yù zhōng xīn kàn kan.",
+        "vi": "Được. Câu hỏi bạn nêu rất hay. Bạn để lại số điện thoại, ngày mai rảnh thì tôi dẫn bạn xuống xem trung tâm thể thao ở dưới lầu."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好！谢谢陈经理。",
+        "pinyin": "Hǎo! Xiè xie Chén jīng lǐ.",
+        "vi": "Vâng! Cảm ơn quản lý Trần."
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "下班了。今天你完成了这部分，做得不错。",
+        "pinyin": "Xià bān le. Jīn tiān nǐ wán chéng le zhè bù fen, zuò de bù cuò.",
+        "vi": "Tan làm rồi. Hôm nay bạn đã hoàn thành phần này, làm khá tốt."
+      },
+      {
+        "speaker": "minh",
+        "zh": "今天做了很多事情，我很累，但是很开心。",
+        "pinyin": "Jīn tiān zuò le hěn duō shì qing, wǒ hěn lèi, dàn shì hěn kāi xīn.",
+        "vi": "Hôm nay cháu làm nhiều việc, cháu rất mệt nhưng rất vui."
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "明天见，阿明！",
+        "pinyin": "Míng tiān jiàn, Ā Míng!",
+        "vi": "Mai gặp, A Minh!"
+      }
+    ],
+    "properNouns": ["金茂大厦", "上海中心大厦"]
+  },
+  {
+    "id": "h2-d21",
+    "episode": 46,
+    "title": "Đón đoàn khách",
+    "characters": ["minh", "chen-jingli"],
+    "lines": [
+      {
+        "speaker": "chen-jingli",
+        "zh": "阿明，我们八点出发。司机已经在楼下了。",
+        "pinyin": "Ā Míng, wǒ men bā diǎn chū fā. Sī jī yǐ jīng zài lóu xià le.",
+        "vi": "A Minh, tám giờ chúng ta xuất phát. Tài xế đã ở dưới lầu rồi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好的。我们今天去世博园接从越南来的游客，对吗？",
+        "pinyin": "Hǎo de. Wǒ men jīn tiān qù Shì bó yuán jiē cóng Yuè nán lái de yóu kè, duì ma?",
+        "vi": "Vâng ạ. Hôm nay chúng ta đến Công viên Expo đón du khách từ Việt Nam đến, đúng không ạ?"
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "对。他们今天要参观世博园。你会说越南话，路上你来给他们讲一讲。",
+        "pinyin": "Duì. Tā men jīn tiān yào cān guān Shì bó yuán. Nǐ huì shuō Yuè nán huà, lù shàng nǐ lái gěi tā men jiǎng yī jiǎng.",
+        "vi": "Đúng. Hôm nay họ sẽ tham quan khu Expo. Bạn biết nói tiếng Việt, trên đường bạn nói cho họ nghe nhé."
+      },
+      {
+        "speaker": "minh",
+        "zh": "没问题。陈经理，车辆很多，我们在哪儿停车？",
+        "pinyin": "Méi wèn tí. Chén jīng lǐ, chē liàng hěn duō, wǒ men zài nǎr tíng chē?",
+        "vi": "Không thành vấn đề ạ. Quản lý Trần, xe cộ rất nhiều, chúng ta đỗ xe ở đâu ạ?"
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "司机说，停车场的入口在路口，出口在北边。你看，前面的车正要出来，司机，请先停车。",
+        "pinyin": "Sī jī shuō, tíng chē chǎng de rù kǒu zài lù kǒu, chū kǒu zài běi biān. Nǐ kàn, qián miàn de chē zhèng yào chū lái, sī jī, qǐng xiān tíng chē.",
+        "vi": "Tài xế nói lối vào bãi đỗ xe ở ngã tư, lối ra ở phía bắc. Bạn xem, xe phía trước sắp ra rồi, bác tài, xin dừng xe trước."
+      },
+      {
+        "speaker": "minh",
+        "zh": "车停好了！世博园里到处都是人，停车场也快满了。",
+        "pinyin": "Chē tíng hǎo le! Shì bó yuán lǐ dào chù dōu shì rén, tíng chē chǎng yě kuài mǎn le.",
+        "vi": "Xe đỗ xong rồi! Trong khu Expo đâu đâu cũng là người, bãi đỗ xe cũng sắp đầy rồi."
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "游客出现了，在那边！你先去那边，欢迎他们。",
+        "pinyin": "Yóu kè chū xiàn le, zài nà biān! Nǐ xiān qù nà biān, huān yíng tā men.",
+        "vi": "Du khách đến rồi, ở bên kia! Bạn ra bên kia trước, chào đón họ nhé."
+      },
+      {
+        "speaker": "minh",
+        "zh": "你们好！我是阿明。欢迎来到上海，今天我和你们一起参观世博园。先生，您的手机掉了！",
+        "pinyin": "Nǐ men hǎo! Wǒ shì Ā Míng. Huān yíng lái dào Shàng hǎi, jīn tiān wǒ hé nǐ men yī qǐ cān guān Shì bó yuán. Xiān sheng, nín de shǒu jī diào le!",
+        "vi": "(Bằng tiếng Việt) Chào các bác! Cháu là A Minh. Chào mừng đến Thượng Hải, hôm nay cháu cùng các bác tham quan khu Expo. Thưa ông, điện thoại của ông rơi rồi ạ!"
+      },
+      {
+        "speaker": "minh",
+        "zh": "小朋友，站住！路上有车，别跑！",
+        "pinyin": "Xiǎo péng you, zhàn zhù! Lù shàng yǒu chē, bié pǎo!",
+        "vi": "Bé ơi, đứng lại! Trên đường có xe, đừng chạy!"
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "阿明，这里行人和车辆都很多，请你告诉他们要小心。",
+        "pinyin": "Ā Míng, zhè lǐ xíng rén hé chē liàng dōu hěn duō, qǐng nǐ gào su tā men yào xiǎo xīn.",
+        "vi": "A Minh, ở đây người đi bộ và xe cộ đều rất đông, bạn nhắc họ phải cẩn thận nhé."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好，我马上用越南话告诉他们。你们要小心路上的车，也别碰到别人。",
+        "pinyin": "Hǎo, wǒ mǎ shàng yòng Yuè nán huà gào su tā men. Nǐ men yào xiǎo xīn lù shàng de chē, yě bié pèng dào bié rén.",
+        "vi": "Vâng, cháu nói với họ ngay bằng tiếng Việt. Các bác cẩn thận xe trên đường, cũng đừng va phải người khác nhé."
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "我在路边碰见一个游客，他说你讲得很清楚，他们都听得懂。",
+        "pinyin": "Wǒ zài lù biān pèng jiàn yī ge yóu kè, tā shuō nǐ jiǎng de hěn qīng chu, tā men dōu tīng de dǒng.",
+        "vi": "Tôi tình cờ gặp một du khách bên đường, ông ấy nói bạn nói rất rõ, họ đều nghe hiểu."
+      },
+      {
+        "speaker": "minh",
+        "zh": "谢谢陈经理。我想他们今天玩儿得很开心，回去也会一路平安。我们也回去吧。",
+        "pinyin": "Xiè xie Chén jīng lǐ. Wǒ xiǎng tā men jīn tiān wánr de hěn kāi xīn, huí qù yě huì yī lù píng ān. Wǒ men yě huí qù ba.",
+        "vi": "Cảm ơn quản lý Trần. Cháu nghĩ hôm nay họ chơi rất vui, trên đường về cũng sẽ bình an. Chúng ta cũng về thôi ạ."
+      }
+    ],
+    "properNouns": ["世博园", "越南", "上海"]
+  },
+  {
+    "id": "h2-d22",
+    "episode": 47,
+    "title": "Một lần mắc lỗi",
+    "characters": ["minh", "chen-jingli", "xiaolin", "xiaowang"],
+    "lines": [
+      {
+        "speaker": "chen-jingli",
+        "zh": "阿明，你在哪儿？客人九点就到了，现在已经十点了！",
+        "pinyin": "Ā Míng, nǐ zài nǎr? Kè rén jiǔ diǎn jiù dào le, xiàn zài yǐ jīng shí diǎn le!",
+        "vi": "A Minh, bạn ở đâu? Khách chín giờ đã đến, bây giờ đã mười giờ rồi!"
+      },
+      {
+        "speaker": "minh",
+        "zh": "对不起！我想起来了，我记错时间了。我马上到！",
+        "pinyin": "Duì bu qǐ! Wǒ xiǎng qǐ lái le, wǒ jì cuò shí jiān le. Wǒ mǎ shàng dào!",
+        "vi": "Xin lỗi ạ! Cháu nhớ ra rồi, cháu nhớ nhầm giờ. Cháu đến ngay đây!"
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "别急，路上小心。客人有一点儿不满，但是我不生气。",
+        "pinyin": "Bié jí, lù shàng xiǎo xīn. Kè rén yǒu yī diǎnr bù mǎn, dàn shì wǒ bù shēng qì.",
+        "vi": "Đừng vội, đi đường cẩn thận. Khách hơi bất mãn một chút, nhưng tôi không giận."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "晚上我们去苏州河旁边走走，你别一个人想。",
+        "pinyin": "Wǎn shang wǒ men qù Sū zhōu hé páng biān zǒu zou, nǐ bié yī ge rén xiǎng.",
+        "vi": "Tối nay chúng ta ra đi dạo cạnh sông Tô Châu, bạn đừng nghĩ ngợi một mình."
+      },
+      {
+        "speaker": "minh",
+        "zh": "小林，我心里很难过。我感到今天做错了很多事，想到客人站了好久，我就想哭。",
+        "pinyin": "Xiǎo Lín, wǒ xīn lǐ hěn nán guò. Wǒ gǎn dào jīn tiān zuò cuò le hěn duō shì, xiǎng dào kè rén zhàn le hǎo jiǔ, wǒ jiù xiǎng kū.",
+        "vi": "Tiểu Lâm, trong lòng mình rất buồn. Mình cảm thấy hôm nay mình làm sai nhiều việc, nghĩ đến chuyện khách phải đứng rất lâu là mình muốn khóc."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "你说话太小声了。大声一点儿，说出来，心里会舒服一些。",
+        "pinyin": "Nǐ shuō huà tài xiǎo shēng le. Dà shēng yī diǎnr, shuō chū lái, xīn lǐ huì shū fu yī xiē.",
+        "vi": "Bạn nói nhỏ tiếng quá. Nói to lên một chút, nói ra thì trong lòng sẽ dễ chịu hơn."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我真的很怕！今天真是可怕的一天，我怕陈经理不想让我留下了。",
+        "pinyin": "Wǒ zhēn de hěn pà! Jīn tiān zhēn shì kě pà de yī tiān, wǒ pà Chén jīng lǐ bù xiǎng ràng wǒ liú xia le.",
+        "vi": "Mình thật sự rất sợ! Hôm nay đúng là một ngày đáng sợ, mình sợ quản lý Trần không muốn cho mình ở lại nữa."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "陈经理不会的。你做事很认真，心中要有信心。来，点点头，说：我可以！",
+        "pinyin": "Chén jīng lǐ bù huì de. Nǐ zuò shì hěn rèn zhēn, xīn zhōng yào yǒu xìn xīn. Lái, diǎn dian tóu, shuō: Wǒ kě yǐ!",
+        "vi": "Quản lý Trần sẽ không như vậy đâu. Bạn làm việc rất nghiêm túc, trong lòng phải có niềm tin. Nào, gật đầu và nói: Mình làm được!"
+      },
+      {
+        "speaker": "minh",
+        "zh": "好，我可以！这里的风很舒服，我闻到了花的味道，心情好一点儿了。",
+        "pinyin": "Hǎo, wǒ kě yǐ! Zhè lǐ de fēng hěn shū fu, wǒ wén dào le huā de wèi dào, xīn qíng hǎo yī diǎnr le.",
+        "vi": "Vâng, mình làm được! Gió ở đây dễ chịu quá, mình ngửi thấy mùi hoa, tâm trạng khá hơn một chút rồi."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "对，这就对了。你的手机响了，是小王打来的。",
+        "pinyin": "Duì, zhè jiù duì le. Nǐ de shǒu jī xiǎng le, shì Xiǎo Wáng dǎ lái de.",
+        "vi": "Đúng rồi. Điện thoại của bạn kêu kìa, là Tiểu Vương gọi đến."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "阿明，你的声音不太好，怎么了？",
+        "pinyin": "Ā Míng, nǐ de shēng yīn bù tài hǎo, zěn me le?",
+        "vi": "A Minh, giọng bạn nghe không ổn lắm, sao vậy?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "小王，我今天记错了时间，让客人站了好久。",
+        "pinyin": "Xiǎo Wáng, wǒ jīn tiān jì cuò le shí jiān, ràng kè rén zhàn le hǎo jiǔ.",
+        "vi": "Tiểu Vương, hôm nay mình nhớ nhầm giờ, để khách phải đứng rất lâu."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "别哭，错了就改。我给你唱个歌，再讲一个笑话儿吧！",
+        "pinyin": "Bié kū, cuò le jiù gǎi. Wǒ gěi nǐ chàng ge gē, zài jiǎng yī ge xiào huar ba!",
+        "vi": "Đừng khóc, sai thì sửa. Mình hát cho bạn một bài, rồi kể một truyện cười nhé!"
+      },
+      {
+        "speaker": "minh",
+        "zh": "别唱了，你唱得太难听了！笑话儿也不好玩儿。",
+        "pinyin": "Bié chàng le, nǐ chàng de tài nán tīng le! Xiào huar yě bù hǎo wánr.",
+        "vi": "Đừng hát nữa, bạn hát khó nghe quá! Truyện cười cũng chẳng vui."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "你笑了就好。没有人会笑话你，明天好好做。",
+        "pinyin": "Nǐ xiào le jiù hǎo. Méi yǒu rén huì xiào hua nǐ, míng tiān hǎo hǎo zuò.",
+        "vi": "Bạn cười được là tốt rồi. Không ai cười chê bạn đâu, mai cứ làm cho tốt nhé."
+      }
+    ],
+    "properNouns": ["苏州河"]
+  },
+  {
+    "id": "h2-d23",
+    "episode": 48,
+    "title": "Đi xem kịch cùng đồng nghiệp",
+    "characters": ["minh", "chen-jingli"],
+    "lines": [
+      {
+        "speaker": "chen-jingli",
+        "zh": "阿明，票买好了吗？我们七点一刻要进去。",
+        "pinyin": "Ā Míng, piào mǎi hǎo le ma? Wǒ men qī diǎn yī kè yào jìn qù.",
+        "vi": "A Minh, bạn mua vé xong chưa? Bảy giờ mười lăm chúng ta phải vào rồi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "买好了。名单上有十一名同事，我买了十一个座位，都在三层第五排。",
+        "pinyin": "Mǎi hǎo le. Míng dān shàng yǒu shí yī míng tóng shì, wǒ mǎi le shí yī ge zuò wèi, dōu zài sān céng dì wǔ pái.",
+        "vi": "Xong rồi ạ. Trên danh sách có mười một đồng nghiệp, cháu mua mười một chỗ ngồi, đều ở tầng ba, hàng thứ năm."
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "很好。今天晚上这场节目的名称你知道吗？",
+        "pinyin": "Hěn hǎo. Jīn wǎn zhè chǎng jié mù de míng chēng nǐ zhī dào ma?",
+        "vi": "Tốt lắm. Tên của chương trình tối nay bạn biết chứ?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "我看一下票。名称很长，我读了两遍，现在记住了。这个节目现在在上海很流行。",
+        "pinyin": "Wǒ kàn yī xià piào. Míng chēng hěn cháng, wǒ dú le liǎng biàn, xiàn zài jì zhù le. Zhè ge jié mù xiàn zài zài Shàng hǎi hěn liú xíng.",
+        "vi": "Để cháu xem vé một chút. Tên rất dài, cháu đọc hai lượt, giờ nhớ rồi. Chương trình này bây giờ rất thịnh hành ở Thượng Hải."
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "对，公司这次活动，同事们都很高兴。这座楼有四层，三层有两道门，我们走左边那道门。",
+        "pinyin": "Duì, gōng sī zhè cì huó dòng, tóng shì men dōu hěn gāo xìng. Zhè zuò lóu yǒu sì céng, sān céng yǒu liǎng dào mén, wǒ men zǒu zuǒ biān nà dào mén.",
+        "vi": "Đúng thế, hoạt động lần này của công ty, các đồng nghiệp đều rất vui. Tòa nhà này có bốn tầng, tầng ba có hai cửa, chúng ta đi cửa bên trái."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好的。您看，门口有一片花，真漂亮！同事们坐的那辆车也到了，我去叫他们。",
+        "pinyin": "Hǎo de. Nín kàn, mén kǒu yǒu yī piàn huā, zhēn piào liang! Tóng shì men zuò de nà liàng chē yě dào le, wǒ qù jiào tā men.",
+        "vi": "Vâng ạ. Bác xem, ở cửa có một mảng hoa, đẹp quá! Chiếc xe các đồng nghiệp ngồi cũng đến rồi, cháu đi gọi họ."
+      },
+      {
+        "speaker": "minh",
+        "zh": "陈经理，我再看一遍名单，发现我忘了算我，一共要十二个座位！",
+        "pinyin": "Chén jīng lǐ, wǒ zài kàn yī biàn míng dān, fā xiàn wǒ wàng le suàn wǒ, yī gòng yào shí èr ge zuò wèi!",
+        "vi": "Quản lý Trần, cháu xem lại danh sách một lượt thì phát hiện cháu quên tính cả cháu, tổng cộng cần mười hai chỗ ngồi!"
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "别急。有两位同事还在门口，你先去前边问一下，看看还有没有座位。",
+        "pinyin": "Bié jí. Yǒu liǎng wèi tóng shì hái zài mén kǒu, nǐ xiān qù qián biān wèn yī xià, kàn kan hái yǒu méi yǒu zuò wèi.",
+        "vi": "Đừng vội. Còn hai đồng nghiệp đang ở cửa, bạn đi hỏi phía trước một chút trước đi, xem còn chỗ ngồi không."
+      },
+      {
+        "speaker": "minh",
+        "zh": "有了！第六排有一个座位，就在我们后边。我去换票。",
+        "pinyin": "Yǒu le! Dì liù pái yǒu yī ge zuò wèi, jiù zài wǒ men hòu biān. Wǒ qù huàn piào.",
+        "vi": "Có rồi ạ! Hàng thứ sáu có một chỗ ngồi, ngay phía sau chúng ta. Cháu đi đổi vé."
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "你发现错了，马上就改，这很好。我也错过。上周我给客人写了一封信，名字写错了，重新写了一回。",
+        "pinyin": "Nǐ fā xiàn cuò le, mǎ shàng jiù gǎi, zhè hěn hǎo. Wǒ yě cuò guo. Shàng zhōu wǒ gěi kè rén xiě le yī fēng xìn, míng zi xiě cuò le, chóng xīn xiě le yī huí.",
+        "vi": "Bạn phát hiện sai là sửa ngay, như vậy rất tốt. Tôi cũng từng sai. Tuần trước tôi viết cho khách một bức thư, viết sai tên, phải viết lại một lần."
+      },
+      {
+        "speaker": "minh",
+        "zh": "谢谢陈经理。下次我会再看一遍。",
+        "pinyin": "Xiè xie Chén jīng lǐ. Xià cì wǒ huì zài kàn yī biàn.",
+        "vi": "Cảm ơn quản lý Trần. Lần sau cháu sẽ xem lại một lượt."
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "好了。这段时间你做得不错，我们进去吧。",
+        "pinyin": "Hǎo le. Zhè duàn shí jiān nǐ zuò de bù cuò, wǒ men jìn qù ba.",
+        "vi": "Được rồi. Thời gian này bạn làm không tệ, chúng ta vào thôi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "谢谢您！我很想看今天晚上的节目。",
+        "pinyin": "Xiè xie nín! Wǒ hěn xiǎng kàn jīn tiān wǎn shang de jié mù.",
+        "vi": "Cảm ơn bác! Cháu rất muốn xem chương trình tối nay."
+      }
+    ],
+    "properNouns": ["上海大剧院", "上海"]
+  },
+  {
+    "id": "h2-d24",
+    "episode": 49,
+    "title": "Nhìn lại thời gian",
+    "characters": ["minh", "chen-jingli"],
+    "lines": [
+      {
+        "speaker": "minh",
+        "zh": "陈经理，这里六十岁以上的人和十二岁以下的孩子都不用买票，真好！",
+        "pinyin": "Chén jīng lǐ, zhè lǐ liù shí suì yǐ shàng de rén hé shí èr suì yǐ xià de hái zi dōu bù yòng mǎi piào, zhēn hǎo!",
+        "vi": "Quản lý Trần, ở đây người từ sáu mươi tuổi trở lên và trẻ em dưới mười hai tuổi đều không cần mua vé, thích quá!"
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "是的，这里全年都有活动，前年我也带孩子来过一回。你看，这是很多年以前的上海。",
+        "pinyin": "Shì de, zhè lǐ quán nián dōu yǒu huó dòng, qián nián wǒ yě dài hái zi lái guo yī huí. Nǐ kàn, zhè shì hěn duō nián yǐ qián de Shàng hǎi.",
+        "vi": "Đúng vậy, ở đây quanh năm đều có hoạt động, năm kia tôi cũng dẫn con đến một lần. Bạn xem, đây là Thượng Hải của nhiều năm trước."
+      },
+      {
+        "speaker": "minh",
+        "zh": "那时候路上的车很少，也没有高楼。您小时候就住在上海吗？",
+        "pinyin": "Nà shí hou lù shàng de chē hěn shǎo, yě méi yǒu gāo lóu. Nín xiǎo shí hou jiù zhù zài Shàng hǎi ma?",
+        "vi": "Hồi đó xe trên đường rất ít, cũng chưa có nhà cao tầng. Hồi nhỏ bác đã sống ở Thượng Hải rồi ạ?"
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "是的，我从小就住在这里。小时候我家很小，我和哥哥住一个房间。",
+        "pinyin": "Shì de, wǒ cóng xiǎo jiù zhù zài zhè lǐ. Xiǎo shí hou wǒ jiā hěn xiǎo, wǒ hé gē ge zhù yī ge fáng jiān.",
+        "vi": "Đúng thế, từ nhỏ tôi đã sống ở đây. Hồi nhỏ nhà tôi rất nhỏ, tôi và anh trai ở chung một phòng."
+      },
+      {
+        "speaker": "minh",
+        "zh": "那会儿您喜欢做什么？",
+        "pinyin": "Nà huìr nín xǐ huan zuò shén me?",
+        "vi": "Hồi ấy bác thích làm gì ạ?"
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "我喜欢画画儿。当时我想成为画家，后来我做了经理。但是我永远喜欢画。",
+        "pinyin": "Wǒ xǐ huan huà huàr. Dāng shí wǒ xiǎng chéng wéi huà jiā, hòu lái wǒ zuò le jīng lǐ. Dàn shì wǒ yǒng yuǎn xǐ huan huà.",
+        "vi": "Tôi thích vẽ tranh. Lúc đó tôi muốn trở thành họa sĩ, về sau tôi làm quản lý. Nhưng tôi mãi mãi thích vẽ."
+      },
+      {
+        "speaker": "minh",
+        "zh": "画画儿是您一生的爱好吗？",
+        "pinyin": "Huà huàr shì nín yī shēng de ài hào ma?",
+        "vi": "Vẽ tranh là sở thích cả đời của bác sao ạ?"
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "是啊，是我一生的爱好。好了，以前的事就说到这里。这时候，我想说说你的实习。",
+        "pinyin": "Shì a, shì wǒ yī shēng de ài hào. Hǎo le, yǐ qián de shì jiù shuō dào zhè lǐ. Zhè shí hou, wǒ xiǎng shuō shuo nǐ de shí xí.",
+        "vi": "Đúng vậy, là sở thích cả đời của tôi. Thôi, chuyện ngày xưa nói đến đây. Lúc này, tôi muốn nói về kỳ thực tập của bạn."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好的。两个月很快就过去了，现在已经是六月份了。",
+        "pinyin": "Hǎo de. Liǎng ge yuè hěn kuài jiù guò qù le, xiàn zài yǐ jīng shì liù yuè fèn le.",
+        "vi": "Vâng ạ. Hai tháng trôi qua rất nhanh, bây giờ đã là tháng sáu rồi."
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "最近你做事很认真，同事们都说你不错。你第一天来，找办公室就找了五分钟呢！",
+        "pinyin": "Zuì jìn nǐ zuò shì hěn rèn zhēn, tóng shì men dōu shuō nǐ bù cuò. Nǐ dì yī tiān lái, zhǎo bàn gōng shì jiù zhǎo le wǔ fēn zhōng ne!",
+        "vi": "Gần đây bạn làm việc rất nghiêm túc, các đồng nghiệp đều nói bạn không tệ. Ngày đầu bạn đến, tìm văn phòng mất tận năm phút đấy!"
+      },
+      {
+        "speaker": "minh",
+        "zh": "是啊，真不好意思。我和两个月以前不一样了，在公司以外的地方，我也学会了很多事。",
+        "pinyin": "Shì a, zhēn bù hǎo yì si. Wǒ hé liǎng ge yuè yǐ qián bù yī yàng le, zài gōng sī yǐ wài de dì fang, wǒ yě xué huì le hěn duō shì.",
+        "vi": "Vâng ạ, ngại quá. Cháu bây giờ khác với hai tháng trước rồi, ở những nơi ngoài công ty, cháu cũng học được nhiều điều."
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "是的，你和以前不一样了。不久，你的实习时间就到了。今后几天，你愿意留下来，做到最后一天吗？",
+        "pinyin": "Shì de, nǐ hé yǐ qián bù yī yàng le. Bù jiǔ, nǐ de shí xí shí jiān jiù dào le. Jīn hòu jǐ tiān, nǐ yuàn yì liú xià lái, zuò dào zuì hòu yī tiān ma?",
+        "vi": "Đúng thế, bạn không còn như trước nữa. Chẳng bao lâu nữa, thời gian thực tập của bạn sẽ hết. Mấy ngày tới, bạn có muốn ở lại làm đến ngày cuối cùng không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "我愿意！以后我会好好做，我永远不会忘记这里。",
+        "pinyin": "Wǒ yuàn yì! Yǐ hòu wǒ huì hǎo hǎo zuò, wǒ yǒng yuǎn bù huì wàng jì zhè lǐ.",
+        "vi": "Cháu đồng ý ạ! Sau này cháu sẽ cố gắng làm cho tốt, cháu mãi mãi không quên nơi này."
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "太好了。我们去楼上看看吧。",
+        "pinyin": "Tài hǎo le. Wǒ men qù lóu shàng kàn kan ba.",
+        "vi": "Tuyệt quá. Chúng ta lên lầu xem thử nhé."
+      }
+    ],
+    "properNouns": ["中华艺术宫", "上海"]
+  },
+  {
+    "id": "h2-d25",
+    "episode": 50,
+    "title": "Thị trấn nước cổ",
+    "characters": ["minh", "xiaolin", "xiaowang"],
+    "lines": [
+      {
+        "speaker": "minh",
+        "zh": "这个周末不用上班。小林，你看，这条河很平，河水流得很慢，真安静！",
+        "pinyin": "Zhè ge zhōu mò bù yòng shàng bān. Xiǎo Lín, nǐ kàn, zhè tiáo hé hěn píng, hé shuǐ liú de hěn màn, zhēn ān jìng!",
+        "vi": "Cuối tuần này không phải đi làm. Tiểu Lâm, bạn xem, con sông này rất phẳng lặng, nước chảy rất chậm, yên tĩnh quá!"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "这里是朱家角。周末有很多旅客来这里旅游。",
+        "pinyin": "Zhè lǐ shì Zhū jiā jiǎo. Zhōu mò yǒu hěn duō lǚ kè lái zhè lǐ lǚ yóu.",
+        "vi": "Đây là Chu Gia Giác. Cuối tuần có rất nhiều du khách đến đây chơi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我们坐船吧！你看，船就靠在河边。",
+        "pinyin": "Wǒ men zuò chuán ba! Nǐ kàn, chuán jiù kào zài hé biān.",
+        "vi": "Chúng mình đi thuyền nhé! Bạn xem, thuyền đang đậu sát bờ sông."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "好啊。你坐在我身边。船很小，里头可以坐四个人。",
+        "pinyin": "Hǎo a. Nǐ zuò zài wǒ shēn biān. Chuán hěn xiǎo, lǐ tou kě yǐ zuò sì ge rén.",
+        "vi": "Được thôi. Bạn ngồi bên cạnh mình. Thuyền rất nhỏ, bên trong ngồi được bốn người."
+      },
+      {
+        "speaker": "minh",
+        "zh": "河水离我很近，风也很轻，真舒服。",
+        "pinyin": "Hé shuǐ lí wǒ hěn jìn, fēng yě hěn qīng, zhēn shū fu.",
+        "vi": "Nước sông ở rất gần mình, gió cũng rất nhẹ, dễ chịu quá."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "下船以后，我们去街上走走。这条街的两边都是小店。",
+        "pinyin": "Xià chuán yǐ hòu, wǒ men qù jiē shàng zǒu zou. Zhè tiáo jiē de liǎng biān dōu shì xiǎo diàn.",
+        "vi": "Xuống thuyền xong, chúng mình lên phố đi dạo. Hai bên phố này toàn là cửa tiệm nhỏ."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我面前这家店里头有很多小东西，我想给张阿姨买一个。",
+        "pinyin": "Wǒ miàn qián zhè jiā diàn lǐ tou yǒu hěn duō xiǎo dōng xi, wǒ xiǎng gěi Zhāng āyí mǎi yī ge.",
+        "vi": "Cửa tiệm ngay trước mặt mình có nhiều đồ nhỏ, mình muốn mua một món cho dì Trương."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "好啊。晚上我们住在湖边的小酒店。酒店靠着湖，旁边还有一块草地。",
+        "pinyin": "Hǎo a. Wǎn shang wǒ men zhù zài hú biān de xiǎo jiǔ diàn. Jiǔ diàn kào zhe hú, páng biān hái yǒu yī kuài cǎo dì.",
+        "vi": "Được thôi. Tối nay chúng mình ở khách sạn nhỏ bên hồ. Khách sạn nằm sát hồ, bên cạnh còn có một bãi cỏ."
+      },
+      {
+        "speaker": "minh",
+        "zh": "太好了！草地上的草很绿，我们去那里坐一会儿吧。",
+        "pinyin": "Tài hǎo le! Cǎo dì shàng de cǎo hěn lǜ, wǒ men qù nà lǐ zuò yī huìr ba.",
+        "vi": "Tuyệt quá! Cỏ trên bãi cỏ rất xanh, chúng mình ra đó ngồi một lát nhé."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "你的手机亮了，是小王打来的。",
+        "pinyin": "Nǐ de shǒu jī liàng le, shì Xiǎo Wáng dǎ lái de.",
+        "vi": "Điện thoại của bạn sáng lên rồi, là Tiểu Vương gọi đến."
+      },
+      {
+        "speaker": "minh",
+        "zh": "小王，你好！我和小林在朱家角旅行，这里的河和湖都很漂亮。",
+        "pinyin": "Xiǎo Wáng, nǐ hǎo! Wǒ hé Xiǎo Lín zài Zhū jiā jiǎo lǚ xíng, zhè lǐ de hé hé hú dōu hěn piào liang.",
+        "vi": "Tiểu Vương, chào bạn! Mình và Tiểu Lâm đang đi chơi ở Chu Gia Giác, sông và hồ ở đây đều rất đẹp."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "真好！阿明，我下周坐火车去上海看你。你有空儿吗？",
+        "pinyin": "Zhēn hǎo! Ā Míng, wǒ xià zhōu zuò huǒ chē qù Shàng hǎi kàn nǐ. Nǐ yǒu kòngr ma?",
+        "vi": "Thích quá! A Minh, tuần sau mình đi tàu xuống Thượng Hải thăm bạn. Bạn có rảnh không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "真的吗？太好了！我和小林去火车站接你。",
+        "pinyin": "Zhēn de ma? Tài hǎo le! Wǒ hé Xiǎo Lín qù huǒ chē zhàn jiē nǐ.",
+        "vi": "Thật không? Tuyệt quá! Mình và Tiểu Lâm sẽ ra ga tàu đón bạn."
+      }
+    ],
+    "properNouns": ["朱家角", "上海"]
+  },
+  {
+    "id": "h2-d26",
+    "episode": 51,
+    "title": "Bạn ở Bắc Kinh xuống thăm",
+    "characters": ["minh", "xiaowang", "xiaolin"],
+    "lines": [
+      {
+        "speaker": "minh",
+        "zh": "小王，这里！我在这儿！",
+        "pinyin": "Xiǎo Wáng, zhè lǐ! Wǒ zài zhèr!",
+        "vi": "Tiểu Vương, ở đây! Mình ở đây nè!"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "阿明！好久不见！这位就是小林吧？",
+        "pinyin": "Ā Míng! Hǎo jiǔ bù jiàn! Zhè wèi jiù shì Xiǎo Lín ba?",
+        "vi": "A Minh! Lâu rồi không gặp! Vị này là Tiểu Lâm đúng không?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "对，我是小林。咱们以前没见过，今天见面了，真高兴。",
+        "pinyin": "Duì, wǒ shì Xiǎo Lín. Zán men yǐ qián méi jiàn guo, jīn tiān jiàn miàn le, zhēn gāo xìng.",
+        "vi": "Đúng, mình là Tiểu Lâm. Trước đây chúng mình chưa từng gặp, hôm nay gặp được rồi, mừng quá."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "我来自北京，你来自上海，咱们都是阿明的朋友。大家好！",
+        "pinyin": "Wǒ lái zì Běi jīng, nǐ lái zì Shàng hǎi, zán men dōu shì Ā Míng de péng you. Dà jiā hǎo!",
+        "vi": "Mình đến từ Bắc Kinh, bạn đến từ Thượng Hải, chúng mình đều là bạn của A Minh. Chào mọi người!"
+      },
+      {
+        "speaker": "minh",
+        "zh": "路上累不累？我来拿包。",
+        "pinyin": "Lù shàng lèi bù lèi? Wǒ lái ná bāo.",
+        "vi": "Đi đường có mệt không? Để mình xách túi."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "不累。对了，你的护照还放在房间的桌子上，我带来了。你以后回国要用，别忘了。",
+        "pinyin": "Bù lèi. Duì le, nǐ de hù zhào hái fàng zài fáng jiān de zhuō zi shàng, wǒ dài lái le. Nǐ yǐ hòu huí guó yào yòng, bié wàng le.",
+        "vi": "Không mệt. À đúng rồi, hộ chiếu của bạn còn để trên bàn trong phòng, mình mang đến rồi. Sau này bạn về nước sẽ cần dùng, đừng quên nhé."
+      },
+      {
+        "speaker": "minh",
+        "zh": "谢谢你。我出国以后，你和张阿姨都很关心我，真的很感谢。",
+        "pinyin": "Xiè xie nǐ. Wǒ chū guó yǐ hòu, nǐ hé Zhāng āyí dōu hěn guān xīn wǒ, zhēn de hěn gǎn xiè.",
+        "vi": "Cảm ơn bạn. Từ khi mình ra nước ngoài, bạn và dì Trương đều rất quan tâm mình, thật sự rất biết ơn."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "张阿姨让我给你带来一些吃的。她说你一个人在外国，全家人都会想你。",
+        "pinyin": "Zhāng āyí ràng wǒ gěi nǐ dài lái yī xiē chī de. Tā shuō nǐ yī ge rén zài wài guó, quán jiā rén dōu huì xiǎng nǐ.",
+        "vi": "Dì Trương nhờ mình mang cho bạn ít đồ ăn. Dì nói bạn ở một mình nơi nước ngoài, cả nhà chắc sẽ nhớ bạn."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "李老师也问你好。他以前在高中教书，现在教我们这些大人。",
+        "pinyin": "Lǐ lǎo shī yě wèn nǐ hǎo. Tā yǐ qián zài gāo zhōng jiāo shū, xiàn zài jiāo wǒ men zhè xiē dà ren.",
+        "vi": "Thầy Lý cũng gửi lời hỏi thăm bạn. Trước đây thầy dạy ở trường cấp ba, bây giờ dạy những người lớn như chúng mình."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "李老师年轻吗？",
+        "pinyin": "Lǐ lǎo shī nián qīng ma?",
+        "vi": "Thầy Lý có trẻ không?"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "不太年轻。他说他的孩子已经长大了，今年上大学。",
+        "pinyin": "Bù tài nián qīng. Tā shuō tā de hái zi yǐ jīng zhǎng dà le, jīn nián shàng dà xué.",
+        "vi": "Không trẻ lắm. Thầy nói con thầy đã lớn rồi, năm nay lên đại học."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "你这次住几天？",
+        "pinyin": "Nǐ zhè cì zhù jǐ tiān?",
+        "vi": "Lần này bạn ở mấy ngày?"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "住三天。我很忙，今年就来这一次，所以咱们要好好玩儿。",
+        "pinyin": "Zhù sān tiān. Wǒ hěn máng, jīn nián jiù lái zhè yī cì, suǒ yǐ zán men yào hǎo hǎo wánr.",
+        "vi": "Ở ba ngày. Mình bận lắm, năm nay chỉ đến lần này thôi, nên chúng mình phải chơi cho thật vui."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好！咱坐地铁回家吧，先放下包，再去吃饭。",
+        "pinyin": "Hǎo! Zán zuò dì tiě huí jiā ba, xiān fàng xià bāo, zài qù chī fàn.",
+        "vi": "Được! Mình đi tàu điện ngầm về nhà nhé, để túi xuống trước rồi đi ăn."
+      }
+    ],
+    "properNouns": ["上海火车站", "上海", "北京"]
+  },
+  {
+    "id": "h2-d27",
+    "episode": 52,
+    "title": "Ngắm Thượng Hải từ trên cao",
+    "characters": ["minh", "xiaowang", "xiaolin"],
+    "lines": [
+      {
+        "speaker": "xiaolin",
+        "zh": "你们看，这里是东方明珠，从这里可以看到很远的地方！",
+        "pinyin": "Nǐ men kàn, zhè lǐ shì Dōng fāng míng zhū, cóng zhè lǐ kě yǐ kàn dào hěn yuǎn de dì fang!",
+        "vi": "Các bạn xem, đây là tháp Minh Châu Phương Đông, từ đây có thể nhìn thấy những nơi rất xa!"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "楼好多啊！上海的人口比北京多吗？",
+        "pinyin": "Lóu hǎo duō a! Shàng hǎi de rén kǒu bǐ Běi jīng duō ma?",
+        "vi": "Nhiều tòa nhà quá! Dân số Thượng Hải có nhiều hơn Bắc Kinh không?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "多一点儿。上海市有两千多万人口，街上人数很多，人们都走得很快。",
+        "pinyin": "Duō yī diǎnr. Shàng hǎi shì yǒu liǎng qiān duō wàn rén kǒu, jiē shàng rén shù hěn duō, rén men dōu zǒu de hěn kuài.",
+        "vi": "Nhiều hơn một chút. Thành phố Thượng Hải có hơn hai mươi triệu dân, trên phố đông người, ai cũng đi rất nhanh."
+      },
+      {
+        "speaker": "minh",
+        "zh": "来上海的外地人也不少，大部分人是从别的省来工作的。",
+        "pinyin": "Lái Shàng hǎi de wài dì rén yě bù shǎo, dà bù fen rén shì cóng bié de shěng lái gōng zuò de.",
+        "vi": "Người từ nơi khác đến Thượng Hải cũng không ít, phần lớn là từ các tỉnh khác đến làm việc."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "北京也一样，有大量外地人。全国有许多人想来这两个地方工作。",
+        "pinyin": "Běi jīng yě yī yàng, yǒu dà liàng wài dì rén. Quán guó yǒu xǔ duō rén xiǎng lái zhè liǎng ge dì fang gōng zuò.",
+        "vi": "Bắc Kinh cũng vậy, có rất nhiều người từ nơi khác đến. Cả nước có nhiều người muốn đến hai nơi này làm việc."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "上海在中国的东南，北京在北方。你们觉得北方和南方有什么不一样？",
+        "pinyin": "Shàng hǎi zài Zhōng guó de dōng nán, Běi jīng zài běi fāng. Nǐ men jué de běi fāng hé nán fāng yǒu shén me bù yī yàng?",
+        "vi": "Thượng Hải nằm ở phía đông nam Trung Quốc, Bắc Kinh ở miền Bắc. Các bạn thấy miền Bắc và miền Nam có gì khác nhau?"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "北方的冬天很冷，常常下雪，东北最冷。南方的冬天不太冷。",
+        "pinyin": "Běi fāng de dōng tiān hěn lěng, cháng cháng xià xuě, dōng běi zuì lěng. Nán fāng de dōng tiān bù tài lěng.",
+        "vi": "Mùa đông ở miền Bắc rất lạnh, hay có tuyết, vùng Đông Bắc lạnh nhất. Mùa đông miền Nam không lạnh lắm."
+      },
+      {
+        "speaker": "minh",
+        "zh": "吃的也不一样。南方人多数喜欢吃米饭，北方人多数喜欢吃面。",
+        "pinyin": "Chī de yě bù yī yàng. Nán fāng rén duō shù xǐ huan chī mǐ fàn, běi fāng rén duō shù xǐ huan chī miàn.",
+        "vi": "Đồ ăn cũng khác. Người miền Nam đa số thích ăn cơm, người miền Bắc đa số thích ăn mì."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "对，但是也有少数人不一样。大多数人都爱吃家里的菜。",
+        "pinyin": "Duì, dàn shì yě yǒu shǎo shù rén bù yī yàng. Dà duō shù rén dōu ài chī jiā lǐ de cài.",
+        "vi": "Đúng, nhưng cũng có số ít người không giống vậy. Đại đa số mọi người đều thích ăn món nhà mình nấu."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "说得好！我有一个朋友来自西北，他天天都吃面。西南的朋友就喜欢吃米饭。",
+        "pinyin": "Shuō de hǎo! Wǒ yǒu yī ge péng you lái zì xī běi, tā tiān tiān dōu chī miàn. Xī nán de péng you jiù xǐ huan chī mǐ fàn.",
+        "vi": "Nói hay lắm! Mình có một người bạn đến từ Tây Bắc, ngày nào cũng ăn mì. Bạn ở Tây Nam thì thích ăn cơm."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "我在新闻上看到，市长说今年来上海旅游的人数很多。",
+        "pinyin": "Wǒ zài xīn wén shàng kàn dào, shì zhǎng shuō jīn nián lái Shàng hǎi lǚ yóu de rén shù hěn duō.",
+        "vi": "Mình xem trên tin tức thấy thị trưởng nói năm nay số người đến Thượng Hải du lịch rất đông."
+      },
+      {
+        "speaker": "minh",
+        "zh": "看，那边有西方人和东方人，大家都在照相。",
+        "pinyin": "Kàn, nà biān yǒu xī fāng rén hé dōng fāng rén, dà jiā dōu zài zhào xiàng.",
+        "vi": "Xem kìa, bên kia có người phương Tây và người phương Đông, mọi người đều đang chụp ảnh."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "阿明，你喜欢北京还是上海？",
+        "pinyin": "Ā Míng, nǐ xǐ huan Běi jīng hái shì Shàng hǎi?",
+        "vi": "A Minh, bạn thích Bắc Kinh hay Thượng Hải?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "两个地方我都喜欢。北京很大，人们很热情；上海很漂亮，也很方便。",
+        "pinyin": "Liǎng ge dì fang wǒ dōu xǐ huan. Běi jīng hěn dà, rén men hěn rè qíng; Shàng hǎi hěn piào liang, yě hěn fāng biàn.",
+        "vi": "Hai nơi mình đều thích. Bắc Kinh rất rộng, mọi người rất nhiệt tình; Thượng Hải rất đẹp, cũng rất tiện lợi."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "我也是！下午我们再去一个好玩儿的地方吧。",
+        "pinyin": "Wǒ yě shì! Xià wǔ wǒ men zài qù yī ge hǎo wánr de dì fang ba.",
+        "vi": "Mình cũng vậy! Chiều nay chúng mình lại đến một nơi thú vị nữa nhé."
+      }
+    ],
+    "properNouns": ["东方明珠", "上海", "北京"]
+  },
+  {
+    "id": "h2-d28",
+    "episode": 53,
+    "title": "Một ngày ở sở thú",
+    "characters": ["minh", "xiaowang", "xiaolin"],
+    "lines": [
+      {
+        "speaker": "xiaolin",
+        "zh": "我们到动物园了！我特别喜欢动物。",
+        "pinyin": "Wǒ men dào dòng wù yuán le! Wǒ tè bié xǐ huan dòng wù.",
+        "vi": "Chúng mình đến sở thú rồi! Mình đặc biệt thích động vật."
+      },
+      {
+        "speaker": "minh",
+        "zh": "这个动物园这么大，像一个公园。路很平，草也很绿。",
+        "pinyin": "Zhè ge dòng wù yuán zhè me dà, xiàng yī ge gōng yuán. Lù hěn píng, cǎo yě hěn lǜ.",
+        "vi": "Sở thú này rộng thế, giống như một công viên. Đường rất bằng phẳng, cỏ cũng rất xanh."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "对，里头的动物也很多。你们看，那边是小动物的地方，有猫，也有狗。",
+        "pinyin": "Duì, lǐ tou de dòng wù yě hěn duō. Nǐ men kàn, nà biān shì xiǎo dòng wù de dì fang, yǒu māo, yě yǒu gǒu.",
+        "vi": "Đúng, bên trong cũng có nhiều động vật. Các bạn xem, bên kia là khu động vật nhỏ, có mèo và cũng có chó."
+      },
+      {
+        "speaker": "minh",
+        "zh": "小林，你家里有狗和猫吗？",
+        "pinyin": "Xiǎo Lín, nǐ jiā lǐ yǒu gǒu hé māo ma?",
+        "vi": "Tiểu Lâm, nhà bạn có chó và mèo không?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "有，我家养了狗，也养了猫。狗叫老黑，猫叫小白，挺好玩儿的。我现在特别想老黑和小白。",
+        "pinyin": "Yǒu, wǒ jiā yǎng le gǒu, yě yǎng le māo. Gǒu jiào lǎo Hēi, māo jiào xiǎo Bái, tǐng hǎo wánr de. Wǒ xiàn zài tè bié xiǎng lǎo Hēi hé xiǎo Bái.",
+        "vi": "Có, nhà mình nuôi chó và cũng nuôi mèo. Chó tên Đen, mèo tên Bé Trắng, chơi khá vui. Bây giờ mình đặc biệt nhớ Đen và Bé Trắng."
+      },
+      {
+        "speaker": "minh",
+        "zh": "老黑和小白，这两个名字很有意思！",
+        "pinyin": "Lǎo Hēi hé xiǎo Bái, zhè liǎng ge míng zi hěn yǒu yì si!",
+        "vi": "Đen và Bé Trắng, hai cái tên này thú vị quá!"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "我不一样，我有点儿怕大鸟。你们看，那些鸟那么大！",
+        "pinyin": "Wǒ bù yī yàng, wǒ yǒu diǎnr pà dà niǎo. Nǐ men kàn, nà xiē niǎo nà me dà!",
+        "vi": "Mình thì khác, mình hơi sợ chim lớn. Các bạn xem, mấy con chim kia to quá!"
+      },
+      {
+        "speaker": "minh",
+        "zh": "别怕，鸟在里头，不会过来。",
+        "pinyin": "Bié pà, niǎo zài lǐ tou, bù huì guò lái.",
+        "vi": "Đừng sợ, chim ở bên trong, không bay qua đây đâu."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "我知道，但是有些鸟的样子十分可怕。",
+        "pinyin": "Wǒ zhī dào, dàn shì yǒu xiē niǎo de yàng zi shí fēn kě pà.",
+        "vi": "Mình biết, nhưng dáng vẻ của vài con chim rất đáng sợ."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "没关系，我们去看别的。你看，多么可爱的小狗！",
+        "pinyin": "Méi guān xi, wǒ men qù kàn bié de. Nǐ kàn, duō me kě ài de xiǎo gǒu!",
+        "vi": "Không sao, chúng mình đi xem cái khác. Xem này, chú chó con đáng yêu biết bao!"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "说到动物，成都的大熊猫十分有名，我想你们也喜欢。",
+        "pinyin": "Shuō dào dòng wù, Chéng dū de dà xióng māo shí fēn yǒu míng, wǒ xiǎng nǐ men yě xǐ huan.",
+        "vi": "Nói đến động vật thì gấu trúc lớn ở Thành Đô rất nổi tiếng, mình nghĩ các bạn cũng sẽ thích."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我没见过大熊猫，有机会，我想去看一次。",
+        "pinyin": "Wǒ méi jiàn guo dà xióng māo, yǒu jī huì, wǒ xiǎng qù kàn yī cì.",
+        "vi": "Mình chưa từng thấy gấu trúc lớn, có dịp mình muốn đi xem một lần."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "大熊猫的特点是黑色和白色的，眼睛大大的，样子特别可爱。",
+        "pinyin": "Dà xióng māo de tè diǎn shì hēi sè hé bái sè de, yǎn jing dà dà de, yàng zi tè bié kě ài.",
+        "vi": "Đặc điểm của gấu trúc lớn là màu đen và màu trắng, mắt to tròn, dáng vẻ đặc biệt đáng yêu."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "好，下次咱们一起去成都。这个动物园也挺好的，今天我们再多看看。",
+        "pinyin": "Hǎo, xià cì zán men yī qǐ qù Chéng dū. Zhè ge dòng wù yuán yě tǐng hǎo de, jīn tiān wǒ men zài duō kàn kan.",
+        "vi": "Được, lần sau chúng mình cùng đi Thành Đô. Sở thú này cũng khá tốt, hôm nay chúng mình xem thêm chút nữa."
+      }
+    ],
+    "properNouns": ["上海动物园", "成都", "大熊猫"]
+  },
+  {
+    "id": "h2-d29",
+    "episode": 54,
+    "title": "Cuối tuần ở đảo Sùng Minh",
+    "characters": ["minh", "xiaowang", "xiaolin"],
+    "lines": [
+      {
+        "speaker": "xiaolin",
+        "zh": "阿明休假了，今天我们三个人去崇明岛玩儿。",
+        "pinyin": "Ā Míng xiū jià le, jīn tiān wǒ men sān ge rén qù Chóng míng dǎo wánr.",
+        "vi": "A Minh được nghỉ phép rồi, hôm nay ba người chúng mình ra đảo Sùng Minh chơi."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "崇明岛离这里远吗？",
+        "pinyin": "Chóng míng dǎo lí zhè lǐ yuǎn ma?",
+        "vi": "Đảo Sùng Minh cách đây có xa không?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "差不多七十公里，我们先坐车，再坐船，到了那边骑自行车。",
+        "pinyin": "Chà bu duō qī shí gōng lǐ, wǒ men xiān zuò chē, zài zuò chuán, dào le nà biān qí zì xíng chē.",
+        "vi": "Khoảng bảy mươi cây số, chúng mình đi xe trước, rồi đi thuyền, đến bên đó thì đạp xe."
+      },
+      {
+        "speaker": "minh",
+        "zh": "你们看，我们到海边了！大海真大，海面也很平。",
+        "pinyin": "Nǐ men kàn, wǒ men dào hǎi biān le! Dà hǎi zhēn dà, hǎi miàn yě hěn píng.",
+        "vi": "Các bạn xem, chúng mình đến bờ biển rồi! Biển thật rộng, mặt biển cũng rất phẳng lặng."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "这里的空气真好。海边的风有点儿冷，我想加一件衣服。",
+        "pinyin": "Zhè lǐ de kōng qì zhēn hǎo. Hǎi biān de fēng yǒu diǎnr lěng, wǒ xiǎng jiā yī jiàn yī fu.",
+        "vi": "Không khí ở đây thật trong lành. Gió ven biển hơi lạnh, mình muốn mặc thêm một cái áo."
+      },
+      {
+        "speaker": "minh",
+        "zh": "在越南，我家也靠着海。小时候，我常常和爸爸去海边玩儿。",
+        "pinyin": "Zài Yuè nán, wǒ jiā yě kào zhe hǎi. Xiǎo shí hou, wǒ cháng cháng hé bà ba qù hǎi biān wánr.",
+        "vi": "Ở Việt Nam, nhà mình cũng gần biển. Hồi nhỏ, mình thường cùng bố ra bờ biển chơi."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "大海占地球的大部分，真是大自然给我们的礼物。",
+        "pinyin": "Dà hǎi zhàn dì qiú de dà bù fen, zhēn shì dà zì rán gěi wǒ men de lǐ wù.",
+        "vi": "Biển chiếm phần lớn Trái Đất, đúng là món quà thiên nhiên dành cho chúng ta."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "我们去骑车吧。你们看，前边全是黄花，那是油菜花吧？",
+        "pinyin": "Wǒ men qù qí chē ba. Nǐ men kàn, qián biān quán shì huáng huā, nà shì yóu cài huā ba?",
+        "vi": "Chúng mình đi đạp xe nhé. Các bạn xem, phía trước toàn là hoa vàng, đó là hoa cải dầu phải không?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "对，今年这里的花开得晚，所有的油菜花都长得很好。",
+        "pinyin": "Duì, jīn nián zhè lǐ de huā kāi de wǎn, suǒ yǒu de yóu cài huā dōu zhǎng de hěn hǎo.",
+        "vi": "Đúng, năm nay hoa ở đây nở muộn, tất cả hoa cải đều lên rất tốt."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "这些花这么黄，我看像假的一样！",
+        "pinyin": "Zhè xiē huā zhè me huáng, wǒ kàn xiàng jiǎ de yī yàng!",
+        "vi": "Những bông hoa này vàng thế, mình thấy cứ như giả vậy!"
+      },
+      {
+        "speaker": "minh",
+        "zh": "你低头看，路边的草里也有小花，是真的。",
+        "pinyin": "Nǐ dī tóu kàn, lù biān de cǎo lǐ yě yǒu xiǎo huā, shì zhēn de.",
+        "vi": "Bạn cúi đầu nhìn xem, trong cỏ bên đường cũng có hoa nhỏ, là hoa thật đấy."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "我们骑了二十公里，今天要看的地方，全部都看到了。累吗？",
+        "pinyin": "Wǒ men qí le èr shí gōng lǐ, jīn tiān yào kàn de dì fang, quán bù dōu kàn dào le. Lèi ma?",
+        "vi": "Chúng mình đã đạp hai mươi cây số, những nơi cần xem hôm nay đều xem hết rồi. Có mệt không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "不累。我觉得离大自然很近，船上的全体旅客也都很高兴。",
+        "pinyin": "Bù lèi. Wǒ jué de lí dà zì rán hěn jìn, chuán shàng de quán tǐ lǚ kè yě dōu hěn gāo xìng.",
+        "vi": "Không mệt. Mình thấy gần với thiên nhiên lắm, toàn thể hành khách trên thuyền cũng đều rất vui."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "是啊。这次旅行，我永远不会忘记。",
+        "pinyin": "Shì a. Zhè cì lǚ xíng, wǒ yǒng yuǎn bù huì wàng jì.",
+        "vi": "Đúng vậy. Chuyến đi này, mình sẽ mãi không quên."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "我们也是！今天的海和花，我们都要记住。",
+        "pinyin": "Wǒ men yě shì! Jīn tiān de hǎi hé huā, wǒ men dōu yào jì zhù.",
+        "vi": "Chúng mình cũng vậy! Biển và hoa hôm nay, chúng mình đều phải ghi nhớ."
+      }
+    ],
+    "properNouns": ["崇明岛", "越南"]
+  },
+  {
+    "id": "h2-d30",
+    "episode": 55,
+    "title": "Tiễn 小王 về Bắc Kinh",
+    "characters": ["minh", "xiaowang", "xiaolin"],
+    "lines": [
+      {
+        "speaker": "xiaolin",
+        "zh": "小王，快点儿！火车快要开了。",
+        "pinyin": "Xiǎo Wáng, kuài diǎnr! Huǒ chē kuài yào kāi le.",
+        "vi": "Tiểu Vương, nhanh lên! Tàu sắp chạy rồi."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "别急，还有一会儿呢。我刚才去买水，结果排了半天的队。",
+        "pinyin": "Bié jí, hái yǒu yī huìr ne. Wǒ gāng cái qù mǎi shuǐ, jié guǒ pái le bàn tiān de duì.",
+        "vi": "Đừng vội, còn một lát nữa mà. Vừa nãy mình đi mua nước, kết quả là xếp hàng mất cả buổi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "你就在这里等一下，车一到，你就要上车了。",
+        "pinyin": "Nǐ jiù zài zhè lǐ děng yī xià, chē yī dào, nǐ jiù yào shàng chē le.",
+        "vi": "Bạn cứ đợi ở đây một lát, xe vừa đến là bạn phải lên tàu rồi."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "是啊，这几天我们一直在一起，现在就要分开了。",
+        "pinyin": "Shì a, zhè jǐ tiān wǒ men yī zhí zài yī qǐ, xiàn zài jiù yào fēn kāi le.",
+        "vi": "Đúng vậy, mấy ngày nay chúng mình luôn ở bên nhau, bây giờ sắp phải xa nhau rồi."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "三天过得真快，我们刚刚还在崇明岛上骑车呢。",
+        "pinyin": "Sān tiān guò de zhēn kuài, wǒ men gāng gāng hái zài Chóng míng dǎo shàng qí chē ne.",
+        "vi": "Ba ngày trôi nhanh thật, vừa mới đây chúng mình còn đạp xe trên đảo Sùng Minh."
+      },
+      {
+        "speaker": "minh",
+        "zh": "你到了北京，先给我发短信，然后我们再打电话。",
+        "pinyin": "Nǐ dào le Běi jīng, xiān gěi wǒ fā duǎn xìn, rán hòu wǒ men zài dǎ diàn huà.",
+        "vi": "Bạn đến Bắc Kinh thì nhắn tin cho mình trước, sau đó chúng mình gọi điện."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "好。你也别老是说忙，要常常给我打电话。",
+        "pinyin": "Hǎo. Nǐ yě bié lǎo shì shuō máng, yào cháng cháng gěi wǒ dǎ diàn huà.",
+        "vi": "Được. Bạn cũng đừng cứ nói bận, phải thường xuyên gọi điện cho mình."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我刚到上海的时候，不是故意不回你的信息，是真的很忙。",
+        "pinyin": "Wǒ gāng dào Shàng hǎi de shí hou, bù shì gù yì bù huí nǐ de xìn xī, shì zhēn de hěn máng.",
+        "vi": "Lúc mới đến Thượng Hải, mình không cố ý không trả lời tin nhắn của bạn, mà là thật sự rất bận."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "我知道，实习的时候忙是很正常的。",
+        "pinyin": "Wǒ zhī dào, shí xí de shí hou máng shì hěn zhèng cháng de.",
+        "vi": "Mình biết, lúc thực tập bận là chuyện rất bình thường."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "这里正是三天前我们接小王的地方，现在正好是送他的时间。",
+        "pinyin": "Zhè lǐ zhèng shì sān tiān qián wǒ men jiē Xiǎo Wáng de dì fang, xiàn zài zhèng hǎo shì sòng tā de shí jiān.",
+        "vi": "Nơi này chính là chỗ ba ngày trước chúng mình đón Tiểu Vương, bây giờ vừa đúng là lúc tiễn bạn ấy."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "车站里的人忽然多了起来，我要上车了。等到下次见面，我们再去崇明岛吧！",
+        "pinyin": "Chē zhàn lǐ de rén hū rán duō le qǐ lái, wǒ yào shàng chē le. Děng dào xià cì jiàn miàn, wǒ men zài qù Chóng míng dǎo ba!",
+        "vi": "Trong ga bỗng đông người hẳn lên, mình phải lên tàu rồi. Đến lần gặp sau, chúng mình lại ra đảo Sùng Minh nhé!"
+      },
+      {
+        "speaker": "minh",
+        "zh": "好，一路平安！到了就给我打电话。",
+        "pinyin": "Hǎo, yī lù píng ān! Dào le jiù gěi wǒ dǎ diàn huà.",
+        "vi": "Được, chúc thượng lộ bình an! Đến nơi thì gọi điện cho mình nhé."
+      },
+      {
+        "speaker": "minh",
+        "zh": "火车走了，我有点儿难过。",
+        "pinyin": "Huǒ chē zǒu le, wǒ yǒu diǎnr nán guò.",
+        "vi": "Tàu chạy rồi, mình hơi buồn."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "别难过。接着我们去吃好吃的，吃了就不难过了。接下来你想吃什么？",
+        "pinyin": "Bié nán guò. Jiē zhe wǒ men qù chī hǎo chī de, chī le jiù bù nán guò le. Jiē xià lái nǐ xiǎng chī shén me?",
+        "vi": "Đừng buồn. Rồi chúng mình đi ăn món ngon, ăn vào là hết buồn thôi. Tiếp theo bạn muốn ăn gì?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "吃面吧！多点几个菜，我们分着吃。",
+        "pinyin": "Chī miàn ba! Duō diǎn jǐ ge cài, wǒ men fēn zhe chī.",
+        "vi": "Ăn mì đi! Gọi thêm vài món, chúng mình chia nhau ăn."
+      }
+    ],
+    "properNouns": ["虹桥火车站", "崇明岛", "上海", "北京"]
+  },
+  {
+    "id": "h2-d31",
+    "episode": 56,
+    "title": "Nói về ước mơ",
+    "characters": ["minh", "xiaolin"],
+    "lines": [
+      {
+        "speaker": "xiaolin",
+        "zh": "小王回北京了，今天就我们两个人。你看，武康路的树多漂亮！我们慢慢走，说说我们的理想吧。你的理想是什么？",
+        "pinyin": "Xiǎo Wáng huí Běi jīng le, jīn tiān jiù wǒ men liǎng ge rén. Nǐ kàn, Wǔ kāng lù de shù duō piào liang! Wǒ men màn màn zǒu, shuō shuo wǒ men de lǐ xiǎng ba. Nǐ de lǐ xiǎng shì shén me?",
+        "vi": "Tiểu Vương về Bắc Kinh rồi, hôm nay chỉ có hai chúng mình. Bạn xem, cây trên đường Vũ Khang đẹp quá! Chúng mình đi chậm thôi, nói về ước mơ của nhau nhé. Ước mơ của bạn là gì?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "我的理想是让中国人和越南人说话的时候，大家都听得懂。",
+        "pinyin": "Wǒ de lǐ xiǎng shì ràng Zhōng guó rén hé Yuè nán rén shuō huà de shí hou, dà jiā dōu tīng de dǒng.",
+        "vi": "Ước mơ của mình là khi người Trung Quốc và người Việt Nam nói chuyện, ai cũng hiểu nhau."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "真好。我以为你想做经理呢。我的理想不一样，我想画漂亮的衣服，再做出来给大家穿。",
+        "pinyin": "Zhēn hǎo. Wǒ yǐ wéi nǐ xiǎng zuò jīng lǐ ne. Wǒ de lǐ xiǎng bù yī yàng, wǒ xiǎng huà piào liang de yī fu, zài zuò chū lái gěi dà jiā chuān.",
+        "vi": "Hay quá. Mình tưởng bạn muốn làm quản lý cơ. Ước mơ của mình thì khác, mình muốn vẽ những bộ quần áo đẹp rồi làm ra cho mọi người mặc."
+      },
+      {
+        "speaker": "minh",
+        "zh": "听起来很有意思！你打算怎么实现这个理想？",
+        "pinyin": "Tīng qǐ lái hěn yǒu yì si! Nǐ dǎ suàn zěn me shí xiàn zhè ge lǐ xiǎng?",
+        "vi": "Nghe thú vị quá! Bạn định thực hiện ước mơ này thế nào?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "我打算先在大学好好学习。只要我努力，也许就能实现。",
+        "pinyin": "Wǒ dǎ suàn xiān zài dà xué hǎo hǎo xué xí. Zhǐ yào wǒ nǔ lì, yě xǔ jiù néng shí xiàn.",
+        "vi": "Mình định học thật tốt ở đại học trước. Chỉ cần mình cố gắng thì có lẽ sẽ thực hiện được."
+      },
+      {
+        "speaker": "minh",
+        "zh": "你一定可以的，我相信你。",
+        "pinyin": "Nǐ yī dìng kě yǐ de, wǒ xiāng xìn nǐ.",
+        "vi": "Bạn nhất định làm được, mình tin bạn."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "谢谢。但是理想和实际不一样，有时候我们只能先做别的事。",
+        "pinyin": "Xiè xie. Dàn shì lǐ xiǎng hé shí jì bù yī yàng, yǒu shí hou wǒ men zhǐ néng xiān zuò bié de shì.",
+        "vi": "Cảm ơn bạn. Nhưng ước mơ và thực tế không giống nhau, có lúc chúng ta chỉ có thể làm việc khác trước."
+      },
+      {
+        "speaker": "minh",
+        "zh": "是啊。以前我以为学汉语的目的是找工作，现在我觉得真正的目的是认识很多人。",
+        "pinyin": "Shì a. Yǐ qián wǒ yǐ wéi xué Hàn yǔ de mù dì shì zhǎo gōng zuò, xiàn zài wǒ jué de zhēn zhèng de mù dì shì rèn shi hěn duō rén.",
+        "vi": "Đúng vậy. Trước đây mình tưởng mục đích học tiếng Trung là để tìm việc, bây giờ mình thấy mục đích thật sự là quen được nhiều người."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "你说说，什么是自由？",
+        "pinyin": "Nǐ shuō shuo, shén me shì zì yóu?",
+        "vi": "Bạn nói xem, tự do là gì?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "我觉得自由不是想做什么就做什么。大家都平等，做事也公平，就有真正的自由。",
+        "pinyin": "Wǒ jué de zì yóu bù shì xiǎng zuò shén me jiù zuò shén me. Dà jiā dōu píng děng, zuò shì yě gōng píng, jiù yǒu zhēn zhèng de zì yóu.",
+        "vi": "Mình thấy tự do không phải là muốn làm gì thì làm. Mọi người đều bình đẳng, làm việc cũng công bằng thì có tự do thật sự."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "你说得没错。爱情呢？有爱情就一定快乐吗？",
+        "pinyin": "Nǐ shuō de méi cuò. Ài qíng ne? Yǒu ài qíng jiù yī dìng kuài lè ma?",
+        "vi": "Bạn nói không sai. Còn tình yêu? Có tình yêu thì nhất định sẽ vui sao?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "不一定。只想爱情不行，也要认真工作。只想不如马上做！",
+        "pinyin": "Bù yī dìng. Zhǐ xiǎng ài qíng bù xíng, yě yào rèn zhēn gōng zuò. Zhǐ xiǎng bù rú mǎ shàng zuò!",
+        "vi": "Chưa chắc. Chỉ nghĩ đến tình yêu thì không được, cũng phải làm việc nghiêm túc. Chỉ nghĩ chi bằng làm ngay!"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "你说话像老师一样。你呢，以后还想一直学习吗？",
+        "pinyin": "Nǐ shuō huà xiàng lǎo shī yī yàng. Nǐ ne, yǐ hòu hái xiǎng yī zhí xué xí ma?",
+        "vi": "Bạn nói cứ như thầy giáo vậy. Còn bạn, sau này có muốn học mãi không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "这个问题我还没想过。可能我还想多学一点，也许有一天我要去别的地方学习。",
+        "pinyin": "Zhè ge wèn tí wǒ hái méi xiǎng guò. Kě néng wǒ hái xiǎng duō xué yī diǎn, yě xǔ yǒu yī tiān wǒ yào qù bié de dì fang xué xí.",
+        "vi": "Câu hỏi này mình chưa nghĩ tới. Có thể mình còn muốn học thêm chút nữa, biết đâu một ngày nào đó mình sẽ phải đến nơi khác để học."
+      }
+    ],
+    "properNouns": ["武康路", "越南", "北京"]
+  },
+  {
+    "id": "h2-d32",
+    "episode": 57,
+    "title": "Một lời mời từ Thành Đô",
+    "characters": ["minh", "xiaolin"],
+    "lines": [
+      {
+        "speaker": "minh",
+        "zh": "小林，李老师在网上给我发了一封信，你看！",
+        "pinyin": "Xiǎo Lín, Lǐ lǎo shī zài wǎng shàng gěi wǒ fā le yī fēng xìn, nǐ kàn!",
+        "vi": "Tiểu Lâm, thầy Lý gửi cho mình một bức thư trên mạng, bạn xem này!"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "这里是思南公馆，我们坐下来慢慢看。他写了什么？",
+        "pinyin": "Zhè lǐ shì Sī nán gōng guǎn, wǒ men zuò xià lái màn màn kàn. Tā xiě le shén me?",
+        "vi": "Đây là Tư Nam công quán, chúng mình ngồi xuống xem từ từ. Thầy viết gì vậy?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "他说成都有一个学习的机会，新学期就可以去，要我早点回答。",
+        "pinyin": "Tā shuō Chéng dōu yǒu yī ge xué xí de jī huì, xīn xué qī jiù kě yǐ qù, yào wǒ zǎo diǎn huí dá.",
+        "vi": "Thầy nói ở Thành Đô có một cơ hội học tập, học kỳ mới là đi được, và muốn mình trả lời sớm."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "太好了！但是你的实习还没完，你怎么办？",
+        "pinyin": "Tài hǎo le! Dàn shì nǐ de shí xí hái méi wán, nǐ zěn me bàn?",
+        "vi": "Tuyệt quá! Nhưng kỳ thực tập của bạn chưa xong, bạn tính sao?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "我也不知道该怎么办。我有点儿不想去。你说，我该去吗？",
+        "pinyin": "Wǒ yě bù zhī dao gāi zěn me bàn. Wǒ yǒu diǎnr bù xiǎng qù. Nǐ shuō, wǒ gāi qù ma?",
+        "vi": "Mình cũng không biết nên làm thế nào. Mình hơi không muốn đi. Bạn nói xem, mình có nên đi không?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "你为什么不想去呢？有什么原因吗？",
+        "pinyin": "Nǐ wèi shén me bù xiǎng qù ne? Yǒu shén me yuán yīn ma?",
+        "vi": "Sao bạn lại không muốn đi? Có lý do gì không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "原因很多。比如说，我不认识成都的人，也不知道那里是什么样的地方。",
+        "pinyin": "Yuán yīn hěn duō. Bǐ rú shuō, wǒ bù rèn shi Chéng dū de rén, yě bù zhī dao nà lǐ shì shén me yàng de dì fang.",
+        "vi": "Lý do thì nhiều. Ví dụ như, mình không quen ai ở Thành Đô, cũng không biết đó là nơi như thế nào."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "你说得有道理，但是你刚来上海的时候也是这样。你第一天找路都找不到，现在不是很好吗？",
+        "pinyin": "Nǐ shuō de yǒu dào lǐ, dàn shì nǐ gāng lái Shàng hǎi de shí hou yě shì zhè yàng. Nǐ dì yī tiān zhǎo lù dōu zhǎo bù dào, xiàn zài bù shì hěn hǎo ma?",
+        "vi": "Bạn nói có lý, nhưng lúc mới đến Thượng Hải bạn cũng như vậy. Ngày đầu bạn tìm đường cũng không ra, bây giờ chẳng phải rất tốt sao?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "是啊。在上海的日子对我影响很大，我现在说汉语也不怕了。",
+        "pinyin": "Shì a. Zài Shàng hǎi de rì zi duì wǒ yǐng xiǎng hěn dà, wǒ xiàn zài shuō Hàn yǔ yě bù pà le.",
+        "vi": "Đúng vậy. Những ngày ở Thượng Hải ảnh hưởng đến mình rất nhiều, bây giờ mình nói tiếng Trung cũng không sợ nữa."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "这就是机会的作用。你这两个月的行为已经说明，你能做到。",
+        "pinyin": "Zhè jiù shì jī huì de zuò yòng. Nǐ zhè liǎng ge yuè de xíng wéi yǐ jīng shuō míng, nǐ néng zuò dào.",
+        "vi": "Đó chính là tác dụng của cơ hội. Cách bạn cư xử hai tháng nay đã cho thấy bạn làm được."
+      },
+      {
+        "speaker": "minh",
+        "zh": "但是我怕离开你们。你是我在这里最好的朋友。",
+        "pinyin": "Dàn shì wǒ pà lí kāi nǐ men. Nǐ shì wǒ zài zhè lǐ zuì hǎo de péng you.",
+        "vi": "Nhưng mình sợ phải xa các bạn. Bạn là người bạn tốt nhất của mình ở đây."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "我也不想你走。但是这是一个好例子：为了理想，我们要分开。",
+        "pinyin": "Wǒ yě bù xiǎng nǐ zǒu. Dàn shì zhè shì yī ge hǎo lì zi: wèi le lǐ xiǎng, wǒ men yào fēn kāi.",
+        "vi": "Mình cũng không muốn bạn đi. Nhưng đây là một ví dụ hay: vì ước mơ, chúng ta phải xa nhau."
+      },
+      {
+        "speaker": "minh",
+        "zh": "你说得对，我想通了。我要去成都，实习完了就走，行吗？",
+        "pinyin": "Nǐ shuō de duì, wǒ xiǎng tōng le. Wǒ yào qù Chéng dū, shí xí wán le jiù zǒu, xíng ma?",
+        "vi": "Bạn nói đúng, mình nghĩ thông rồi. Mình sẽ đến Thành Đô, thực tập xong thì đi, được không?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "没问题，行！那样我们还有一些时间，怎样玩儿都可以。今天晚上就回信吧。",
+        "pinyin": "Méi wèn tí, xíng! Nà yàng wǒ men hái yǒu yī xiē shí jiān, zěn yàng wánr dōu kě yǐ. Jīn tiān wǎn shàng jiù huí xìn ba.",
+        "vi": "Không vấn đề, được chứ! Như vậy chúng ta còn một ít thời gian, chơi thế nào cũng được. Tối nay trả lời thư đi."
+      }
+    ],
+    "properNouns": ["思南公馆", "成都", "上海"]
+  },
+  {
+    "id": "h2-d33",
+    "episode": 58,
+    "title": "Gọi điện báo tin",
+    "characters": ["minh", "li-laoshi", "zhang-ayi"],
+    "lines": [
+      {
+        "speaker": "minh",
+        "zh": "今天鲁迅公园的人真多。我想先给李老师打个电话，再给张阿姨打。",
+        "pinyin": "Jīn tiān Lǔ xùn gōng yuán de rén zhēn duō. Wǒ xiǎng xiān gěi Lǐ lǎo shī dǎ ge diàn huà, zài gěi Zhāng ā yí dǎ.",
+        "vi": "Hôm nay công viên Lỗ Tấn đông người thật. Mình muốn gọi điện cho thầy Lý trước, rồi gọi dì Trương."
+      },
+      {
+        "speaker": "minh",
+        "zh": "喂，李老师，您好！我是阿明，您收到我的信了吗？",
+        "pinyin": "Wèi, Lǐ lǎo shī, nín hǎo! Wǒ shì Ā Míng, nín shōu dào wǒ de xìn le ma?",
+        "vi": "Alô, thầy Lý, em chào thầy! Em là A Minh, thầy nhận được thư của em chưa ạ?"
+      },
+      {
+        "speaker": "li-laoshi",
+        "zh": "收到了，阿明！你要去成都，我很高兴。",
+        "pinyin": "Shōu dào le, Ā Míng! Nǐ yào qù Chéng dū, wǒ hěn gāo xìng.",
+        "vi": "Nhận được rồi, A Minh! Em sắp đi Thành Đô, thầy rất vui."
+      },
+      {
+        "speaker": "minh",
+        "zh": "虽然我有一点怕，可是我想去试试。",
+        "pinyin": "Suī rán wǒ yǒu yī diǎn pà, kě shì wǒ xiǎng qù shì shi.",
+        "vi": "Tuy em hơi sợ, nhưng em muốn đi thử."
+      },
+      {
+        "speaker": "li-laoshi",
+        "zh": "你不但汉语越来越好，而且做事也更认真了。你已经成了一个真正的留学生。",
+        "pinyin": "Nǐ bù dàn Hàn yǔ yuè lái yuè hǎo, ér qiě zuò shì yě gèng rèn zhēn le. Nǐ yǐ jīng chéng le yī ge zhēn zhèng de liú xué sheng.",
+        "vi": "Em không những tiếng Trung ngày càng tốt, mà làm việc cũng nghiêm túc hơn. Em đã trở thành một du học sinh thật sự rồi."
+      },
+      {
+        "speaker": "li-laoshi",
+        "zh": "像你这样努力的学生，大家都叫作好学生。到了成都，你要好好学习，同时也要照顾好自己。",
+        "pinyin": "Xiàng nǐ zhè yàng nǔ lì de xué sheng, dà jiā dōu jiào zuò hǎo xué sheng. Dào le Chéng dū, nǐ yào hǎo hǎo xué xí, tóng shí yě yào zhào gu hǎo zì jǐ.",
+        "vi": "Những học sinh chăm chỉ như em, mọi người đều gọi là học sinh giỏi. Đến Thành Đô, em phải học thật tốt, đồng thời cũng phải chăm sóc bản thân."
+      },
+      {
+        "speaker": "minh",
+        "zh": "谢谢老师！有问题的话，我可以给您打电话吗？",
+        "pinyin": "Xiè xie lǎo shī! Yǒu wèn tí de huà, wǒ kě yǐ gěi nín dǎ diàn huà ma?",
+        "vi": "Cảm ơn thầy! Nếu có vấn đề, em có thể gọi điện cho thầy không ạ?"
+      },
+      {
+        "speaker": "li-laoshi",
+        "zh": "可以，你想打电话或者发短信都行。",
+        "pinyin": "Kě yǐ, nǐ xiǎng dǎ diàn huà huò zhě fā duǎn xìn dōu xíng.",
+        "vi": "Được chứ, em muốn gọi điện hay nhắn tin đều được."
+      },
+      {
+        "speaker": "minh",
+        "zh": "喂，张阿姨！我是阿明。我要去成都了。",
+        "pinyin": "Wèi, Zhāng ā yí! Wǒ shì Ā Míng. Wǒ yào qù Chéng dū le.",
+        "vi": "Alô, dì Trương! Cháu là A Minh. Cháu sắp đi Thành Đô rồi."
+      },
+      {
+        "speaker": "zhang-ayi",
+        "zh": "啊？去成都？我为你高兴，不过心里有一点难过。",
+        "pinyin": "A? Qù Chéng dū? Wǒ wèi nǐ gāo xìng, bù guò xīn lǐ yǒu yī diǎn nán guò.",
+        "vi": "Hả? Đi Thành Đô sao? Dì mừng cho cháu, có điều trong lòng hơi buồn."
+      },
+      {
+        "speaker": "zhang-ayi",
+        "zh": "你在北京的时候，我关心你；到了成都，我同样关心你。你想吃饺子或者包子？我做好了，就送到成都去。",
+        "pinyin": "Nǐ zài Běi jīng de shí hou, wǒ guān xīn nǐ; dào le Chéng dū, wǒ tóng yàng guān xīn nǐ. Nǐ xiǎng chī jiǎo zi huò zhě bāo zi? Wǒ zuò hǎo le, jiù sòng dào Chéng dū qù.",
+        "vi": "Lúc cháu ở Bắc Kinh dì quan tâm cháu, đến Thành Đô dì cũng quan tâm cháu như vậy. Cháu muốn ăn sủi cảo hay bánh bao? Dì làm xong sẽ gửi đến Thành Đô."
+      },
+      {
+        "speaker": "minh",
+        "zh": "谢谢您！您又要做饭，又要开店，太忙了。",
+        "pinyin": "Xiè xie nín! Nín yòu yào zuò fàn, yòu yào kāi diàn, tài máng le.",
+        "vi": "Cảm ơn dì! Dì vừa phải nấu ăn vừa phải mở tiệm, bận quá."
+      },
+      {
+        "speaker": "zhang-ayi",
+        "zh": "不忙。你越学越好，越走越远，那我就越高兴。",
+        "pinyin": "Bù máng. Nǐ yuè xué yuè hǎo, yuè zǒu yuè yuǎn, nà wǒ jiù yuè gāo xìng.",
+        "vi": "Không bận đâu. Cháu càng học càng giỏi, càng đi càng xa thì dì càng vui."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好，我一定常常给您打电话！",
+        "pinyin": "Hǎo, wǒ yī dìng cháng cháng gěi nín dǎ diàn huà!",
+        "vi": "Vâng, cháu nhất định sẽ thường gọi điện cho dì!"
+      }
+    ],
+    "properNouns": ["鲁迅公园", "成都", "北京"]
+  },
+  {
+    "id": "h2-d34",
+    "episode": 59,
+    "title": "Ngày cuối thực tập",
+    "characters": ["minh", "chen-jingli"],
+    "lines": [
+      {
+        "speaker": "chen-jingli",
+        "zh": "来，大家都坐。今天是阿明实习的最后一天，我请大家在徐家汇吃午饭。",
+        "pinyin": "Lái, dà jiā dōu zuò. Jīn tiān shì Ā Míng shí xí de zuì hòu yī tiān, wǒ qǐng dà jiā zài Xú jiā huì chī wǔ fàn.",
+        "vi": "Nào, mọi người ngồi đi. Hôm nay là ngày thực tập cuối cùng của A Minh, tôi mời mọi người ăn trưa ở Từ Gia Hối."
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "阿明，这份给你。纸上写着你在我们公司实习了两个月。",
+        "pinyin": "Ā Míng, zhè fèn gěi nǐ. Zhǐ shàng xiě zhe nǐ zài wǒ men gōng sī shí xí le liǎng ge yuè.",
+        "vi": "A Minh, phần này cho bạn. Trên giấy ghi bạn đã thực tập hai tháng ở công ty chúng tôi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "谢谢陈经理！我会好好留着。",
+        "pinyin": "Xiè xie Chén jīng lǐ! Wǒ huì hǎo hǎo liú zhe.",
+        "vi": "Cảm ơn quản lý Trần! Cháu sẽ giữ cẩn thận."
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "经过两个月，你变了很多。你自己觉得呢？",
+        "pinyin": "Jīng guò liǎng ge yuè, nǐ biàn le hěn duō. Nǐ zì jǐ jué de ne?",
+        "vi": "Trải qua hai tháng, bạn đã thay đổi nhiều. Bản thân bạn thấy sao?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "是的。我从一个普通的留学生，变成了一个能做事的人。",
+        "pinyin": "Shì de. Wǒ cóng yī ge pǔ tōng de liú xué sheng, biàn chéng le yī ge néng zuò shì de rén.",
+        "vi": "Vâng ạ. Cháu từ một du học sinh bình thường đã trở thành một người làm được việc."
+      },
+      {
+        "speaker": "minh",
+        "zh": "在生活方面，我也改变了很多。以前我什么都不熟，现在上海的路我都很熟。",
+        "pinyin": "Zài shēng huó fāng miàn, wǒ yě gǎi biàn le hěn duō. Yǐ qián wǒ shén me dōu bù shú, xiàn zài Shàng hǎi de lù wǒ dōu hěn shú.",
+        "vi": "Về mặt cuộc sống, cháu cũng thay đổi nhiều. Trước đây cháu không quen gì cả, giờ đường ở Thượng Hải cháu đều rất thuộc."
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "在工作方面，你接受了很多新方法，也不怕问问题。其中我最满意的是你的行动：别人有事，你老是第一个来帮忙。",
+        "pinyin": "Zài gōng zuò fāng miàn, nǐ jiē shòu le hěn duō xīn fāng fǎ, yě bù pà wèn wen tí. Qí zhōng wǒ zuì mǎn yì de shì nǐ de xíng dòng: bié rén yǒu shì, nǐ lǎo shì dì yī ge lái bāng máng.",
+        "vi": "Về công việc, bạn đã tiếp nhận nhiều phương pháp mới và cũng không ngại hỏi. Trong đó tôi hài lòng nhất là hành động của bạn: người khác có việc, bạn luôn là người đầu tiên đến giúp."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我受到了大家很多帮助，一部分是同事，其他的是朋友。",
+        "pinyin": "Wǒ shòu dào le dà jiā hěn duō bāng zhù, yī bù fen shì tóng shì, qí tā de shì péng you.",
+        "vi": "Cháu nhận được nhiều giúp đỡ của mọi người, một phần là đồng nghiệp, còn lại là bạn bè."
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "从公司的角度看，我们很满意。但是我也有一个想法：你以后可以成为很好的经理。",
+        "pinyin": "Cóng gōng sī de jiǎo dù kàn, wǒ men hěn mǎn yì. Dàn shì wǒ yě yǒu yī ge xiǎng fa: nǐ yǐ hòu kě yǐ chéng wéi hěn hǎo de jīng lǐ.",
+        "vi": "Nhìn từ góc độ của công ty, chúng tôi rất hài lòng. Nhưng tôi cũng có một ý nghĩ: sau này bạn có thể trở thành một quản lý rất giỏi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "没有没有，我还要学很多。谢谢大家这两个月照顾我。",
+        "pinyin": "Méi yǒu méi yǒu, wǒ hái yào xué hěn duō. Xiè xie dà jiā zhè liǎng ge yuè zhào gu wǒ.",
+        "vi": "Đâu có ạ, cháu còn phải học nhiều. Cảm ơn mọi người đã chăm sóc cháu hai tháng qua."
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "你到了成都，要常常给我们打电话，或者发短信，说说你的生活。",
+        "pinyin": "Nǐ dào le Chéng dū, yào cháng cháng gěi wǒ men dǎ diàn huà, huò zhě fā duǎn xìn, shuō shuo nǐ de shēng huó.",
+        "vi": "Khi bạn đến Thành Đô, hãy thường gọi điện hoặc nhắn tin cho chúng tôi, kể về cuộc sống của bạn."
+      },
+      {
+        "speaker": "minh",
+        "zh": "一定！我们说好了，谁也不要忘记谁。",
+        "pinyin": "Yī dìng! Wǒ men shuō hǎo le, shuí yě bù yào wàng jì shuí.",
+        "vi": "Nhất định ạ! Chúng ta nói rồi nhé, ai cũng đừng quên ai."
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "好，来，干杯！一路顺风。",
+        "pinyin": "Hǎo, lái, gān bēi! Yī lù shùn fēng.",
+        "vi": "Được, nào, cạn ly! Thuận buồm xuôi gió nhé."
+      }
+    ],
+    "properNouns": ["徐家汇", "成都", "上海"]
+  },
+  {
+    "id": "h2-d35",
+    "episode": 60,
+    "title": "Bữa tiệc chia tay",
+    "characters": ["minh", "xiaolin"],
+    "lines": [
+      {
+        "speaker": "xiaolin",
+        "zh": "阿明，上海博物馆里的人真多。你看，有老年人，有中年人，也有青年和少年。",
+        "pinyin": "Ā Míng, Shàng hǎi bó wù guǎn lǐ de rén zhēn duō. Nǐ kàn, yǒu lǎo nián rén, yǒu zhōng nián rén, yě yǒu qīng nián hé shào nián.",
+        "vi": "A Minh, trong Bảo tàng Thượng Hải đông người thật. Bạn xem, có người lớn tuổi, có người trung niên, cũng có thanh niên và thiếu niên."
+      },
+      {
+        "speaker": "minh",
+        "zh": "是啊。你看这个杯子，它是几百年以前的。",
+        "pinyin": "Shì a. Nǐ kàn zhè ge bēi zi, tā shì jǐ bǎi nián yǐ qián de.",
+        "vi": "Đúng vậy. Bạn xem cái cốc này, nó có từ mấy trăm năm trước."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "它们以前都是人们常用的东西，现在在这里让大家看。",
+        "pinyin": "Tā men yǐ qián dōu shì rén men cháng yòng de dōng xi, xiàn zài zài zhè lǐ ràng dà jiā kàn.",
+        "vi": "Chúng trước đây đều là đồ người ta hay dùng, bây giờ để ở đây cho mọi người xem."
+      },
+      {
+        "speaker": "minh",
+        "zh": "真有意思！下次来上海，我还要来看。",
+        "pinyin": "Zhēn yǒu yì si! Xià cì lái Shàng hǎi, wǒ hái yào lái kàn.",
+        "vi": "Thú vị quá! Lần sau đến Thượng Hải, mình vẫn muốn đến xem."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "好，现在去饭馆吧。同学们已经在等我们了，晚上的会，大家都在。",
+        "pinyin": "Hǎo, xiàn zài qù fàn guǎn ba. Tóng xué men yǐ jīng zài děng wǒ men le, wǎn shàng de huì, dà jiā dōu zài.",
+        "vi": "Được, giờ đi đến quán ăn thôi. Các bạn đã đợi chúng mình rồi, buổi họp mặt tối nay mọi người đều có mặt."
+      },
+      {
+        "speaker": "minh",
+        "zh": "大家好！谢谢你们来。我给大家倒茶吧。",
+        "pinyin": "Dà jiā hǎo! Xiè xie nǐ men lái. Wǒ gěi dà jiā dǎo chá ba.",
+        "vi": "Chào mọi người! Cảm ơn các bạn đã đến. Mình rót trà cho mọi người nhé."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "你不要忙，这几天你是客人，我们自己来。",
+        "pinyin": "Nǐ bù yào máng, zhè jǐ tiān nǐ shì kè rén, wǒ men zì jǐ lái.",
+        "vi": "Bạn đừng bận rộn, mấy hôm nay bạn là khách, chúng mình tự làm."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我才来了两个月，就要离开了。",
+        "pinyin": "Wǒ cái lái le liǎng ge yuè, jiù yào lí kāi le.",
+        "vi": "Mình mới đến có hai tháng mà sắp phải đi rồi."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "你这个人很实在，所以大家都喜欢你。",
+        "pinyin": "Nǐ zhè ge rén hěn shí zài, suǒ yǐ dà jiā dōu xǐ huan nǐ.",
+        "vi": "Bạn là người rất thật thà, nên ai cũng quý bạn."
+      },
+      {
+        "speaker": "minh",
+        "zh": "在上海，我认识的都是好人，也碰到了不少好事。",
+        "pinyin": "Zài Shàng hǎi, wǒ rèn shi de dōu shì hǎo rén, yě pèng dào le bù shǎo hǎo shì.",
+        "vi": "Ở Thượng Hải, những người mình quen đều là người tốt, cũng gặp không ít chuyện tốt."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "有人说坏人也不少，可是你一个也没碰到，真好。",
+        "pinyin": "Yǒu rén shuō huài rén yě bù shǎo, kě shì nǐ yī ge yě méi pèng dào, zhēn hǎo.",
+        "vi": "Có người nói người xấu cũng không ít, nhưng bạn một người cũng không gặp, thật tốt."
+      },
+      {
+        "speaker": "minh",
+        "zh": "还有你。我找不到路的时候，是你来接我。",
+        "pinyin": "Hái yǒu nǐ. Wǒ zhǎo bù dào lù de shí hou, shì nǐ lái jiē wǒ.",
+        "vi": "Còn có bạn nữa. Lúc mình không tìm ra đường, là bạn đến đón mình."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "好了，我有东西给你。这是一本我自己做的书，里面都是我们的照片。",
+        "pinyin": "Hǎo le, wǒ yǒu dōng xi gěi nǐ. Zhè shì yī běn wǒ zì jǐ zuò de shū, lǐ miàn dōu shì wǒ men de zhào piàn.",
+        "vi": "Thôi nào, mình có thứ này cho bạn. Đây là một cuốn sách ảnh mình tự làm, bên trong toàn là ảnh của chúng mình."
+      },
+      {
+        "speaker": "minh",
+        "zh": "啊，我们第一次去外滩，还有崇明岛，这些都在里面！",
+        "pinyin": "A, wǒ men dì yī cì qù Wài tān, hái yǒu Chóng míng dǎo, zhè xiē dōu zài lǐ miàn!",
+        "vi": "A, lần đầu chúng mình ra Ngoại Than, còn có đảo Sùng Minh, tất cả đều ở trong đó!"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "你看到它们，就能想起上海了。",
+        "pinyin": "Nǐ kàn dào tā men, jiù néng xiǎng qǐ Shàng hǎi le.",
+        "vi": "Bạn nhìn thấy chúng thì sẽ nhớ đến Thượng Hải."
+      },
+      {
+        "speaker": "minh",
+        "zh": "谢谢你，小林。我永远不会忘记你们。",
+        "pinyin": "Xiè xie nǐ, Xiǎo Lín. Wǒ yǒng yuǎn bù huì wàng jì nǐ men.",
+        "vi": "Cảm ơn bạn, Tiểu Lâm. Mình sẽ mãi không quên các bạn."
+      }
+    ],
+    "properNouns": ["上海博物馆", "外滩", "崇明岛", "上海"]
+  },
+  {
+    "id": "h2-d36",
+    "episode": 61,
+    "title": "Bay đi Thành Đô",
+    "characters": ["minh", "xiaolin", "li-laoshi", "zhang-ayi", "xiaowang"],
+    "lines": [
+      {
+        "speaker": "xiaolin",
+        "zh": "阿明，我们到了。虹桥国际机场到了。",
+        "pinyin": "Ā Míng, wǒ men dào le. Hóng qiáo guó jì jī chǎng dào le.",
+        "vi": "A Minh, chúng ta đến rồi. Sân bay quốc tế Hồng Kiều đến rồi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "这么快？我们坐出租车才走了一会儿。",
+        "pinyin": "Zhè me kuài? Wǒ men zuò chū zū chē cái zǒu le yī huìr.",
+        "vi": "Nhanh vậy sao? Chúng mình đi taxi mới một lát thôi."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "你看，这个机场好大！从门口走到里面，好像有几百米。",
+        "pinyin": "Nǐ kàn, zhè ge jī chǎng hǎo dà! Cóng mén kǒu zǒu dào lǐ miàn, hǎo xiàng yǒu jǐ bǎi mǐ.",
+        "vi": "Bạn xem, sân bay này to thật! Đi từ cổng vào trong, hình như có mấy trăm mét."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我先看一下票。下午三点的飞机，对，没有错。",
+        "pinyin": "Wǒ xiān kàn yī xià piào. Xià wǔ sān diǎn de fēi jī, duì, méi yǒu cuò.",
+        "vi": "Mình xem vé một chút đã. Máy bay ba giờ chiều, đúng rồi, không sai."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "你到成都以后，要住多久？",
+        "pinyin": "Nǐ dào Chéng dū yǐ hòu, yào zhù duō jiǔ?",
+        "vi": "Sau khi đến Thành Đô, bạn sẽ ở bao lâu?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "听说那边的假期很长，我想先学习半年，放假就回来看你们。",
+        "pinyin": "Tīng shuō nà biān de jià qī hěn cháng, wǒ xiǎng xiān xué xí bàn nián, fàng jià jiù huí lái kàn nǐ men.",
+        "vi": "Nghe nói bên đó kỳ nghỉ rất dài, mình muốn học trước nửa năm, đến kỳ nghỉ sẽ về thăm các bạn."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我先给李老师打个电话。喂，李老师，我现在在机场。",
+        "pinyin": "Wǒ xiān gěi Lǐ lǎo shī dǎ ge diàn huà. Wèi, Lǐ lǎo shī, wǒ xiàn zài zài jī chǎng.",
+        "vi": "Mình gọi điện cho thầy Lý trước đã. Alô, thầy Lý, bây giờ em đang ở sân bay."
+      },
+      {
+        "speaker": "li-laoshi",
+        "zh": "阿明，你的汉语现在已经很好了。你要多听，多说，多和人对话。",
+        "pinyin": "Ā Míng, nǐ de Hàn yǔ xiàn zài yǐ jīng hěn hǎo le. Nǐ yào duō tīng, duō shuō, duō hé rén duì huà.",
+        "vi": "A Minh, tiếng Trung của em bây giờ đã rất tốt rồi. Em phải nghe nhiều, nói nhiều, trò chuyện với mọi người nhiều."
+      },
+      {
+        "speaker": "minh",
+        "zh": "谢谢老师。我会记住的。",
+        "pinyin": "Xiè xie lǎo shī. Wǒ huì jì zhù de.",
+        "vi": "Cảm ơn thầy. Em sẽ nhớ ạ."
+      },
+      {
+        "speaker": "minh",
+        "zh": "张阿姨，我要走了。谢谢您这几个月的照顾。",
+        "pinyin": "Zhāng ā yí, wǒ yào zǒu le. Xiè xie nín zhè jǐ ge yuè de zhào gu.",
+        "vi": "Dì Trương, cháu sắp đi rồi. Cảm ơn dì đã chăm sóc cháu mấy tháng nay."
+      },
+      {
+        "speaker": "zhang-ayi",
+        "zh": "原来今天就是你走的日子！路上要小心，到了就给我打电话。",
+        "pinyin": "Yuán lái jīn tiān jiù shì nǐ zǒu de rì zi! Lù shang yào xiǎo xīn, dào le jiù gěi wǒ dǎ diàn huà.",
+        "vi": "Hóa ra hôm nay là ngày cháu đi! Đi đường phải cẩn thận, đến nơi thì gọi cho dì."
+      },
+      {
+        "speaker": "minh",
+        "zh": "喂，小王！我给他们都打完电话了，你也直接和我说一句再见吧。",
+        "pinyin": "Wèi, Xiǎo Wáng! Wǒ gěi tā men dōu dǎ wán diàn huà le, nǐ yě zhí jiē hé wǒ shuō yī jù zài jiàn ba.",
+        "vi": "Alô, Tiểu Vương! Mình gọi điện cho mọi người xong rồi, bạn cũng nói thẳng với mình một câu tạm biệt đi."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "我实在不想说。你一个人在外面，要好好学习，不要忘了我们。",
+        "pinyin": "Wǒ shí zài bù xiǎng shuō. Nǐ yī ge rén zài wài miàn, yào hǎo hǎo xué xí, bù yào wàng le wǒ men.",
+        "vi": "Mình thật sự không muốn nói. Bạn ở bên ngoài một mình, phải học cho tốt, đừng quên chúng mình."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "你放心，他完全不会忘。阿明，当你到了成都，也要给我们发照片。",
+        "pinyin": "Nǐ fàng xīn, tā wán quán bù huì wàng. Ā Míng, dāng nǐ dào le Chéng dū, yě yào gěi wǒ men fā zhào piàn.",
+        "vi": "Bạn yên tâm, cậu ấy hoàn toàn không quên đâu. A Minh, khi bạn đến Thành Đô, cũng phải gửi ảnh cho chúng mình."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好，我一定发。再见，小王，再见，小林，再见，上海！我要上飞机了，成都，我来了！",
+        "pinyin": "Hǎo, wǒ yī dìng fā. Zài jiàn, Xiǎo Wáng, zài jiàn, Xiǎo Lín, zài jiàn, Shàng hǎi! Wǒ yào shàng fēi jī le, Chéng dū, wǒ lái le!",
+        "vi": "Được, mình nhất định sẽ gửi. Tạm biệt Tiểu Vương, tạm biệt Tiểu Lâm, tạm biệt Thượng Hải! Mình lên máy bay đây, Thành Đô, mình đến rồi!"
+      }
+    ],
+    "properNouns": ["虹桥国际机场", "成都", "上海"]
+  }
+]
