@@ -19,3 +19,4 @@ public/content/
 # Local environment (names only live in .env.example)
 .env
 .env.local
+.lighthouseci/
