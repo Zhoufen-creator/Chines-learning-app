@@ -345,7 +345,7 @@
       "hanzi": "营养",
       "pinyin": "yíng yǎng",
       "tones": [2, 3],
-      "hanViet": "doanh dưỡng",
+      "hanViet": "dinh dưỡng",
       "meaningVi": ["dinh dưỡng", "chất dinh dưỡng"],
       "pos": "N",
       "level": 3,
@@ -384,7 +384,7 @@
         "speaker": "he-laoban",
         "zh": "阿明，这里是宽窄巷子。你来成都，一定要吃一顿当地的美食。",
         "pinyin": "Ā Míng, zhè lǐ shì Kuān zhǎi xiàng zi. Nǐ lái Chéng dū, yī dìng yào chī yī dùn dāng dì de měi shí.",
-        "vi": "A Minh, đây là hẻm Khoan Chách. Cháu đến Thành Đô thì nhất định phải ăn một bữa món ngon địa phương."
+        "vi": "A Minh, đây là hẻm Khoan Trách. Cháu đến Thành Đô thì nhất định phải ăn một bữa món ngon địa phương."
       },
       {
         "speaker": "minh",
@@ -412,14 +412,14 @@
       },
       {
         "speaker": "minh",
-        "zh": "我吃一口。啊，嘴好热！眼睛也红了！",
-        "pinyin": "Wǒ chī yī kǒu. A, zuǐ hǎo rè! Yǎn jing yě hóng le!",
-        "vi": "Cháu ăn một miếng. A, miệng nóng quá! Mắt cũng đỏ lên rồi!"
+        "zh": "我吃一口。啊，嘴里像火一样热！眼睛也红了！",
+        "pinyin": "Wǒ chī yī kǒu. A, zuǐ lǐ xiàng huǒ yī yàng rè! Yǎn jing yě hóng le!",
+        "vi": "Cháu ăn một miếng. A, trong miệng nóng như lửa! Mắt cũng đỏ cả lên!"
       },
       {
         "speaker": "he-laoban",
         "zh": "你果然不太习惯。当地人从小就吃这样的汤。",
-        "pinyin": "Nǐ guǒ rán bú tài xí guàn. Dāng dì rén cóng xiǎo jiù chī zhè yàng de tāng.",
+        "pinyin": "Nǐ guǒ rán bù tài xí guàn. Dāng dì rén cóng xiǎo jiù chī zhè yàng de tāng.",
         "vi": "Quả nhiên cháu không quen lắm. Người địa phương từ nhỏ đã ăn loại nước dùng này."
       },
       {
@@ -442,26 +442,26 @@
       },
       {
         "speaker": "he-laoban",
-        "zh": "吃完以后，我们吃一点儿水果吧。这儿的苹果很甜，一点儿糖也不用放。",
-        "pinyin": "Chī wán yǐ hòu, wǒ men chī yī diǎnr shuǐ guǒ ba. Zhèr de píng guǒ hěn tián, yī diǎnr táng yě bú yòng fàng.",
-        "vi": "Ăn xong chúng ta ăn chút trái cây nhé. Táo ở đây rất ngọt, không cần bỏ chút đường nào."
+        "zh": "吃完以后，我们吃一点儿水果吧。这儿的苹果很甜，比糖还甜。",
+        "pinyin": "Chī wán yǐ hòu, wǒ men chī yī diǎnr shuǐ guǒ ba. Zhèr de píng guǒ hěn tián, bǐ táng hái tián.",
+        "vi": "Ăn xong chúng ta ăn chút trái cây nhé. Táo ở đây rất ngọt, còn ngọt hơn cả đường."
       },
       {
         "speaker": "minh",
         "zh": "水果有营养，嘴也不那么热了。我想要香蕉。",
-        "pinyin": "Shuǐ guǒ yǒu yíng yǎng, zuǐ yě bú nà me rè le. Wǒ xiǎng yào xiāng jiāo.",
+        "pinyin": "Shuǐ guǒ yǒu yíng yǎng, zuǐ yě bù nà me rè le. Wǒ xiǎng yào xiāng jiāo.",
         "vi": "Trái cây có dinh dưỡng, miệng cũng đỡ nóng rồi. Cháu muốn ăn chuối."
       },
       {
         "speaker": "minh",
         "zh": "我想把今天的菜名都记在本子上。小王和张阿姨来成都的时候，我要请他们也来试试。",
-        "pinyin": "Wǒ xiǎng bǎ jīn tiān de cài míng dōu jì zài běn zi shang. Xiǎo Wáng hé Zhāng āyí lái Chéng dū de shí hou, wǒ yào qǐng tā men yě lái shì shi.",
+        "pinyin": "Wǒ xiǎng bǎ jīn tiān de cài míng dōu jì zài běn zi shang. Xiǎo Wáng hé Zhāng ā yí lái Chéng dū de shí hou, wǒ yào qǐng tā men yě lái shì shi.",
         "vi": "Cháu muốn ghi tên các món hôm nay vào vở. Khi Tiểu Vương và dì Trương đến Thành Đô, cháu sẽ mời họ đến thử."
       },
       {
         "speaker": "he-laoban",
         "zh": "好办法。不过你要告诉他们，吃的时候先少放一点儿，不要急。",
-        "pinyin": "Hǎo bàn fǎ. Bú guò nǐ yào gào su tā men, chī de shí hou xiān shǎo fàng yī diǎnr, bú yào jí.",
+        "pinyin": "Hǎo bàn fǎ. Bù guò nǐ yào gào su tā men, chī de shí hou xiān shǎo fàng yī diǎnr, bù yào jí.",
         "vi": "Cách hay đấy. Có điều cháu phải nói với họ, lúc ăn cứ cho ít trước, đừng vội."
       }
     ],

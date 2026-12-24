@@ -176,9 +176,9 @@
       "pos": "N",
       "level": 3,
       "example": {
-        "zh": "金是很贵的东西。",
-        "pinyin": "Jīn shì hěn guì de dōng xi.",
-        "vi": "Vàng là thứ rất đắt."
+        "zh": "这个杯子是金的，很贵。",
+        "pinyin": "Zhè ge bēi zi shì jīn de, hěn guì.",
+        "vi": "Cái cốc này bằng vàng, rất đắt."
       },
       "emoji": "🪙",
       "mnemonic": "Bộ 金 là kim loại; thường gặp trong 现金 (tiền mặt) và 黄金 (hoàng kim, vàng).",
@@ -376,67 +376,67 @@
         "speaker": "minh",
         "zh": "何老板，我今天去了盐市口的银行，在那里办了银行卡。",
         "pinyin": "Hé lǎo bǎn, wǒ jīn tiān qù le Yán shì kǒu de yín háng, zài nà lǐ bàn le yín háng kǎ.",
-        "vi": "Ông chủ Hà, hôm nay con đến ngân hàng ở Diêm Thị Khẩu, mở thẻ ngân hàng ở đó."
+        "vi": "Ông chủ Hà, hôm nay cháu đến ngân hàng ở Diêm Thị Khẩu, mở thẻ ngân hàng ở đó."
       },
       {
         "speaker": "he-laoban",
         "zh": "好。以后你可以把钱存到银行里，不要放很多现金在身上。",
         "pinyin": "Hǎo. Yǐ hòu nǐ kě yǐ bǎ qián cún dào yín háng lǐ, bù yào fàng hěn duō xiàn jīn zài shēn shang.",
-        "vi": "Tốt. Sau này cậu có thể gửi tiền vào ngân hàng, đừng để nhiều tiền mặt trong người."
+        "vi": "Tốt. Sau này cháu có thể gửi tiền vào ngân hàng, đừng để nhiều tiền mặt trong người."
       },
       {
         "speaker": "minh",
         "zh": "对。我今天把两百美元换成了人民币，银行还收费，要交一点儿费用。",
         "pinyin": "Duì. Wǒ jīn tiān bǎ liǎng bǎi měi yuán huàn chéng le rén mín bì, yín háng hái shōu fèi, yào jiāo yī diǎnr fèi yòng.",
-        "vi": "Vâng. Hôm nay con đổi hai trăm đô la Mỹ ra nhân dân tệ, ngân hàng còn thu phí, phải trả một ít chi phí."
+        "vi": "Vâng. Hôm nay cháu đổi hai trăm đô la Mỹ ra nhân dân tệ, ngân hàng còn thu phí, phải trả một ít chi phí."
       },
       {
         "speaker": "he-laoban",
         "zh": "在中国，现在很多人用手机支付，很少用现金了。你的房租每个月也可以在手机上交费。",
         "pinyin": "Zài Zhōng guó, xiàn zài hěn duō rén yòng shǒu jī zhī fù, hěn shǎo yòng xiàn jīn le. Nǐ de fáng zū měi gè yuè yě kě yǐ zài shǒu jī shàng jiāo fèi.",
-        "vi": "Ở Trung Quốc bây giờ nhiều người trả tiền bằng điện thoại, rất ít dùng tiền mặt. Tiền nhà của cậu mỗi tháng cũng có thể nộp trên điện thoại."
+        "vi": "Ở Trung Quốc bây giờ nhiều người trả tiền bằng điện thoại, rất ít dùng tiền mặt. Tiền nhà của cháu mỗi tháng cũng có thể nộp trên điện thoại."
       },
       {
         "speaker": "minh",
         "zh": "好。这个月的房租，我已经付给您了，一千二百块。您收到了吗？",
         "pinyin": "Hǎo. Zhè ge yuè de fáng zū, wǒ yǐ jīng fù gěi nín le, yī qiān èr bǎi kuài. Nín shōu dào le ma?",
-        "vi": "Vâng. Tiền nhà tháng này con đã trả cho ông rồi, một nghìn hai trăm tệ. Ông nhận được chưa ạ?"
+        "vi": "Vâng. Tiền nhà tháng này cháu đã trả cho ông rồi, một nghìn hai trăm tệ. Ông nhận được chưa ạ?"
       },
       {
         "speaker": "he-laoban",
-        "zh": "收到了。这个价钱很合理。钱要花在有价值的地方，别浪费。",
-        "pinyin": "Shōu dào le. Zhè ge jià qián hěn hé lǐ. Qián yào huā zài yǒu jià zhí de dì fang, bié làng fèi.",
-        "vi": "Nhận được rồi. Giá này rất hợp lý. Tiền phải tiêu vào chỗ có giá trị, đừng lãng phí."
+        "zh": "收到了。钱要花在有价值的地方，别浪费。",
+        "pinyin": "Shōu dào le. Qián yào huā zài yǒu jià zhí de dì fang, bié làng fèi.",
+        "vi": "Nhận được rồi. Tiền phải tiêu vào chỗ có giá trị, đừng lãng phí."
       },
       {
         "speaker": "minh",
         "zh": "我也想节约一点儿。我算了一下，每个月的消费要三千块。",
         "pinyin": "Wǒ yě xiǎng jié yuē yī diǎnr. Wǒ suàn le yī xià, měi gè yuè de xiāo fèi yào sān qiān kuài.",
-        "vi": "Con cũng muốn tiết kiệm một chút. Con tính thử rồi, mỗi tháng chi tiêu hết ba nghìn tệ."
+        "vi": "Cháu cũng muốn tiết kiệm một chút. Cháu tính thử rồi, mỗi tháng chi tiêu hết ba nghìn tệ."
       },
       {
         "speaker": "he-laoban",
-        "zh": "你的钱从哪儿来？家里给你的钱，够不够？",
-        "pinyin": "Nǐ de qián cóng nǎr lái? Jiā lǐ gěi nǐ de qián, gòu bu gòu?",
-        "vi": "Tiền của cậu từ đâu ra? Tiền gia đình gửi cho cậu có đủ không?"
+        "zh": "你这样算很合理。可是你的钱从哪儿来？家里给你的钱，够不够？",
+        "pinyin": "Nǐ zhè yàng suàn hěn hé lǐ. Kě shì nǐ de qián cóng nǎr lái? Jiā lǐ gěi nǐ de qián, gòu bu gòu?",
+        "vi": "Cháu tính như vậy là hợp lý. Nhưng tiền của cháu từ đâu ra? Tiền gia đình gửi cho cháu có đủ không?"
       },
       {
         "speaker": "minh",
         "zh": "家里每个月给我两千块，仅仅够交房租和吃饭。坐地铁、买书还要钱，至少还差一千块。",
         "pinyin": "Jiā lǐ měi gè yuè gěi wǒ liǎng qiān kuài, jǐn jǐn gòu jiāo fáng zū hé chī fàn. Zuò dì tiě, mǎi shū hái yào qián, zhì shǎo hái chà yī qiān kuài.",
-        "vi": "Mỗi tháng gia đình gửi con hai nghìn tệ, chỉ vừa đủ trả tiền nhà và ăn cơm. Đi tàu điện, mua sách cũng tốn tiền, ít nhất còn thiếu một nghìn tệ."
+        "vi": "Mỗi tháng gia đình gửi cháu hai nghìn tệ, chỉ vừa đủ trả tiền nhà và ăn cơm. Đi tàu điện, mua sách cũng tốn tiền, ít nhất còn thiếu một nghìn tệ."
       },
       {
         "speaker": "he-laoban",
-        "zh": "那你可以找一份工作，一个月有一千块收入就够了。",
-        "pinyin": "Nà nǐ kě yǐ zhǎo yī fèn gōng zuò, yī gè yuè yǒu yī qiān kuài shōu rù jiù gòu le.",
-        "vi": "Vậy cậu có thể tìm một việc làm, mỗi tháng có thu nhập một nghìn tệ là đủ."
+        "zh": "那不够啊。你每个月都要节约一点儿，买东西以前先想一想。",
+        "pinyin": "Nà bù gòu a. Nǐ měi gè yuè dōu yào jié yuē yī diǎnr, mǎi dōng xi yǐ qián xiān xiǎng yī xiǎng.",
+        "vi": "Thế thì không đủ rồi. Mỗi tháng cháu phải tiết kiệm một chút, trước khi mua gì thì nghĩ kỹ đã."
       },
       {
         "speaker": "minh",
-        "zh": "对，我也想少花一点儿钱。上个星期我买了一杯咖啡，三十八块五毛，我觉得不值。",
-        "pinyin": "Duì, wǒ yě xiǎng shǎo huā yī diǎnr qián. Shàng ge xīng qī wǒ mǎi le yī bēi kā fēi, sān shí bā kuài wǔ máo, wǒ jué de bù zhí.",
-        "vi": "Vâng, con cũng muốn tiêu ít đi. Tuần trước con mua một cốc cà phê ba mươi tám tệ rưỡi, con thấy không đáng."
+        "zh": "对。上个星期我买了一杯咖啡，三十八块五毛，我觉得不值。",
+        "pinyin": "Duì. Shàng ge xīng qī wǒ mǎi le yī bēi kā fēi, sān shí bā kuài wǔ máo, wǒ jué de bù zhí.",
+        "vi": "Vâng. Tuần trước cháu mua một cốc cà phê ba mươi tám tệ rưỡi, cháu thấy không đáng."
       },
       {
         "speaker": "he-laoban",
@@ -446,15 +446,15 @@
       },
       {
         "speaker": "minh",
-        "zh": "好的。我想了很长时间，我应该去打工，这样不用总问家里要钱。",
-        "pinyin": "Hǎo de. Wǒ xiǎng le hěn cháng shí jiān, wǒ yīng gāi qù dǎ gōng, zhè yàng bù yòng zǒng wèn jiā lǐ yào qián.",
-        "vi": "Vâng. Con nghĩ lâu rồi, con nên đi làm thêm, như thế khỏi phải lúc nào cũng xin tiền gia đình."
+        "zh": "好的。我想了很长时间，节约还不够，我应该去打工。一个月有一千块收入就够了，这样不用总问家里要钱。",
+        "pinyin": "Hǎo de. Wǒ xiǎng le hěn cháng shí jiān, jié yuē hái bù gòu, wǒ yīng gāi qù dǎ gōng. Yī gè yuè yǒu yī qiān kuài shōu rù jiù gòu le, zhè yàng bù yòng zǒng wèn jiā lǐ yào qián.",
+        "vi": "Vâng. Cháu nghĩ lâu rồi, tiết kiệm thôi thì chưa đủ, cháu nên đi làm thêm. Mỗi tháng có một nghìn tệ thu nhập là đủ, như thế khỏi phải lúc nào cũng xin tiền gia đình."
       },
       {
         "speaker": "he-laoban",
         "zh": "有这个想法就好。我认识几个朋友，可以帮你问问。",
         "pinyin": "Yǒu zhè ge xiǎng fǎ jiù hǎo. Wǒ rèn shi jǐ ge péng you, kě yǐ bāng nǐ wèn wen.",
-        "vi": "Có ý nghĩ đó là tốt. Tôi quen vài người bạn, có thể hỏi giúp cậu."
+        "vi": "Có ý nghĩ đó là tốt. Tôi quen vài người bạn, có thể hỏi giúp cháu."
       }
     ],
     "properNouns": ["盐市口"]

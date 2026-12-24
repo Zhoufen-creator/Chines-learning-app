@@ -30,8 +30,8 @@
     ],
     "dialogueId": "h3-d07",
     "grammarNotes": [
-      "Câu hỏi chính phản dùng dạng khẳng định + phủ định đặt cạnh nhau: 能不能, 好不好, 是不是. Cách trả lời là chọn một vế: 你能不能每个星期给他们打一次电话？ - 能。(Mỗi tuần con có thể gọi điện cho họ không? - Được.) Không cần thêm 吗 ở cuối câu.",
-      "总 (总是, 总要) diễn tả việc lúc nào cũng xảy ra, thường hơi nhấn mạnh: 以前通信，总要写信 (ngày trước liên lạc là lúc nào cũng phải viết thư), 就是总下雨 (chỉ có điều trời cứ mưa mãi). 总 đứng trước động từ, sau chủ ngữ. Khác với 一直 (cứ liên tục, không ngừng) nhấn vào việc kéo dài mãi.",
+      "Câu hỏi chính phản dùng dạng khẳng định + phủ định đặt cạnh nhau: 能不能, 好不好, 是不是. Cách trả lời là chọn một vế: 你能不能每个星期给他们打一次电话？ - 能。(Mỗi tuần cháu có thể gọi điện cho họ không? - Được.) Không cần thêm 吗 ở cuối câu.",
+      "总 (总是, 总要) diễn tả việc lúc nào cũng xảy ra, thường hơi nhấn mạnh: 以前通信，总要去买邮票 (ngày trước liên lạc thư từ là lúc nào cũng phải đi mua tem), 就是总下雨 (chỉ có điều trời cứ mưa mãi). 总 đứng trước động từ, sau chủ ngữ. Khác với 一直 (cứ liên tục, không ngừng) nhấn vào việc kéo dài mãi.",
       "Động từ + 出 + 去 là bổ ngữ xu hướng ghép, chỉ hướng ra ngoài, xa người nói: 邮件发出去了 (email đã gửi đi rồi). Cấu trúc 把 + vật + động từ + 给 + người chỉ chuyển vật cho ai: 把照片发给他们 (gửi ảnh cho họ)."
     ]
   },
@@ -228,9 +228,9 @@
       "pos": "",
       "level": 3,
       "example": {
-        "zh": "以前人们靠写信通信。",
-        "pinyin": "Yǐ qián rén men kào xiě xìn tōng xìn.",
-        "vi": "Ngày trước người ta liên lạc với nhau bằng cách viết thư."
+        "zh": "以前没有手机，我们常常通信。",
+        "pinyin": "Yǐ qián méi yǒu shǒu jī, wǒ men cháng cháng tōng xìn.",
+        "vi": "Ngày trước chưa có điện thoại di động, chúng tôi thường viết thư cho nhau."
       },
       "reviewed": false
     },
@@ -276,9 +276,9 @@
       "pos": "N",
       "level": 3,
       "example": {
-        "zh": "她把信放进信封里。",
-        "pinyin": "Tā bǎ xìn fàng jìn xìn fēng lǐ.",
-        "vi": "Cô ấy bỏ lá thư vào phong bì."
+        "zh": "我在信封上写了爸爸妈妈的名字。",
+        "pinyin": "Wǒ zài xìn fēng shàng xiě le bà ba mā ma de míng zi.",
+        "vi": "Tôi viết tên bố mẹ lên phong bì."
       },
       "emoji": "✉️",
       "mnemonic": "Gồm 信 (thư) + 封 (niêm phong lại).",
@@ -324,7 +324,7 @@
       "pinyin": "yóu xiāng",
       "tones": [2, 1],
       "hanViet": "bưu tương",
-      "meaningVi": ["hộp thư (điện tử)"],
+      "meaningVi": ["hộp thư điện tử", "hòm thư"],
       "pos": "N",
       "level": 3,
       "example": {
@@ -379,61 +379,61 @@
         "speaker": "minh",
         "zh": "何老板，您看，我在公园里用手机给李老师和小王写了一封电子邮件。",
         "pinyin": "Hé lǎo bǎn, nín kàn, wǒ zài gōng yuán lǐ yòng shǒu jī gěi Lǐ lǎo shī hé Xiǎo Wáng xiě le yī fēng diàn zǐ yóu jiàn.",
-        "vi": "Ông chủ Hà, ông xem, con đang ở trong công viên dùng điện thoại viết một email cho thầy Lý và Tiểu Vương."
+        "vi": "Ông chủ Hà, ông xem, cháu đang ở trong công viên dùng điện thoại viết một email cho thầy Lý và Tiểu Vương."
       },
       {
         "speaker": "he-laoban",
         "zh": "我来公园喝茶，看见你一直在写东西。邮件的内容是什么？",
         "pinyin": "Wǒ lái gōng yuán hē chá, kàn jiàn nǐ yī zhí zài xiě dōng xi. Yóu jiàn de nèi róng shì shén me?",
-        "vi": "Tôi đến công viên uống trà, thấy cậu cứ viết mãi. Nội dung email là gì vậy?"
+        "vi": "Tôi đến công viên uống trà, thấy cháu cứ viết mãi. Nội dung email là gì vậy?"
       },
       {
         "speaker": "minh",
         "zh": "我写了我住的房子，还有您的茶店。我现在就发送，可是网断了。",
         "pinyin": "Wǒ xiě le wǒ zhù de fáng zi, hái yǒu nín de chá diàn. Wǒ xiàn zài jiù fā sòng, kě shì wǎng duàn le.",
-        "vi": "Con viết về căn nhà con ở, và cả quán trà của ông. Con định gửi ngay, nhưng mạng bị ngắt rồi."
+        "vi": "Cháu viết về căn nhà cháu ở, và cả quán trà của ông. Cháu định gửi ngay, nhưng mạng bị ngắt rồi."
       },
       {
         "speaker": "he-laoban",
         "zh": "公园里的互联网有时候不太好。你等等，再发一次。",
         "pinyin": "Gōng yuán lǐ de hù lián wǎng yǒu shí hou bù tài hǎo. Nǐ děng deng, zài fā yī cì.",
-        "vi": "Internet trong công viên đôi lúc không tốt lắm. Cậu đợi một chút rồi gửi lại."
+        "vi": "Internet trong công viên đôi lúc không tốt lắm. Cháu đợi một chút rồi gửi lại."
       },
       {
         "speaker": "minh",
         "zh": "好了，邮件发出去了！我还想把公园的照片也发给他们。",
         "pinyin": "Hǎo le, yóu jiàn fā chū qù le! Wǒ hái xiǎng bǎ gōng yuán de zhào piàn yě fā gěi tā men.",
-        "vi": "Xong rồi, email đã gửi đi! Con còn muốn gửi cả ảnh công viên cho họ."
+        "vi": "Xong rồi, email đã gửi đi! Cháu còn muốn gửi cả ảnh công viên cho họ."
       },
       {
         "speaker": "he-laoban",
-        "zh": "现在人们都用邮箱和手机交流。以前通信，总要写信，还要买邮票。",
-        "pinyin": "Xiàn zài rén men dōu yòng yóu xiāng hé shǒu jī jiāo liú. Yǐ qián tōng xìn, zǒng yào xiě xìn, hái yào mǎi yóu piào.",
-        "vi": "Bây giờ người ta đều dùng hộp thư điện tử và điện thoại để trao đổi. Ngày trước liên lạc thì luôn phải viết thư, còn phải mua tem."
+        "zh": "现在人们都用邮箱和手机交流。以前通信，总要去买邮票，还要等很多天。",
+        "pinyin": "Xiàn zài rén men dōu yòng yóu xiāng hé shǒu jī jiāo liú. Yǐ qián tōng xìn, zǒng yào qù mǎi yóu piào, hái yào děng hěn duō tiān.",
+        "vi": "Bây giờ người ta đều dùng hộp thư điện tử và điện thoại để trao đổi. Ngày trước liên lạc thư từ thì luôn phải đi mua tem, còn phải đợi nhiều ngày."
       },
       {
         "speaker": "minh",
-        "zh": "我也买了信封和邮票，想给河内的爸爸妈妈写信。我还想在漂亮的卡上写几句话，一起放进去。",
-        "pinyin": "Wǒ yě mǎi le xìn fēng hé yóu piào, xiǎng gěi Hé nèi de bà ba mā ma xiě xìn. Wǒ hái xiǎng zài piào liang de kǎ shàng xiě jǐ jù huà, yī qǐ fàng jìn qù.",
-        "vi": "Con cũng mua phong bì và tem rồi, định viết thư cho bố mẹ ở Hà Nội. Con còn muốn viết vài câu lên một tấm thiệp đẹp, bỏ vào cùng."
+        "zh": "我也买了信封和邮票。我在一个有成都照片的卡上给河内的爸爸妈妈写了几句话，还把卡放进信封里了。",
+        "pinyin": "Wǒ yě mǎi le xìn fēng hé yóu piào. Wǒ zài yī gè yǒu Chéng dū zhào piàn de kǎ shàng gěi Hé nèi de bà ba mā ma xiě le jǐ jù huà, hái bǎ kǎ fàng jìn xìn fēng lǐ le.",
+        "vi": "Cháu cũng mua phong bì và tem rồi. Cháu viết vài câu cho bố mẹ ở Hà Nội lên một tấm thiệp có ảnh Thành Đô, rồi bỏ thiệp vào phong bì."
       },
       {
         "speaker": "he-laoban",
         "zh": "好孩子。不过你也要常常和家里联系。你能不能每个星期给他们打一次电话？",
         "pinyin": "Hǎo hái zi. Bù guò nǐ yě yào cháng cháng hé jiā lǐ lián xì. Nǐ néng bu néng měi gè xīng qī gěi tā men dǎ yī cì diàn huà?",
-        "vi": "Đứa trẻ ngoan. Có điều cậu cũng phải thường xuyên liên lạc với gia đình. Mỗi tuần cậu có thể gọi điện cho họ một lần không?"
+        "vi": "Ngoan lắm. Có điều cháu cũng phải thường xuyên liên lạc với gia đình. Mỗi tuần cháu có thể gọi điện cho họ một lần không?"
       },
       {
         "speaker": "minh",
         "zh": "能。今天我还弄了一个群，里边都是以前的老朋友。",
         "pinyin": "Néng. Jīn tiān wǒ hái nòng le yī ge qún, lǐ biān dōu shì yǐ qián de lǎo péng you.",
-        "vi": "Được ạ. Hôm nay con còn tạo một nhóm, bên trong toàn là bạn cũ."
+        "vi": "Được ạ. Hôm nay cháu còn tạo một nhóm, bên trong toàn là bạn cũ."
       },
       {
         "speaker": "xiaolin",
         "zh": "阿明，我看到你的消息了！成都好玩儿吗？",
         "pinyin": "Ā Míng, wǒ kàn dào nǐ de xiāo xi le! Chéng dū hǎo wánr ma?",
-        "vi": "A Minh, mình thấy tin nhắn của cậu rồi! Thành Đô có vui không?"
+        "vi": "A Minh, mình thấy tin nhắn của bạn rồi! Thành Đô có vui không?"
       },
       {
         "speaker": "minh",
@@ -443,9 +443,9 @@
       },
       {
         "speaker": "xiaolin",
-        "zh": "我会一直关注你的新消息。这个星期我太忙，下次我们约一个时间，用手机看着你们的脸说话吧。",
-        "pinyin": "Wǒ huì yī zhí guān zhù nǐ de xīn xiāo xi. Zhè ge xīng qī wǒ tài máng, xià cì wǒ men yuē yī gè shí jiān, yòng shǒu jī kàn zhe nǐ men de liǎn shuō huà ba.",
-        "vi": "Mình sẽ luôn theo dõi tin mới của cậu. Tuần này mình bận quá, lần sau chúng ta hẹn một giờ, dùng điện thoại vừa nhìn mặt các cậu vừa nói chuyện nhé."
+        "zh": "我会一直关注你的新消息。这个星期我太忙，下次我们约一个时间，在手机上见面说说话吧。",
+        "pinyin": "Wǒ huì yī zhí guān zhù nǐ de xīn xiāo xi. Zhè ge xīng qī wǒ tài máng, xià cì wǒ men yuē yī gè shí jiān, zài shǒu jī shàng jiàn miàn shuō shuo huà ba.",
+        "vi": "Mình sẽ luôn theo dõi tin mới của bạn. Tuần này mình bận quá, lần sau chúng ta hẹn một giờ, gặp mặt nói chuyện trên điện thoại nhé."
       },
       {
         "speaker": "minh",
@@ -455,9 +455,9 @@
       },
       {
         "speaker": "he-laoban",
-        "zh": "年轻人的朋友真多。走吧，我们去茶店喝杯茶。",
-        "pinyin": "Nián qīng rén de péng you zhēn duō. Zǒu ba, wǒ men qù chá diàn hē bēi chá.",
-        "vi": "Người trẻ bạn bè thật nhiều. Đi nào, chúng ta về quán trà uống tách trà."
+        "zh": "年轻人的朋友真多。走吧，我先带你去公园门口的邮箱，把信封放进去，再去茶店喝杯茶。",
+        "pinyin": "Nián qīng rén de péng you zhēn duō. Zǒu ba, wǒ xiān dài nǐ qù gōng yuán mén kǒu de yóu xiāng, bǎ xìn fēng fàng jìn qù, zài qù chá diàn hē bēi chá.",
+        "vi": "Người trẻ bạn bè thật nhiều. Đi thôi, tôi dẫn cháu ra hòm thư ở cổng công viên bỏ phong bì vào trước, rồi về quán uống tách trà."
       }
     ],
     "properNouns": ["河内", "成都"]

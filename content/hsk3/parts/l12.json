@@ -28,8 +28,8 @@
     ],
     "dialogueId": "h3-d12",
     "grammarNotes": [
-      "Mẫu 和/跟 + người + động từ để nói làm việc cùng ai: 我和母亲谈了很长时间 (con nói chuyện với mẹ rất lâu), 我和父母分别了很多年. Thời lượng như 很长时间, 很多年 đặt ngay sau động từ (có 了).",
-      "Mẫu 以后 chỉ thời điểm sau một việc: 我走以后 (từ khi con đi), 听了以后 (nghe xong), 离婚以后 (sau khi ly hôn). Việc xảy ra đứng trước 以后. Còn 以前 là thời điểm trước, dùng ngược lại: 以前工作忙.",
+      "Mẫu 和/跟 + người + động từ để nói làm việc cùng ai: 我和母亲谈了很长时间 (tôi nói chuyện với mẹ rất lâu), 我和父母分别了很多年. Thời lượng như 很长时间, 很多年 đặt ngay sau động từ (có 了).",
+      "Mẫu 以后 chỉ thời điểm sau một việc: 我走以后 (từ khi tôi đi), 听了以后 (nghe xong), 离婚以后 (sau khi ly hôn). Việc xảy ra đứng trước 以后. Còn 以前 là thời điểm trước, dùng ngược lại: 以前工作忙.",
       "Mẫu 才 chỉ việc xảy ra muộn hơn dự tính: 母亲生病，我才回去 (mẹ ốm, tôi mới về). 那才真的让人伤心 nhấn mạnh: đó mới thật sự khiến người ta buồn. Ngoài ra 试着 + động từ nghĩa là thử làm: 试着去找工作."
     ]
   },
@@ -338,13 +338,13 @@
     "id": "h3-d12",
     "episode": 73,
     "title": "Nhớ nhà",
-    "characters": ["minh", "he-laoban", "xiaozhou"],
+    "characters": ["minh", "he-laoban"],
     "lines": [
       {
         "speaker": "minh",
         "zh": "何老板，您也在九眼桥上？我刚给父母打了电话。",
         "pinyin": "Hé lǎo bǎn, nín yě zài Jiǔ yǎn qiáo shàng? Wǒ gāng gěi fù mǔ dǎ le diàn huà.",
-        "vi": "Ông chủ Hà, ông cũng ở trên cầu Cửu Nhãn ạ? Con vừa gọi điện cho bố mẹ."
+        "vi": "Ông chủ Hà, ông cũng ở trên cầu Cửu Nhãn ạ? Cháu vừa gọi điện cho bố mẹ."
       },
       {
         "speaker": "he-laoban",
@@ -354,27 +354,27 @@
       },
       {
         "speaker": "minh",
-        "zh": "都很好。我和母亲谈了很长时间，她说我走以后，家里的日常生活很安静。",
-        "pinyin": "Dōu hěn hǎo. Wǒ hé mǔ qīn tán le hěn cháng shí jiān, tā shuō wǒ zǒu yǐ hòu, jiā lǐ de rì cháng shēng huó hěn ān jìng.",
-        "vi": "Đều khỏe ạ. Con nói chuyện với mẹ rất lâu, mẹ bảo từ khi con đi, cuộc sống thường ngày trong nhà rất yên ắng."
+        "zh": "都很好。我和母亲谈了很长时间，她说我走以后，家里很安静，她还不太习惯没有我的日常生活。",
+        "pinyin": "Dōu hěn hǎo. Wǒ hé mǔ qīn tán le hěn cháng shí jiān, tā shuō wǒ zǒu yǐ hòu, jiā lǐ hěn ān jìng, tā hái bù tài xí guàn méi yǒu wǒ de rì cháng shēng huó.",
+        "vi": "Đều khỏe ạ. Cháu nói chuyện với mẹ rất lâu, mẹ bảo từ khi cháu đi, nhà rất yên ắng, mẹ vẫn chưa quen với cuộc sống hằng ngày không có cháu."
       },
       {
         "speaker": "he-laoban",
         "zh": "母亲都是这样。你父亲怎么说？",
         "pinyin": "Mǔ qīn dōu shì zhè yàng. Nǐ fù qīn zěn me shuō?",
-        "vi": "Người mẹ nào cũng vậy. Còn bố cậu nói gì?"
+        "vi": "Người mẹ nào cũng vậy. Còn bố cháu nói gì?"
       },
       {
         "speaker": "minh",
         "zh": "父亲话不多，他就说：在外面要吃好，别太累。听了以后，我有点儿伤心。",
         "pinyin": "Fù qīn huà bù duō, tā jiù shuō: zài wài miàn yào chī hǎo, bié tài lèi. Tīng le yǐ hòu, wǒ yǒu diǎnr shāng xīn.",
-        "vi": "Bố ít nói, bố chỉ bảo: ở ngoài phải ăn uống đầy đủ, đừng mệt quá. Nghe xong con hơi buồn."
+        "vi": "Bố ít nói, bố chỉ bảo: ở ngoài phải ăn uống đầy đủ, đừng mệt quá. Nghe xong cháu hơi buồn."
       },
       {
         "speaker": "he-laoban",
         "zh": "你想家了。我也是，我的故乡在很远的地方，我十八岁就离开了。",
         "pinyin": "Nǐ xiǎng jiā le. Wǒ yě shì, wǒ de gù xiāng zài hěn yuǎn de dì fang, wǒ shí bā suì jiù lí kāi le.",
-        "vi": "Cậu nhớ nhà rồi. Tôi cũng vậy, quê tôi ở một nơi rất xa, tôi rời đi từ năm mười tám tuổi."
+        "vi": "Cháu nhớ nhà rồi. Tôi cũng vậy, quê tôi ở một nơi rất xa, tôi rời đi từ năm mười tám tuổi."
       },
       {
         "speaker": "minh",
@@ -398,25 +398,25 @@
         "speaker": "he-laoban",
         "zh": "很亲。我每个周末都给她打电话。我也有子女，他们在外地，所以我能理解你的父母。",
         "pinyin": "Hěn qīn. Wǒ měi ge zhōu mò dōu gěi tā dǎ diàn huà. Wǒ yě yǒu zǐ nǚ, tā men zài wài dì, suǒ yǐ wǒ néng lǐ jiě nǐ de fù mǔ.",
-        "vi": "Rất thân. Cuối tuần nào tôi cũng gọi cho bà. Tôi cũng có con cái, chúng ở nơi khác, nên tôi hiểu được bố mẹ cậu."
+        "vi": "Rất thân. Cuối tuần nào tôi cũng gọi cho bà. Tôi cũng có con cái, chúng ở nơi khác, nên tôi hiểu được bố mẹ cháu."
       },
       {
         "speaker": "minh",
-        "zh": "小周说，在成都工作的人，家属很多都不在身边。我现在也有这样的感觉。",
-        "pinyin": "Xiǎo Zhōu shuō, zài Chéng dū gōng zuò de rén, jiā shǔ hěn duō dōu bù zài shēn biān. Wǒ xiàn zài yě yǒu zhè yàng de gǎn jué.",
-        "vi": "Tiểu Chu nói, nhiều người làm việc ở Thành Đô có người nhà không ở bên cạnh. Bây giờ con cũng có cảm giác đó."
+        "zh": "茶店里的客人也说，在成都工作的人，很多家属都不在身边。我现在也有这样的感觉。",
+        "pinyin": "Chá diàn lǐ de kè rén yě shuō, zài Chéng dū gōng zuò de rén, hěn duō jiā shǔ dōu bù zài shēn biān. Wǒ xiàn zài yě yǒu zhè yàng de gǎn jué.",
+        "vi": "Khách ở quán trà cũng nói, nhiều người làm việc ở Thành Đô có người nhà không ở bên cạnh. Bây giờ cháu cũng có cảm giác như vậy."
       },
       {
         "speaker": "he-laoban",
         "zh": "有的人离婚以后，和子女的交往也少了，那才真的让人伤心。你的家人信任你，你要让他们放心。",
         "pinyin": "Yǒu de rén lí hūn yǐ hòu, hé zǐ nǚ de jiāo wǎng yě shǎo le, nà cái zhēn de ràng rén shāng xīn. Nǐ de jiā rén xìn rèn nǐ, nǐ yào ràng tā men fàng xīn.",
-        "vi": "Có người sau khi ly hôn, qua lại với con cái cũng ít đi, thế mới thật sự làm người ta buồn. Gia đình tin tưởng cậu, cậu phải làm cho họ yên tâm."
+        "vi": "Có người sau khi ly hôn, qua lại với con cái cũng ít đi, thế mới thật sự làm người ta buồn. Gia đình tin tưởng cháu, cháu phải làm cho họ yên tâm."
       },
       {
         "speaker": "minh",
         "zh": "对。我想明白了，我不能总想家，我应该试着去找工作。",
         "pinyin": "Duì. Wǒ xiǎng míng bai le, wǒ bù néng zǒng xiǎng jiā, wǒ yīng gāi shì zhe qù zhǎo gōng zuò.",
-        "vi": "Vâng. Con nghĩ thông rồi, con không thể lúc nào cũng nhớ nhà, con nên thử đi tìm việc."
+        "vi": "Vâng. Cháu nghĩ thông rồi, cháu không thể lúc nào cũng nhớ nhà, cháu nên thử đi tìm việc."
       },
       {
         "speaker": "he-laoban",

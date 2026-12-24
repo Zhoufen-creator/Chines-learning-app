@@ -199,7 +199,7 @@
       "example": {
         "zh": "我们在门口等待老师来开门。",
         "pinyin": "Wǒ men zài mén kǒu děng dài lǎo shī lái kāi mén.",
-        "vi": "Chúng tôi chờ ở cửa để cô giáo đến mở cửa."
+        "vi": "Chúng tôi chờ ở cửa, đợi cô giáo đến mở cửa."
       },
       "reviewed": false
     },
@@ -419,7 +419,7 @@
         "speaker": "he-laoban",
         "zh": "阿明，欢迎你来成都！别着急，我就在出口等你。",
         "pinyin": "Ā Míng, huān yíng nǐ lái Chéng dū! Bié zháo jí, wǒ jiù zài chū kǒu děng nǐ.",
-        "vi": "A Minh, hoan nghênh cháu đến Thành Đô! Đừng vội, ta đang ở lối ra đợi cháu."
+        "vi": "A Minh, hoan nghênh cháu đến Thành Đô! Đừng vội, tôi đang ở lối ra đợi cháu."
       },
       {
         "speaker": "minh",
@@ -443,7 +443,7 @@
         "speaker": "he-laoban",
         "zh": "阿明！我在这儿！你的行李呢？",
         "pinyin": "Ā Míng! Wǒ zài zhèr! Nǐ de xíng li ne?",
-        "vi": "A Minh! Ta ở đây này! Hành lý của cháu đâu?"
+        "vi": "A Minh! Tôi ở đây này! Hành lý của cháu đâu?"
       },
       {
         "speaker": "minh",
@@ -460,14 +460,14 @@
       {
         "speaker": "minh",
         "zh": "三个小时，飞行很顺利。不过机场里人比较多，手续也比较慢。",
-        "pinyin": "Sān ge xiǎo shí, fēi xíng hěn shùn lì. Bú guò jī chǎng lǐ rén bǐ jiào duō, shǒu xù yě bǐ jiào màn.",
+        "pinyin": "Sān ge xiǎo shí, fēi xíng hěn shùn lì. Bù guò jī chǎng lǐ rén bǐ jiào duō, shǒu xù yě bǐ jiào màn.",
         "vi": "Ba tiếng ạ, chuyến bay rất suôn sẻ. Có điều trong sân bay khá đông người, thủ tục cũng khá chậm."
       },
       {
         "speaker": "he-laoban",
-        "zh": "当然，天府机场是西南最大的机场，一直有很多人。走吧，我帮你拿行李。",
-        "pinyin": "Dāng rán, Tiān fǔ jī chǎng shì xī nán zuì dà de jī chǎng, yī zhí yǒu hěn duō rén. Zǒu ba, wǒ bāng nǐ ná xíng li.",
-        "vi": "Tất nhiên rồi, sân bay Thiên Phủ là sân bay lớn nhất vùng Tây Nam, lúc nào cũng đông người. Đi thôi, ta giúp cháu xách hành lý."
+        "zh": "当然，天府机场很大，一直有很多人。走吧，我帮你拿行李。",
+        "pinyin": "Dāng rán, Tiān fǔ jī chǎng hěn dà, yī zhí yǒu hěn duō rén. Zǒu ba, wǒ bāng nǐ ná xíng li.",
+        "vi": "Tất nhiên rồi, sân bay Thiên Phủ rất lớn, lúc nào cũng đông người. Đi thôi, tôi giúp cháu xách hành lý."
       },
       {
         "speaker": "minh",
@@ -485,7 +485,7 @@
         "speaker": "he-laoban",
         "zh": "没问题。你先跟我回我的店，喝杯茶，再说房子的事。",
         "pinyin": "Méi wèn tí. Nǐ xiān gēn wǒ huí wǒ de diàn, hē bēi chá, zài shuō fáng zi de shì.",
-        "vi": "Không vấn đề gì. Cháu cứ theo ta về quán của ta, uống ly trà rồi hẵng nói chuyện nhà cửa."
+        "vi": "Không vấn đề gì. Cháu cứ theo tôi về quán của tôi, uống ly trà rồi hẵng nói chuyện nhà cửa."
       }
     ],
     "properNouns": ["成都", "天府机场"]

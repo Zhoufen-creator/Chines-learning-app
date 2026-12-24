@@ -200,9 +200,9 @@
       "pos": "N",
       "level": 3,
       "example": {
-        "zh": "这个房屋很大，也很安静。",
-        "pinyin": "Zhè ge fáng wū hěn dà, yě hěn ān jìng.",
-        "vi": "Căn nhà này rất rộng, cũng rất yên tĩnh."
+        "zh": "这条路两边的房屋都很老。",
+        "pinyin": "Zhè tiáo lù liǎng biān de fáng wū dōu hěn lǎo.",
+        "vi": "Nhà cửa hai bên con đường này đều rất cũ."
       },
       "emoji": "🏠",
       "reviewed": false
@@ -310,7 +310,7 @@
       "hanzi": "沙发",
       "pinyin": "shā fā",
       "tones": [1, 1],
-      "hanViet": "",
+      "hanViet": "sa phát",
       "meaningVi": ["ghế sô-pha"],
       "pos": "N",
       "level": 3,
@@ -431,9 +431,9 @@
     "lines": [
       {
         "speaker": "he-laoban",
-        "zh": "阿明，到了。这里是玉林路，二单元，你的房间在三楼。请进，这个屋子面积不大，是一室的房屋，不过很干净。",
-        "pinyin": "Ā Míng, dào le. Zhè lǐ shì Yù lín lù, èr dān yuán, nǐ de fáng jiān zài sān lóu. Qǐng jìn, zhè ge wū zi miàn jī bú dà, shì yī shì de fáng wū, bú guò hěn gān jìng.",
-        "vi": "A Minh, đến rồi. Đây là phố Ngọc Lâm, lối số hai, phòng của cháu ở tầng ba. Mời vào, căn phòng này diện tích không lớn, là nhà một phòng, nhưng rất sạch."
+        "zh": "阿明，到了，这里就是玉林路。这里离茶店很近，走过来很快。这里的房屋都比较老，你的房间在二单元三楼。请进，屋子面积不大，是一室的，不过很干净。",
+        "pinyin": "Ā Míng, dào le, zhè lǐ jiù shì Yù lín lù. Zhè lǐ lí chá diàn hěn jìn, zǒu guò lái hěn kuài. Zhè lǐ de fáng wū dōu bǐ jiào lǎo, nǐ de fáng jiān zài èr dān yuán sān lóu. Qǐng jìn, wū zi miàn jī bù dà, shì yī shì de, bù guò hěn gān jìng.",
+        "vi": "A Minh, đến rồi, đây là phố Ngọc Lâm. Chỗ này gần quán trà lắm, đi bộ sang rất nhanh. Nhà cửa ở đây đều khá cũ, phòng của cháu ở tầng ba, lối số hai. Mời vào, căn phòng diện tích không lớn, chỉ một gian, nhưng rất sạch."
       },
       {
         "speaker": "minh",
@@ -443,9 +443,9 @@
       },
       {
         "speaker": "he-laoban",
-        "zh": "这些家具你可以长期用。卫生间在那边，我昨天洗过了。",
-        "pinyin": "Zhè xiē jiā jù nǐ kě yǐ cháng qī yòng. Wèi shēng jiān zài nà biān, wǒ zuó tiān xǐ guo le.",
-        "vi": "Đồ đạc này cháu cứ dùng lâu dài. Nhà vệ sinh ở bên kia, hôm qua ta đã rửa rồi."
+        "zh": "这些家具你可以长期用。卫生间在那边，我昨天弄干净了。",
+        "pinyin": "Zhè xiē jiā jù nǐ kě yǐ cháng qī yòng. Wèi shēng jiān zài nà biān, wǒ zuó tiān nòng gān jìng le.",
+        "vi": "Đồ đạc này cháu cứ dùng lâu dài. Nhà vệ sinh ở bên kia, hôm qua tôi đã dọn sạch rồi."
       },
       {
         "speaker": "minh",
@@ -467,9 +467,9 @@
       },
       {
         "speaker": "he-laoban",
-        "zh": "你是李老师介绍的人，我当然给你便宜一点儿，一个月一千二。",
-        "pinyin": "Nǐ shì Lǐ lǎo shī jiè shào de rén, wǒ dāng rán gěi nǐ pián yi yī diǎnr, yī ge yuè yī qiān èr.",
-        "vi": "Cháu là người thầy Lý giới thiệu, ta đương nhiên cho cháu rẻ hơn một chút, một tháng một nghìn hai."
+        "zh": "别人租是一千五。你是李老师介绍的人，我给你便宜一点儿，一个月一千二。",
+        "pinyin": "Bié rén zū shì yī qiān wǔ. Nǐ shì Lǐ lǎo shī jiè shào de rén, wǒ gěi nǐ pián yi yī diǎnr, yī ge yuè yī qiān èr.",
+        "vi": "Người khác thuê thì một nghìn rưỡi. Cháu là người thầy Lý giới thiệu, tôi bớt cho cháu một chút, một tháng một nghìn hai."
       },
       {
         "speaker": "minh",
@@ -481,7 +481,7 @@
         "speaker": "he-laoban",
         "zh": "好！有事就找我。你还需要什么？",
         "pinyin": "Hǎo! Yǒu shì jiù zhǎo wǒ. Nǐ hái xū yào shén me?",
-        "vi": "Tốt! Có việc gì cứ tìm ta. Cháu còn cần gì nữa?"
+        "vi": "Tốt! Có việc gì cứ tìm tôi. Cháu còn cần gì nữa?"
       },
       {
         "speaker": "minh",
@@ -493,7 +493,7 @@
         "speaker": "he-laoban",
         "zh": "我家有新的，明天给你拿来。",
         "pinyin": "Wǒ jiā yǒu xīn de, míng tiān gěi nǐ ná lái.",
-        "vi": "Nhà ta có cái mới, mai ta mang cho cháu."
+        "vi": "Nhà tôi có cái mới, mai tôi mang cho cháu."
       },
       {
         "speaker": "minh",
@@ -505,7 +505,7 @@
         "speaker": "he-laoban",
         "zh": "来，我帮你把衣服挂起来。衣架在门旁边。",
         "pinyin": "Lái, wǒ bāng nǐ bǎ yī fu guà qǐ lái. Yī jià zài mén páng biān.",
-        "vi": "Nào, ta giúp cháu treo quần áo lên. Móc áo ở cạnh cửa."
+        "vi": "Nào, tôi giúp cháu treo quần áo lên. Móc áo ở cạnh cửa."
       },
       {
         "speaker": "minh",

@@ -32,7 +32,7 @@
     ],
     "dialogueId": "h3-d05",
     "grammarNotes": [
-      "相比 (或 和/与 ... 相比) dùng để đặt hai thứ cạnh nhau: 相比第一家，这家便宜五十块 (so với tiệm đầu, tiệm này rẻ hơn năm mươi tệ). Phần sau nêu kết quả so sánh. 较 là phó từ trang trọng nghĩa là khá, tương đối, đứng trước tính từ: 换一件较大的 (đổi một cái lớn hơn).",
+      "相比 (hoặc 和/跟 ... 相比) dùng để đặt hai thứ cạnh nhau: 相比第一家，这家便宜五十块 (so với tiệm đầu, tiệm này rẻ hơn năm mươi tệ). Phần sau nêu kết quả so sánh. 较 là phó từ trang trọng nghĩa là khá, tương đối, đứng trước tính từ: 换一件较大的 (đổi một cái lớn hơn).",
       "确实 nghĩa là quả thật, đúng là, dùng để xác nhận một nhận định: 衣服也确实好看 (quần áo cũng đúng là đẹp). 缺少 nghĩa là thiếu, chưa có, theo sau là danh từ: 我还缺少一个皮包 (mình còn thiếu một cái túi da). Có thể nói 缺少 + 时间/经验 để chỉ thiếu thứ trừu tượng.",
       "Lượng từ theo hình dạng và cách dùng: 件 cho áo (一件上衣, 两件衬衣), 条 cho vật dài như quần, váy (一条短裤), 双 cho vật đi thành đôi (一双鞋). Sai lượng từ thì người nghe vẫn hiểu nhưng nghe không tự nhiên, nên học lượng từ cùng với danh từ."
     ]
@@ -280,7 +280,7 @@
       "example": {
         "zh": "你说得确实对。",
         "pinyin": "Nǐ shuō de què shí duì.",
-        "vi": "Bạn nói quả thật đúng."
+        "vi": "Bạn nói đúng thật."
       },
       "reviewed": false
     },
@@ -438,9 +438,9 @@
       },
       {
         "speaker": "xiaolin",
-        "zh": "太贵了！你要比较几家，一个牌子，别的店可能便宜。",
-        "pinyin": "Tài guì le! Nǐ yào bǐ jiào jǐ jiā, yī ge pái zi, bié de diàn kě néng pián yi.",
-        "vi": "Đắt quá! Bạn phải so sánh vài tiệm, một hãng thì tiệm khác có thể rẻ hơn."
+        "zh": "太贵了！你要多比较几家。一样的牌子，别的店可能更便宜。",
+        "pinyin": "Tài guì le! Nǐ yào duō bǐ jiào jǐ jiā. Yī yàng de pái zi, bié de diàn kě néng gèng pián yi.",
+        "vi": "Đắt quá! Bạn phải so sánh thêm vài tiệm. Cùng một hãng, tiệm khác có thể rẻ hơn."
       },
       {
         "speaker": "minh",
@@ -462,21 +462,21 @@
       },
       {
         "speaker": "minh",
-        "zh": "我回家试了一下，这件上衣有点儿紧，所以我又回到店里，想退了它，换一件较大的。",
-        "pinyin": "Wǒ huí jiā shì le yī xià, zhè jiàn shàng yī yǒu diǎnr jǐn, suǒ yǐ wǒ yòu huí dào diàn lǐ, xiǎng tuì le tā, huàn yī jiàn jiào dà de.",
-        "vi": "Mình về nhà thử một chút, cái áo này hơi chật, nên mình lại quay về tiệm, muốn trả nó và đổi một cái lớn hơn."
+        "zh": "我刚才试了一下，这件上衣有点儿紧。我想回店里去，退了它，换一件较大的。",
+        "pinyin": "Wǒ gāng cái shì le yī xià, zhè jiàn shàng yī yǒu diǎnr jǐn. Wǒ xiǎng huí diàn lǐ qù, tuì le tā, huàn yī jiàn jiào dà de.",
+        "vi": "Mình vừa thử rồi, cái áo này hơi chật. Mình muốn quay lại tiệm, trả nó và đổi một cái lớn hơn."
       },
       {
         "speaker": "xiaolin",
-        "zh": "老板说可以吗？",
-        "pinyin": "Lǎo bǎn shuō kě yǐ ma?",
-        "vi": "Ông chủ có nói được không?"
+        "zh": "快去吧。老板会让你换吗？",
+        "pinyin": "Kuài qù ba. Lǎo bǎn huì ràng nǐ huàn ma?",
+        "vi": "Mau đi đi. Ông chủ có cho bạn đổi không nhỉ?"
       },
       {
         "speaker": "minh",
-        "zh": "可以，现在这件穿起来整齐多了。我发照片给你，你看哪件好？一件白色的，一件蓝色的。",
-        "pinyin": "Kě yǐ, xiàn zài zhè jiàn chuān qǐ lái zhěng qí duō le. Wǒ fā zhào piàn gěi nǐ, nǐ kàn nǎ jiàn hǎo? Yī jiàn bái sè de, yī jiàn lán sè de.",
-        "vi": "Được, bây giờ cái này mặc lên gọn gàng hơn nhiều. Mình gửi ảnh cho bạn, bạn xem cái nào đẹp? Một cái màu trắng, một cái màu xanh."
+        "zh": "老板让我换了，现在这件穿起来整齐多了。我发照片给你，你看哪件好？一件白色的，一件蓝色的。",
+        "pinyin": "Lǎo bǎn ràng wǒ huàn le, xiàn zài zhè jiàn chuān qǐ lái zhěng qí duō le. Wǒ fā zhào piàn gěi nǐ, nǐ kàn nǎ jiàn hǎo? Yī jiàn bái sè de, yī jiàn lán sè de.",
+        "vi": "Ông chủ cho mình đổi rồi, giờ cái này mặc lên gọn gàng hơn nhiều. Mình gửi ảnh cho bạn, bạn xem cái nào đẹp? Một cái màu trắng, một cái màu xanh."
       },
       {
         "speaker": "xiaolin",

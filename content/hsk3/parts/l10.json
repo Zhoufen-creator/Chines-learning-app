@@ -150,9 +150,9 @@
       "pos": "N",
       "level": 3,
       "example": {
-        "zh": "他力很大，一个人搬了那张桌子。",
-        "pinyin": "Tā lì hěn dà, yī ge rén bān le nà zhāng zhuō zi.",
-        "vi": "Anh ấy rất khỏe, một mình khiêng cả cái bàn đó."
+        "zh": "大家一起用力，把桌子搬了起来。",
+        "pinyin": "Dà jiā yī qǐ yòng lì, bǎ zhuō zi bān le qǐ lái.",
+        "vi": "Mọi người cùng dùng sức, khiêng cái bàn lên."
       },
       "mnemonic": "Hình cánh tay gồng cơ bắp: sức lực.",
       "reviewed": false
@@ -418,19 +418,19 @@
         "speaker": "minh",
         "zh": "何老板，早上好！我今天五点半起床，来这里跑步。",
         "pinyin": "Hé lǎo bǎn, zǎo shang hǎo! Wǒ jīn tiān wǔ diǎn bàn qǐ chuáng, lái zhè lǐ pǎo bù.",
-        "vi": "Ông chủ Hà, chào buổi sáng! Hôm nay con dậy lúc năm rưỡi, ra đây chạy bộ."
+        "vi": "Ông chủ Hà, chào buổi sáng! Hôm nay cháu dậy lúc năm rưỡi, ra đây chạy bộ."
       },
       {
         "speaker": "he-laoban",
         "zh": "好啊。你看那边，几位老人在练武术。我年轻的时候，功夫比他们还好。",
         "pinyin": "Hǎo a. Nǐ kàn nà biān, jǐ wèi lǎo rén zài liàn wǔ shù. Wǒ nián qīng de shí hou, gōng fu bǐ tā men hái hǎo.",
-        "vi": "Tốt đấy. Cậu nhìn bên kia, mấy cụ đang tập võ thuật. Hồi trẻ, công phu của tôi còn giỏi hơn họ."
+        "vi": "Tốt đấy. Cháu nhìn bên kia, mấy cụ đang tập võ thuật. Hồi trẻ, công phu của tôi còn giỏi hơn họ."
       },
       {
         "speaker": "minh",
         "zh": "真的吗？您的身体现在也很结实。我跑了一千米，就受不了了。",
         "pinyin": "Zhēn de ma? Nín de shēn tǐ xiàn zài yě hěn jiē shi. Wǒ pǎo le yī qiān mǐ, jiù shòu bu liǎo le.",
-        "vi": "Thật sao? Giờ người ông cũng rất rắn chắc. Con chạy một nghìn mét là chịu không nổi rồi."
+        "vi": "Thật sao? Giờ người ông cũng rất rắn chắc. Cháu chạy một nghìn mét là chịu không nổi rồi."
       },
       {
         "speaker": "he-laoban",
@@ -442,7 +442,7 @@
         "speaker": "minh",
         "zh": "我会坚持的。您看，那边有人在划船，还有一群人在跳舞。",
         "pinyin": "Wǒ huì jiān chí de. Nín kàn, nà biān yǒu rén zài huá chuán, hái yǒu yī qún rén zài tiào wǔ.",
-        "vi": "Con sẽ kiên trì. Ông xem, bên kia có người đang chèo thuyền, còn có một nhóm đang nhảy múa."
+        "vi": "Cháu sẽ kiên trì. Ông xem, bên kia có người đang chèo thuyền, còn có một nhóm đang nhảy múa."
       },
       {
         "speaker": "he-laoban",
@@ -454,13 +454,13 @@
         "speaker": "minh",
         "zh": "我在学校的时候，跳高跳得很好，跳远也不错。",
         "pinyin": "Wǒ zài xué xiào de shí hou, tiào gāo tiào de hěn hǎo, tiào yuǎn yě bù cuò.",
-        "vi": "Hồi ở trường con nhảy cao rất giỏi, nhảy xa cũng khá."
+        "vi": "Hồi ở trường cháu nhảy cao rất giỏi, nhảy xa cũng khá."
       },
       {
         "speaker": "he-laoban",
         "zh": "那你更要坚持了。我们家旁边有一个体育馆，可以游泳，也可以打球，你可以去那里当会员。",
         "pinyin": "Nà nǐ gèng yào jiān chí le. Wǒ men jiā páng biān yǒu yī ge tǐ yù guǎn, kě yǐ yóu yǒng, yě kě yǐ dǎ qiú, nǐ kě yǐ qù nà lǐ dāng huì yuán.",
-        "vi": "Thế thì cậu càng phải kiên trì. Cạnh nhà mình có một nhà thi đấu, có thể bơi, cũng có thể chơi bóng, cậu có thể đến đó làm hội viên."
+        "vi": "Thế thì cháu càng phải kiên trì. Cạnh nhà mình có một nhà thi đấu, có thể bơi, cũng có thể chơi bóng, cháu có thể đến đó làm hội viên."
       },
       {
         "speaker": "minh",
@@ -472,31 +472,31 @@
         "speaker": "he-laoban",
         "zh": "学生一个月只要几十块钱。你们年轻人总玩儿手机游戏，也应该多运动。",
         "pinyin": "Xué sheng yī gè yuè zhǐ yào jǐ shí kuài qián. Nǐ men nián qīng rén zǒng wánr shǒu jī yóu xì, yě yīng gāi duō yùn dòng.",
-        "vi": "Sinh viên một tháng chỉ mất vài chục tệ. Các cậu thanh niên cứ chơi game điện thoại hoài, cũng nên vận động nhiều hơn."
+        "vi": "Sinh viên một tháng chỉ mất vài chục tệ. Thanh niên các cháu cứ chơi game điện thoại hoài, cũng nên vận động nhiều hơn."
       },
       {
         "speaker": "minh",
-        "zh": "您说得对。我今天就去办会员，也想学游泳。今天跑得太多，我累死了。",
-        "pinyin": "Nín shuō de duì. Wǒ jīn tiān jiù qù bàn huì yuán, yě xiǎng xué yóu yǒng. Jīn tiān pǎo de tài duō, wǒ lèi sǐ le.",
-        "vi": "Ông nói đúng. Hôm nay con sẽ đi đăng ký hội viên, và cũng muốn học bơi. Hôm nay chạy nhiều quá, con mệt chết đi được."
+        "zh": "您说得对。我今天就去办会员卡，也想学游泳。今天跑得太多，我累死了。",
+        "pinyin": "Nín shuō de duì. Wǒ jīn tiān jiù qù bàn huì yuán kǎ, yě xiǎng xué yóu yǒng. Jīn tiān pǎo de tài duō, wǒ lèi sǐ le.",
+        "vi": "Ông nói đúng. Hôm nay cháu sẽ đi đăng ký thẻ hội viên, và cũng muốn học bơi. Hôm nay chạy nhiều quá, cháu mệt chết đi được."
       },
       {
         "speaker": "he-laoban",
-        "zh": "先坐下休息。看，老人们的武术开始了，你也来试试。",
-        "pinyin": "Xiān zuò xià xiū xi. Kàn, lǎo rén men de wǔ shù kāi shǐ le, nǐ yě lái shì shi.",
-        "vi": "Ngồi xuống nghỉ đã. Xem kìa, các cụ bắt đầu tập võ rồi, cậu cũng thử xem."
+        "zh": "先坐下休息。看，老人们又开始练武术了，你也来试试。",
+        "pinyin": "Xiān zuò xià xiū xi. Kàn, lǎo rén men yòu kāi shǐ liàn wǔ shù le, nǐ yě lái shì shi.",
+        "vi": "Ngồi xuống nghỉ đã. Xem kìa, các cụ lại bắt đầu tập võ rồi, cháu cũng thử xem."
       },
       {
         "speaker": "minh",
         "zh": "我没有学过功夫，就会散步。",
         "pinyin": "Wǒ méi yǒu xué guo gōng fu, jiù huì sàn bù.",
-        "vi": "Con chưa học công phu bao giờ, mới biết mỗi đi dạo thôi."
+        "vi": "Cháu chưa học công phu bao giờ, chỉ biết mỗi đi dạo thôi."
       },
       {
         "speaker": "he-laoban",
         "zh": "那就从散步开始。明天早上还是这个时间，我在这里等你。",
         "pinyin": "Nà jiù cóng sàn bù kāi shǐ. Míng tiān zǎo shang hái shì zhè ge shí jiān, wǒ zài zhè lǐ děng nǐ.",
-        "vi": "Vậy thì bắt đầu từ đi dạo. Sáng mai vẫn giờ này, tôi đợi cậu ở đây."
+        "vi": "Vậy thì bắt đầu từ đi dạo. Sáng mai vẫn giờ này, tôi đợi cháu ở đây."
       }
     ],
     "properNouns": []

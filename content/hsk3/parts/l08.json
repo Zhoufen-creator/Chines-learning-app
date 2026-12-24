@@ -33,7 +33,7 @@
     "grammarNotes": [
       "由于…所以… nêu nguyên nhân và kết quả, giống 因为…所以…, nhưng 由于 trang trọng hơn và thường dùng trong văn nói nghiêm túc hoặc văn viết: 由于成都在西部，周围都是山，所以阳光很少. Trong tiếng Trung có thể bỏ 所以 mà câu vẫn đúng.",
       "自从 + mốc thời gian + 以后 diễn tả từ lúc đó cho đến nay, vế sau thường là tình trạng kéo dài: 自从你来成都以后，是不是还不太习惯？ 自从 chỉ dùng cho việc đã xảy ra, không dùng cho tương lai. 仍然 đi với động từ hoặc tính từ để nói trạng thái vẫn như cũ: 我仍然不太适应.",
-      "看起来 và 看上去 đều nghĩa là xem ra, trông có vẻ, dùng để đoán từ điều quan sát được: 看起来是晴天, 云看上去要走了. Đặt ở đầu câu hoặc sau chủ ngữ. 显得 + tính từ nói về vẻ bề ngoài do hoàn cảnh tạo ra: 我显得很累 (trông tôi mệt)."
+      "看起来 và 看上去 đều nghĩa là xem ra, trông có vẻ, dùng để đoán từ điều quan sát được: 看起来是晴天, 云看上去要走了. Đặt ở đầu câu hoặc sau chủ ngữ. 显得 + tính từ nói về vẻ bề ngoài do hoàn cảnh tạo ra: 我在照片里显得很累 (trong ảnh trông tôi mệt)."
     ]
   },
   "words": [
@@ -407,33 +407,33 @@
       },
       {
         "speaker": "he-laoban",
-        "zh": "这就是成都的气候。由于成都在中国的西部，周围都是山，云很难走开，所以阳光很少。",
-        "pinyin": "Zhè jiù shì Chéng dū de qì hòu. Yóu yú Chéng dū zài Zhōng guó de xī bù, zhōu wéi dōu shì shān, yún hěn nán zǒu kāi, suǒ yǐ yáng guāng hěn shǎo.",
-        "vi": "Đây chính là khí hậu Thành Đô. Vì Thành Đô nằm ở miền tây Trung Quốc, xung quanh đều là núi, mây khó tan đi nên nắng rất ít."
+        "zh": "这就是成都的气候。由于成都在中国的西部，周围都是山，天上总有很多云，所以阳光很少，空气里的水也很多。",
+        "pinyin": "Zhè jiù shì Chéng dū de qì hòu. Yóu yú Chéng dū zài Zhōng guó de xī bù, zhōu wéi dōu shì shān, tiān shàng zǒng yǒu hěn duō yún, suǒ yǐ yáng guāng hěn shǎo, kōng qì lǐ de shuǐ yě hěn duō.",
+        "vi": "Đây chính là khí hậu Thành Đô. Vì Thành Đô nằm ở miền tây Trung Quốc, xung quanh đều là núi, trên trời lúc nào cũng nhiều mây nên nắng rất ít, trong không khí cũng nhiều hơi nước."
       },
       {
         "speaker": "minh",
-        "zh": "所以我的衣服总很难干，早上起来天空也总白色的。",
-        "pinyin": "Suǒ yǐ wǒ de yī fu zǒng hěn nán gān, zǎo shang qǐ lái tiān kōng yě zǒng bái sè de.",
-        "vi": "Nên quần áo của con lúc nào cũng khó khô, sáng dậy bầu trời cũng luôn trắng đục."
+        "zh": "所以我的衣服很难干，早上起来，天空也一直是白色的。",
+        "pinyin": "Suǒ yǐ wǒ de yī fu hěn nán gān, zǎo shang qǐ lái, tiān kōng yě yī zhí shì bái sè de.",
+        "vi": "Nên quần áo của cháu rất khó khô, sáng dậy bầu trời cũng lúc nào cũng trắng đục."
       },
       {
         "speaker": "he-laoban",
         "zh": "自从你来成都以后，是不是还不太习惯？",
         "pinyin": "Zì cóng nǐ lái Chéng dū yǐ hòu, shì bu shì hái bù tài xí guàn?",
-        "vi": "Từ khi cậu đến Thành Đô, có phải vẫn chưa quen lắm không?"
+        "vi": "Từ khi cháu đến Thành Đô, có phải vẫn chưa quen lắm không?"
       },
       {
         "speaker": "minh",
-        "zh": "是的，我仍然不太适应。没有太阳的时候，我显得很累，也不想出门。",
-        "pinyin": "Shì de, wǒ réng rán bù tài shì yìng. Méi yǒu tài yáng de shí hou, wǒ xiǎn de hěn lèi, yě bù xiǎng chū mén.",
-        "vi": "Vâng, con vẫn chưa thích nghi lắm. Những lúc không có nắng, trông con rất mệt, cũng không muốn ra khỏi nhà."
+        "zh": "是的，我仍然不太适应。没有太阳的时候，我很想睡觉，也不想出门。小林说我在照片里显得很累。",
+        "pinyin": "Shì de, wǒ réng rán bù tài shì yìng. Méi yǒu tài yáng de shí hou, wǒ hěn xiǎng shuì jiào, yě bù xiǎng chū mén. Xiǎo Lín shuō wǒ zài zhào piàn lǐ xiǎn de hěn lèi.",
+        "vi": "Vâng, cháu vẫn chưa thích nghi lắm. Những lúc không có nắng, cháu rất buồn ngủ, cũng không muốn ra khỏi nhà. Tiểu Lâm bảo trong ảnh trông cháu rất mệt."
       },
       {
         "speaker": "he-laoban",
         "zh": "别急，慢慢适应。你看，雨小了，那边的云看上去要走了，有光出来了。",
         "pinyin": "Bié jí, màn màn shì yìng. Nǐ kàn, yǔ xiǎo le, nà biān de yún kàn shàng qù yào zǒu le, yǒu guāng chū lái le.",
-        "vi": "Đừng vội, cứ từ từ thích nghi. Cậu xem, mưa nhỏ rồi, mây bên kia trông như sắp đi rồi, ánh sáng lộ ra rồi."
+        "vi": "Đừng vội, cứ từ từ thích nghi. Cháu xem, mưa nhỏ rồi, mây bên kia trông như sắp tan rồi, ánh sáng lộ ra rồi."
       },
       {
         "speaker": "minh",
@@ -451,19 +451,19 @@
         "speaker": "minh",
         "zh": "今天早上预报说下午有雨，可是我没有看。以后我每天出门以前都看。",
         "pinyin": "Jīn tiān zǎo shang yù bào shuō xià wǔ yǒu yǔ, kě shì wǒ méi yǒu kàn. Yǐ hòu wǒ měi tiān chū mén yǐ qián dōu kàn.",
-        "vi": "Sáng nay dự báo nói buổi chiều có mưa, nhưng con đã không xem. Từ nay mỗi ngày trước khi ra khỏi nhà con đều xem."
+        "vi": "Sáng nay dự báo nói buổi chiều có mưa, nhưng cháu đã không xem. Từ nay mỗi ngày trước khi ra khỏi nhà cháu đều xem."
       },
       {
         "speaker": "he-laoban",
         "zh": "好。中国很大，北部、中部、南部、东部、西部的气候都不一样。你以后去别的地方，也要先看看天气。",
         "pinyin": "Hǎo. Zhōng guó hěn dà, běi bù, zhōng bù, nán bù, dōng bù, xī bù de qì hòu dōu bù yī yàng. Nǐ yǐ hòu qù bié de dì fang, yě yào xiān kàn kan tiān qì.",
-        "vi": "Tốt. Trung Quốc rất rộng, khí hậu miền bắc, trung, nam, đông, tây đều không giống nhau. Sau này cậu đến nơi khác cũng phải xem thời tiết trước."
+        "vi": "Tốt. Trung Quốc rất rộng, khí hậu miền bắc, trung, nam, đông, tây đều không giống nhau. Sau này cháu đến nơi khác cũng phải xem thời tiết trước."
       },
       {
         "speaker": "minh",
-        "zh": "我想去北部看雪，也想去南部，那里一定很暖和。不过先要适应成都的雨。",
-        "pinyin": "Wǒ xiǎng qù běi bù kàn xuě, yě xiǎng qù nán bù, nà lǐ yī dìng hěn nuǎn huo. Bù guò xiān yào shì yìng Chéng dū de yǔ.",
-        "vi": "Con muốn lên miền bắc xem tuyết, cũng muốn xuống miền nam, ở đó chắc chắn rất ấm. Nhưng trước hết phải thích nghi với mưa Thành Đô đã."
+        "zh": "我想去中国北部看雪，也想去南部，那里冬天一定很暖和。不过我先要适应成都的雨。",
+        "pinyin": "Wǒ xiǎng qù Zhōng guó běi bù kàn xuě, yě xiǎng qù nán bù, nà lǐ dōng tiān yī dìng hěn nuǎn huo. Bù guò wǒ xiān yào shì yìng Chéng dū de yǔ.",
+        "vi": "Cháu muốn lên miền bắc Trung Quốc xem tuyết, cũng muốn xuống miền nam, mùa đông ở đó chắc chắn rất ấm. Nhưng trước hết cháu phải thích nghi với mưa Thành Đô đã."
       },
       {
         "speaker": "he-laoban",

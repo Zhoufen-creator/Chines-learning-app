@@ -30,7 +30,7 @@
     "dialogueId": "h3-d09",
     "grammarNotes": [
       "只好 + động từ nghĩa là đành phải, vì không còn cách nào khác: 这是紧急情况，我们只好等一等 (đây là tình huống khẩn cấp, chúng ta đành phải đợi). Đứng sau chủ ngữ, trước động từ. Đừng nhầm với 只是 (chỉ là), một từ khác.",
-      "正在 + động từ diễn tả việc đang diễn ra: 大夫正在救他 (bác sĩ đang cứu anh ấy). Còn 又…才… cho thấy phải chờ lâu mới xảy ra: 又等了半个小时，大夫才叫你进去 (đợi thêm nửa tiếng bác sĩ mới gọi cậu vào). 才 đứng ngay trước động từ.",
+      "正在 + động từ diễn tả việc đang diễn ra: 大夫正在救他 (bác sĩ đang cứu anh ấy). Còn 又…才… cho thấy phải chờ lâu mới xảy ra: 又等了半个小时，大夫才叫我进去 (đợi thêm nửa tiếng bác sĩ mới gọi tôi vào). 才 đứng ngay trước động từ.",
       "多 + động từ là lời khuyên làm việc đó nhiều hơn: 多喝水，多休息，多穿衣服. Lời khuyên tránh làm gì dùng 别 + động từ/tính từ: 别太累 (đừng mệt quá). 受伤 là động từ ly hợp kiểu 受 + 伤 nên trợ từ 了 đặt sau cả cụm: 他受伤了."
     ]
   },
@@ -363,49 +363,49 @@
         "speaker": "minh",
         "zh": "何老板，我头很痛，身上也很热，好像感冒了。",
         "pinyin": "Hé lǎo bǎn, wǒ tóu hěn tòng, shēn shang yě hěn rè, hǎo xiàng gǎn mào le.",
-        "vi": "Ông chủ Hà, con đau đầu lắm, người cũng nóng, hình như bị cảm rồi."
+        "vi": "Ông chủ Hà, cháu đau đầu lắm, người cũng nóng, hình như bị cảm rồi."
       },
       {
         "speaker": "he-laoban",
         "zh": "你的情况不太好，我们去华西医院。你有保险吗？",
         "pinyin": "Nǐ de qíng kuàng bù tài hǎo, wǒ men qù Huá xī yī yuàn. Nǐ yǒu bǎo xiǎn ma?",
-        "vi": "Tình trạng của cậu không tốt lắm, chúng ta đến bệnh viện Hoa Tây. Cậu có bảo hiểm không?"
+        "vi": "Tình trạng của cháu không tốt lắm, chúng ta đến bệnh viện Hoa Tây. Cháu có bảo hiểm không?"
       },
       {
         "speaker": "minh",
         "zh": "有，保险卡在书包里。我的背也很痛，走路有点儿累。",
         "pinyin": "Yǒu, bǎo xiǎn kǎ zài shū bāo lǐ. Wǒ de bèi yě hěn tòng, zǒu lù yǒu diǎnr lèi.",
-        "vi": "Có ạ, thẻ bảo hiểm ở trong cặp. Lưng con cũng đau, đi bộ hơi mệt."
+        "vi": "Có ạ, thẻ bảo hiểm ở trong cặp. Lưng cháu cũng đau, đi bộ hơi mệt."
       },
       {
         "speaker": "he-laoban",
         "zh": "到医院了。你看，那边有人受伤了，流了很多血，大夫正在救他。这是紧急情况，我们只好等一等。",
         "pinyin": "Dào yī yuàn le. Nǐ kàn, nà biān yǒu rén shòu shāng le, liú le hěn duō xiě, dài fu zhèng zài jiù tā. Zhè shì jǐn jí qíng kuàng, wǒ men zhǐ hǎo děng yī děng.",
-        "vi": "Đến bệnh viện rồi. Cậu xem, bên kia có người bị thương, chảy rất nhiều máu, bác sĩ đang cứu anh ấy. Đây là tình huống khẩn cấp, chúng ta đành phải đợi một chút."
+        "vi": "Đến bệnh viện rồi. Cháu xem, bên kia có người bị thương, chảy rất nhiều máu, bác sĩ đang cứu anh ấy. Đây là tình huống khẩn cấp, chúng ta đành phải đợi một chút."
       },
       {
         "speaker": "minh",
         "zh": "我的病没什么，让大夫先救他吧。我坐在这里就好。",
         "pinyin": "Wǒ de bìng méi shén me, ràng dài fu xiān jiù tā ba. Wǒ zuò zài zhè lǐ jiù hǎo.",
-        "vi": "Bệnh của con không có gì nặng, để bác sĩ cứu anh ấy trước đi. Con ngồi đây là được rồi."
+        "vi": "Bệnh của cháu không có gì nặng, để bác sĩ cứu anh ấy trước đi. Cháu ngồi đây là được rồi."
       },
       {
         "speaker": "he-laoban",
-        "zh": "你这孩子心真好。又等了半个小时，大夫才叫你进去看病。",
-        "pinyin": "Nǐ zhè hái zi xīn zhēn hǎo. Yòu děng le bàn ge xiǎo shí, dài fu cái jiào nǐ jìn qù kàn bìng.",
-        "vi": "Cậu bé này thật tốt bụng. Đợi thêm nửa tiếng nữa, bác sĩ mới gọi cậu vào khám."
+        "zh": "你这孩子心真好。好，我们在这里等。",
+        "pinyin": "Nǐ zhè hái zi xīn zhēn hǎo. Hǎo, wǒ men zài zhè lǐ děng.",
+        "vi": "Cháu thật tốt bụng. Được, chúng ta đợi ở đây."
       },
       {
         "speaker": "minh",
-        "zh": "大夫说我就是感冒，头痛和身上热都是感冒的反应。我的精神不太好，状态很差，要多休息。",
-        "pinyin": "Dài fu shuō wǒ jiù shì gǎn mào, tóu tòng hé shēn shang rè dōu shì gǎn mào de fǎn yìng. Wǒ de jīng shen bù tài hǎo, zhuàng tài hěn chà, yào duō xiū xi.",
-        "vi": "Bác sĩ nói con chỉ bị cảm, đau đầu và nóng người đều là phản ứng của cảm. Tinh thần con không tốt, trạng thái rất kém, cần nghỉ ngơi nhiều."
+        "zh": "又等了半个小时，大夫才叫我进去。大夫说我就是感冒，头痛和身上热都是感冒的反应。他还说我现在精神不好，状态很差，要多休息。",
+        "pinyin": "Yòu děng le bàn ge xiǎo shí, dài fu cái jiào wǒ jìn qù. Dài fu shuō wǒ jiù shì gǎn mào, tóu tòng hé shēn shang rè dōu shì gǎn mào de fǎn yìng. Tā hái shuō wǒ xiàn zài jīng shen bù hǎo, zhuàng tài hěn chà, yào duō xiū xi.",
+        "vi": "Đợi thêm nửa tiếng, bác sĩ mới gọi cháu vào. Bác sĩ nói cháu chỉ bị cảm, đau đầu và nóng người đều là phản ứng của cảm. Bác sĩ còn bảo bây giờ cháu không được tỉnh táo, trạng thái rất kém, cần nghỉ ngơi nhiều."
       },
       {
         "speaker": "he-laoban",
         "zh": "大夫有没有给你药？",
         "pinyin": "Dài fu yǒu méi yǒu gěi nǐ yào?",
-        "vi": "Bác sĩ có cho cậu thuốc không?"
+        "vi": "Bác sĩ có cho cháu thuốc không?"
       },
       {
         "speaker": "minh",
@@ -417,13 +417,13 @@
         "speaker": "zhang-ayi",
         "zh": "阿明，我听李老师说你感冒了。你自己在外面，别太累，多喝水，多休息。",
         "pinyin": "Ā Míng, wǒ tīng Lǐ lǎo shī shuō nǐ gǎn mào le. Nǐ zì jǐ zài wài miàn, bié tài lèi, duō hē shuǐ, duō xiū xi.",
-        "vi": "A Minh, dì nghe thầy Lý nói con bị cảm. Con tự lo ở ngoài, đừng quá mệt, uống nhiều nước, nghỉ ngơi nhiều."
+        "vi": "A Minh, dì nghe thầy Lý nói cháu bị cảm. Cháu tự lo ở ngoài, đừng quá mệt, uống nhiều nước, nghỉ ngơi nhiều."
       },
       {
         "speaker": "minh",
         "zh": "谢谢张阿姨，我现在好多了。何老板每天都给我做好吃的。",
         "pinyin": "Xiè xie Zhāng ā yí, wǒ xiàn zài hǎo duō le. Hé lǎo bǎn měi tiān dōu gěi wǒ zuò hǎo chī de.",
-        "vi": "Cảm ơn dì Trương, bây giờ con đỡ nhiều rồi. Ông chủ Hà ngày nào cũng nấu món ngon cho con."
+        "vi": "Cảm ơn dì Trương, bây giờ cháu đỡ nhiều rồi. Ông chủ Hà ngày nào cũng nấu món ngon cho cháu."
       },
       {
         "speaker": "zhang-ayi",
@@ -435,7 +435,7 @@
         "speaker": "minh",
         "zh": "我知道了。我已经看了天气预报，以后出门会多穿一件。",
         "pinyin": "Wǒ zhī dào le. Wǒ yǐ jīng kàn le tiān qì yù bào, yǐ hòu chū mén huì duō chuān yī jiàn.",
-        "vi": "Con biết rồi ạ. Con đã xem dự báo thời tiết, từ nay ra ngoài sẽ mặc thêm một cái."
+        "vi": "Cháu biết rồi ạ. Cháu đã xem dự báo thời tiết, từ nay ra ngoài sẽ mặc thêm một cái."
       },
       {
         "speaker": "zhang-ayi",

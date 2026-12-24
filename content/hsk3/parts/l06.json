@@ -35,7 +35,7 @@
     "grammarNotes": [
       "朝 là giới từ chỉ hướng của hành động: 朝前面指 (chỉ về phía trước), 朝我笑 (cười với tôi). Khi chỉ đường thường dùng 往/向/朝 + phương hướng + động từ: 往前直走, 向左转. Trong đó 往 và 向 hay dùng khi nói đi về hướng nào, còn 朝 nhấn mạnh việc quay mặt hướng về đó.",
       "Từ chỉ vị trí gồm 上面, 下面, 前面, 后面, 外面 (và 里边). Có thể đặt sau danh từ để chỉ chỗ: 路口上面的牌子 (biển ở phía trên ngã tư), 地铁站外面 (bên ngoài ga tàu). Dùng 面 là cách nói chuẩn, còn 边 là cách nói khẩu ngữ, nghĩa như nhau.",
-      "每 + lượng từ/danh từ + 都 diễn tả lần nào cũng như vậy: 你每天都坐地铁 (ngày nào cậu cũng đi tàu điện). Khi không có 都 vẫn đúng, như 每次只要几块钱, nhưng có 都 thì câu nhấn mạnh hơn. 注意 + động từ/danh từ nghĩa là chú ý làm gì, như 注意看, 注意安全."
+      "每 + lượng từ/danh từ + 都 diễn tả lần nào cũng như vậy: 你每天都坐地铁 (ngày nào cháu cũng đi tàu điện). Khi không có 都 vẫn đúng, như 每次只要几块钱, nhưng có 都 thì câu nhấn mạnh hơn. 注意 + động từ/danh từ nghĩa là chú ý làm gì, như 注意看, 注意安全."
     ]
   },
   "words": [
@@ -421,85 +421,85 @@
         "speaker": "minh",
         "zh": "何老板，我在地铁站外面，可是我找不到路。这里是天府广场吗？",
         "pinyin": "Hé lǎo bǎn, wǒ zài dì tiě zhàn wài miàn, kě shì wǒ zhǎo bu dào lù. Zhè lǐ shì Tiān fǔ guǎng chǎng ma?",
-        "vi": "Ông chủ Hà, con đang ở bên ngoài ga tàu điện, nhưng con không tìm được đường. Đây là quảng trường Thiên Phủ phải không ạ?"
+        "vi": "Ông chủ Hà, cháu đang ở bên ngoài ga tàu điện, nhưng cháu không tìm được đường. Đây là quảng trường Thiên Phủ phải không ạ?"
       },
       {
         "speaker": "he-laoban",
         "zh": "对，你前面就是广场。别急，你看看周围，有没有交警？",
         "pinyin": "Duì, nǐ qián miàn jiù shì guǎng chǎng. Bié jí, nǐ kàn kan zhōu wéi, yǒu méi yǒu jiāo jǐng?",
-        "vi": "Đúng, phía trước cậu chính là quảng trường. Đừng vội, cậu nhìn xung quanh xem có cảnh sát giao thông không?"
+        "vi": "Đúng, phía trước cháu chính là quảng trường. Đừng vội, cháu nhìn xung quanh xem có cảnh sát giao thông không?"
       },
       {
         "speaker": "minh",
         "zh": "有！前面站着一位交警，我去问问他。",
         "pinyin": "Yǒu! Qián miàn zhàn zhe yī wèi jiāo jǐng, wǒ qù wèn wen tā.",
-        "vi": "Có ạ! Phía trước có một anh cảnh sát giao thông đang đứng, con đi hỏi anh ấy."
+        "vi": "Có ạ! Phía trước có một anh cảnh sát giao thông đang đứng, cháu đi hỏi anh ấy."
       },
       {
         "speaker": "minh",
         "zh": "我问了。他朝前面指了指，说先往前直走，到路口向左转，再走过马路，茶店就在那里。",
         "pinyin": "Wǒ wèn le. Tā cháo qián miàn zhǐ le zhǐ, shuō xiān wǎng qián zhí zǒu, dào lù kǒu xiàng zuǒ zhuǎn, zài zǒu guò mǎ lù, chá diàn jiù zài nà lǐ.",
-        "vi": "Con hỏi rồi. Anh ấy chỉ về phía trước, nói trước hết đi thẳng, đến ngã tư thì rẽ trái, rồi qua đường, quán trà ở ngay đó."
+        "vi": "Cháu hỏi rồi. Anh ấy chỉ về phía trước, nói trước hết đi thẳng, đến ngã tư thì rẽ trái, rồi qua đường, quán trà ở ngay đó."
       },
       {
         "speaker": "he-laoban",
         "zh": "他说得对。路上的牌子你也要注意看。",
         "pinyin": "Tā shuō de duì. Lù shang de pái zi nǐ yě yào zhù yì kàn.",
-        "vi": "Anh ấy nói đúng. Những biển báo trên đường cậu cũng phải chú ý xem."
+        "vi": "Anh ấy nói đúng. Những biển báo trên đường cháu cũng phải chú ý xem."
       },
       {
         "speaker": "minh",
         "zh": "我看了。路口上面的牌子写着路名，下面写着方向，后面还有地铁站的名字。",
         "pinyin": "Wǒ kàn le. Lù kǒu shàng miàn de pái zi xiě zhe lù míng, xià miàn xiě zhe fāng xiàng, hòu miàn hái yǒu dì tiě zhàn de míng zi.",
-        "vi": "Con xem rồi. Biển ở ngã tư phía trên ghi tên đường, phía dưới ghi hướng đi, phía sau còn có tên ga tàu điện."
+        "vi": "Cháu xem rồi. Biển ở ngã tư phía trên ghi tên đường, phía dưới ghi hướng đi, phía sau còn có tên ga tàu điện."
       },
       {
         "speaker": "he-laoban",
-        "zh": "很好。过马路的时候要小心，别看手机。昨天前面那个路口有事故。",
-        "pinyin": "Hěn hǎo. Guò mǎ lù de shí hou yào xiǎo xīn, bié kàn shǒu jī. Zuó tiān qián miàn nà ge lù kǒu yǒu shì gù.",
-        "vi": "Tốt lắm. Lúc qua đường phải cẩn thận, đừng nhìn điện thoại. Hôm qua ở ngã tư phía trước có tai nạn."
+        "zh": "很好。过马路的时候要小心，别看手机。我听说前面那个路口刚才有事故。",
+        "pinyin": "Hěn hǎo. Guò mǎ lù de shí hou yào xiǎo xīn, bié kàn shǒu jī. Wǒ tīng shuō qián miàn nà ge lù kǒu gāng cái yǒu shì gù.",
+        "vi": "Tốt lắm. Lúc qua đường phải cẩn thận, đừng nhìn điện thoại. Tôi nghe nói vừa nãy ở ngã tư phía trước có tai nạn."
       },
       {
         "speaker": "minh",
         "zh": "我看见了，路口的车都停止了，警察在找证据。",
         "pinyin": "Wǒ kàn jiàn le, lù kǒu de chē dōu tíng zhǐ le, jǐng chá zài zhǎo zhèng jù.",
-        "vi": "Con thấy rồi, xe ở ngã tư đều dừng lại, cảnh sát đang tìm bằng chứng."
+        "vi": "Cháu thấy rồi, xe ở ngã tư đều dừng lại, cảnh sát đang tìm bằng chứng."
       },
       {
         "speaker": "he-laoban",
         "zh": "注意安全。你每天都坐地铁，票价贵不贵？",
         "pinyin": "Zhù yì ān quán. Nǐ měi tiān dōu zuò dì tiě, piào jià guì bu guì?",
-        "vi": "Chú ý an toàn nhé. Mỗi ngày cậu đều đi tàu điện, giá vé có đắt không?"
+        "vi": "Chú ý an toàn nhé. Mỗi ngày cháu đều đi tàu điện, giá vé có đắt không?"
       },
       {
         "speaker": "minh",
         "zh": "不贵，每次只要几块钱。今天我坐了半个小时。",
-        "pinyin": "Bú guì, měi cì zhǐ yào jǐ kuài qián. Jīn tiān wǒ zuò le bàn ge xiǎo shí.",
-        "vi": "Không đắt, mỗi lần chỉ vài tệ. Hôm nay con ngồi nửa tiếng."
+        "pinyin": "Bù guì, měi cì zhǐ yào jǐ kuài qián. Jīn tiān wǒ zuò le bàn ge xiǎo shí.",
+        "vi": "Không đắt, mỗi lần chỉ vài tệ. Hôm nay cháu ngồi nửa tiếng."
       },
       {
         "speaker": "he-laoban",
-        "zh": "以后你想去别的地方，可以坐快速火车，走铁路，也可以坐车走高速公路。",
-        "pinyin": "Yǐ hòu nǐ xiǎng qù bié de dì fang, kě yǐ zuò kuài sù huǒ chē, zǒu tiě lù, yě kě yǐ zuò chē zǒu gāo sù gōng lù.",
-        "vi": "Sau này cậu muốn đi nơi khác, có thể đi tàu hỏa tốc hành, đi đường sắt, hoặc đi xe trên đường cao tốc."
+        "zh": "以后你想去别的地方，可以坐火车，中国的铁路很方便，快速火车很快就到；也可以坐车走高速公路。",
+        "pinyin": "Yǐ hòu nǐ xiǎng qù bié de dì fang, kě yǐ zuò huǒ chē, Zhōng guó de tiě lù hěn fāng biàn, kuài sù huǒ chē hěn kuài jiù dào; yě kě yǐ zuò chē zǒu gāo sù gōng lù.",
+        "vi": "Sau này cháu muốn đi nơi khác thì có thể đi tàu hỏa, đường sắt Trung Quốc rất tiện, tàu nhanh chẳng mấy chốc là tới; cũng có thể đi xe trên đường cao tốc."
       },
       {
         "speaker": "minh",
-        "zh": "好。我想前往别的地方看看。",
-        "pinyin": "Hǎo. Wǒ xiǎng qián wǎng bié de dì fang kàn kan.",
-        "vi": "Vâng. Con muốn đến những nơi khác xem thử."
+        "zh": "好。以后有时间，我想前往别的地方看看。",
+        "pinyin": "Hǎo. Yǐ hòu yǒu shí jiān, wǒ xiǎng qián wǎng bié de dì fang kàn kan.",
+        "vi": "Vâng. Sau này có thời gian, cháu muốn đến những nơi khác xem thử."
       },
       {
         "speaker": "he-laoban",
-        "zh": "成都的路有很多环，我们的茶店就在第二环里边。你快来吧。",
-        "pinyin": "Chéng dū de lù yǒu hěn duō huán, wǒ men de chá diàn jiù zài dì èr huán lǐ biān. Nǐ kuài lái ba.",
-        "vi": "Đường ở Thành Đô có nhiều vành đai, quán trà của chúng ta nằm ngay trong vành đai hai. Cậu mau đến đi."
+        "zh": "成都的路有很多环，我们的茶店就在一环里边。你快来吧。",
+        "pinyin": "Chéng dū de lù yǒu hěn duō huán, wǒ men de chá diàn jiù zài yī huán lǐ biān. Nǐ kuài lái ba.",
+        "vi": "Đường ở Thành Đô có nhiều vành đai, quán trà của chúng ta nằm ngay trong vành đai một. Cháu mau đến đi."
       },
       {
         "speaker": "minh",
         "zh": "我到了！时间正好，我没有来晚。",
         "pinyin": "Wǒ dào le! Shí jiān zhèng hǎo, wǒ méi yǒu lái wǎn.",
-        "vi": "Con đến rồi! Đúng giờ, con không đến muộn."
+        "vi": "Cháu đến rồi! Đúng giờ, cháu không đến muộn."
       }
     ],
     "properNouns": ["天府广场", "成都"]
