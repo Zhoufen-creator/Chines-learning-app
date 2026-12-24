@@ -22,12 +22,12 @@ export default function BadgeGrid({ unlockedDates }: BadgeGridProps) {
             data-unlocked={unlocked ? 'true' : 'false'}
             className={`flex min-w-0 flex-col rounded-lg border-2 p-3 ${
               unlocked
-                ? 'border-emerald-700 bg-emerald-50'
-                : 'border-dashed border-slate-400 bg-white'
+                ? 'border-success-ink bg-success-soft'
+                : 'border-dashed border-line-strong bg-surface'
             }`}
           >
             <span className="font-medium">{vi.badges[id]}</span>
-            <span className="text-sm text-slate-700">
+            <span className="text-sm text-ink-muted">
               {unlocked
                 ? text.badgeUnlocked.replace('{date}', formatShortDate(date))
                 : text.badgeLocked}

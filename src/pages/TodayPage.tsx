@@ -143,9 +143,9 @@ async function loadToday(
 }
 
 const CARD_CLASS =
-  'min-w-0 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm sm:p-6';
+  'min-w-0 rounded-2xl border border-line bg-surface p-4 shadow-sm sm:p-6';
 const LINK_CLASS =
-  'inline-flex min-h-11 items-center rounded-lg bg-slate-900 px-4 py-2 font-medium text-white focus-visible:outline-2 focus-visible:outline-offset-2';
+  'inline-flex min-h-11 items-center rounded-lg bg-primary px-4 py-2 font-medium text-on-primary focus-visible:outline-2 focus-visible:outline-offset-2';
 
 export default function TodayPage() {
   const content = useContent();
@@ -183,7 +183,7 @@ export default function TodayPage() {
     <section>
       <h1 className="text-2xl font-bold">{text.title}</h1>
       {data === null ? (
-        <p aria-live="polite" className="mt-4 text-slate-600">
+        <p aria-live="polite" className="mt-4 text-ink-muted">
           {vi.pages.journey.loading}
         </p>
       ) : (
@@ -204,7 +204,7 @@ export default function TodayPage() {
             </h2>
             <dl className="grid grid-cols-2 gap-3">
               <div>
-                <dt className="text-sm text-slate-500">{text.streakTitle}</dt>
+                <dt className="text-sm text-ink-muted">{text.streakTitle}</dt>
                 <dd>
                   <span
                     data-testid="today-streak"
@@ -212,13 +212,13 @@ export default function TodayPage() {
                   >
                     {shown.streak}
                   </span>{' '}
-                  <span className="text-sm text-slate-600">
+                  <span className="text-sm text-ink-muted">
                     {text.streakDays}
                   </span>
                 </dd>
               </div>
               <div>
-                <dt className="text-sm text-slate-500">{text.playerLevel}</dt>
+                <dt className="text-sm text-ink-muted">{text.playerLevel}</dt>
                 <dd
                   data-testid="today-level"
                   className="text-3xl font-semibold tabular-nums"
@@ -227,7 +227,7 @@ export default function TodayPage() {
                 </dd>
               </div>
               <div className="col-span-2">
-                <dt className="text-sm text-slate-500">{text.totalXp}</dt>
+                <dt className="text-sm text-ink-muted">{text.totalXp}</dt>
                 <dd
                   data-testid="today-total-xp"
                   className="text-3xl font-semibold tabular-nums"
@@ -249,7 +249,7 @@ export default function TodayPage() {
               >
                 {shown.due}
               </span>{' '}
-              <span className="text-slate-600">{text.dueCount}</span>
+              <span className="text-ink-muted">{text.dueCount}</span>
             </p>
             <Link to="/on-tap" className={`mt-3 ${LINK_CLASS}`}>
               {text.dueLink}
@@ -278,7 +278,7 @@ export default function TodayPage() {
                   <Pinyin text={shown.sentence.pinyin} />
                 </p>
               ) : null}
-              <p className="mt-1 text-slate-700">{shown.sentence.vi}</p>
+              <p className="mt-1 text-ink-muted">{shown.sentence.vi}</p>
               <button
                 type="button"
                 disabled={hasVoice !== true}
@@ -288,7 +288,7 @@ export default function TodayPage() {
                     void speaker.speak(shown.sentence.zh);
                   }
                 }}
-                className="mt-3 min-h-11 rounded-lg border-2 border-slate-900 px-4 py-2 font-medium disabled:cursor-not-allowed disabled:opacity-50"
+                className="mt-3 min-h-11 rounded-lg border-2 border-primary px-4 py-2 font-medium disabled:cursor-not-allowed disabled:opacity-50"
               >
                 {text.listen}
               </button>

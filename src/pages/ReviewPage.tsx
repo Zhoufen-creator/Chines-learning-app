@@ -69,12 +69,12 @@ function BadgeList({
   if (badges.length === 0) return null;
   return (
     <div className="mt-4">
-      <h3 className="text-sm font-medium text-slate-700">{heading}</h3>
+      <h3 className="text-sm font-medium text-ink-muted">{heading}</h3>
       <ul className="mt-2 flex flex-wrap gap-2">
         {badges.map((id) => (
           <li
             key={id}
-            className="rounded-full bg-amber-100 px-3 py-1 text-sm font-medium text-amber-900"
+            className="rounded-full bg-warning-soft px-3 py-1 text-sm font-medium text-warning-ink"
           >
             {vi.badges[id]}
           </li>
@@ -85,9 +85,9 @@ function BadgeList({
 }
 
 const CARD_CLASS =
-  'min-w-0 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm sm:p-6';
+  'min-w-0 rounded-2xl border border-line bg-surface p-4 shadow-sm sm:p-6';
 const PRIMARY_BUTTON =
-  'min-h-11 rounded-lg bg-slate-900 px-4 py-2 font-medium text-white disabled:cursor-not-allowed disabled:opacity-50';
+  'min-h-11 rounded-lg bg-primary px-4 py-2 font-medium text-on-primary disabled:cursor-not-allowed disabled:opacity-50';
 
 export interface ReviewPageProps {
   /** Milliseconds clock of the 60-second challenge; defaults to `Date.now` (tests inject one). */
@@ -141,13 +141,13 @@ export default function ReviewPage({ speedClock }: ReviewPageProps) {
   let body: React.JSX.Element;
   if (data.kind === 'error') {
     body = (
-      <p role="alert" className="mt-4 text-slate-600">
+      <p role="alert" className="mt-4 text-ink-muted">
         {text.loadError}
       </p>
     );
   } else if (data.kind === 'loading' || hasVoice === null) {
     body = (
-      <p role="status" className="mt-4 text-slate-600">
+      <p role="status" className="mt-4 text-ink-muted">
         {text.loading}
       </p>
     );
@@ -260,22 +260,22 @@ export default function ReviewPage({ speedClock }: ReviewPageProps) {
       return (
         <section
           aria-label={t.title}
-          className="mx-auto mt-4 max-w-md rounded-2xl border border-slate-200 bg-white p-6 text-center shadow-sm"
+          className="mx-auto mt-4 max-w-md rounded-2xl border border-line bg-surface p-6 text-center shadow-sm"
         >
           <h2 className="text-xl font-semibold">{t.title}</h2>
           <dl className="mt-4 grid grid-cols-3 gap-3">
             <div>
-              <dt className="text-sm text-slate-500">{t.studied}</dt>
+              <dt className="text-sm text-ink-muted">{t.studied}</dt>
               <dd className="text-3xl font-semibold">{result.studied}</dd>
             </div>
             <div>
-              <dt className="text-sm text-slate-500">{t.correct}</dt>
+              <dt className="text-sm text-ink-muted">{t.correct}</dt>
               <dd className="text-3xl font-semibold">
                 {`${result.correct}/${result.studied}`}
               </dd>
             </div>
             <div>
-              <dt className="text-sm text-slate-500">{t.xp}</dt>
+              <dt className="text-sm text-ink-muted">{t.xp}</dt>
               <dd className="text-3xl font-semibold">{`+${result.xp}`}</dd>
             </div>
           </dl>
@@ -317,10 +317,10 @@ export default function ReviewPage({ speedClock }: ReviewPageProps) {
           {plan.due.length === 0 ? (
             <div className="mt-3 flex flex-col items-start gap-3">
               <p>{text.due.empty}</p>
-              <p className="text-slate-600">{text.due.emptyHint}</p>
+              <p className="text-ink-muted">{text.due.emptyHint}</p>
               <Link
                 to={JOURNEY_PATH}
-                className="inline-flex min-h-11 items-center rounded-lg bg-slate-900 px-4 py-2 font-medium text-white"
+                className="inline-flex min-h-11 items-center rounded-lg bg-primary px-4 py-2 font-medium text-on-primary"
               >
                 {text.due.toJourney}
               </Link>
@@ -333,7 +333,7 @@ export default function ReviewPage({ speedClock }: ReviewPageProps) {
                   {plan.due.length}
                 </span>
               </p>
-              <p className="text-sm text-slate-600">{text.due.note}</p>
+              <p className="text-sm text-ink-muted">{text.due.note}</p>
               <button type="button" onClick={start} className={PRIMARY_BUTTON}>
                 {text.due.start}
               </button>
@@ -360,7 +360,7 @@ export default function ReviewPage({ speedClock }: ReviewPageProps) {
           ) : (
             <section className={CARD_CLASS}>
               <h2 className="text-xl font-semibold">{vi.games.speed.title}</h2>
-              <p className="mt-3 text-slate-600">{speedText.needWords}</p>
+              <p className="mt-3 text-ink-muted">{speedText.needWords}</p>
               <button
                 type="button"
                 disabled
@@ -375,7 +375,7 @@ export default function ReviewPage({ speedClock }: ReviewPageProps) {
               <h2 className="text-xl font-semibold">{speedText.resultTitle}</h2>
               <dl className="mt-3 grid grid-cols-3 gap-3 text-center">
                 <div>
-                  <dt className="text-sm text-slate-500">
+                  <dt className="text-sm text-ink-muted">
                     {vi.games.speed.scoreLabel}
                   </dt>
                   <dd className="text-3xl font-semibold">
@@ -383,25 +383,25 @@ export default function ReviewPage({ speedClock }: ReviewPageProps) {
                   </dd>
                 </div>
                 <div>
-                  <dt className="text-sm text-slate-500">{speedText.best}</dt>
+                  <dt className="text-sm text-ink-muted">{speedText.best}</dt>
                   <dd className="text-3xl font-semibold">
                     {speedSummary.best}
                   </dd>
                 </div>
                 <div>
-                  <dt className="text-sm text-slate-500">{speedText.xp}</dt>
+                  <dt className="text-sm text-ink-muted">{speedText.xp}</dt>
                   <dd className="text-3xl font-semibold">
                     {`+${speedSummary.xp}`}
                   </dd>
                 </div>
               </dl>
               {speedSummary.newRecord ? (
-                <p role="status" className="mt-3 font-medium text-green-700">
+                <p role="status" className="mt-3 font-medium text-success-ink">
                   {speedText.newRecord}
                 </p>
               ) : null}
               {speedSummary.saveFailed ? (
-                <p role="alert" className="mt-2 text-red-700">
+                <p role="alert" className="mt-2 text-danger-ink">
                   {speedText.saveError}
                 </p>
               ) : null}

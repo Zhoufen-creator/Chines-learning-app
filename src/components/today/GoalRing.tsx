@@ -36,7 +36,7 @@ export default function GoalRing({ xp, goal }: GoalRingProps) {
         cy={SIZE / 2}
         r={RADIUS}
         fill="none"
-        stroke="#e2e8f0"
+        className="stroke-ring-track"
         strokeWidth={STROKE}
       />
       <circle
@@ -44,7 +44,7 @@ export default function GoalRing({ xp, goal }: GoalRingProps) {
         cy={SIZE / 2}
         r={RADIUS}
         fill="none"
-        stroke={reached ? '#15803d' : '#0f172a'}
+        className={reached ? 'stroke-ring-done' : 'stroke-ring-fill'}
         strokeWidth={STROKE}
         strokeLinecap="round"
         strokeDasharray={`${CIRCUMFERENCE * fraction} ${CIRCUMFERENCE}`}

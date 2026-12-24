@@ -128,7 +128,7 @@ async function loadProgress(
 }
 
 const CARD_CLASS =
-  'min-w-0 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm sm:p-6';
+  'min-w-0 rounded-2xl border border-line bg-surface p-4 shadow-sm sm:p-6';
 
 export default function ProgressPage() {
   const content = useContent();
@@ -160,7 +160,7 @@ export default function ProgressPage() {
     <section>
       <h1 className="text-2xl font-bold">{text.title}</h1>
       {data === null ? (
-        <p aria-live="polite" className="mt-4 text-slate-600">
+        <p aria-live="polite" className="mt-4 text-ink-muted">
           {text.loading}
         </p>
       ) : (
@@ -174,7 +174,7 @@ export default function ProgressPage() {
             </h2>
             <dl className="grid grid-cols-2 gap-3">
               <div>
-                <dt className="text-sm text-slate-500">{text.totalXp}</dt>
+                <dt className="text-sm text-ink-muted">{text.totalXp}</dt>
                 <dd
                   data-testid="progress-total-xp"
                   className="text-3xl font-semibold tabular-nums"
@@ -183,7 +183,7 @@ export default function ProgressPage() {
                 </dd>
               </div>
               <div>
-                <dt className="text-sm text-slate-500">{text.playerLevel}</dt>
+                <dt className="text-sm text-ink-muted">{text.playerLevel}</dt>
                 <dd
                   data-testid="progress-level"
                   className="text-3xl font-semibold tabular-nums"
@@ -224,13 +224,13 @@ export default function ProgressPage() {
                     {text.masteredLevel} {item.level}
                   </span>
                   {item.total === null ? (
-                    <span className="text-slate-600">{text.notAvailable}</span>
+                    <span className="text-ink-muted">{text.notAvailable}</span>
                   ) : (
                     <span>
                       <span className="text-2xl font-semibold tabular-nums">
                         {item.mastered}
                       </span>{' '}
-                      <span className="text-slate-600">
+                      <span className="text-ink-muted">
                         {text.masteredOf} {item.total} {text.masteredWords}
                       </span>
                     </span>

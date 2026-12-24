@@ -40,7 +40,7 @@ interface FromListState {
 }
 
 const CHIP_CLASS =
-  'min-h-11 rounded-full border-2 border-slate-900 px-4 py-2 font-medium focus-visible:outline-2 focus-visible:outline-offset-2 aria-pressed:bg-slate-900 aria-pressed:text-white';
+  'min-h-11 rounded-full border-2 border-primary px-4 py-2 font-medium focus-visible:outline-2 focus-visible:outline-offset-2 aria-pressed:bg-primary aria-pressed:text-on-primary';
 
 /** Whether the query carries combining marks, such as a tone mark added by a Telex keyboard. */
 function hasMarks(query: string): boolean {
@@ -209,7 +209,7 @@ export default function DictionaryPage() {
   function renderDetail() {
     if (selectedId === null) {
       return (
-        <p className="hidden text-slate-600 lg:block">{t.detailPlaceholder}</p>
+        <p className="hidden text-ink-muted lg:block">{t.detailPlaceholder}</p>
       );
     }
     if (
@@ -220,7 +220,7 @@ export default function DictionaryPage() {
       return (
         <div>
           <DetailBackButton onBack={closeWord} />
-          <p aria-live="polite" className="text-slate-600">
+          <p aria-live="polite" className="text-ink-muted">
             {t.detailLoading}
           </p>
         </div>
@@ -230,7 +230,7 @@ export default function DictionaryPage() {
       return (
         <div>
           <DetailBackButton onBack={closeWord} />
-          <p role="alert" className="text-red-700">
+          <p role="alert" className="text-danger-ink">
             {detail.status === 'error' ? t.detailError : t.detailNotFound}
           </p>
         </div>
@@ -249,11 +249,11 @@ export default function DictionaryPage() {
     <section>
       <h1 className="text-2xl font-bold">{t.title}</h1>
       {state.status === 'loading' ? (
-        <p aria-live="polite" className="mt-4 text-slate-600">
+        <p aria-live="polite" className="mt-4 text-ink-muted">
           {t.loading}
         </p>
       ) : state.status === 'error' ? (
-        <p role="alert" className="mt-4 text-red-700">
+        <p role="alert" className="mt-4 text-danger-ink">
           {t.loadError}
         </p>
       ) : (
@@ -269,7 +269,7 @@ export default function DictionaryPage() {
               placeholder={t.searchPlaceholder}
               autoComplete="off"
               onChange={(event) => setQuery(event.target.value)}
-              className="mt-1 min-h-11 w-full rounded-lg border-2 border-slate-400 px-3 py-2"
+              className="mt-1 min-h-11 w-full rounded-lg border-2 border-line-strong bg-surface text-ink px-3 py-2"
             />
 
             <div
@@ -316,7 +316,7 @@ export default function DictionaryPage() {
             <p
               aria-live="polite"
               data-testid="dictionary-count"
-              className="mt-3 text-sm text-slate-600"
+              className="mt-3 text-sm text-ink-muted"
             >
               {results.length === 0
                 ? t.noResults
@@ -340,23 +340,23 @@ export default function DictionaryPage() {
                     data-word-id={entry.id}
                     aria-current={entry.id === selectedId ? 'true' : undefined}
                     onClick={() => openWord(entry.id)}
-                    className="flex min-h-11 w-full flex-col items-start rounded-lg border border-slate-300 bg-white px-3 py-2 text-left focus-visible:outline-2 focus-visible:outline-offset-2 aria-[current=true]:border-slate-900 aria-[current=true]:bg-slate-100"
+                    className="flex min-h-11 w-full flex-col items-start rounded-lg border border-line-strong bg-surface px-3 py-2 text-left focus-visible:outline-2 focus-visible:outline-offset-2 aria-[current=true]:border-primary aria-[current=true]:bg-surface-muted"
                   >
                     <span className="flex w-full items-baseline gap-3">
                       <span lang="zh-Hans" className="text-2xl font-semibold">
                         {entry.hanzi}
                       </span>
                       <Pinyin text={entry.pinyin} />
-                      <span className="ml-auto text-sm text-slate-500">
+                      <span className="ml-auto text-sm text-ink-muted">
                         {t.resultLevel.replace('{level}', String(entry.level))}
                       </span>
                     </span>
                     {entry.hanViet ? (
-                      <span className="text-sm text-slate-700">
+                      <span className="text-sm text-ink-muted">
                         {entry.hanViet}
                       </span>
                     ) : null}
-                    <span className="text-sm text-slate-600">
+                    <span className="text-sm text-ink-muted">
                       {entry.meaningVi.slice(0, 2).join('; ')}
                     </span>
                   </button>
@@ -369,7 +369,7 @@ export default function DictionaryPage() {
                 onClick={() =>
                   setShown({ key: filterKey, count: count + PAGE_SIZE })
                 }
-                className="mt-3 min-h-11 rounded-lg border-2 border-slate-900 px-4 py-2 font-medium focus-visible:outline-2 focus-visible:outline-offset-2"
+                className="mt-3 min-h-11 rounded-lg border-2 border-primary px-4 py-2 font-medium focus-visible:outline-2 focus-visible:outline-offset-2"
               >
                 {t.showMore}
               </button>

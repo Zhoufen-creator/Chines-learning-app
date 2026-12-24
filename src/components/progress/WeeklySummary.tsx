@@ -14,10 +14,10 @@ export default function WeeklySummary({
     .replace('{end}', formatShortDate(summary.weekEnd));
   return (
     <div>
-      <p className="text-sm text-slate-600">{range}</p>
+      <p className="text-sm text-ink-muted">{range}</p>
       <dl className="mt-3 grid grid-cols-3 gap-3">
         <div>
-          <dt className="text-sm text-slate-500">{text.weeklyNewWords}</dt>
+          <dt className="text-sm text-ink-muted">{text.weeklyNewWords}</dt>
           <dd
             data-testid="weekly-new-words"
             className="text-3xl font-semibold tabular-nums"
@@ -26,7 +26,7 @@ export default function WeeklySummary({
           </dd>
         </div>
         <div>
-          <dt className="text-sm text-slate-500">{text.weeklyXp}</dt>
+          <dt className="text-sm text-ink-muted">{text.weeklyXp}</dt>
           <dd
             data-testid="weekly-xp"
             className="text-3xl font-semibold tabular-nums"
@@ -35,7 +35,7 @@ export default function WeeklySummary({
           </dd>
         </div>
         <div>
-          <dt className="text-sm text-slate-500">{text.weeklyStudyDays}</dt>
+          <dt className="text-sm text-ink-muted">{text.weeklyStudyDays}</dt>
           <dd
             data-testid="weekly-study-days"
             className="text-3xl font-semibold tabular-nums"

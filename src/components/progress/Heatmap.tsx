@@ -16,14 +16,14 @@ function intensityOf(xp: number): 0 | 1 | 2 | 3 | 4 {
 }
 
 const INTENSITY_CLASS = [
-  'border-slate-300 bg-white',
-  'border-emerald-300 bg-emerald-100 text-emerald-900',
-  'border-emerald-400 bg-emerald-300 text-emerald-950',
-  'border-emerald-600 bg-emerald-500 text-white',
-  'border-emerald-900 bg-emerald-800 text-white',
+  'border-line-strong bg-surface',
+  'border-line-strong bg-heat-1 text-heat-1-ink',
+  'border-line-strong bg-heat-2 text-heat-2-ink',
+  'border-line-strong bg-heat-3 text-heat-3-ink',
+  'border-line-strong bg-heat-4 text-heat-4-ink',
 ] as const;
 
-const FUTURE_CLASS = 'border-dashed border-slate-200 bg-slate-50';
+const FUTURE_CLASS = 'border-dashed border-line bg-surface-muted';
 
 interface HeatmapProps {
   /** Consecutive days starting on a Monday; length is a multiple of 7. */
@@ -39,7 +39,7 @@ export default function Heatmap({ days, today }: HeatmapProps) {
       <div className="flex gap-1">
         <div
           aria-hidden="true"
-          className="grid w-6 shrink-0 grid-rows-7 gap-0.5 text-[10px] leading-none text-slate-600"
+          className="grid w-6 shrink-0 grid-rows-7 gap-0.5 text-[10px] leading-none text-ink-muted"
         >
           {text.weekdaysShort.map((label) => (
             <span key={label} className="flex items-center">
@@ -87,7 +87,7 @@ export default function Heatmap({ days, today }: HeatmapProps) {
       </div>
       <ul
         aria-label={text.heatmapLegendTitle}
-        className="mt-3 flex flex-col gap-1 text-sm text-slate-700"
+        className="mt-3 flex flex-col gap-1 text-sm text-ink-muted"
       >
         <li className="flex items-center gap-2">
           <span

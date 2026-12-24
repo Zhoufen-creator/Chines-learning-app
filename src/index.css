@@ -26,6 +26,19 @@
   --color-danger-soft: var(--danger-soft);
   --color-warning-ink: var(--warning-ink);
   --color-warning-soft: var(--warning-soft);
+  /* Heatmap intensity steps: fill and the mark drawn on it. */
+  --color-heat-1: var(--heat-1);
+  --color-heat-1-ink: var(--heat-1-ink);
+  --color-heat-2: var(--heat-2);
+  --color-heat-2-ink: var(--heat-2-ink);
+  --color-heat-3: var(--heat-3);
+  --color-heat-3-ink: var(--heat-3-ink);
+  --color-heat-4: var(--heat-4);
+  --color-heat-4-ink: var(--heat-4-ink);
+  /* Daily goal ring: empty track, progress arc, arc once the goal is reached. */
+  --color-ring-track: var(--ring-track);
+  --color-ring-fill: var(--ring-fill);
+  --color-ring-done: var(--ring-done);
 }
 
 /* Light theme: slate, red, emerald and amber. */
@@ -47,6 +60,18 @@
   --danger-soft: #fef2f2;
   --warning-ink: #78350f;
   --warning-soft: #fffbeb;
+
+  --heat-1: #a7f3d0;
+  --heat-1-ink: #064e3b;
+  --heat-2: #34d399;
+  --heat-2-ink: #022c22;
+  --heat-3: #047857;
+  --heat-3-ink: #ffffff;
+  --heat-4: #064e3b;
+  --heat-4-ink: #ffffff;
+  --ring-track: #cbd5e1;
+  --ring-fill: #0f172a;
+  --ring-done: #15803d;
 
   /* Tone colours (PROJECT_SPEC 5.5): tones 1-4 plus grey for the neutral tone. */
   --tone-0: #6b7280;
@@ -77,6 +102,18 @@
   --danger-soft: #450a0a;
   --warning-ink: #fcd34d;
   --warning-soft: #451a03;
+
+  --heat-1: #065f46;
+  --heat-1-ink: #d1fae5;
+  --heat-2: #10b981;
+  --heat-2-ink: #022c22;
+  --heat-3: #6ee7b7;
+  --heat-3-ink: #022c22;
+  --heat-4: #d1fae5;
+  --heat-4-ink: #022c22;
+  --ring-track: #475569;
+  --ring-fill: #f1f5f9;
+  --ring-done: #4ade80;
 
   --tone-0: #9ca3af;
   --tone-1: #f87171;

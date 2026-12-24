@@ -24,12 +24,10 @@ const TOKENS = [
   'warning-soft',
 ] as const;
 
-type Token = (typeof TOKENS)[number];
-
 const TONES = ['tone-0', 'tone-1', 'tone-2', 'tone-3', 'tone-4'] as const;
 
 /** Text token on background token, for every pairing the app renders. */
-const TEXT_PAIRS: readonly (readonly [Token, Token])[] = [
+const TEXT_PAIRS: readonly (readonly [string, string])[] = [
   // Body text and secondary text on the page, cards and hover rows.
   ['ink', 'page'],
   ['ink', 'surface'],
@@ -53,6 +51,37 @@ const TEXT_PAIRS: readonly (readonly [Token, Token])[] = [
   ['warning-ink', 'warning-soft'],
   ['ink', 'warning-soft'],
   ['ink-muted', 'warning-soft'],
+  // Unlocked badge cards.
+  ['ink', 'success-soft'],
+  ['ink-muted', 'success-soft'],
+  // Heatmap: the studied mark on every intensity step.
+  ['heat-1-ink', 'heat-1'],
+  ['heat-2-ink', 'heat-2'],
+  ['heat-3-ink', 'heat-3'],
+  ['heat-4-ink', 'heat-4'],
+];
+
+/** Heatmap fills and ring colours added with the colour tokens. */
+const EXTRA_COLOURS = [
+  'heat-1',
+  'heat-1-ink',
+  'heat-2',
+  'heat-2-ink',
+  'heat-3',
+  'heat-3-ink',
+  'heat-4',
+  'heat-4-ink',
+  'ring-track',
+  'ring-fill',
+  'ring-done',
+] as const;
+
+/** Graphic pairs that need at least 3:1 (WCAG 1.4.11): the goal ring arc on its track and card. */
+const GRAPHIC_PAIRS: readonly (readonly [string, string])[] = [
+  ['ring-fill', 'surface'],
+  ['ring-done', 'surface'],
+  ['ring-fill', 'ring-track'],
+  ['ring-done', 'ring-track'],
 ];
 
 /** Custom properties of the first rule whose selector is exactly `selector`. */
@@ -105,16 +134,29 @@ function get(vars: Map<string, string>, name: string): string {
 
 describe('colour tokens', () => {
   it('exposes every token to Tailwind as a colour', () => {
-    for (const token of TOKENS) {
+    for (const token of [...TOKENS, ...EXTRA_COLOURS]) {
       expect(css).toContain(`--color-${token}: var(--${token});`);
     }
   });
 
   describe.each(THEMES)('$name theme', ({ vars }) => {
     it('defines all 17 tokens and the tone colours as hex colours', () => {
-      for (const name of [...TOKENS, ...TONES]) {
+      for (const name of [...TOKENS, ...TONES, ...EXTRA_COLOURS]) {
         expect(get(vars, name)).toMatch(/^#[0-9a-f]{6}$/i);
       }
+    });
+
+    it.each(GRAPHIC_PAIRS)(
+      '%s on %s has a contrast of at least 3:1',
+      (a, b) => {
+        expect(contrast(get(vars, a), get(vars, b))).toBeGreaterThanOrEqual(3);
+      },
+    );
+
+    it('tells the ring track apart from the card', () => {
+      expect(
+        contrast(get(vars, 'ring-track'), get(vars, 'surface')),
+      ).toBeGreaterThanOrEqual(1.4);
     });
 
     it.each(TEXT_PAIRS)(
