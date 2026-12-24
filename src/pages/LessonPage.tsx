@@ -43,8 +43,8 @@ function PartTabs({
             aria-current={part === current ? 'page' : undefined}
             className={`block rounded-lg border-2 px-3 py-2 focus-visible:outline-2 focus-visible:outline-offset-2 ${
               part === current
-                ? 'border-slate-900 font-semibold'
-                : 'border-slate-300'
+                ? 'border-primary font-semibold'
+                : 'border-line-strong'
             }`}
           >
             {`${index + 1}. ${text.parts[part]}`}
@@ -91,7 +91,7 @@ function LessonBody({ lessonId, part }: { lessonId: string; part: PartSlug }) {
     return (
       <>
         <h1 className="text-2xl font-bold">{text.title}</h1>
-        <p role="status" className="mt-4 text-slate-600">
+        <p role="status" className="mt-4 text-ink-muted">
           {text.loading}
         </p>
       </>
@@ -101,7 +101,7 @@ function LessonBody({ lessonId, part }: { lessonId: string; part: PartSlug }) {
     return (
       <>
         <h1 className="text-2xl font-bold">{text.title}</h1>
-        <p role="alert" className="mt-4 text-slate-600">
+        <p role="alert" className="mt-4 text-ink-muted">
           {text.loadError}
         </p>
       </>

@@ -205,11 +205,11 @@ export default function StageRunner({
 
   return (
     <div>
-      <p role="status" className="mb-3 text-sm text-slate-600">
+      <p role="status" className="mb-3 text-sm text-ink-muted">
         {`${label}: ${stage.queue.length}`}
       </p>
       {stage.saveFailed ? (
-        <p role="alert" className="mb-3 text-red-700">
+        <p role="alert" className="mb-3 text-danger-ink">
           {text.saveError}
         </p>
       ) : null}

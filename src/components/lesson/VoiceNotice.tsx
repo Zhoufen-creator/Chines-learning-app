@@ -7,7 +7,7 @@ export default function VoiceNotice() {
     <aside
       role="note"
       aria-label={text.title}
-      className="mb-4 rounded-xl border border-amber-300 bg-amber-50 p-4 text-amber-900"
+      className="mb-4 rounded-xl border border-warning-ink bg-warning-soft p-4 text-warning-ink"
     >
       <p className="font-semibold">{text.title}</p>
       <p className="mt-1 text-sm">{text.body}</p>

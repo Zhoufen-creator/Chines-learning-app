@@ -156,14 +156,14 @@ export default function ListeningPart({ lesson }: { lesson: Lesson }) {
 
   if (state.kind === 'loading' || hasVoice === null) {
     return (
-      <p role="status" className="mt-4 text-slate-600">
+      <p role="status" className="mt-4 text-ink-muted">
         {text.loading}
       </p>
     );
   }
   if (state.kind === 'error') {
     return (
-      <p role="alert" className="mt-4 text-slate-600">
+      <p role="alert" className="mt-4 text-ink-muted">
         {text.loadError}
       </p>
     );
@@ -195,7 +195,7 @@ export default function ListeningPart({ lesson }: { lesson: Lesson }) {
     const hasNext = active !== null;
     return (
       <div className="mt-4">
-        <p className="mb-3 text-sm text-slate-600">
+        <p className="mb-3 text-sm text-ink-muted">
           {`${text.stage} ${summary.stageIndex + 1}/${stages.length}`}
         </p>
         <StageSummary
@@ -217,7 +217,7 @@ export default function ListeningPart({ lesson }: { lesson: Lesson }) {
   }
 
   if (stages.length === 0) {
-    return <p className="mt-4 text-slate-600">{text.noWords}</p>;
+    return <p className="mt-4 text-ink-muted">{text.noWords}</p>;
   }
 
   if (active === null) {
@@ -225,13 +225,13 @@ export default function ListeningPart({ lesson }: { lesson: Lesson }) {
       <div className="mt-4 flex flex-col items-start gap-3">
         <p>{listening.allDone}</p>
         {healFailed ? (
-          <p role="alert" className="text-red-700">
+          <p role="alert" className="text-danger-ink">
             {listening.completeError}
           </p>
         ) : null}
         <Link
           to={nextPartHref}
-          className="rounded-lg bg-slate-900 px-4 py-2 font-medium text-white"
+          className="rounded-lg bg-primary px-4 py-2 font-medium text-on-primary"
         >
           {listening.nextPart}
         </Link>
@@ -243,7 +243,7 @@ export default function ListeningPart({ lesson }: { lesson: Lesson }) {
   return (
     <div className="mt-4">
       {hasVoice ? null : <VoiceNotice />}
-      <p className="mb-3 text-sm text-slate-600">
+      <p className="mb-3 text-sm text-ink-muted">
         {`${text.stage} ${stageIndex + 1}/${stages.length}`}
       </p>
       <StageRunner

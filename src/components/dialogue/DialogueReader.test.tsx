@@ -175,6 +175,24 @@ describe('DialogueReader', () => {
     ).toBe('true');
   });
 
+  it('shows the pressed state of the toggles by more than colour', async () => {
+    useSettingsStore.setState({ showPinyin: false });
+    const user = userEvent.setup();
+    renderReader();
+    const pinyin = screen.getByRole('button', { name: t.pinyin });
+    const meaning = screen.getByRole('button', { name: t.meaning });
+    expect(pinyin.getAttribute('aria-pressed')).toBe('false');
+    expect(meaning.getAttribute('aria-pressed')).toBe('true');
+    expect(meaning.classList.contains('font-semibold')).toBe(true);
+    expect(pinyin.classList.contains('font-semibold')).toBe(false);
+    expect(meaning.classList.contains('underline')).toBe(true);
+    expect(pinyin.classList.contains('underline')).toBe(false);
+    await user.click(pinyin);
+    expect(pinyin.getAttribute('aria-pressed')).toBe('true');
+    expect(pinyin.classList.contains('font-semibold')).toBe(true);
+    expect(pinyin.classList.contains('underline')).toBe(true);
+  });
+
   it('renders only vocabulary words as buttons', () => {
     renderReader();
     const line = screen.getAllByRole('listitem')[1];

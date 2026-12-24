@@ -126,14 +126,14 @@ export default function QuizPart({ lesson }: { lesson: Lesson }) {
 
   if (state.kind === 'loading' || hasVoice === null) {
     return (
-      <p role="status" className="mt-4 text-slate-600">
+      <p role="status" className="mt-4 text-ink-muted">
         {text.loading}
       </p>
     );
   }
   if (state.kind === 'error') {
     return (
-      <p role="alert" className="mt-4 text-slate-600">
+      <p role="alert" className="mt-4 text-ink-muted">
         {text.loadError}
       </p>
     );
@@ -202,55 +202,53 @@ export default function QuizPart({ lesson }: { lesson: Lesson }) {
   }
 
   if (empty) {
-    return <p className="mt-4 text-slate-600">{quiz.noQuestions}</p>;
+    return <p className="mt-4 text-ink-muted">{quiz.noQuestions}</p>;
   }
 
   if (result !== null) {
     return (
       <section
         aria-label={quiz.resultTitle}
-        className="mt-4 max-w-3xl rounded-2xl border border-slate-200 bg-white p-4 shadow-sm sm:p-6"
+        className="mt-4 max-w-3xl rounded-2xl border border-line bg-surface p-4 shadow-sm sm:p-6"
       >
         <h2 className="text-xl font-semibold">{quiz.resultTitle}</h2>
         <dl className="mt-4 grid grid-cols-3 gap-3 text-center">
           <div>
-            <dt className="text-sm text-slate-500">{quiz.score}</dt>
+            <dt className="text-sm text-ink-muted">{quiz.score}</dt>
             <dd className="text-3xl font-semibold">{`${result.score.percent}%`}</dd>
           </div>
           <div>
-            <dt className="text-sm text-slate-500">{quiz.correctCount}</dt>
+            <dt className="text-sm text-ink-muted">{quiz.correctCount}</dt>
             <dd className="text-3xl font-semibold">
               {`${result.score.correct}/${result.score.total}`}
             </dd>
           </div>
           <div>
-            <dt className="text-sm text-slate-500">{quiz.xp}</dt>
+            <dt className="text-sm text-ink-muted">{quiz.xp}</dt>
             <dd className="text-3xl font-semibold">{`+${result.xp}`}</dd>
           </div>
         </dl>
         <p
           role="status"
           className={`mt-4 font-medium ${
-            result.score.pass ? 'text-green-700' : 'text-slate-900'
+            result.score.pass ? 'text-success-ink' : 'text-ink'
           }`}
         >
           {result.score.pass ? quiz.pass : quiz.fail}
         </p>
         {result.saveFailed ? (
-          <p role="alert" className="mt-2 text-red-700">
+          <p role="alert" className="mt-2 text-danger-ink">
             {quiz.saveError}
           </p>
         ) : null}
         {result.newBadges.length > 0 ? (
           <div className="mt-4">
-            <h3 className="text-sm font-medium text-slate-700">
-              {quiz.newBadges}
-            </h3>
+            <h3 className="text-sm font-medium text-ink">{quiz.newBadges}</h3>
             <ul className="mt-2 flex flex-wrap gap-2">
               {result.newBadges.map((id) => (
                 <li
                   key={id}
-                  className="rounded-full bg-amber-100 px-3 py-1 text-sm font-medium text-amber-900"
+                  className="rounded-full bg-warning-soft px-3 py-1 text-sm font-medium text-warning-ink"
                 >
                   {vi.badges[id]}
                 </li>
@@ -258,13 +256,13 @@ export default function QuizPart({ lesson }: { lesson: Lesson }) {
             </ul>
           </div>
         ) : null}
-        <h3 className="mt-6 text-sm font-medium text-slate-700">
+        <h3 className="mt-6 text-sm font-medium text-ink">
           {quiz.missedHeading}
         </h3>
         {result.missed.length === 0 ? (
-          <p className="mt-2 text-slate-600">{quiz.noMissed}</p>
+          <p className="mt-2 text-ink-muted">{quiz.noMissed}</p>
         ) : (
-          <ul className="mt-2 divide-y divide-slate-200">
+          <ul className="mt-2 divide-y divide-line">
             {result.missed.map((word) => (
               <li
                 key={word.id}
@@ -274,7 +272,7 @@ export default function QuizPart({ lesson }: { lesson: Lesson }) {
                   {word.hanzi}
                 </span>
                 <Pinyin text={word.pinyin} />
-                <span className="min-w-0 break-words text-slate-700">
+                <span className="min-w-0 break-words text-ink">
                   {word.meaningVi.join('; ')}
                 </span>
               </li>
@@ -289,15 +287,15 @@ export default function QuizPart({ lesson }: { lesson: Lesson }) {
             }}
             className={`min-h-11 rounded-lg px-4 py-2 font-medium ${
               result.score.pass
-                ? 'border border-slate-300'
-                : 'bg-slate-900 text-white'
+                ? 'border border-line-strong'
+                : 'bg-primary text-on-primary'
             }`}
           >
             {quiz.retry}
           </button>
           <Link
             to={`/hanh-trinh/${lesson.level}`}
-            className="inline-flex min-h-11 items-center rounded-lg border border-slate-300 px-4 py-2"
+            className="inline-flex min-h-11 items-center rounded-lg border border-line-strong px-4 py-2"
           >
             {quiz.backToJourney}
           </Link>
@@ -330,7 +328,7 @@ export default function QuizPart({ lesson }: { lesson: Lesson }) {
   }
 
   if (ready.words.length === 0) {
-    return <p className="mt-4 text-slate-600">{text.noWords}</p>;
+    return <p className="mt-4 text-ink-muted">{text.noWords}</p>;
   }
 
   return (
@@ -346,7 +344,7 @@ export default function QuizPart({ lesson }: { lesson: Lesson }) {
         onClick={() => {
           void start();
         }}
-        className="min-h-11 rounded-lg bg-slate-900 px-4 py-2 font-medium text-white"
+        className="min-h-11 rounded-lg bg-primary px-4 py-2 font-medium text-on-primary"
       >
         {quiz.start}
       </button>

@@ -145,14 +145,14 @@ export default function DialoguePart({ lesson }: { lesson: Lesson }) {
 
   if (state.kind === 'loading') {
     return (
-      <p role="status" className="mt-4 text-slate-600">
+      <p role="status" className="mt-4 text-ink-muted">
         {text.loading}
       </p>
     );
   }
   if (state.kind === 'error') {
     return (
-      <p role="alert" className="mt-4 text-slate-600">
+      <p role="alert" className="mt-4 text-ink-muted">
         {text.loadError}
       </p>
     );
@@ -194,7 +194,7 @@ export default function DialoguePart({ lesson }: { lesson: Lesson }) {
         <button
           type="button"
           onClick={() => setSummary(null)}
-          className="mt-4 min-h-11 rounded-lg border border-slate-300 px-4 py-2"
+          className="mt-4 min-h-11 rounded-lg border border-line-strong px-4 py-2"
         >
           {part.backToReader}
         </button>
@@ -235,7 +235,7 @@ export default function DialoguePart({ lesson }: { lesson: Lesson }) {
           <p>{part.allDone}</p>
           <Link
             to={nextPartHref}
-            className="rounded-lg bg-slate-900 px-4 py-2 font-medium text-white"
+            className="rounded-lg bg-primary px-4 py-2 font-medium text-on-primary"
           >
             {part.nextPart}
           </Link>
@@ -250,8 +250,8 @@ export default function DialoguePart({ lesson }: { lesson: Lesson }) {
           }}
           className={`mt-6 min-h-11 rounded-lg px-4 py-2 font-medium ${
             ready.partDone
-              ? 'border border-slate-300'
-              : 'bg-slate-900 text-white'
+              ? 'border border-line-strong'
+              : 'bg-primary text-on-primary'
           }`}
         >
           {ready.partDone ? part.practiceAgain : part.practice}

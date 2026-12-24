@@ -14,8 +14,16 @@ export interface DialogueReaderProps {
   words: readonly Word[];
 }
 
-const BUTTON =
-  'rounded-md border border-slate-300 bg-white px-3 py-1.5 text-sm text-slate-800 hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-600';
+const BUTTON_BASE =
+  'rounded-md border border-line-strong px-3 py-1.5 text-sm text-ink hover:bg-surface-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-ink';
+const BUTTON = `${BUTTON_BASE} bg-surface`;
+
+/**
+ * Pressed toggles differ from unpressed ones by more than colour (NFR-3):
+ * a bold, underlined label on a muted fill.
+ */
+const TOGGLE_ON = 'bg-surface-muted font-semibold underline underline-offset-4';
+const TOGGLE_OFF = 'bg-surface font-normal no-underline';
 
 interface OpenWord {
   lineIndex: number;
@@ -86,7 +94,7 @@ export function DialogueReader({
 
   return (
     <section aria-labelledby="dialogue-title">
-      <p className="text-sm text-slate-600">
+      <p className="text-sm text-ink-muted">
         {t.episode} {view.episode}
       </p>
       <h2 id="dialogue-title" className="text-xl font-bold">
@@ -99,7 +107,7 @@ export function DialogueReader({
             type="button"
             aria-pressed={showPinyin}
             onClick={() => setShowPinyin((v) => !v)}
-            className={BUTTON}
+            className={`${BUTTON_BASE} ${showPinyin ? TOGGLE_ON : TOGGLE_OFF}`}
           >
             {t.pinyin}
           </button>
@@ -107,7 +115,7 @@ export function DialogueReader({
             type="button"
             aria-pressed={showMeaning}
             onClick={() => setShowMeaning((v) => !v)}
-            className={BUTTON}
+            className={`${BUTTON_BASE} ${showMeaning ? TOGGLE_ON : TOGGLE_OFF}`}
           >
             {t.meaning}
           </button>
@@ -137,11 +145,11 @@ export function DialogueReader({
               aria-current={isCurrent ? 'true' : undefined}
               className={`relative rounded-xl border p-3 ${
                 isCurrent
-                  ? 'border-red-400 bg-red-50'
-                  : 'border-slate-200 bg-white'
+                  ? 'border-accent-ink bg-accent-soft'
+                  : 'border-line bg-surface'
               }`}
             >
-              <p className="text-sm font-semibold text-slate-700">
+              <p className="text-sm font-semibold text-ink">
                 {line.speakerName}
               </p>
               <p lang="zh-CN" className="mt-1 text-2xl leading-relaxed">
@@ -157,7 +165,7 @@ export function DialogueReader({
                         triggerRef.current = event.currentTarget;
                         setOpen({ lineIndex: line.index, word });
                       }}
-                      className="rounded px-0.5 underline decoration-dotted underline-offset-4 hover:bg-amber-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-600"
+                      className="rounded px-0.5 underline decoration-dotted underline-offset-4 hover:bg-surface-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-ink"
                     >
                       {token.text}
                     </button>
@@ -167,12 +175,12 @@ export function DialogueReader({
                 )}
               </p>
               {showPinyin ? (
-                <p className="text-base text-slate-700">
+                <p className="text-base text-ink">
                   <Pinyin text={line.pinyin} />
                 </p>
               ) : null}
               {showMeaning ? (
-                <p className="text-base text-slate-600">{line.vi}</p>
+                <p className="text-base text-ink-muted">{line.vi}</p>
               ) : null}
               <div className="mt-2 flex gap-2">
                 <button

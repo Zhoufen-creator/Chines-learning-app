@@ -40,33 +40,31 @@ export default function StageSummary({
   return (
     <section
       aria-label={text.title}
-      className="mx-auto max-w-md rounded-2xl border border-slate-200 bg-white p-6 text-center shadow-sm"
+      className="mx-auto max-w-md rounded-2xl border border-line bg-surface p-6 text-center shadow-sm"
     >
       <h2 className="text-xl font-semibold">{text.title}</h2>
       <dl className="mt-4 grid grid-cols-3 gap-3">
         <div>
-          <dt className="text-sm text-slate-500">{text.studied}</dt>
+          <dt className="text-sm text-ink-muted">{text.studied}</dt>
           <dd className="text-3xl font-semibold">{studied}</dd>
         </div>
         <div>
-          <dt className="text-sm text-slate-500">{text.correct}</dt>
+          <dt className="text-sm text-ink-muted">{text.correct}</dt>
           <dd className="text-3xl font-semibold">{`${correct}/${studied}`}</dd>
         </div>
         <div>
-          <dt className="text-sm text-slate-500">{text.xp}</dt>
+          <dt className="text-sm text-ink-muted">{text.xp}</dt>
           <dd className="text-3xl font-semibold">{`+${xp}`}</dd>
         </div>
       </dl>
       {newBadges.length > 0 ? (
         <div className="mt-4">
-          <h3 className="text-sm font-medium text-slate-700">
-            {text.newBadges}
-          </h3>
+          <h3 className="text-sm font-medium text-ink">{text.newBadges}</h3>
           <ul className="mt-2 flex flex-wrap justify-center gap-2">
             {newBadges.map((id) => (
               <li
                 key={id}
-                className="rounded-full bg-amber-100 px-3 py-1 text-sm font-medium text-amber-900"
+                className="rounded-full bg-warning-soft px-3 py-1 text-sm font-medium text-warning-ink"
               >
                 {vi.badges[id]}
               </li>
@@ -75,7 +73,7 @@ export default function StageSummary({
         </div>
       ) : null}
       {completeFailed ? (
-        <p role="alert" className="mt-4 text-red-700">
+        <p role="alert" className="mt-4 text-danger-ink">
           {errorText}
         </p>
       ) : null}
@@ -83,7 +81,7 @@ export default function StageSummary({
         <button
           type="button"
           onClick={onNextStage}
-          className="mt-6 rounded-lg bg-slate-900 px-4 py-2 font-medium text-white"
+          className="mt-6 rounded-lg bg-primary px-4 py-2 font-medium text-on-primary"
         >
           {text.nextStage}
         </button>
@@ -92,7 +90,7 @@ export default function StageSummary({
           <p>{labels?.partDone ?? text.partDone}</p>
           <Link
             to={nextPartHref}
-            className="rounded-lg bg-slate-900 px-4 py-2 font-medium text-white"
+            className="rounded-lg bg-primary px-4 py-2 font-medium text-on-primary"
           >
             {labels?.nextPart ?? text.nextPart}
           </Link>
