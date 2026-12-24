@@ -29,8 +29,8 @@
     "dialogueId": "h3-d19",
     "grammarNotes": [
       "Mẫu 派 + người + 去/来 + động từ để nói cử ai đi làm việc gì: 公司派我们来接待他们 (công ty cử chúng tôi đến tiếp đón họ). 派 còn đi với tên người hoặc đoàn: 派代表团去访问.",
-      "Mẫu 亲自 + động từ nhấn mạnh tự mình làm, không nhờ người khác: 你亲自去和他们握手 (bạn tự mình đến bắt tay họ). 亲自 luôn đứng trước động từ.",
-      "Mẫu 赶紧/赶快 + động từ để giục làm ngay: 我们赶紧过来吧, 我们得赶快进站. Còn 动词 + 到 như 赶到 chỉ đã tới nơi: 我们半个小时就能赶到酒店. Mẫu 在……的场合 nghĩa là trong dịp, hoàn cảnh như thế: 在这样的场合."
+      "Mẫu 亲自 + động từ nhấn mạnh tự mình làm, không nhờ người khác: 你亲自去和他们握手 (bạn đích thân ra bắt tay họ). 亲自 luôn đứng trước động từ.",
+      "Mẫu 赶紧/赶快 + động từ để giục làm ngay: 我们赶紧过去吧, 我们得赶快进站. Còn 动词 + 到 như 赶到 chỉ đã tới nơi: 我们半个小时就能赶到. Mẫu 在……的场合 nghĩa là trong dịp, hoàn cảnh như thế: 在这样的场合."
     ]
   },
   "words": [
@@ -90,7 +90,7 @@
       "hanzi": "访问",
       "pinyin": "fǎng wèn",
       "tones": [3, 4],
-      "hanViet": "phóng vấn",
+      "hanViet": "phỏng vấn",
       "meaningVi": ["thăm, đến thăm", "thăm viếng chính thức"],
       "pos": "V",
       "level": 3,
@@ -113,7 +113,7 @@
       "level": 3,
       "example": {
         "zh": "我得赶火车，不能再等了。",
-        "pinyin": "Wǒ dé gǎn huǒ chē, bù néng zài děng le.",
+        "pinyin": "Wǒ děi gǎn huǒ chē, bù néng zài děng le.",
         "vi": "Tôi phải bắt cho kịp tàu, không thể đợi nữa."
       },
       "reviewed": false
@@ -228,9 +228,9 @@
       "pos": "V",
       "level": 3,
       "example": {
-        "zh": "现在已经接近十二点了。",
-        "pinyin": "Xiàn zài yǐ jīng jiē jìn shí èr diǎn le.",
-        "vi": "Bây giờ đã gần mười hai giờ rồi."
+        "zh": "他的汉语水平已经接近中国人了。",
+        "pinyin": "Tā de Hàn yǔ shuǐ píng yǐ jīng jiē jìn Zhōng guó rén le.",
+        "vi": "Trình độ tiếng Trung của anh ấy đã gần bằng người Trung Quốc rồi."
       },
       "reviewed": false
     },
@@ -261,7 +261,7 @@
       "level": 3,
       "example": {
         "zh": "公司派他去上海工作。",
-        "pinyin": "Gōng sī pài tā qù shàng hǎi gōng zuò.",
+        "pinyin": "Gōng sī pài tā qù Shàng hǎi gōng zuò.",
         "vi": "Công ty cử anh ấy đi Thượng Hải làm việc."
       },
       "reviewed": false
@@ -344,32 +344,32 @@
       {
         "speaker": "xiaozhou",
         "zh": "阿明，北京的代表团快到了。公司派我们来接待，我们得赶快进站。",
-        "pinyin": "Ā Míng, Běi jīng de dài biǎo tuán kuài dào le. Gōng sī pài wǒ men lái jiē dài, wǒ men dé gǎn kuài jìn zhàn.",
+        "pinyin": "Ā Míng, Běi jīng de dài biǎo tuán kuài dào le. Gōng sī pài wǒ men lái jiē dài, wǒ men děi gǎn kuài jìn zhàn.",
         "vi": "A Minh, đoàn đại biểu từ Bắc Kinh sắp đến rồi. Công ty cử chúng ta ra tiếp đón, chúng ta phải mau vào ga."
       },
       {
         "speaker": "minh",
         "zh": "好。我是第一次接待客人，在这样的场合，我有点儿紧张。",
         "pinyin": "Hǎo. Wǒ shì dì yī cì jiē dài kè rén, zài zhè yàng de chǎng hé, wǒ yǒu diǎnr jǐn zhāng.",
-        "vi": "Được. Em lần đầu tiếp khách, trong dịp thế này em hơi căng thẳng."
+        "vi": "Được. Mình lần đầu tiếp khách, trong dịp thế này mình hơi căng thẳng."
       },
       {
         "speaker": "xiaozhou",
         "zh": "别紧张。你亲自去和他们握手，笑一笑，再说一句欢迎。",
         "pinyin": "Bié jǐn zhāng. Nǐ qīn zì qù hé tā men wò shǒu, xiào yī xiào, zài shuō yī jù huān yíng.",
-        "vi": "Đừng căng thẳng. Em tự mình đến bắt tay họ, cười một cái, rồi nói một câu chào mừng."
+        "vi": "Đừng căng thẳng. Bạn đích thân ra bắt tay họ, cười một cái, rồi nói một câu chào mừng."
       },
       {
         "speaker": "minh",
-        "zh": "看，车到了，人都出来了！我们赶紧过来吧。",
-        "pinyin": "Kàn, chē dào le, rén dōu chū lái le! Wǒ men gǎn jǐn guò lái ba.",
-        "vi": "Nhìn kìa, tàu đến rồi, mọi người đều ra rồi! Chúng ta mau qua đó thôi."
+        "zh": "看，火车到了，人都出来了！我们赶紧去接他们吧。",
+        "pinyin": "Kàn, huǒ chē dào le, rén dōu chū lái le! Wǒ men gǎn jǐn qù jiē tā men ba.",
+        "vi": "Nhìn kìa, tàu đến rồi, mọi người ra hết rồi! Chúng ta mau đi đón họ thôi."
       },
       {
         "speaker": "xiaozhou",
         "zh": "那位穿黑色大衣的人是代表，你先和他说话。",
         "pinyin": "Nà wèi chuān hēi sè dà yī de rén shì dài biǎo, nǐ xiān hé tā shuō huà.",
-        "vi": "Người mặc áo khoác đen kia là đại biểu, em nói chuyện với ông ấy trước đi."
+        "vi": "Người mặc áo khoác đen kia là đại biểu, bạn nói chuyện với ông ấy trước đi."
       },
       {
         "speaker": "minh",
@@ -397,39 +397,39 @@
       },
       {
         "speaker": "minh",
-        "zh": "好，我来拿。请各位慢走，别着急。",
-        "pinyin": "Hǎo, wǒ lái ná. Qǐng gè wèi màn zǒu, bié zháo jí.",
-        "vi": "Được, để em xách. Mời các vị đi chậm thôi, đừng vội."
+        "zh": "好，我来拿。各位不用急，慢慢走。",
+        "pinyin": "Hǎo, wǒ lái ná. Gè wèi bù yòng jí, màn màn zǒu.",
+        "vi": "Được, để mình xách. Các vị không cần vội, cứ đi từ từ."
       },
       {
         "speaker": "xiaozhou",
-        "zh": "酒店离这儿不远，我们半个小时就能赶到。",
-        "pinyin": "Jiǔ diàn lí zhèr bù yuǎn, wǒ men bàn gè xiǎo shí jiù néng gǎn dào.",
-        "vi": "Khách sạn cách đây không xa, nửa tiếng là chúng ta kịp đến."
+        "zh": "现在已经接近十二点了。酒店离这儿不远，我们半个小时就能赶到。",
+        "pinyin": "Xiàn zài yǐ jīng jiē jìn shí èr diǎn le. Jiǔ diàn lí zhèr bù yuǎn, wǒ men bàn gè xiǎo shí jiù néng gǎn dào.",
+        "vi": "Bây giờ đã gần mười hai giờ rồi. Khách sạn cách đây không xa, nửa tiếng là chúng ta kịp đến."
       },
       {
         "speaker": "minh",
         "zh": "他们第一次来成都，我想在路上给他们介绍一下。",
         "pinyin": "Tā men dì yī cì lái Chéng dū, wǒ xiǎng zài lù shang gěi tā men jiè shào yī xià.",
-        "vi": "Họ lần đầu đến Thành Đô, em muốn giới thiệu một chút trên đường."
+        "vi": "Họ lần đầu đến Thành Đô, mình muốn giới thiệu một chút trên đường."
       },
       {
         "speaker": "xiaozhou",
-        "zh": "好办法。你和他们说了几句，大家一下子就接近了。",
-        "pinyin": "Hǎo bàn fǎ. Nǐ hé tā men shuō le jǐ jù, dà jiā yī xià zi jiù jiē jìn le.",
-        "vi": "Cách hay. Em nói với họ vài câu, mọi người liền thân thiết hơn ngay."
+        "zh": "这样很好。你多和他们说说话，大家很快就熟了。",
+        "pinyin": "Zhè yàng hěn hǎo. Nǐ duō hé tā men shuō shuo huà, dà jiā hěn kuài jiù shú le.",
+        "vi": "Như vậy rất hay. Bạn nói chuyện với họ nhiều vào, mọi người sẽ nhanh chóng thân quen."
       },
       {
         "speaker": "minh",
         "zh": "谢谢你。第一次接待客人，我还有很多要学。",
-        "pinyin": "Xiè xiè nǐ. Dì yī cì jiē dài kè rén, wǒ hái yǒu hěn duō yào xué.",
-        "vi": "Cảm ơn anh. Lần đầu tiếp khách, em còn nhiều điều phải học."
+        "pinyin": "Xiè xie nǐ. Dì yī cì jiē dài kè rén, wǒ hái yǒu hěn duō yào xué.",
+        "vi": "Cảm ơn bạn. Lần đầu tiếp khách, mình còn nhiều điều phải học."
       },
       {
         "speaker": "xiaozhou",
         "zh": "代表刚才还说你很会照顾别人，公司没有选错人。",
         "pinyin": "Dài biǎo gāng cái hái shuō nǐ hěn huì zhào gù bié rén, gōng sī méi yǒu xuǎn cuò rén.",
-        "vi": "Vừa rồi đại biểu còn nói em rất biết chăm sóc người khác, công ty không chọn nhầm người."
+        "vi": "Vừa rồi đại biểu còn nói bạn rất biết chăm sóc người khác, công ty không chọn nhầm người."
       }
     ],
     "properNouns": ["成都", "北京"]

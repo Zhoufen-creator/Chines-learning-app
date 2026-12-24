@@ -195,9 +195,9 @@
       "pos": "N",
       "level": 3,
       "example": {
-        "zh": "不好好休息，后果会很大。",
-        "pinyin": "Bù hǎo hǎo xiū xi, hòu guǒ huì hěn dà.",
-        "vi": "Không nghỉ ngơi cho tốt thì hậu quả sẽ rất lớn."
+        "zh": "他没想过这样做的后果。",
+        "pinyin": "Tā méi xiǎng guo zhè yàng zuò de hòu guǒ.",
+        "vi": "Anh ấy chưa nghĩ đến hậu quả của việc làm này."
       },
       "reviewed": false
     },
@@ -227,9 +227,9 @@
       "pos": "V",
       "level": 3,
       "example": {
-        "zh": "我们要加快走，要不就晚了。",
-        "pinyin": "Wǒ men yào jiā kuài zǒu, yào bù jiù wǎn le.",
-        "vi": "Chúng ta phải đi nhanh lên, không thì muộn mất."
+        "zh": "快下雨了，我们加快速度吧。",
+        "pinyin": "Kuài xià yǔ le, wǒ men jiā kuài sù dù ba.",
+        "vi": "Sắp mưa rồi, chúng ta tăng tốc lên thôi."
       },
       "reviewed": false
     },
@@ -442,7 +442,7 @@
       {
         "speaker": "minh",
         "zh": "什么？昨天不是还很好吗？",
-        "pinyin": "Shén me? Zuó tiān bú shì hái hěn hǎo ma?",
+        "pinyin": "Shén me? Zuó tiān bù shì hái hěn hǎo ma?",
         "vi": "Gì cơ? Hôm qua chẳng phải vẫn tốt sao?"
       },
       {
@@ -453,9 +453,9 @@
       },
       {
         "speaker": "minh",
-        "zh": "我心里很不安。如果不能及时处理，后果会很大。",
-        "pinyin": "Wǒ xīn lǐ hěn bù ān. Rú guǒ bù néng jí shí chǔ lǐ, hòu guǒ huì hěn dà.",
-        "vi": "Trong lòng mình rất bất an. Nếu không xử lý kịp thời, hậu quả sẽ rất lớn."
+        "zh": "我心里很不安。如果不能及时处理，后果会很不好。",
+        "pinyin": "Wǒ xīn lǐ hěn bù ān. Rú guǒ bù néng jí shí chǔ lǐ, hòu guǒ huì hěn bù hǎo.",
+        "vi": "Trong lòng mình rất bất an. Nếu không xử lý kịp thời, hậu quả sẽ rất tệ."
       },
       {
         "speaker": "xiaozhou",
@@ -477,20 +477,20 @@
       },
       {
         "speaker": "minh",
-        "zh": "已经半夜了，我很困。有咖啡吗？",
-        "pinyin": "Yǐ jīng bàn yè le, wǒ hěn kùn. Yǒu kā fēi ma?",
-        "vi": "Đã nửa đêm rồi, mình buồn ngủ lắm. Có cà phê không?"
+        "zh": "已经半夜了，天府大道上都没有车了，我很困。有咖啡吗？",
+        "pinyin": "Yǐ jīng bàn yè le, Tiān fǔ dà dào shàng dōu méi yǒu chē le, wǒ hěn kùn. Yǒu kā fēi ma?",
+        "vi": "Đã nửa đêm rồi, trên đại lộ Thiên Phủ chẳng còn xe nào, mình buồn ngủ lắm. Có cà phê không?"
       },
       {
         "speaker": "xiaozhou",
         "zh": "给你。工作还要持续一会儿，你再坚持一下。我们要一直做，直到把问题解决。",
-        "pinyin": "Gěi nǐ. Gōng zuò hái yào chí xù yī huì er, nǐ zài jiān chí yī xià. Wǒ men yào yī zhí zuò, zhí dào bǎ wèn tí jiě jué.",
+        "pinyin": "Gěi nǐ. Gōng zuò hái yào chí xù yī huìr, nǐ zài jiān chí yī xià. Wǒ men yào yī zhí zuò, zhí dào bǎ wèn tí jiě jué.",
         "vi": "Đưa bạn đây. Công việc còn kéo dài một lúc nữa, bạn cố thêm chút. Chúng ta cứ làm mãi cho đến khi giải quyết xong vấn đề."
       },
       {
         "speaker": "minh",
-        "zh": "找到了！是我昨天写错的一个地方。我不会否认，这是我的错误。",
-        "pinyin": "Zhǎo dào le! Shì wǒ zuó tiān xiě cuò de yī gè dì fang. Wǒ bú huì fǒu rèn, zhè shì wǒ de cuò wù.",
+        "zh": "找到了！是我昨天写错的一个地方。我不否认，这是我的错误。",
+        "pinyin": "Zhǎo dào le! Shì wǒ zuó tiān xiě cuò de yī gè dì fang. Wǒ bù fǒu rèn, zhè shì wǒ de cuò wù.",
         "vi": "Tìm thấy rồi! Là một chỗ hôm qua mình viết sai. Mình không chối đâu, đây là lỗi của mình."
       },
       {
@@ -501,27 +501,27 @@
       },
       {
         "speaker": "minh",
-        "zh": "我们加快做，确保明天早上能交给领导。",
-        "pinyin": "Wǒ men jiā kuài zuò, què bǎo míng tiān zǎo shang néng jiāo gěi lǐng dǎo.",
-        "vi": "Chúng ta làm nhanh lên, đảm bảo sáng mai nộp được cho lãnh đạo."
+        "zh": "我们要加快了，确保明天早上以前能交给领导。",
+        "pinyin": "Wǒ men yào jiā kuài le, què bǎo míng tiān zǎo shang yǐ qián néng jiāo gěi lǐng dǎo.",
+        "vi": "Chúng ta tăng tốc lên, đảm bảo trước sáng mai nộp được cho lãnh đạo."
       },
       {
         "speaker": "xiaozhou",
-        "zh": "好了，做完了！领导刚才打电话来，批评了我们几句，说不能再有这样的错误。",
-        "pinyin": "Hǎo le, zuò wán le! Lǐng dǎo gāng cái dǎ diàn huà lái, pī píng le wǒ men jǐ jù, shuō bù néng zài yǒu zhè yàng de cuò wù.",
-        "vi": "Xong rồi! Lãnh đạo vừa gọi điện đến, phê bình chúng ta vài câu, nói không được để có lỗi như vậy nữa."
+        "zh": "好了，做完了！我已经发给领导了。他刚才回了信息，批评了我们几句，说不能再有这样的错误。",
+        "pinyin": "Hǎo le, zuò wán le! Wǒ yǐ jīng fā gěi lǐng dǎo le. Tā gāng cái huí le xìn xī, pī píng le wǒ men jǐ jù, shuō bù néng zài yǒu zhè yàng de cuò wù.",
+        "vi": "Xong rồi! Mình đã gửi cho lãnh đạo rồi. Ông ấy vừa nhắn lại, phê bình chúng ta vài câu, nói không được để có lỗi như vậy nữa."
       },
       {
         "speaker": "minh",
-        "zh": "他说得对。不过我们在明天以前做好了，这也是一次考验。",
-        "pinyin": "Tā shuō de duì. Bú guò wǒ men zài míng tiān yǐ qián zuò hǎo le, zhè yě shì yī cì kǎo yàn.",
-        "vi": "Ông ấy nói đúng. Có điều chúng ta đã làm xong trước ngày mai, đây cũng là một thử thách."
+        "zh": "他说得对。不过我们没有晚交，这也是一次考验。",
+        "pinyin": "Tā shuō de duì. Bù guò wǒ men méi yǒu wǎn jiāo, zhè yě shì yī cì kǎo yàn.",
+        "vi": "Ông ấy nói đúng. Có điều chúng ta không nộp trễ, đây cũng là một lần thử thách."
       },
       {
         "speaker": "xiaozhou",
-        "zh": "回家睡觉吧。明天我们都要多睡一会儿。",
-        "pinyin": "Huí jiā shuì jiào ba. Míng tiān wǒ men dōu yào duō shuì yī huì er.",
-        "vi": "Về nhà ngủ thôi. Ngày mai cả hai chúng ta đều phải ngủ thêm một lúc."
+        "zh": "天快亮了，我们都回家睡觉吧，明天下午再来。",
+        "pinyin": "Tiān kuài liàng le, wǒ men dōu huí jiā shuì jiào ba, míng tiān xià wǔ zài lái.",
+        "vi": "Trời sắp sáng rồi, chúng ta về nhà ngủ đi, chiều mai hãy quay lại."
       }
     ],
     "properNouns": ["天府大道"]

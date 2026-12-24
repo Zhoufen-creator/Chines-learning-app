@@ -477,15 +477,15 @@
       },
       {
         "speaker": "xiaozhou",
-        "zh": "别紧张，有问题就问我。公司的文件都放在电脑里，输入名字就能找到。",
-        "pinyin": "Bié jǐn zhāng, yǒu wèn tí jiù wèn wǒ. Gōng sī de wén jiàn dōu fàng zài diàn nǎo lǐ, shū rù míng zi jiù néng zhǎo dào.",
-        "vi": "Đừng căng thẳng, có vấn đề cứ hỏi mình. Tài liệu của công ty đều để trong máy, nhập tên là tìm được."
+        "zh": "别紧张，有问题就问我。公司的文件都放在电脑里，输入名字就能找到。写完文件，记得按一下保存。",
+        "pinyin": "Bié jǐn zhāng, yǒu wèn tí jiù wèn wǒ. Gōng sī de wén jiàn dōu fàng zài diàn nǎo lǐ, shū rù míng zi jiù néng zhǎo dào. Xiě wán wén jiàn, jì de àn yī xià bǎo cún.",
+        "vi": "Đừng căng thẳng, có vấn đề cứ hỏi mình. Tài liệu của công ty đều để trong máy, nhập tên là tìm được. Viết xong tài liệu nhớ ấn lưu nhé."
       },
       {
         "speaker": "minh",
-        "zh": "明白了。以后有不懂的地方，我还要向你请教。写完以后，我会按一下保存。",
-        "pinyin": "Míng bai le. Yǐ hòu yǒu bù dǒng de dì fang, wǒ hái yào xiàng nǐ qǐng jiào. Xiě wán yǐ hòu, wǒ huì àn yī xià bǎo cún.",
-        "vi": "Mình hiểu rồi. Sau này chỗ nào không hiểu, mình còn phải nhờ bạn chỉ giáo. Viết xong mình sẽ ấn lưu."
+        "zh": "明白了。以后有不懂的地方，我还要向你请教。",
+        "pinyin": "Míng bai le. Yǐ hòu yǒu bù dǒng de dì fang, wǒ hái yào xiàng nǐ qǐng jiào.",
+        "vi": "Mình hiểu rồi. Sau này chỗ nào không hiểu, mình còn phải nhờ bạn chỉ giáo."
       },
       {
         "speaker": "xiaozhou",
@@ -513,9 +513,9 @@
       },
       {
         "speaker": "xiaozhou",
-        "zh": "楼下有一家饭馆，做的四川菜很好吃。中午我们一起去，我请客。",
-        "pinyin": "Lóu xià yǒu yī jiā fàn guǎn, zuò de Sì chuān cài hěn hǎo chī. Zhōng wǔ wǒ men yī qǐ qù, wǒ qǐng kè.",
-        "vi": "Dưới lầu có một quán cơm, món Tứ Xuyên làm rất ngon. Trưa nay chúng ta đi cùng nhau, mình mời."
+        "zh": "天府软件园里有很多饭馆，楼下那家做的四川菜很好吃。中午我们一起去，我请客。",
+        "pinyin": "Tiān fǔ ruǎn jiàn yuán lǐ yǒu hěn duō fàn guǎn, lóu xià nà jiā zuò de Sì chuān cài hěn hǎo chī. Zhōng wǔ wǒ men yī qǐ qù, wǒ qǐng kè.",
+        "vi": "Trong Khu phần mềm Thiên Phủ có nhiều quán ăn, quán dưới lầu nấu món Tứ Xuyên rất ngon. Trưa nay chúng ta đi cùng nhau, mình mời."
       },
       {
         "speaker": "minh",

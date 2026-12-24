@@ -51,7 +51,7 @@
       "level": 3,
       "example": {
         "zh": "爸爸每天早上都看报。",
-        "pinyin": "Bà ba měi tiān zǎo shàng dōu kàn bào.",
+        "pinyin": "Bà ba měi tiān zǎo shang dōu kàn bào.",
         "vi": "Bố sáng nào cũng đọc báo."
       },
       "emoji": "📰",
@@ -86,7 +86,7 @@
       "level": 3,
       "example": {
         "zh": "这篇新闻的标题很有意思。",
-        "pinyin": "Zhè piān xīn wén de biāo tí hěn yǒu yì sī.",
+        "pinyin": "Zhè piān xīn wén de biāo tí hěn yǒu yì si.",
         "vi": "Tiêu đề của bài tin này rất thú vị."
       },
       "reviewed": false
@@ -102,7 +102,7 @@
       "level": 3,
       "example": {
         "zh": "这个节目晚上八点播出。",
-        "pinyin": "Zhè ge jié mù wǎn shàng bā diǎn bō chū.",
+        "pinyin": "Zhè ge jié mù wǎn shang bā diǎn bō chū.",
         "vi": "Chương trình này phát sóng lúc tám giờ tối."
       },
       "mnemonic": "播 (phát) + 出 (ra): đưa ra sóng truyền hình hay radio.",
@@ -135,7 +135,7 @@
       "level": 3,
       "example": {
         "zh": "好消息在网上传播得很快。",
-        "pinyin": "Hǎo xiāo xī zài wǎng shàng chuán bō dé hěn kuài.",
+        "pinyin": "Hǎo xiāo xi zài wǎng shàng chuán bō de hěn kuài.",
         "vi": "Tin vui lan truyền rất nhanh trên mạng."
       },
       "reviewed": false
@@ -186,7 +186,7 @@
       "level": 3,
       "example": {
         "zh": "我每天早上都听电台。",
-        "pinyin": "Wǒ měi tiān zǎo shàng dōu tīng diàn tái.",
+        "pinyin": "Wǒ měi tiān zǎo shang dōu tīng diàn tái.",
         "vi": "Sáng nào tôi cũng nghe đài."
       },
       "emoji": "📻",
@@ -270,7 +270,7 @@
       "level": 3,
       "example": {
         "zh": "我用手机录了老师的话，这个录音很清楚。",
-        "pinyin": "Wǒ yòng shǒu jī lù le lǎo shī de huà, zhè ge lù yīn hěn qīng chǔ.",
+        "pinyin": "Wǒ yòng shǒu jī lù le lǎo shī de huà, zhè ge lù yīn hěn qīng chu.",
         "vi": "Tôi dùng điện thoại ghi lại lời cô giáo, bản ghi âm này rất rõ."
       },
       "emoji": "🎙️",
@@ -321,7 +321,7 @@
       "level": 3,
       "example": {
         "zh": "晚上八点请收看新闻。",
-        "pinyin": "Wǎn shàng bā diǎn qǐng shōu kàn xīn wén.",
+        "pinyin": "Wǎn shang bā diǎn qǐng shōu kàn xīn wén.",
         "vi": "Tám giờ tối mời quý vị xem bản tin."
       },
       "mnemonic": "Dùng cho tivi: 收看, còn radio thì dùng 收听.",
@@ -338,7 +338,7 @@
       "level": 3,
       "example": {
         "zh": "我每天都收听英语广播。",
-        "pinyin": "Wǒ měi tiān dōu shōu tīng yīng yǔ guǎng bō.",
+        "pinyin": "Wǒ měi tiān dōu shōu tīng Yīng yǔ guǎng bō.",
         "vi": "Mỗi ngày tôi đều nghe chương trình phát thanh tiếng Anh."
       },
       "reviewed": false
@@ -387,9 +387,9 @@
       "pos": "N",
       "level": 3,
       "example": {
-        "zh": "他很喜欢影视，常常去电影院。",
-        "pinyin": "Tā hěn xǐ huan yǐng shì, cháng cháng qù diàn yǐng yuàn.",
-        "vi": "Anh ấy rất thích phim ảnh, thường đi rạp chiếu phim."
+        "zh": "他想以后做影视工作。",
+        "pinyin": "Tā xiǎng yǐ hòu zuò yǐng shì gōng zuò.",
+        "vi": "Anh ấy muốn sau này làm nghề phim ảnh truyền hình."
       },
       "mnemonic": "影 (phim) + 视 (hình ảnh nhìn): chỉ chung phim điện ảnh và truyền hình.",
       "reviewed": false
@@ -453,33 +453,33 @@
     "lines": [
       {
         "speaker": "xiaozhou",
-        "zh": "阿明，电视台的记者到了，他想报道我们做的东西。你准备好了吗？",
-        "pinyin": "Ā Míng, diàn shì tái de jì zhě dào le, tā xiǎng bào dào wǒ men zuò de dōng xī. Nǐ zhǔn bèi hǎo le ma?",
-        "vi": "A Minh, phóng viên đài truyền hình đến rồi, anh ấy muốn đưa tin về việc chúng ta làm. Em chuẩn bị xong chưa?"
+        "zh": "阿明，我们到红星路35号了，电视台的记者已经在等我们了，他想报道我们做的东西。你准备好了吗？",
+        "pinyin": "Ā Míng, wǒ men dào Hóng xīng lù sān shí wǔ hào le, diàn shì tái de jì zhě yǐ jīng zài děng wǒ men le, tā xiǎng bào dào wǒ men zuò de dōng xi. Nǐ zhǔn bèi hǎo le ma?",
+        "vi": "A Minh, chúng ta đến số 35 đường Hồng Tinh rồi, phóng viên đài truyền hình đang đợi chúng ta, anh ấy muốn đưa tin về thứ chúng ta làm. Bạn chuẩn bị xong chưa?"
       },
       {
         "speaker": "minh",
         "zh": "我有点儿紧张。这是我第一次面对媒体，我应该说什么？",
         "pinyin": "Wǒ yǒu diǎnr jǐn zhāng. Zhè shì wǒ dì yī cì miàn duì méi tǐ, wǒ yīng gāi shuō shén me?",
-        "vi": "Em hơi căng thẳng. Đây là lần đầu em đối mặt với truyền thông, em nên nói gì?"
+        "vi": "Mình hơi căng thẳng. Đây là lần đầu mình đối mặt với truyền thông, mình nên nói gì?"
       },
       {
         "speaker": "xiaozhou",
-        "zh": "说你知道的就好。他们会把话录好，晚上在新闻里播出。",
-        "pinyin": "Shuō nǐ zhī dào de jiù hǎo. Tā men huì bǎ huà lù hǎo, wǎn shàng zài xīn wén lǐ bō chū.",
-        "vi": "Em nói điều mình biết là được. Họ sẽ thu lời xong, tối phát trong bản tin."
+        "zh": "说你知道的就好。他们今天录，明天晚上在新闻里播出。",
+        "pinyin": "Shuō nǐ zhī dào de jiù hǎo. Tā men jīn tiān lù, míng tiān wǎn shang zài xīn wén lǐ bō chū.",
+        "vi": "Bạn cứ nói những gì bạn biết là được. Hôm nay họ quay, tối mai phát trong bản tin."
       },
       {
         "speaker": "minh",
         "zh": "好。我想说，我们做的东西让很多人用起来更方便，我们想让更多的人知道它。",
-        "pinyin": "Hǎo. Wǒ xiǎng shuō, wǒ men zuò de dōng xī ràng hěn duō rén yòng qǐ lái gèng fāng biàn, wǒ men xiǎng ràng gèng duō de rén zhī dào tā.",
-        "vi": "Vâng. Em muốn nói rằng thứ chúng ta làm giúp nhiều người dùng tiện hơn, chúng ta muốn có thêm nhiều người biết đến nó."
+        "pinyin": "Hǎo. Wǒ xiǎng shuō, wǒ men zuò de dōng xi ràng hěn duō rén yòng qǐ lái gèng fāng biàn, wǒ men xiǎng ràng gèng duō de rén zhī dào tā.",
+        "vi": "Được. Mình muốn nói rằng thứ chúng ta làm giúp nhiều người dùng tiện hơn, chúng ta muốn có thêm nhiều người biết đến nó."
       },
       {
         "speaker": "xiaozhou",
-        "zh": "说得好！记者说标题就叫成都的新办法。",
-        "pinyin": "Shuō dé hǎo! Jì zhě shuō biāo tí jiù jiào Chéng dū de xīn bàn fǎ.",
-        "vi": "Nói hay lắm! Phóng viên bảo tiêu đề sẽ là Cách mới của Thành Đô."
+        "zh": "说得好！记者说标题就叫“成都的新办法”。",
+        "pinyin": "Shuō de hǎo! Jì zhě shuō biāo tí jiù jiào “Chéng dū de xīn bàn fǎ”.",
+        "vi": "Nói hay lắm! Phóng viên bảo tiêu đề sẽ là “Cách mới của Thành Đô”."
       },
       {
         "speaker": "he-laoban",
@@ -496,7 +496,7 @@
       {
         "speaker": "he-laoban",
         "zh": "不是直播，是昨天录的。你在电视上说得很清楚，一点儿也不紧张。",
-        "pinyin": "Bù shì zhí bō, shì zuó tiān lù de. Nǐ zài diàn shì shàng shuō dé hěn qīng chǔ, yī diǎnr yě bù jǐn zhāng.",
+        "pinyin": "Bù shì zhí bō, shì zuó tiān lù de. Nǐ zài diàn shì shàng shuō de hěn qīng chu, yī diǎnr yě bù jǐn zhāng.",
         "vi": "Không phải phát trực tiếp, quay từ hôm qua. Cháu nói trên tivi rất rõ, chẳng hề căng thẳng."
       },
       {
@@ -508,7 +508,7 @@
       {
         "speaker": "he-laoban",
         "zh": "你们的报道会通过媒体传播到很多地方，这对公司是很好的宣传。",
-        "pinyin": "Nǐ men de bào dào huì tōng guò méi tǐ chuán bō dào hěn duō dì fāng, zhè duì gōng sī shì hěn hǎo de xuān chuán.",
+        "pinyin": "Nǐ men de bào dào huì tōng guò méi tǐ chuán bō dào hěn duō dì fang, zhè duì gōng sī shì hěn hǎo de xuān chuán.",
         "vi": "Bài đưa tin của các cháu sẽ qua truyền thông lan đến nhiều nơi, đây là sự quảng bá rất tốt cho công ty."
       },
       {
@@ -526,28 +526,28 @@
       {
         "speaker": "minh",
         "zh": "啊，张阿姨给我发来一段录音。",
-        "pinyin": "A, zhāng ā yí gěi wǒ fā lái yī duàn lù yīn.",
+        "pinyin": "A, Zhāng ā yí gěi wǒ fā lái yī duàn lù yīn.",
         "vi": "À, dì Trương gửi cho cháu một đoạn ghi âm."
       },
       {
         "speaker": "zhang-ayi",
-        "zh": "阿明，我在店里的电视上看到你了，真高兴！明天来我这儿，我给你做好吃的。",
-        "pinyin": "Ā Míng, wǒ zài diàn lǐ de diàn shì shàng kàn dào nǐ le, zhēn gāo xìng! Míng tiān lái wǒ zhèr, wǒ gěi nǐ zuò hǎo chī de.",
-        "vi": "A Minh, dì thấy cháu trên tivi trong tiệm, vui quá! Mai qua chỗ dì, dì nấu món ngon cho cháu."
+        "zh": "阿明，我在网上看到你的新闻了，真高兴！下次回北京来我这儿，我给你做好吃的。",
+        "pinyin": "Ā Míng, wǒ zài wǎng shàng kàn dào nǐ de xīn wén le, zhēn gāo xìng! Xià cì huí Běi jīng lái wǒ zhèr, wǒ gěi nǐ zuò hǎo chī de.",
+        "vi": "A Minh, dì xem được bản tin của cháu trên mạng rồi, vui quá! Lần sau về Bắc Kinh thì ghé chỗ dì, dì nấu món ngon cho cháu."
       },
       {
         "speaker": "xiaolin",
         "zh": "阿明，我把你的新闻发给了上海的同学，他们说杂志也会写你。",
         "pinyin": "Ā Míng, wǒ bǎ nǐ de xīn wén fā gěi le Shàng hǎi de tóng xué, tā men shuō zá zhì yě huì xiě nǐ.",
-        "vi": "A Minh, mình gửi bản tin của bạn cho các bạn ở Thượng Hải, họ nói tạp chí cũng sẽ viết về bạn."
+        "vi": "A Minh, mình gửi bản tin của bạn cho các bạn cùng lớp ở Thượng Hải, họ nói tạp chí cũng sẽ viết về bạn."
       },
       {
         "speaker": "minh",
         "zh": "谢谢大家。也谢谢电视台的人，他们制作得很认真。",
-        "pinyin": "Xiè xiè dà jiā. Yě xiè xiè diàn shì tái de rén, tā men zhì zuò dé hěn rèn zhēn.",
+        "pinyin": "Xiè xie dà jiā. Yě xiè xie diàn shì tái de rén, tā men zhì zuò de hěn rèn zhēn.",
         "vi": "Cảm ơn mọi người. Cũng cảm ơn người ở đài truyền hình, họ làm chương trình rất nghiêm túc."
       }
     ],
-    "properNouns": ["成都", "上海"]
+    "properNouns": ["成都", "上海", "红星路35号", "北京"]
   }
 }

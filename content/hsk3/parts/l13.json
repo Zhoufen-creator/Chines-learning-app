@@ -440,9 +440,9 @@
       },
       {
         "speaker": "minh",
-        "zh": "我从事的是网上服务工作，每天要和各种人联系。",
-        "pinyin": "Wǒ cóng shì de shì wǎng shàng fú wù gōng zuò, měi tiān yào hé gè zhǒng rén lián xì.",
-        "vi": "Cháu làm dịch vụ trên mạng, mỗi ngày phải liên lạc với đủ loại người."
+        "zh": "我从事的是客人服务工作，每天要给越南客人发信息，有时候还要接越南游客。",
+        "pinyin": "Wǒ cóng shì de shì kè rén fú wù gōng zuò, měi tiān yào gěi Yuè nán kè rén fā xìn xī, yǒu shí hou hái yào jiē Yuè nán yóu kè.",
+        "vi": "Cháu làm công việc phục vụ khách, mỗi ngày phải nhắn tin cho khách Việt Nam, có lúc còn đi đón du khách Việt Nam."
       },
       {
         "speaker": "he-laoban",
@@ -488,17 +488,17 @@
       },
       {
         "speaker": "minh",
-        "zh": "我想清楚了。自从来成都以来，我一直想留在这里。这是我个人的决定。",
-        "pinyin": "Wǒ xiǎng qīng chu le. Zì cóng lái Chéng dū yǐ lái, wǒ yī zhí xiǎng liú zài zhè lǐ. Zhè shì wǒ gè rén de jué dìng.",
-        "vi": "Cháu nghĩ kỹ rồi. Từ khi đến Thành Đô, cháu luôn muốn ở lại đây. Đây là quyết định riêng của cháu."
+        "zh": "我想清楚了。我的课快上完了，自从来成都以来，我一直想留在这里。这是我个人的决定。",
+        "pinyin": "Wǒ xiǎng qīng chu le. Wǒ de kè kuài shàng wán le, zì cóng lái Chéng dū yǐ lái, wǒ yī zhí xiǎng liú zài zhè lǐ. Zhè shì wǒ gè rén de jué dìng.",
+        "vi": "Cháu nghĩ kỹ rồi. Khóa học của cháu sắp học xong, từ khi đến Thành Đô, cháu luôn muốn ở lại đây. Đây là quyết định riêng của cháu."
       },
       {
         "speaker": "he-laoban",
         "zh": "好。你有才能，也有机会，今天我请你喝最好的茶。",
         "pinyin": "Hǎo. Nǐ yǒu cái néng, yě yǒu jī huì, jīn tiān wǒ qǐng nǐ hē zuì hǎo de chá.",
-        "vi": "Được. Cháu có tài, lại có cơ hội, hôm nay ta mời cháu uống loại trà ngon nhất."
+        "vi": "Được. Cháu có tài, lại có cơ hội, hôm nay tôi mời cháu uống loại trà ngon nhất."
       }
     ],
-    "properNouns": ["成都高新区", "蜀云科技", "上海", "成都"]
+    "properNouns": ["成都高新区", "蜀云科技", "上海", "成都", "越南"]
   }
 }

@@ -455,9 +455,9 @@
       },
       {
         "speaker": "xiaozhou",
-        "zh": "你先写一个计划，要写得明确一点儿。每个人有各自的责任，你的责任就是每天晚上把计划给我看。",
-        "pinyin": "Nǐ xiān xiě yī gè jì huà, yào xiě de míng què yī diǎnr. Měi gè rén yǒu gè zì de zé rèn, nǐ de zé rèn jiù shì měi tiān wǎn shang bǎ jì huà gěi wǒ kàn.",
-        "vi": "Bạn viết một bản kế hoạch trước, phải viết rõ ràng một chút. Mỗi người có trách nhiệm riêng, trách nhiệm của bạn là mỗi tối đưa kế hoạch cho mình xem."
+        "zh": "你先写一个计划，要写得明确一点儿。每个人有各自的责任，你的责任就是每天下班以前告诉我做到哪儿了。",
+        "pinyin": "Nǐ xiān xiě yī gè jì huà, yào xiě de míng què yī diǎnr. Měi gè rén yǒu gè zì de zé rèn, nǐ de zé rèn jiù shì měi tiān xià bān yǐ qián gào su wǒ zuò dào nǎr le.",
+        "vi": "Bạn viết một bản kế hoạch trước, phải viết rõ ràng một chút. Mỗi người có trách nhiệm riêng, trách nhiệm của bạn là mỗi ngày trước khi tan làm báo cho mình biết đã làm đến đâu."
       },
       {
         "speaker": "minh",
@@ -491,9 +491,9 @@
       },
       {
         "speaker": "xiaozhou",
-        "zh": "好，写完以后跟我说。我们先去吃饭吧，会议室的人都走了。",
-        "pinyin": "Hǎo, xiě wán yǐ hòu gēn wǒ shuō. Wǒ men xiān qù chī fàn ba, huì yì shì de rén dōu zǒu le.",
-        "vi": "Được, viết xong thì nói với mình. Chúng ta đi ăn trước đi, người trong phòng họp đi hết rồi."
+        "zh": "好，写完以后跟我说。我们先去交子公园那边吃饭吧，会议室的人都走了。",
+        "pinyin": "Hǎo, xiě wán yǐ hòu gēn wǒ shuō. Wǒ men xiān qù Jiāo zǐ gōng yuán nà biān chī fàn ba, huì yì shì de rén dōu zǒu le.",
+        "vi": "Được, viết xong thì nói với mình. Chúng ta sang phía công viên Giao Tử ăn cơm trước đã, người trong phòng họp đi hết rồi."
       }
     ],
     "properNouns": ["交子公园"]

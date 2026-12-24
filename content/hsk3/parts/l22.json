@@ -35,7 +35,7 @@
     "grammarNotes": [
       "Mẫu 只有……才…… nghĩa là chỉ có... mới...: 只有多训练，才能学得好 (chỉ khi luyện nhiều mới học tốt được). Vế sau thường có 才 đi với 能/会.",
       "Mẫu động từ + 得 + tính từ là bổ ngữ trạng thái, nói việc làm ra sao: 学得好 (học tốt), 说得对 (nói đúng). Nếu động từ có tân ngữ thì lặp động từ: 说汉语说得很好.",
-      "如何 là cách nói trang trọng của 怎么/怎么样: 我应该如何学才好？(em nên học thế nào mới tốt?). Hay gặp trong văn viết và lời nói lịch sự: 请问如何去机场？"
+      "如何 là cách nói trang trọng của 怎么/怎么样: 我应该如何学才好？(mình nên học thế nào mới tốt?). Hay gặp trong văn viết và lời nói lịch sự: 请问如何去机场？"
     ]
   },
   "words": [
@@ -50,7 +50,7 @@
       "level": 3,
       "example": {
         "zh": "他的汉语程度很高。",
-        "pinyin": "Tā de hàn yǔ chéng dù hěn gāo.",
+        "pinyin": "Tā de Hàn yǔ chéng dù hěn gāo.",
         "vi": "Trình độ tiếng Trung của anh ấy rất cao."
       },
       "reviewed": false
@@ -114,7 +114,7 @@
       "level": 3,
       "example": {
         "zh": "学汉语要先打好基础。",
-        "pinyin": "Xué hàn yǔ yào xiān dǎ hǎo jī chǔ.",
+        "pinyin": "Xué Hàn yǔ yào xiān dǎ hǎo jī chǔ.",
         "vi": "Học tiếng Trung phải xây nền tảng tốt trước."
       },
       "mnemonic": "基 (nền) + 础 (tảng đá kê cột): phần nằm dưới cùng, đỡ cả công trình.",
@@ -196,7 +196,7 @@
       "level": 3,
       "example": {
         "zh": "这个题目的难度不大。",
-        "pinyin": "Zhè ge tí mù dì nán dù bù dà.",
+        "pinyin": "Zhè ge tí mù de nán dù bù dà.",
         "vi": "Độ khó của bài này không lớn."
       },
       "mnemonic": "难 (khó) + 度 (mức độ): mức độ khó.",
@@ -230,7 +230,7 @@
       "level": 3,
       "example": {
         "zh": "我们要深入地想一想这个问题。",
-        "pinyin": "Wǒ men yào shēn rù dì xiǎng yī xiǎng zhè ge wèn tí.",
+        "pinyin": "Wǒ men yào shēn rù de xiǎng yī xiǎng zhè ge wèn tí.",
         "vi": "Chúng ta cần suy nghĩ sâu hơn về vấn đề này."
       },
       "mnemonic": "深 (sâu) + 入 (vào): đi sâu vào bên trong.",
@@ -423,103 +423,97 @@
     "id": "h3-d22",
     "episode": 83,
     "title": "Khóa huấn luyện",
-    "characters": ["minh", "xiaozhou", "li-laoshi"],
+    "characters": ["minh", "xiaozhou"],
     "lines": [
       {
         "speaker": "xiaozhou",
-        "zh": "阿明，公司让你去电子科技大学上一个课程，有理论，也有实验。",
-        "pinyin": "Ā Míng, gōng sī ràng nǐ qù Diàn zǐ Kē jì Dà xué shàng yī gè kè chéng, yǒu lǐ lùn, yě yǒu shí yàn.",
-        "vi": "A Minh, công ty cho em đến Đại học Khoa học Kỹ thuật Điện tử học một khóa, có lý thuyết và cả thực nghiệm."
+        "zh": "阿明，公司让你去电子科技大学参加一个两个星期的课程，有理论，也有实验。",
+        "pinyin": "Ā Míng, gōng sī ràng nǐ qù Diàn zǐ Kē jì Dà xué cān jiā yī gè liǎng gè xīng qī de kè chéng, yǒu lǐ lùn, yě yǒu shí yàn.",
+        "vi": "A Minh, công ty cử bạn đến Đại học Khoa học Kỹ thuật Điện tử tham gia một khóa học hai tuần, có lý thuyết và cả thực nghiệm."
       },
       {
         "speaker": "minh",
-        "zh": "我知道。今天是第一天，我的基础不太好，不知道难度大不大。",
-        "pinyin": "Wǒ zhī dào. Jīn tiān shì dì yī tiān, wǒ de jī chǔ bù tài hǎo, bù zhī dào nán dù dà bù dà.",
-        "vi": "Em biết. Hôm nay là ngày đầu, nền tảng của em chưa tốt lắm, không biết độ khó có lớn không."
+        "zh": "太好了！不过我的基础不太好，不知道难度大不大。",
+        "pinyin": "Tài hǎo le! Bù guò wǒ de jī chǔ bù tài hǎo, bù zhī dào nán dù dà bu dà.",
+        "vi": "Tuyệt quá! Nhưng nền tảng của mình chưa tốt lắm, không biết độ khó có lớn không."
       },
       {
         "speaker": "xiaozhou",
-        "zh": "别紧张。只有多训练，才能学得好。你的汉语程度已经不错了。",
-        "pinyin": "Bié jǐn zhāng. Zhǐ yǒu duō xùn liàn, cái néng xué dé hǎo. Nǐ de hàn yǔ chéng dù yǐ jīng bù cuò le.",
-        "vi": "Đừng căng thẳng. Chỉ có luyện nhiều mới học tốt được. Trình độ tiếng Trung của em đã khá rồi."
-      },
-      {
-        "speaker": "li-laoshi",
-        "zh": "各位同学，今天先学一个新概念。有问题可以随时提问。",
-        "pinyin": "Gè wèi tóng xué, jīn tiān xiān xué yī gè xīn gài niàn. Yǒu wèn tí kě yǐ suí shí tí wèn.",
-        "vi": "Các em, hôm nay học một khái niệm mới trước. Có câu hỏi thì cứ hỏi bất cứ lúc nào."
+        "zh": "别紧张。只有多训练，才能学得好。你的汉语程度已经不错了，上课有问题就提问。",
+        "pinyin": "Bié jǐn zhāng. Zhǐ yǒu duō xùn liàn, cái néng xué de hǎo. Nǐ de Hàn yǔ chéng dù yǐ jīng bù cuò le, shàng kè yǒu wèn tí jiù tí wèn.",
+        "vi": "Đừng căng thẳng. Chỉ có luyện nhiều mới học tốt được. Trình độ tiếng Trung của bạn đã khá rồi, lên lớp có gì không hiểu thì cứ hỏi."
       },
       {
         "speaker": "minh",
-        "zh": "老师，我想提问：这个概念在工作里也适用吗？",
-        "pinyin": "Lǎo shī, wǒ xiǎng tí wèn: zhè ge gài niàn zài gōng zuò lǐ yě shì yòng ma?",
-        "vi": "Thưa thầy, em muốn hỏi: khái niệm này dùng trong công việc cũng phù hợp ạ?"
-      },
-      {
-        "speaker": "li-laoshi",
-        "zh": "适用。下午我们去实验室做第一个实验，你就明白了。",
-        "pinyin": "Shì yòng. Xià wǔ wǒ men qù shí yàn shì zuò dì yī gè shí yàn, nǐ jiù míng bái le.",
-        "vi": "Phù hợp. Chiều nay chúng ta đến phòng thí nghiệm làm thí nghiệm đầu tiên, em sẽ hiểu."
-      },
-      {
-        "speaker": "minh",
-        "zh": "好。这个题目我预习过了，但是还有一个地方不太懂。",
-        "pinyin": "Hǎo. Zhè ge tí mù wǒ yù xí guò le, dàn shì hái yǒu yī gè dì fāng bù tài dǒng.",
-        "vi": "Vâng. Đề này em đã xem trước rồi, nhưng vẫn còn một chỗ chưa hiểu lắm."
-      },
-      {
-        "speaker": "li-laoshi",
-        "zh": "这个题目的难度比较大，你可以再深入想一想。",
-        "pinyin": "Zhè ge tí mù dì nán dù bǐ jiào dà, nǐ kě yǐ zài shēn rù xiǎng yī xiǎng.",
-        "vi": "Độ khó của đề này khá lớn, em có thể nghĩ sâu thêm một chút."
-      },
-      {
-        "speaker": "minh",
-        "zh": "我每天晚上都做作业，周末也继续练习。",
-        "pinyin": "Wǒ měi tiān wǎn shàng dōu zuò zuò yè, zhōu mò yě jì xù liàn xí.",
-        "vi": "Tối nào em cũng làm bài tập, cuối tuần cũng tiếp tục luyện."
-      },
-      {
-        "speaker": "li-laoshi",
-        "zh": "我看到了，你很自觉，也很努力。不过我要指出，你的基础还不够好，需要加强。",
-        "pinyin": "Wǒ kàn dào le, nǐ hěn zì jué, yě hěn nǔ lì. Bù guò wǒ yào zhǐ chū, nǐ de jī chǔ hái bù gòu hǎo, xū yào jiā qiáng.",
-        "vi": "Thầy thấy rồi, em rất tự giác và chăm chỉ. Nhưng thầy phải nói thẳng, nền tảng của em còn chưa đủ tốt, cần củng cố."
-      },
-      {
-        "speaker": "minh",
-        "zh": "您说得对。我应该如何学才好？",
-        "pinyin": "Nín shuō dé duì. Wǒ yīng gāi rú hé xué cái hǎo?",
-        "vi": "Thầy nói đúng ạ. Em nên học thế nào mới tốt?"
-      },
-      {
-        "speaker": "li-laoshi",
-        "zh": "要定期复习，反复做题。我可以指导你，有问题就来找我。",
-        "pinyin": "Yào dìng qī fù xí, fǎn fù zuò tí. Wǒ kě yǐ zhǐ dǎo nǐ, yǒu wèn tí jiù lái zhǎo wǒ.",
-        "vi": "Phải ôn bài đều đặn, làm đi làm lại bài tập. Thầy có thể hướng dẫn em, có vấn đề thì đến tìm thầy."
-      },
-      {
-        "speaker": "minh",
-        "zh": "谢谢老师。我每个星期复习一次。",
-        "pinyin": "Xiè xiè lǎo shī. Wǒ měi gè xīng qī fù xí yī cì.",
-        "vi": "Cảm ơn thầy. Mỗi tuần em sẽ ôn một lần."
+        "zh": "好。课程的题目我已经预习过了，有几个地方还不太懂。",
+        "pinyin": "Hǎo. Kè chéng de tí mù wǒ yǐ jīng yù xí guo le, yǒu jǐ gè dì fang hái bù tài dǒng.",
+        "vi": "Được. Các đề bài của khóa học mình đã xem trước rồi, có vài chỗ còn chưa hiểu lắm."
       },
       {
         "speaker": "xiaozhou",
-        "zh": "怎么样，第一天的课程累不累？",
-        "pinyin": "Zěn me yàng, dì yī tiān de kè chéng lèi bù lèi?",
-        "vi": "Thế nào, khóa học ngày đầu có mệt không?"
+        "zh": "上了一个星期的课，课程怎么样？",
+        "pinyin": "Shàng le yī gè xīng qī de kè, kè chéng zěn me yàng?",
+        "vi": "Học được một tuần rồi, khóa học thế nào?"
       },
       {
         "speaker": "minh",
-        "zh": "很累，但是我学到了很多。我想把这个课程学完。",
-        "pinyin": "Hěn lèi, dàn shì wǒ xué dào le hěn duō. Wǒ xiǎng bǎ zhè ge kè chéng xué wán.",
-        "vi": "Mệt lắm, nhưng em học được rất nhiều. Em muốn học hết khóa này."
+        "zh": "上午学理论，老师每天讲一个新概念；下午去实验室做实验。",
+        "pinyin": "Shàng wǔ xué lǐ lùn, lǎo shī měi tiān jiǎng yī gè xīn gài niàn; xià wǔ qù shí yàn shì zuò shí yàn.",
+        "vi": "Buổi sáng học lý thuyết, mỗi ngày thầy giảng một khái niệm mới; buổi chiều đến phòng thí nghiệm làm thí nghiệm."
       },
       {
         "speaker": "xiaozhou",
-        "zh": "好。回来以后，把理论用在工作上。",
-        "pinyin": "Hǎo. Huí lái yǐ hòu, bǎ lǐ lùn yòng zài gōng zuò shàng.",
-        "vi": "Tốt. Khi về rồi, hãy đem lý thuyết dùng vào công việc."
+        "zh": "这些概念在工作里也适用吗？",
+        "pinyin": "Zhè xiē gài niàn zài gōng zuò lǐ yě shì yòng ma?",
+        "vi": "Những khái niệm này dùng trong công việc có phù hợp không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "适用。昨天做实验的时候，我就想到了我们组的机器。",
+        "pinyin": "Shì yòng. Zuó tiān zuò shí yàn de shí hou, wǒ jiù xiǎng dào le wǒ men zǔ de jī qì.",
+        "vi": "Phù hợp. Hôm qua lúc làm thí nghiệm, mình đã nghĩ ngay đến máy móc của nhóm mình."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "每天晚上还要做作业，累不累？",
+        "pinyin": "Měi tiān wǎn shang hái yào zuò zuò yè, lèi bu lèi?",
+        "vi": "Tối nào cũng phải làm bài tập, có mệt không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "很累，但是我周末也继续练习。昨天老师说我很自觉，也很努力。",
+        "pinyin": "Hěn lèi, dàn shì wǒ zhōu mò yě jì xù liàn xí. Zuó tiān lǎo shī shuō wǒ hěn zì jué, yě hěn nǔ lì.",
+        "vi": "Mệt lắm, nhưng cuối tuần mình vẫn tiếp tục luyện. Hôm qua thầy nói mình rất tự giác, cũng rất chăm chỉ."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "老师说得对！他还说了什么？",
+        "pinyin": "Lǎo shī shuō de duì! Tā hái shuō le shén me?",
+        "vi": "Thầy nói đúng đấy! Thầy còn nói gì nữa?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "他也指出，我的基础还不够好，需要加强。你说，我应该如何学才好？",
+        "pinyin": "Tā yě zhǐ chū, wǒ de jī chǔ hái bù gòu hǎo, xū yào jiā qiáng. Nǐ shuō, wǒ yīng gāi rú hé xué cái hǎo?",
+        "vi": "Thầy cũng chỉ ra rằng nền tảng của mình còn chưa đủ tốt, cần củng cố. Bạn nói xem, mình nên học thế nào mới tốt?"
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "要定期复习，反复做题。难度大的题目，就再深入想一想。你也可以请老师指导你。",
+        "pinyin": "Yào dìng qī fù xí, fǎn fù zuò tí. Nán dù dà de tí mù, jiù zài shēn rù xiǎng yī xiǎng. Nǐ yě kě yǐ qǐng lǎo shī zhǐ dǎo nǐ.",
+        "vi": "Phải ôn bài định kỳ, làm đi làm lại bài tập. Đề nào khó thì nghĩ sâu thêm một chút. Bạn cũng có thể nhờ thầy hướng dẫn."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好，我每个星期复习一次，一定把这个课程学完。",
+        "pinyin": "Hǎo, wǒ měi gè xīng qī fù xí yī cì, yī dìng bǎ zhè ge kè chéng xué wán.",
+        "vi": "Được, mỗi tuần mình ôn một lần, nhất định học xong khóa này."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "加油！回来以后，把理论用在工作上。",
+        "pinyin": "Jiā yóu! Huí lái yǐ hòu, bǎ lǐ lùn yòng zài gōng zuò shàng.",
+        "vi": "Cố lên! Về rồi thì đem lý thuyết dùng vào công việc nhé."
       }
     ],
     "properNouns": ["电子科技大学"]

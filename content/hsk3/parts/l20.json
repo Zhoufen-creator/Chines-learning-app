@@ -83,7 +83,7 @@
       "level": 3,
       "example": {
         "zh": "我们要先听听对方的意见。",
-        "pinyin": "Wǒ men yào xiān tīng tīng duì fāng de yì jiàn.",
+        "pinyin": "Wǒ men yào xiān tīng ting duì fāng de yì jiàn.",
         "vi": "Chúng ta phải nghe ý kiến của phía bên kia trước."
       },
       "mnemonic": "对 (đối) + 方 (phía): bên đối diện, trái với 我方.",
@@ -133,7 +133,7 @@
       "level": 3,
       "example": {
         "zh": "学汉语有很多种方式。",
-        "pinyin": "Xué hàn yǔ yǒu hěn duō zhǒng fāng shì.",
+        "pinyin": "Xué Hàn yǔ yǒu hěn duō zhǒng fāng shì.",
         "vi": "Học tiếng Trung có rất nhiều cách."
       },
       "reviewed": false
@@ -149,7 +149,7 @@
       "level": 3,
       "example": {
         "zh": "做生意有风险，要小心。",
-        "pinyin": "Zuò shēng yì yǒu fēng xiǎn, yào xiǎo xīn.",
+        "pinyin": "Zuò shēng yi yǒu fēng xiǎn, yào xiǎo xīn.",
         "vi": "Làm ăn có rủi ro, phải cẩn thận."
       },
       "mnemonic": "风 (gió) + 险 (hiểm): gió to nguy hiểm, nên chỉ rủi ro.",
@@ -314,7 +314,7 @@
       "level": 3,
       "example": {
         "zh": "他的生意越做越大。",
-        "pinyin": "Tā de shēng yì yuè zuò yuè dà.",
+        "pinyin": "Tā de shēng yi yuè zuò yuè dà.",
         "vi": "Việc làm ăn của anh ấy càng làm càng lớn."
       },
       "mnemonic": "Âm Hán Việt \"sinh ý\" khác nghĩa: ở tiếng Trung là việc buôn bán. Chữ 意 đọc nhẹ.",
@@ -331,7 +331,7 @@
       "level": 3,
       "example": {
         "zh": "世界很大，我想去看看。",
-        "pinyin": "Shì jiè hěn dà, wǒ xiǎng qù kàn kàn.",
+        "pinyin": "Shì jiè hěn dà, wǒ xiǎng qù kàn kan.",
         "vi": "Thế giới rộng lớn, tôi muốn đi xem."
       },
       "emoji": "🌏",
@@ -444,20 +444,20 @@
     "lines": [
       {
         "speaker": "xiaozhou",
-        "zh": "阿明，谈判马上开始了。今天双方要谈合作的事，我来说，你负责记。",
-        "pinyin": "Ā Míng, tán pàn mǎ shàng kāi shǐ le. Jīn tiān shuāng fāng yào tán hé zuò de shì, wǒ lái shuō, nǐ fù zé jì.",
-        "vi": "A Minh, cuộc đàm phán sắp bắt đầu rồi. Hôm nay hai bên bàn chuyện hợp tác, anh nói còn em phụ trách ghi."
+        "zh": "阿明，我们到成都国际金融中心了，谈判马上就要开始。今天双方要谈合作的事，我来说，你负责记。",
+        "pinyin": "Ā Míng, wǒ men dào Chéng dū Guó jì jīn róng zhōng xīn le, tán pàn mǎ shàng jiù yào kāi shǐ. Jīn tiān shuāng fāng yào tán hé zuò de shì, wǒ lái shuō, nǐ fù zé jì.",
+        "vi": "A Minh, chúng ta đến Trung tâm Tài chính Quốc tế Thành Đô rồi, cuộc đàm phán sắp bắt đầu. Hôm nay hai bên bàn chuyện hợp tác, mình nói còn bạn phụ trách ghi chép."
       },
       {
         "speaker": "minh",
-        "zh": "好，本子我准备好了。对方的公司在全球都有生意，我们现在做的是国内的商业。",
-        "pinyin": "Hǎo, běn zi wǒ zhǔn bèi hǎo le. Duì fāng de gōng sī zài quán qiú dōu yǒu shēng yì, wǒ men xiàn zài zuò de shì guó nèi de shāng yè.",
-        "vi": "Vâng, em chuẩn bị sổ rồi. Công ty bên kia có làm ăn khắp toàn cầu, còn chúng ta hiện làm thương mại trong nước."
+        "zh": "好，本子我准备好了。对方的公司在全球都有生意，我们现在的生意都在国内。",
+        "pinyin": "Hǎo, běn zi wǒ zhǔn bèi hǎo le. Duì fāng de gōng sī zài quán qiú dōu yǒu shēng yi, wǒ men xiàn zài de shēng yi dōu zài guó nèi.",
+        "vi": "Được, mình chuẩn bị sổ rồi. Công ty bên kia làm ăn khắp toàn cầu, còn việc làm ăn của chúng ta hiện đều ở trong nước."
       },
       {
         "speaker": "xiaozhou",
         "zh": "所以要先说清楚合作的范围，哪些事一起做，哪些不做。",
-        "pinyin": "Suǒ yǐ yào xiān shuō qīng chǔ hé zuò de fàn wéi, nǎ xiē shì yī qǐ zuò, nǎ xiē bù zuò.",
+        "pinyin": "Suǒ yǐ yào xiān shuō qīng chu hé zuò de fàn wéi, nǎ xiē shì yī qǐ zuò, nǎ xiē bù zuò.",
         "vi": "Vì thế phải nói rõ phạm vi hợp tác trước, việc nào cùng làm, việc nào không."
       },
       {
@@ -470,13 +470,13 @@
         "speaker": "xiaozhou",
         "zh": "这个我可以保证。不过合作也有风险，我们要先谈好交易的办法。",
         "pinyin": "Zhè ge wǒ kě yǐ bǎo zhèng. Bù guò hé zuò yě yǒu fēng xiǎn, wǒ men yào xiān tán hǎo jiāo yì de bàn fǎ.",
-        "vi": "Điều này tôi có thể bảo đảm. Có điều hợp tác cũng có rủi ro, chúng ta phải bàn xong cách giao dịch trước."
+        "vi": "Điều này mình có thể bảo đảm. Có điều hợp tác cũng có rủi ro, chúng ta phải bàn xong cách giao dịch trước."
       },
       {
         "speaker": "minh",
         "zh": "我来补充一点：如果出了问题，双方都要负责，不能让对方一个人负责。",
         "pinyin": "Wǒ lái bǔ chōng yī diǎn: rú guǒ chū le wèn tí, shuāng fāng dōu yào fù zé, bù néng ràng duì fāng yī gè rén fù zé.",
-        "vi": "Em bổ sung một điểm: nếu có vấn đề, hai bên đều phải chịu trách nhiệm, không thể để một mình bên kia chịu."
+        "vi": "Mình bổ sung một điểm: nếu có vấn đề, hai bên đều phải chịu trách nhiệm, không thể để một mình bên kia chịu."
       },
       {
         "speaker": "xiaozhou",
@@ -486,14 +486,14 @@
       },
       {
         "speaker": "minh",
-        "zh": "他们不反对，但是想争一个更低的价格。",
-        "pinyin": "Tā men bù fǎn duì, dàn shì xiǎng zhēng yī gè gèng dī de jià gé.",
-        "vi": "Họ không phản đối, nhưng muốn giành một mức giá thấp hơn."
+        "zh": "他们不反对，但是说别的公司也在争这个生意，价格要再低一点。",
+        "pinyin": "Tā men bù fǎn duì, dàn shì shuō bié de gōng sī yě zài zhēng zhè ge shēng yi, jià gé yào zài dī yī diǎn.",
+        "vi": "Họ không phản đối, nhưng nói các công ty khác cũng đang tranh mối làm ăn này, giá phải thấp hơn chút nữa."
       },
       {
         "speaker": "xiaozhou",
         "zh": "价格可以再谈。我们两家公司合在一起，就能把生意做到世界上很多国家。",
-        "pinyin": "Jià gé kě yǐ zài tán. Wǒ men liǎng jiā gōng sī hé zài yī qǐ, jiù néng bǎ shēng yì zuò dào shì jiè shàng hěn duō guó jiā.",
+        "pinyin": "Jià gé kě yǐ zài tán. Wǒ men liǎng jiā gōng sī hé zài yī qǐ, jiù néng bǎ shēng yi zuò dào shì jiè shàng hěn duō guó jiā.",
         "vi": "Giá có thể bàn lại. Hai công ty hợp lại sẽ đưa việc làm ăn đến rất nhiều nước trên thế giới."
       },
       {
@@ -504,23 +504,23 @@
       },
       {
         "speaker": "xiaozhou",
-        "zh": "好办法。我们绝对要让他们满意。",
-        "pinyin": "Hǎo bàn fǎ. Wǒ men jué duì yào ràng tā men mǎn yì.",
-        "vi": "Cách hay. Chúng ta nhất định phải làm họ hài lòng."
+        "zh": "没问题。我们绝对要让他们满意。",
+        "pinyin": "Méi wèn tí. Wǒ men jué duì yào ràng tā men mǎn yì.",
+        "vi": "Không vấn đề gì. Chúng ta nhất định phải làm họ hài lòng."
       },
       {
         "speaker": "minh",
         "zh": "谈了三个小时，双方都说好了。我把今天的内容都写好了。",
         "pinyin": "Tán le sān gè xiǎo shí, shuāng fāng dōu shuō hǎo le. Wǒ bǎ jīn tiān de nèi róng dōu xiě hǎo le.",
-        "vi": "Bàn ba tiếng, hai bên đều đã nhất trí. Em đã ghi xong hết nội dung hôm nay."
+        "vi": "Bàn ba tiếng, hai bên đều đã nhất trí. Mình đã ghi xong hết nội dung hôm nay."
       },
       {
         "speaker": "xiaozhou",
         "zh": "太好了，公司又多了一个大生意！晚上我请你吃饭。",
-        "pinyin": "Tài hǎo le, gōng sī yòu duō le yī gè dà shēng yì! Wǎn shàng wǒ qǐng nǐ chī fàn.",
-        "vi": "Tuyệt quá, công ty có thêm một mối làm ăn lớn! Tối nay anh mời em ăn cơm."
+        "pinyin": "Tài hǎo le, gōng sī yòu duō le yī gè dà shēng yi! Wǎn shang wǒ qǐng nǐ chī fàn.",
+        "vi": "Tuyệt quá, công ty có thêm một mối làm ăn lớn! Tối nay mình mời bạn ăn cơm."
       }
     ],
-    "properNouns": ["成都"]
+    "properNouns": ["成都", "成都国际金融中心"]
   }
 }

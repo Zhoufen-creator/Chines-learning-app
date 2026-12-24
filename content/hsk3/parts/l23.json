@@ -36,7 +36,7 @@
     "grammarNotes": [
       "Mẫu 从……到…… chỉ khoảng thời gian hoặc nơi chốn từ đâu đến đâu: 从年初到年底 (từ đầu năm đến cuối năm), 从家到公司. Sau 到 là điểm kết thúc.",
       "Mẫu 一边……一边…… hoặc rút gọn 边……边…… nói hai việc làm cùng lúc: 边走边想怎么讲 (vừa đi vừa nghĩ nên nói thế nào). Hai động từ cùng chủ ngữ.",
-      "Mẫu A + 比 + B + 更 + tính từ để so sánh hơn: 你比我更清楚这些情况 (em hiểu rõ những tình hình này hơn anh). Còn động từ + 得 + tính từ chỉ mức độ của việc làm: 进展得很顺利, 讲得清楚一点."
+      "Mẫu A + 比 + B + 更 + tính từ để so sánh hơn: 你比我更清楚这些情况 (bạn hiểu rõ những tình hình này hơn mình). Còn động từ + 得 + tính từ chỉ mức độ của việc làm: 进展得很顺利, 讲得清楚一点."
     ]
   },
   "words": [
@@ -69,7 +69,7 @@
       "example": {
         "zh": "班里男生和女生的比例是一比一。",
         "pinyin": "Bān lǐ nán shēng hé nǚ shēng de bǐ lì shì yī bǐ yī.",
-        "vi": "Tỉ lệ nam và nữ trong lớp là một chọi một."
+        "vi": "Tỉ lệ nam và nữ trong lớp là một một."
       },
       "reviewed": false
     },
@@ -84,7 +84,7 @@
       "level": 3,
       "example": {
         "zh": "请在表格里写上你的名字。",
-        "pinyin": "Qǐng zài biǎo gé lǐ xiě shàng nǐ de míng zì.",
+        "pinyin": "Qǐng zài biǎo gé lǐ xiě shàng nǐ de míng zi.",
         "vi": "Xin hãy viết tên của bạn vào bảng."
       },
       "mnemonic": "表 (bảng) + 格 (ô, khung): bảng có các ô.",
@@ -134,7 +134,7 @@
       "level": 3,
       "example": {
         "zh": "他的汉语已经达到了很高的水平。",
-        "pinyin": "Tā de hàn yǔ yǐ jīng dá dào le hěn gāo de shuǐ píng.",
+        "pinyin": "Tā de Hàn yǔ yǐ jīng dá dào le hěn gāo de shuǐ píng.",
         "vi": "Tiếng Trung của anh ấy đã đạt trình độ rất cao."
       },
       "reviewed": false
@@ -216,9 +216,9 @@
       "pos": "V",
       "level": 3,
       "example": {
-        "zh": "工作进展得很顺利。",
-        "pinyin": "Gōng zuò jìn zhǎn dé hěn shùn lì.",
-        "vi": "Công việc tiến triển rất thuận lợi."
+        "zh": "我们的计划进展得很快。",
+        "pinyin": "Wǒ men de jì huà jìn zhǎn de hěn kuài.",
+        "vi": "Kế hoạch của chúng tôi tiến triển rất nhanh."
       },
       "reviewed": false
     },
@@ -265,9 +265,9 @@
       "pos": "N",
       "level": 3,
       "example": {
-        "zh": "我年初来到成都，现在已经快年底了。",
-        "pinyin": "Wǒ nián chū lái dào Chéng dū, xiàn zài yǐ jīng kuài nián dǐ le.",
-        "vi": "Tôi đến Thành Đô hồi đầu năm, bây giờ đã gần cuối năm rồi."
+        "zh": "年初我有了一个学习计划。",
+        "pinyin": "Nián chū wǒ yǒu le yī gè xué xí jì huà.",
+        "vi": "Đầu năm tôi đã có một kế hoạch học tập."
       },
       "mnemonic": "Trái nghĩa với 年底.",
       "reviewed": false
@@ -298,9 +298,9 @@
       "pos": "V",
       "level": 3,
       "example": {
-        "zh": "这几天天气在变热，数字在上升。",
-        "pinyin": "Zhè jǐ tiān tiān qì zài biàn rè, shù zì zài shàng shēng.",
-        "vi": "Mấy hôm nay trời nóng dần, con số đang tăng lên."
+        "zh": "这几个月，来成都旅游的人数一直在上升。",
+        "pinyin": "Zhè jǐ gè yuè, lái Chéng dū lǚ yóu de rén shù yī zhí zài shàng shēng.",
+        "vi": "Mấy tháng nay, số người đến Thành Đô du lịch liên tục tăng."
       },
       "mnemonic": "上 (lên) + 升 (bay lên): đi lên cao hơn.",
       "reviewed": false
@@ -316,7 +316,7 @@
       "level": 3,
       "example": {
         "zh": "这是一个很清楚的事实。",
-        "pinyin": "Zhè shì yī gè hěn qīng chǔ de shì shí.",
+        "pinyin": "Zhè shì yī gè hěn qīng chu de shì shí.",
         "vi": "Đây là một sự thật rất rõ ràng."
       },
       "reviewed": false
@@ -332,7 +332,7 @@
       "level": 3,
       "example": {
         "zh": "这家商店的东西数量很多。",
-        "pinyin": "Zhè jiā shāng diàn de dōng xī shù liàng hěn duō.",
+        "pinyin": "Zhè jiā shāng diàn de dōng xi shù liàng hěn duō.",
         "vi": "Hàng hóa của cửa hàng này có số lượng rất lớn."
       },
       "reviewed": false
@@ -450,21 +450,21 @@
       },
       {
         "speaker": "minh",
-        "zh": "好。年初我们有一个计划，现在做得怎么样，要看数字。",
-        "pinyin": "Hǎo. Nián chū wǒ men yǒu yī gè jì huà, xiàn zài zuò dé zěn me yàng, yào kàn shù zì.",
-        "vi": "Vâng. Đầu năm chúng ta có một kế hoạch, bây giờ làm thế nào thì phải xem số liệu."
+        "zh": "好。年初公司有一个计划，现在做得怎么样，要看数字。",
+        "pinyin": "Hǎo. Nián chū gōng sī yǒu yī gè jì huà, xiàn zài zuò de zěn me yàng, yào kàn shù zì.",
+        "vi": "Được. Đầu năm công ty có một kế hoạch, bây giờ làm đến đâu thì phải xem số liệu."
       },
       {
         "speaker": "xiaozhou",
         "zh": "我已经做了一个表格，把每个月的记录都放进去了。",
         "pinyin": "Wǒ yǐ jīng zuò le yī gè biǎo gé, bǎ měi gè yuè de jì lù dōu fàng jìn qù le.",
-        "vi": "Anh đã làm một cái bảng, bỏ hết ghi chép của từng tháng vào rồi."
+        "vi": "Mình đã làm một cái bảng, bỏ hết ghi chép của từng tháng vào rồi."
       },
       {
         "speaker": "minh",
         "zh": "我来计算比例。用我们东西的人数，从年初到年底增加了很多。",
-        "pinyin": "Wǒ lái jì suàn bǐ lì. Yòng wǒ men dōng xī de rén shù, cóng nián chū dào nián dǐ zēng jiā le hěn duō.",
-        "vi": "Em sẽ tính tỉ lệ. Số người dùng thứ chúng ta làm đã tăng nhiều từ đầu năm đến cuối năm."
+        "pinyin": "Wǒ lái jì suàn bǐ lì. Yòng wǒ men dōng xi de rén shù, cóng nián chū dào nián dǐ zēng jiā le hěn duō.",
+        "vi": "Để mình tính tỉ lệ. Số người dùng thứ chúng ta làm đã tăng nhiều từ đầu năm đến cuối năm."
       },
       {
         "speaker": "xiaozhou",
@@ -481,62 +481,62 @@
       {
         "speaker": "xiaozhou",
         "zh": "这表明我们做的东西很有用，而且效果很明显。",
-        "pinyin": "Zhè biǎo míng wǒ men zuò de dōng xī hěn yǒu yòng, ér qiě xiào guǒ hěn míng xiǎn.",
+        "pinyin": "Zhè biǎo míng wǒ men zuò de dōng xi hěn yǒu yòng, ér qiě xiào guǒ hěn míng xiǎn.",
         "vi": "Điều này cho thấy thứ chúng ta làm rất có ích, mà hiệu quả còn rất rõ rệt."
       },
       {
         "speaker": "minh",
         "zh": "对，几个数字都在上升，工作进展得很顺利。初步的结果也不错。",
-        "pinyin": "Duì, jǐ gè shù zì dōu zài shàng shēng, gōng zuò jìn zhǎn dé hěn shùn lì. Chū bù de jié guǒ yě bù cuò.",
+        "pinyin": "Duì, jǐ gè shù zì dōu zài shàng shēng, gōng zuò jìn zhǎn de hěn shùn lì. Chū bù de jié guǒ yě bù cuò.",
         "vi": "Đúng, mấy con số đều đang tăng, công việc tiến triển rất thuận lợi. Kết quả bước đầu cũng tốt."
       },
       {
         "speaker": "xiaozhou",
         "zh": "我们去兴隆湖走走吧，边走边想怎么讲。",
-        "pinyin": "Wǒ men qù Xīng lóng Hú zǒu zǒu ba, biān zǒu biān xiǎng zěn me jiǎng.",
+        "pinyin": "Wǒ men qù Xīng lóng Hú zǒu zou ba, biān zǒu biān xiǎng zěn me jiǎng.",
         "vi": "Chúng ta ra hồ Hưng Long đi dạo đi, vừa đi vừa nghĩ nên nói thế nào."
       },
       {
         "speaker": "minh",
         "zh": "湖边真安静。我想把数字讲得清楚一点，不要光给大家看表格。",
-        "pinyin": "Hú biān zhēn ān jìng. Wǒ xiǎng bǎ shù zì jiǎng dé qīng chǔ yī diǎn, bù yào guāng gěi dà jiā kàn biǎo gé.",
-        "vi": "Bên hồ yên tĩnh thật. Em muốn nói các con số rõ ràng hơn, đừng chỉ cho mọi người xem bảng."
+        "pinyin": "Hú biān zhēn ān jìng. Wǒ xiǎng bǎ shù zì jiǎng de qīng chu yī diǎn, bù yào guāng gěi dà jiā kàn biǎo gé.",
+        "vi": "Bên hồ yên tĩnh thật. Mình muốn nói các con số cho rõ hơn, đừng chỉ cho mọi người xem bảng."
       },
       {
         "speaker": "xiaozhou",
         "zh": "对。也要说一说事实，有一个数字还没有达到我们的计划，这个地方要改进。",
-        "pinyin": "Duì. Yě yào shuō yī shuō shì shí, yǒu yī gè shù zì hái méi yǒu dá dào wǒ men de jì huà, zhè ge dì fāng yào gǎi jìn.",
+        "pinyin": "Duì. Yě yào shuō yī shuō shì shí, yǒu yī gè shù zì hái méi yǒu dá dào wǒ men de jì huà, zhè ge dì fang yào gǎi jìn.",
         "vi": "Đúng. Cũng phải nói sự thật, có một con số chưa đạt kế hoạch của chúng ta, chỗ này cần cải tiến."
       },
       {
         "speaker": "minh",
         "zh": "好。我会把现在的状况和相关的问题都写清楚。",
-        "pinyin": "Hǎo. Wǒ huì bǎ xiàn zài de zhuàng kuàng hé xiāng guān de wèn tí dōu xiě qīng chǔ.",
-        "vi": "Vâng. Em sẽ viết rõ tình hình hiện nay và các vấn đề liên quan."
+        "pinyin": "Hǎo. Wǒ huì bǎ xiàn zài de zhuàng kuàng hé xiāng guān de wèn tí dōu xiě qīng chu.",
+        "vi": "Được. Mình sẽ viết rõ tình hình hiện nay và các vấn đề liên quan."
       },
       {
         "speaker": "xiaozhou",
         "zh": "这次报告，我想让你来讲。",
         "pinyin": "Zhè cì bào gào, wǒ xiǎng ràng nǐ lái jiǎng.",
-        "vi": "Bản báo cáo lần này, anh muốn em trình bày."
+        "vi": "Bản báo cáo lần này, mình muốn bạn trình bày."
       },
       {
         "speaker": "minh",
         "zh": "我？我来公司才几个月。",
         "pinyin": "Wǒ? Wǒ lái gōng sī cái jǐ gè yuè.",
-        "vi": "Em ạ? Em mới đến công ty được vài tháng."
+        "vi": "Mình á? Mình mới đến công ty được vài tháng."
       },
       {
         "speaker": "xiaozhou",
         "zh": "大家都说你比我更清楚这些情况。你来讲最好。",
-        "pinyin": "Dà jiā dōu shuō nǐ bǐ wǒ gèng qīng chǔ zhè xiē qíng kuàng. Nǐ lái jiǎng zuì hǎo.",
-        "vi": "Mọi người đều nói em hiểu rõ những tình hình này hơn anh. Em trình bày là tốt nhất."
+        "pinyin": "Dà jiā dōu shuō nǐ bǐ wǒ gèng qīng chu zhè xiē qíng kuàng. Nǐ lái jiǎng zuì hǎo.",
+        "vi": "Mọi người đều nói bạn hiểu rõ những tình hình này hơn mình. Bạn trình bày là tốt nhất."
       },
       {
         "speaker": "minh",
         "zh": "好，我一定认真准备。",
         "pinyin": "Hǎo, wǒ yī dìng rèn zhēn zhǔn bèi.",
-        "vi": "Vâng, em nhất định sẽ chuẩn bị kỹ."
+        "vi": "Được, mình nhất định sẽ chuẩn bị kỹ."
       }
     ],
     "properNouns": ["兴隆湖"]
