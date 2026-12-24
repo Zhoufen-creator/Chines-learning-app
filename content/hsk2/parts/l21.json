@@ -205,7 +205,7 @@
       "pinyin": "pèng dào",
       "tones": [4, 4],
       "hanViet": "",
-      "meaningVi": ["va phải", "gặp phải"],
+      "meaningVi": ["va phải", "tình cờ gặp"],
       "pos": "",
       "level": 2,
       "example": {
@@ -236,7 +236,7 @@
       "hanzi": "站住",
       "pinyin": "zhàn zhù",
       "tones": [4, 4],
-      "hanViet": "trạm trú",
+      "hanViet": "",
       "meaningVi": ["đứng lại", "đứng yên"],
       "pos": "",
       "level": 2,
@@ -404,7 +404,7 @@
         "speaker": "minh",
         "zh": "没问题。陈经理，车辆很多，我们在哪儿停车？",
         "pinyin": "Méi wèn tí. Chén jīng lǐ, chē liàng hěn duō, wǒ men zài nǎr tíng chē?",
-        "vi": "Không vấn đề ạ. Quản lý Trần, xe cộ rất nhiều, chúng ta đỗ xe ở đâu ạ?"
+        "vi": "Không thành vấn đề ạ. Quản lý Trần, xe cộ rất nhiều, chúng ta đỗ xe ở đâu ạ?"
       },
       {
         "speaker": "chen-jingli",
@@ -456,9 +456,9 @@
       },
       {
         "speaker": "minh",
-        "zh": "谢谢陈经理。我想他们今天玩儿得很开心。我们也一路平安，回去吧。",
-        "pinyin": "Xiè xie Chén jīng lǐ. Wǒ xiǎng tā men jīn tiān wánr de hěn kāi xīn. Wǒ men yě yī lù píng ān, huí qù ba.",
-        "vi": "Cảm ơn quản lý Trần. Cháu nghĩ hôm nay họ chơi rất vui. Chúng ta cũng một đường bình an, về thôi ạ."
+        "zh": "谢谢陈经理。我想他们今天玩儿得很开心，回去也会一路平安。我们也回去吧。",
+        "pinyin": "Xiè xie Chén jīng lǐ. Wǒ xiǎng tā men jīn tiān wánr de hěn kāi xīn, huí qù yě huì yī lù píng ān. Wǒ men yě huí qù ba.",
+        "vi": "Cảm ơn quản lý Trần. Cháu nghĩ hôm nay họ chơi rất vui, trên đường về cũng sẽ bình an. Chúng ta cũng về thôi ạ."
       }
     ],
     "properNouns": ["世博园", "越南", "上海"]

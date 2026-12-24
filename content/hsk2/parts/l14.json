@@ -94,7 +94,7 @@
       "pinyin": "jié",
       "tones": [2],
       "hanViet": "tiết",
-      "meaningVi": ["lễ, ngày lễ", "tiết (học)"],
+      "meaningVi": ["ngày lễ, tết", "tiết (học)"],
       "pos": "N/M",
       "level": 2,
       "example": {
@@ -242,7 +242,7 @@
       "pinyin": "kāi xīn",
       "tones": [1, 1],
       "hanViet": "khai tâm",
-      "meaningVi": ["vui", "vui lòng", "làm cho vui"],
+      "meaningVi": ["vui", "vui mừng"],
       "pos": "Adj/V",
       "level": 2,
       "example": {
@@ -265,7 +265,7 @@
       "example": {
         "zh": "学校明天举行晚会。",
         "pinyin": "Xué xiào míng tiān jǔ xíng wǎn huì.",
-        "vi": "Ngày mai trường tổ chức tiệc tối."
+        "vi": "Ngày mai trường tổ chức buổi liên hoan."
       },
       "reviewed": false
     },
@@ -386,7 +386,7 @@
       "hanzi": "喊",
       "pinyin": "hǎn",
       "tones": [3],
-      "hanViet": "hám",
+      "hanViet": "",
       "meaningVi": ["gọi to", "hô"],
       "pos": "V",
       "level": 2,
@@ -478,9 +478,9 @@
       },
       {
         "speaker": "xiaolin",
-        "zh": "阿明，这是朋友们给你的礼物。明年的今天，是你来上海一周年。",
-        "pinyin": "Ā Míng, zhè shì péng you men gěi nǐ de lǐ wù. Míng nián de jīn tiān, shì nǐ lái Shàng hǎi yī zhōu nián.",
-        "vi": "A Minh, đây là quà mọi người tặng bạn. Ngày này năm sau là tròn một năm bạn đến Thượng Hải."
+        "zh": "阿明，这是朋友们给你的礼物。再过几个月，就是你来上海一周年了。",
+        "pinyin": "Ā Míng, zhè shì péng you men gěi nǐ de lǐ wù. Zài guò jǐ ge yuè, jiù shì nǐ lái Shàng hǎi yī zhōu nián le.",
+        "vi": "A Minh, đây là quà mọi người tặng bạn. Vài tháng nữa là tròn một năm bạn đến Thượng Hải."
       },
       {
         "speaker": "minh",
@@ -490,9 +490,9 @@
       },
       {
         "speaker": "xiaolin",
-        "zh": "明年春节，你还来我家过年吧。",
-        "pinyin": "Míng nián chūn jié, nǐ hái lái wǒ jiā guò nián ba.",
-        "vi": "Tết năm sau, bạn lại đến nhà mình ăn Tết nhé."
+        "zh": "明年春节，你和我一起过年吧。",
+        "pinyin": "Míng nián chūn jié, nǐ hé wǒ yī qǐ guò nián ba.",
+        "vi": "Tết năm sau, bạn ăn Tết cùng mình nhé."
       }
     ],
     "properNouns": ["新天地", "上海"]

@@ -403,15 +403,15 @@
     "lines": [
       {
         "speaker": "chen-jingli",
-        "zh": "你好，请坐。你是阿明吧？我是陈经理。",
-        "pinyin": "Nǐ hǎo, qǐng zuò. Nǐ shì Ā Míng ba? Wǒ shì Chén jīng lǐ.",
-        "vi": "Chào bạn, mời ngồi. Bạn là A Minh phải không? Tôi là quản lý Trần."
+        "zh": "你好，请坐。你是阿明吧？我听小林的朋友说过你。我是陈经理。",
+        "pinyin": "Nǐ hǎo, qǐng zuò. Nǐ shì Ā Míng ba? Wǒ tīng Xiǎo Lín de péng you shuō guo nǐ. Wǒ shì Chén jīng lǐ.",
+        "vi": "Chào bạn, mời ngồi. Bạn là A Minh phải không? Tôi nghe bạn của Tiểu Lâm nhắc đến bạn rồi. Tôi là quản lý Trần."
       },
       {
         "speaker": "minh",
         "zh": "陈经理，您好！谢谢您给我这个实习的机会。",
         "pinyin": "Chén jīng lǐ, nín hǎo! Xiè xie nín gěi wǒ zhè ge shí xí de jī huì.",
-        "vi": "Chào quản lý Trần ạ! Cảm ơn ông đã cho cháu cơ hội thực tập này."
+        "vi": "Chào quản lý Trần ạ! Cảm ơn bác đã cho cháu cơ hội thực tập này."
       },
       {
         "speaker": "chen-jingli",
@@ -421,9 +421,9 @@
       },
       {
         "speaker": "minh",
-        "zh": "我在复旦大学学汉语，已经学了一年多。我的汉语还不太好，但是我愿意认真学。",
-        "pinyin": "Wǒ zài Fù dàn dà xué xué Hàn yǔ, yǐ jīng xué le yī nián duō. Wǒ de Hàn yǔ hái bù tài hǎo, dàn shì wǒ yuàn yì rèn zhēn xué.",
-        "vi": "Cháu học tiếng Trung ở Đại học Phục Đán, đã học hơn một năm. Tiếng Trung của cháu chưa tốt lắm, nhưng cháu sẵn lòng học nghiêm túc."
+        "zh": "我在复旦大学学汉语，已经学了半年多。我的汉语还不太好，但是我愿意认真学。",
+        "pinyin": "Wǒ zài Fù dàn dà xué xué Hàn yǔ, yǐ jīng xué le bàn nián duō. Wǒ de Hàn yǔ hái bù tài hǎo, dàn shì wǒ yuàn yì rèn zhēn xué.",
+        "vi": "Cháu học tiếng Trung ở Đại học Phục Đán, đã học hơn nửa năm. Tiếng Trung của cháu chưa tốt lắm, nhưng cháu sẵn lòng học nghiêm túc."
       },
       {
         "speaker": "chen-jingli",
@@ -453,7 +453,7 @@
         "speaker": "minh",
         "zh": "没问题。我认为态度很重要，我应该比同事早一点儿到。",
         "pinyin": "Méi wèn tí. Wǒ rèn wéi tài dù hěn zhòng yào, wǒ yīng gāi bǐ tóng shì zǎo yī diǎnr dào.",
-        "vi": "Không vấn đề ạ. Cháu cho rằng thái độ rất quan trọng, cháu nên đến sớm hơn đồng nghiệp một chút."
+        "vi": "Không thành vấn đề ạ. Cháu cho rằng thái độ rất quan trọng, cháu nên đến sớm hơn đồng nghiệp một chút."
       },
       {
         "speaker": "chen-jingli",
@@ -471,7 +471,7 @@
         "speaker": "chen-jingli",
         "zh": "没问题。你五月一号来，实习到六月，可以吗？",
         "pinyin": "Méi wèn tí. Nǐ wǔ yuè yī hào lái, shí xí dào liù yuè, kě yǐ ma?",
-        "vi": "Không vấn đề. Ngày một tháng năm bạn đến, thực tập đến hết tháng sáu, được không?"
+        "vi": "Không thành vấn đề. Ngày một tháng năm bạn đến, thực tập đến hết tháng sáu, được không?"
       },
       {
         "speaker": "minh",

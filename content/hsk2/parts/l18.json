@@ -32,7 +32,7 @@
     "dialogueId": "h2-d18",
     "grammarNotes": [
       "Động từ + 到 là bổ ngữ kết quả, báo việc đã đạt được hay đến nơi: 收到 (nhận được), 拿到 (lấy được), 送到 (đưa tới). Phủ định dùng 没: 没收到 (chưa nhận được).",
-      "Số lớn: 万 là mười nghìn, 亿 là trăm triệu. 三万 = 30.000, 十几亿 = hơn mười tỉ. Số hàng nghìn có thể nói gọn: 一千二 = 1200, 两千七 = 2700. Tiền: 块 (đồng), 角 (hào, viết; khẩu ngữ là 毛), 六块五角 = 6,5 đồng.",
+      "Số lớn: 万 là mười nghìn, 亿 là trăm triệu. 三万 = 30.000, 十几亿 = hơn một tỉ. Số hàng nghìn có thể nói gọn: 一千二 = 1200, 两千七 = 2700. Tiền: 块 (đồng), 角 (hào, viết; khẩu ngữ là 毛), 六块五角 = 6,5 đồng.",
       "Mẫu 就可以 nghĩa là thế là có thể, thường theo sau điều kiện: 收到钱，你就可以去取了 (nhận được tiền là bạn có thể đi rút). 算一算 (động từ lặp) là tính thử một chút."
     ]
   },
@@ -359,7 +359,7 @@
       "example": {
         "zh": "中国有十几亿人。",
         "pinyin": "Zhōng guó yǒu shí jǐ yì rén.",
-        "vi": "Trung Quốc có hơn mười tỉ người, tức mười mấy lần trăm triệu."
+        "vi": "Trung Quốc có hơn một tỉ người (mười mấy lần một trăm triệu)."
       },
       "reviewed": false
     },
@@ -394,9 +394,9 @@
       },
       {
         "speaker": "minh",
-        "zh": "我想办银行卡。家里的钱要送到卡里，学校的钱我也要收到。",
-        "pinyin": "Wǒ xiǎng bàn yín háng kǎ. Jiā lǐ de qián yào sòng dào kǎ lǐ, xué xiào de qián wǒ yě yào shōu dào.",
-        "vi": "Mình muốn làm thẻ ngân hàng. Tiền nhà sẽ gửi vào thẻ, tiền của trường mình cũng phải nhận được."
+        "zh": "哪个都可以。我想办银行卡，家里给我的钱要送到卡里，学校的钱我也要收到。",
+        "pinyin": "Nǎ ge dōu kě yǐ. Wǒ xiǎng bàn yín háng kǎ, jiā lǐ gěi wǒ de qián yào sòng dào kǎ lǐ, xué xiào de qián wǒ yě yào shōu dào.",
+        "vi": "Ngân hàng nào cũng được. Mình muốn làm thẻ ngân hàng, tiền nhà gửi cho mình sẽ chuyển vào thẻ, tiền của trường mình cũng phải nhận được."
       },
       {
         "speaker": "xiaolin",
@@ -432,7 +432,7 @@
         "speaker": "minh",
         "zh": "中国有十几亿人，很多人都有银行卡吧？",
         "pinyin": "Zhōng guó yǒu shí jǐ yì rén, hěn duō rén dōu yǒu yín háng kǎ ba?",
-        "vi": "Trung Quốc có hơn mười tỉ người, chắc nhiều người có thẻ ngân hàng nhỉ?"
+        "vi": "Trung Quốc có hơn một tỉ người, chắc nhiều người có thẻ ngân hàng nhỉ?"
       },
       {
         "speaker": "xiaolin",

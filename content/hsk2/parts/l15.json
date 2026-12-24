@@ -325,9 +325,9 @@
       "pos": "N",
       "level": 2,
       "example": {
-        "zh": "小孩儿的嘴里有一个包子。",
-        "pinyin": "Xiǎo háir de zuǐ lǐ yǒu yī ge bāo zi.",
-        "vi": "Trong miệng đứa bé có một cái bánh bao."
+        "zh": "我嘴里很疼，不想吃东西。",
+        "pinyin": "Wǒ zuǐ lǐ hěn téng, bù xiǎng chī dōng xi.",
+        "vi": "Trong miệng mình rất đau, không muốn ăn gì."
       },
       "emoji": "👄",
       "reviewed": false
@@ -475,9 +475,9 @@
       },
       {
         "speaker": "zhang-ayi",
-        "zh": "阿明，我给你打电话，小林告诉我你生病了。你要照顾好身体，多喝水，多休息。",
-        "pinyin": "Ā Míng, wǒ gěi nǐ dǎ diàn huà, Xiǎo Lín gào su wǒ nǐ shēng bìng le. Nǐ yào zhào gù hǎo shēn tǐ, duō hē shuǐ, duō xiū xi.",
-        "vi": "A Minh, dì gọi điện cho cháu, Tiểu Lâm bảo là cháu bị ốm. Cháu phải chăm sóc sức khỏe cho tốt, uống nhiều nước, nghỉ ngơi nhiều."
+        "zh": "阿明，小林告诉我你生病了，所以我给你打电话。你要照顾好身体，多喝水，多休息。",
+        "pinyin": "Ā Míng, Xiǎo Lín gào su wǒ nǐ shēng bìng le, suǒ yǐ wǒ gěi nǐ dǎ diàn huà. Nǐ yào zhào gù hǎo shēn tǐ, duō hē shuǐ, duō xiū xi.",
+        "vi": "A Minh, Tiểu Lâm bảo dì là cháu bị ốm nên dì gọi điện cho cháu. Cháu phải chăm sóc sức khỏe cho tốt, uống nhiều nước, nghỉ ngơi nhiều."
       },
       {
         "speaker": "minh",
@@ -487,9 +487,9 @@
       },
       {
         "speaker": "zhang-ayi",
-        "zh": "吃药有好处，但是吃得太多也有坏处。吃饭的时候，吃面条儿和米饭就行。",
-        "pinyin": "Chī yào yǒu hǎo chù, dàn shì chī de tài duō yě yǒu huài chù. Chī fàn de shí hou, chī miàn tiáor hé mǐ fàn jiù xíng.",
-        "vi": "Uống thuốc có lợi, nhưng uống quá nhiều cũng có hại. Lúc ăn cơm, ăn mì với cơm trắng là được."
+        "zh": "吃药有好处，但是吃得太多也有坏处。生病的时候，吃一点儿面条儿和米饭就行，别吃太多。",
+        "pinyin": "Chī yào yǒu hǎo chù, dàn shì chī de tài duō yě yǒu huài chù. Shēng bìng de shí hou, chī yī diǎnr miàn tiáor hé mǐ fàn jiù xíng, bié chī tài duō.",
+        "vi": "Uống thuốc có lợi, nhưng uống quá nhiều cũng có hại. Lúc ốm, ăn một chút mì với cơm là được, đừng ăn nhiều quá."
       },
       {
         "speaker": "minh",
@@ -499,9 +499,9 @@
       },
       {
         "speaker": "zhang-ayi",
-        "zh": "身体健康最重要。你好了，就来我这儿坐坐。",
-        "pinyin": "Shēn tǐ jiàn kāng zuì zhòng yào. Nǐ hǎo le, jiù lái wǒ zhèr zuò zuo.",
-        "vi": "Sức khỏe là quan trọng nhất. Cháu khỏi rồi thì ghé tiệm của dì chơi nhé."
+        "zh": "身体健康最重要。你好了，有时间就来北京坐坐。",
+        "pinyin": "Shēn tǐ jiàn kāng zuì zhòng yào. Nǐ hǎo le, yǒu shí jiān jiù lái Běi jīng zuò zuo.",
+        "vi": "Sức khỏe là quan trọng nhất. Cháu khỏi rồi thì có thời gian đến Bắc Kinh chơi nhé."
       }
     ],
     "properNouns": ["华山医院", "上海"]

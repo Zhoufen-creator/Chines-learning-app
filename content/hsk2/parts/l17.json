@@ -80,8 +80,8 @@
       "pos": "N",
       "level": 2,
       "example": {
-        "zh": "我给朋友写了一个短信。",
-        "pinyin": "Wǒ gěi péng you xiě le yī ge duǎn xìn.",
+        "zh": "我给朋友写了一条短信。",
+        "pinyin": "Wǒ gěi péng you xiě le yī tiáo duǎn xìn.",
         "vi": "Tôi đã nhắn một tin cho bạn."
       },
       "emoji": "💬",
@@ -443,8 +443,8 @@
       },
       {
         "speaker": "minh",
-        "zh": "他笑了，说可以。太好了！我有了很多照片，我最喜欢这个图片。",
-        "pinyin": "Tā xiào le, shuō kě yǐ. Tài hǎo le! Wǒ yǒu le hěn duō zhào piàn, wǒ zuì xǐ huan zhè ge tú piàn.",
+        "zh": "他笑了，说可以。太好了！我有了很多照片，我最喜欢这个。",
+        "pinyin": "Tā xiào le, shuō kě yǐ. Tài hǎo le! Wǒ yǒu le hěn duō zhào piàn, wǒ zuì xǐ huan zhè ge.",
         "vi": "Chú ấy cười, nói được. Tốt quá! Mình có nhiều ảnh rồi, mình thích nhất tấm này."
       },
       {
@@ -491,9 +491,9 @@
       },
       {
         "speaker": "xiaolin",
-        "zh": "那我们买一个小的，下次你带去北京给他。",
-        "pinyin": "Nà wǒ men mǎi yī ge xiǎo de, xià cì nǐ dài qù Běi jīng gěi tā.",
-        "vi": "Vậy mình mua một bức nhỏ, lần sau bạn mang đến Bắc Kinh cho cậu ấy."
+        "zh": "那我们买一个小的，下次见面你再给他。",
+        "pinyin": "Nà wǒ men mǎi yī ge xiǎo de, xià cì jiàn miàn nǐ zài gěi tā.",
+        "vi": "Vậy mình mua một bức nhỏ, lần sau gặp nhau bạn đưa cho cậu ấy."
       }
     ],
     "properNouns": ["田子坊", "上海"]

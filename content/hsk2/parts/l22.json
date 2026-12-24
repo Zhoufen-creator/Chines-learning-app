@@ -172,7 +172,7 @@
       "hanzi": "心里",
       "pinyin": "xīn lǐ",
       "tones": [1, 3],
-      "hanViet": "tâm lý",
+      "hanViet": "",
       "meaningVi": ["trong lòng"],
       "pos": "N",
       "level": 2,
@@ -431,9 +431,9 @@
       },
       {
         "speaker": "xiaolin",
-        "zh": "你说话的声音太小声了。大声一点儿，说出来，心里会舒服一些。",
-        "pinyin": "Nǐ shuō huà de shēng yīn tài xiǎo shēng le. Dà shēng yī diǎnr, shuō chū lái, xīn lǐ huì shū fu yī xiē.",
-        "vi": "Giọng bạn nói nhỏ quá. Nói to lên một chút, nói ra thì trong lòng sẽ dễ chịu hơn."
+        "zh": "你说话太小声了。大声一点儿，说出来，心里会舒服一些。",
+        "pinyin": "Nǐ shuō huà tài xiǎo shēng le. Dà shēng yī diǎnr, shuō chū lái, xīn lǐ huì shū fu yī xiē.",
+        "vi": "Bạn nói nhỏ tiếng quá. Nói to lên một chút, nói ra thì trong lòng sẽ dễ chịu hơn."
       },
       {
         "speaker": "minh",

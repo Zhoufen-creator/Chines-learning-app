@@ -63,9 +63,9 @@
       "pos": "V",
       "level": 2,
       "example": {
-        "zh": "这个手机很好使用。",
-        "pinyin": "Zhè ge shǒu jī hěn hǎo shǐ yòng.",
-        "vi": "Chiếc điện thoại này rất dễ dùng."
+        "zh": "考试的时候不能使用手机。",
+        "pinyin": "Kǎo shì de shí hou bù néng shǐ yòng shǒu jī.",
+        "vi": "Lúc thi không được sử dụng điện thoại."
       },
       "reviewed": false
     },
@@ -91,7 +91,7 @@
       "pinyin": "jìn xíng",
       "tones": [4, 2],
       "hanViet": "tiến hành",
-      "meaningVi": ["tiến hành", "đang diễn ra"],
+      "meaningVi": ["tiến hành", "thực hiện"],
       "pos": "V",
       "level": 2,
       "example": {
@@ -390,9 +390,9 @@
       },
       {
         "speaker": "chen-jingli",
-        "zh": "早，阿明。欢迎来到金茂大厦。我们公司的办公室在五十楼。",
-        "pinyin": "Zǎo, Ā Míng. Huān yíng lái dào Jīn mào dà shà. Wǒ men gōng sī de bàn gōng shì zài wǔ shí lóu.",
-        "vi": "Chào A Minh. Chào mừng đến Tòa nhà Kim Mậu. Văn phòng công ty chúng tôi ở tầng năm mươi."
+        "zh": "早，阿明。欢迎来到金茂大厦。上次我们在上海中心大厦见面，平时我们在这里工作，办公室在五十楼。",
+        "pinyin": "Zǎo, Ā Míng. Huān yíng lái dào Jīn mào dà shà. Shàng cì wǒ men zài Shàng hǎi Zhōng xīn dà shà jiàn miàn. Píng shí wǒ men zài zhè lǐ gōng zuò, bàn gōng shì zài wǔ shí lóu.",
+        "vi": "Chào A Minh. Chào mừng đến Tòa nhà Kim Mậu. Lần trước chúng ta gặp nhau ở Tòa nhà Trung tâm Thượng Hải. Ngày thường chúng tôi làm việc ở đây, văn phòng ở tầng năm mươi."
       },
       {
         "speaker": "minh",
@@ -414,9 +414,9 @@
       },
       {
         "speaker": "chen-jingli",
-        "zh": "方法不难：先进入网站，再写客人的姓名和时间。做法就是这些，你试试吧。旁边的同事都很热情，你随时可以问他们。",
-        "pinyin": "Fāng fǎ bù nán: xiān jìn rù wǎng zhàn, zài xiě kè rén de xìng míng hé shí jiān. Zuò fǎ jiù shì zhè xiē, nǐ shì shi ba. Páng biān de tóng shì dōu hěn rè qíng, nǐ suí shí kě yǐ wèn tā men.",
-        "vi": "Cách làm không khó: vào trang web trước, rồi ghi tên khách và giờ. Cách làm chỉ có những bước này thôi, bạn thử đi. Các đồng nghiệp bên cạnh đều rất nhiệt tình, bạn có thể hỏi họ bất cứ lúc nào."
+        "zh": "方法不难：先进入网站，再写客人的姓名和时间。做法就是这些，你试试吧。旁边的同事都做了很多年，你随时可以问他们。",
+        "pinyin": "Fāng fǎ bù nán: xiān jìn rù wǎng zhàn, zài xiě kè rén de xìng míng hé shí jiān. Zuò fǎ jiù shì zhè xiē, nǐ shì shi ba. Páng biān de tóng shì dōu zuò le hěn duō nián, nǐ suí shí kě yǐ wèn tā men.",
+        "vi": "Cách làm không khó: vào trang web trước, rồi ghi tên khách và giờ. Cách làm chỉ có những bước này thôi, bạn thử đi. Các đồng nghiệp bên cạnh đều làm nhiều năm rồi, bạn có thể hỏi họ bất cứ lúc nào."
       },
       {
         "speaker": "minh",
@@ -467,6 +467,6 @@
         "vi": "Mai gặp, A Minh!"
       }
     ],
-    "properNouns": ["金茂大厦"]
+    "properNouns": ["金茂大厦", "上海中心大厦"]
   }
 }

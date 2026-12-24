@@ -369,7 +369,7 @@
       "example": {
         "zh": "水很凉，不要喝。",
         "pinyin": "Shuǐ hěn liáng, bù yào hē.",
-        "vi": "Nước rất lạnh, đừng uống."
+        "vi": "Nước nguội lắm rồi, đừng uống."
       },
       "reviewed": false
     },
@@ -506,9 +506,9 @@
       },
       {
         "speaker": "xiaolin",
-        "zh": "我也是。夏天的晚上，天上有月亮，还有很多星星，真好看。",
-        "pinyin": "Wǒ yě shì. Xià tiān de wǎn shang, tiān shàng yǒu yuè liang, hái yǒu hěn duō xīng xing, zhēn hǎo kàn.",
-        "vi": "Mình cũng vậy. Tối mùa hè, trên trời có trăng, lại có thật nhiều sao, đẹp thật."
+        "zh": "夏天的晚上我也喜欢，天上有月亮，还有很多星星，真好看。",
+        "pinyin": "Xià tiān de wǎn shang wǒ yě xǐ huan, tiān shàng yǒu yuè liang, hái yǒu hěn duō xīng xing, zhēn hǎo kàn.",
+        "vi": "Tối mùa hè mình cũng thích, trên trời có trăng, lại có thật nhiều sao, đẹp thật."
       },
       {
         "speaker": "minh",
