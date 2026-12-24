@@ -12,6 +12,8 @@
     "test": "vitest run --coverage",
     "validate:content": "tsx scripts/validate-content.ts",
     "validate:lesson": "tsx scripts/validate-lesson.ts",
+    "lesson:brief": "tsx scripts/lesson-brief.ts",
+    "content:assemble": "tsx scripts/assemble-level.ts",
     "build:content": "tsx scripts/build-content.ts",
     "import:source": "tsx scripts/import-source.ts",
     "build": "npm run build:content && vite build",
