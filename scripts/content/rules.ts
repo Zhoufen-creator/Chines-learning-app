@@ -4,13 +4,18 @@ import type {
   Dialogue,
   Level,
   LevelOutline,
+  LessonPart,
   LevelsManifest,
   Lesson,
   SourceWord,
   Word,
 } from '../../src/data/schema';
 import { getTones, isPinyinConsistent } from '../../src/lib/pinyin';
-import { segment, type Token } from '../../src/lib/segment';
+import {
+  createSegmenter,
+  type Segmenter,
+  type Token,
+} from '../../src/lib/segment';
 
 /* ------------------------------------------------------------------ */
 /* Types                                                               */
@@ -30,6 +35,12 @@ export interface Issue {
 export interface Loaded<T> {
   file: string;
   data: T;
+  /**
+   * Only for array data merged from several files (lesson parts): the file
+   * each item came from, parallel to `data`. Without it every item belongs to
+   * `file`.
+   */
+  origins?: readonly string[];
 }
 
 export interface LevelContent {
@@ -38,6 +49,8 @@ export interface LevelContent {
   words?: Loaded<Word[]>;
   lessons?: Loaded<Lesson[]>;
   dialogues?: Loaded<Dialogue[]>;
+  /** The lesson part files of a level in progress, in lesson order. */
+  parts?: Loaded<LessonPart>[];
 }
 
 /** Everything that was loaded and parsed from the content tree. */
@@ -63,6 +76,9 @@ export const CONTENT_FILES = {
   words: (level: Level) => `content/hsk${level}/words.json`,
   lessons: (level: Level) => `content/hsk${level}/lessons.json`,
   dialogues: (level: Level) => `content/hsk${level}/dialogues.json`,
+  partsDir: (level: Level) => `content/hsk${level}/parts`,
+  part: (level: Level, lessonNumber: number) =>
+    `content/hsk${level}/parts/l${String(lessonNumber).padStart(2, '0')}.json`,
 } as const;
 
 /** Sentences with at least this many Chinese characters are checked for reuse. */
@@ -82,6 +98,15 @@ function warning(file: string, id: string | undefined, message: string): Issue {
 
 function info(file: string, id: string | undefined, message: string): Issue {
   return { severity: 'info', file, id, message };
+}
+
+/** The file item `index` of (possibly merged) loaded data came from. */
+function fileAt<T>(
+  loaded: Loaded<T[]> | undefined,
+  index: number,
+  fallback: string,
+): string {
+  return loaded?.origins?.[index] ?? loaded?.file ?? fallback;
 }
 
 function levelContent(set: ContentSet, level: Level): LevelContent {
@@ -140,9 +165,15 @@ function higherLevelWords(set: ContentSet, level: Level): Map<string, Level> {
 /** No id may occur twice inside one file or across the files of one kind. */
 export function checkDuplicateIds(set: ContentSet): Issue[] {
   const kinds = new Map<string, { file: string; id: string }[]>();
-  const add = (kind: string, file: string, ids: Iterable<string>): void => {
+  const add = (
+    kind: string,
+    file: string,
+    ids: Iterable<string>,
+    origins?: readonly string[],
+  ): void => {
     const list = kinds.get(kind) ?? [];
-    for (const id of ids) list.push({ file, id });
+    let index = 0;
+    for (const id of ids) list.push({ file: origins?.[index++] ?? file, id });
     kinds.set(kind, list);
   };
 
@@ -166,18 +197,21 @@ export function checkDuplicateIds(set: ContentSet): Issue[] {
         'word',
         lc.words.file,
         lc.words.data.map((w) => w.id),
+        lc.words.origins,
       );
     if (lc.lessons)
       add(
         'lesson',
         lc.lessons.file,
         lc.lessons.data.map((l) => l.id),
+        lc.lessons.origins,
       );
     if (lc.dialogues) {
       add(
         'dialogue',
         lc.dialogues.file,
         lc.dialogues.data.map((d) => d.id),
+        lc.dialogues.origins,
       );
     }
     if (lc.outline) {
@@ -237,11 +271,12 @@ export function checkWordsAgainstSource(set: ContentSet): Issue[] {
       );
     }
 
-    for (const word of words) {
+    for (const [index, word] of words.entries()) {
+      const wordFile = fileAt(lc.words, index, wordsFile);
       if (word.level !== level) {
         issues.push(
           error(
-            wordsFile,
+            wordFile,
             word.id,
             `word level ${word.level} does not match its file (HSK ${level})`,
           ),
@@ -252,7 +287,7 @@ export function checkWordsAgainstSource(set: ContentSet): Issue[] {
         if (lc.source) {
           issues.push(
             error(
-              wordsFile,
+              wordFile,
               word.id,
               `no source row with this id in ${lc.source.file}`,
             ),
@@ -263,7 +298,7 @@ export function checkWordsAgainstSource(set: ContentSet): Issue[] {
       if (row.hanzi !== word.hanzi) {
         issues.push(
           error(
-            wordsFile,
+            wordFile,
             word.id,
             `hanzi "${word.hanzi}" differs from source "${row.hanzi}"`,
           ),
@@ -272,7 +307,7 @@ export function checkWordsAgainstSource(set: ContentSet): Issue[] {
       if (normalizePinyin(row.pinyin) !== normalizePinyin(word.pinyin)) {
         issues.push(
           error(
-            wordsFile,
+            wordFile,
             word.id,
             `pinyin "${word.pinyin}" differs from source "${row.pinyin}"`,
           ),
@@ -348,11 +383,12 @@ export function checkLessonStructure(set: ContentSet): Issue[] {
     const outlineById = new Map((outline?.lessons ?? []).map((l) => [l.id, l]));
 
     const lessonsOfWord = new Map<string, string[]>();
-    for (const lesson of lessons) {
+    for (const [lessonIndex, lesson] of lessons.entries()) {
+      const lessonFile = fileAt(lc.lessons, lessonIndex, lessonsFile);
       if (lesson.level !== level) {
         issues.push(
           error(
-            lessonsFile,
+            lessonFile,
             lesson.id,
             `lesson level ${lesson.level} does not match its file (HSK ${level})`,
           ),
@@ -362,7 +398,7 @@ export function checkLessonStructure(set: ContentSet): Issue[] {
         if (!authoredIds.has(wordId)) {
           issues.push(
             error(
-              lessonsFile,
+              lessonFile,
               lesson.id,
               `lesson word ${wordId} is not authored in ${wordsFile}`,
             ),
@@ -375,7 +411,7 @@ export function checkLessonStructure(set: ContentSet): Issue[] {
       if (!allDialogueIds.has(lesson.dialogueId)) {
         issues.push(
           error(
-            lessonsFile,
+            lessonFile,
             lesson.id,
             `dialogue ${lesson.dialogueId} does not exist`,
           ),
@@ -386,7 +422,7 @@ export function checkLessonStructure(set: ContentSet): Issue[] {
         if (!entry) {
           issues.push(
             error(
-              lessonsFile,
+              lessonFile,
               lesson.id,
               `lesson has no entry in ${lc.outline?.file ?? CONTENT_FILES.outline(level)}`,
             ),
@@ -404,7 +440,7 @@ export function checkLessonStructure(set: ContentSet): Issue[] {
           ].filter(Boolean);
           issues.push(
             error(
-              lessonsFile,
+              lessonFile,
               lesson.id,
               `wordIds differ from the outline (${parts.join('; ') || 'duplicates or order'})`,
             ),
@@ -413,14 +449,15 @@ export function checkLessonStructure(set: ContentSet): Issue[] {
       }
     }
 
-    for (const word of lc.words?.data ?? []) {
+    for (const [index, word] of (lc.words?.data ?? []).entries()) {
+      const wordFile = fileAt(lc.words, index, wordsFile);
       const owners = lessonsOfWord.get(word.id) ?? [];
       if (owners.length === 0) {
-        issues.push(error(wordsFile, word.id, 'word is not in any lesson'));
+        issues.push(error(wordFile, word.id, 'word is not in any lesson'));
       } else if (owners.length > 1) {
         issues.push(
           error(
-            wordsFile,
+            wordFile,
             word.id,
             `word is in ${owners.length} lessons: ${owners.join(', ')}`,
           ),
@@ -575,11 +612,12 @@ export function checkPinyinAndTones(set: ContentSet): Issue[] {
   for (const level of LEVELS) {
     const loaded = levelContent(set, level).words;
     if (!loaded) continue;
-    for (const word of loaded.data) {
+    for (const [index, word] of loaded.data.entries()) {
+      const wordFile = fileAt(loaded, index, loaded.file);
       if (!isPinyinConsistent(word.hanzi, word.pinyin, word.tones)) {
         issues.push(
           error(
-            loaded.file,
+            wordFile,
             word.id,
             `syllables of "${word.pinyin}", tones [${word.tones.join(', ')}] and hanzi "${word.hanzi}" do not line up`,
           ),
@@ -592,7 +630,7 @@ export function checkPinyinAndTones(set: ContentSet): Issue[] {
       if (!same) {
         issues.push(
           error(
-            loaded.file,
+            wordFile,
             word.id,
             `tones [${word.tones.join(', ')}] differ from the tones of "${word.pinyin}" [${expected.join(', ')}]`,
           ),
@@ -622,10 +660,10 @@ function textUnits(set: ContentSet): TextUnit[] {
   for (const level of LEVELS) {
     const lc = levelContent(set, level);
     if (lc.words) {
-      for (const word of lc.words.data) {
+      for (const [index, word] of lc.words.data.entries()) {
         units.push({
           level,
-          file: lc.words.file,
+          file: fileAt(lc.words, index, lc.words.file),
           id: word.id,
           where: 'example sentence',
           zh: word.example.zh,
@@ -635,11 +673,12 @@ function textUnits(set: ContentSet): TextUnit[] {
       }
     }
     if (lc.dialogues) {
-      for (const dialogue of lc.dialogues.data) {
+      for (const [index, dialogue] of lc.dialogues.data.entries()) {
+        const file = fileAt(lc.dialogues, index, lc.dialogues.file);
         dialogue.lines.forEach((line, i) => {
           units.push({
             level,
-            file: lc.dialogues!.file,
+            file,
             id: dialogue.id,
             where: `line ${i + 1}`,
             zh: line.zh,
@@ -682,10 +721,20 @@ function unknownRuns(tokens: readonly Token[]): UnknownRun[] {
 export function checkVocabulary(set: ContentSet): Issue[] {
   const issues: Issue[] = [];
   const names = characterNames(set);
+  const segmenters = new Map<Level, Segmenter>();
+  const highers = new Map<Level, Map<string, Level>>();
   for (const unit of textUnits(set)) {
-    const vocab = vocabularyFor(set, unit.level);
-    const tokens = segment(unit.zh, vocab, [...unit.properNouns, ...names]);
-    const higher = higherLevelWords(set, unit.level);
+    let segmenter = segmenters.get(unit.level);
+    if (!segmenter) {
+      segmenter = createSegmenter(vocabularyFor(set, unit.level), names);
+      segmenters.set(unit.level, segmenter);
+    }
+    let higher = highers.get(unit.level);
+    if (!higher) {
+      higher = higherLevelWords(set, unit.level);
+      highers.set(unit.level, higher);
+    }
+    const tokens = segmenter.segment(unit.zh, unit.properNouns);
     for (const run of unknownRuns(tokens)) {
       const hints: string[] = [];
       for (const [hanzi, level] of higher) {
@@ -749,9 +798,12 @@ export function checkDialogueWordOrder(set: ContentSet): Issue[] {
   const dialogueFile = new Map<string, string>();
   for (const level of LEVELS) {
     const loaded = levelContent(set, level).dialogues;
-    for (const d of loaded?.data ?? []) {
+    for (const [index, d] of (loaded?.data ?? []).entries()) {
       dialogues.set(d.id, d);
-      dialogueFile.set(d.id, loaded!.file);
+      dialogueFile.set(
+        d.id,
+        fileAt(loaded, index, CONTENT_FILES.dialogues(level)),
+      );
     }
   }
   const names = characterNames(set);
@@ -775,7 +827,7 @@ export function checkDialogueWordOrder(set: ContentSet): Issue[] {
     };
     for (const row of lc.source?.data ?? []) register(row.id, row.hanzi);
     for (const word of lc.words?.data ?? []) register(word.id, word.hanzi);
-    const vocab = vocabularyFor(set, level);
+    const segmenter = createSegmenter(vocabularyFor(set, level), names);
 
     for (const lesson of lc.lessons.data) {
       const lessonOrder = orderOfLesson.get(lesson.id) ?? lesson.order;
@@ -783,10 +835,7 @@ export function checkDialogueWordOrder(set: ContentSet): Issue[] {
       if (!dialogue) continue;
       const reported = new Set<string>();
       for (const line of dialogue.lines) {
-        const tokens = segment(line.zh, vocab, [
-          ...dialogue.properNouns,
-          ...names,
-        ]);
+        const tokens = segmenter.segment(line.zh, dialogue.properNouns);
         for (const token of tokens) {
           if (token.kind !== 'word' || reported.has(token.text)) continue;
           const orders = (idsOfHanzi.get(token.text) ?? [])
@@ -805,6 +854,41 @@ export function checkDialogueWordOrder(set: ContentSet): Issue[] {
         }
       }
     }
+  }
+  return issues;
+}
+
+/* ------------------------------------------------------------------ */
+/* Rule 8: episode numbers                                             */
+/* ------------------------------------------------------------------ */
+
+/**
+ * The episode of a lesson's dialogue is the number of outline lessons in the
+ * lower levels plus the lesson's order; any other number is an error.
+ */
+export function checkEpisodeNumbers(set: ContentSet): Issue[] {
+  const issues: Issue[] = [];
+  let lowerLessons = 0;
+  for (const level of LEVELS) {
+    const lc = levelContent(set, level);
+    const lessonOf = new Map(
+      (lc.lessons?.data ?? []).map((l) => [l.dialogueId, l]),
+    );
+    for (const [index, dialogue] of (lc.dialogues?.data ?? []).entries()) {
+      const lesson = lessonOf.get(dialogue.id);
+      if (!lesson) continue;
+      const expected = lowerLessons + lesson.order;
+      if (dialogue.episode !== expected) {
+        issues.push(
+          error(
+            fileAt(lc.dialogues, index, CONTENT_FILES.dialogues(level)),
+            dialogue.id,
+            `episode ${dialogue.episode} should be ${expected} (${lowerLessons} lessons in lower levels + order ${lesson.order} of ${lesson.id})`,
+          ),
+        );
+      }
+    }
+    lowerLessons += lc.outline?.data.lessons.length ?? 0;
   }
   return issues;
 }
@@ -867,6 +951,7 @@ export function validateContent(
     ...checkVocabulary(set),
     ...checkRepeatedSentences(set),
     ...checkDialogueWordOrder(set),
+    ...checkEpisodeNumbers(set),
     ...checkPinyinProAgreement(set, options.readPinyin),
   ];
 }

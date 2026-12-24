@@ -1,7 +1,15 @@
+import { mkdirSync, writeFileSync } from 'node:fs';
+import { dirname, join } from 'node:path';
+import { format, resolveConfig } from 'prettier';
 import type {
+  Character,
   Dialogue,
   Lesson,
   LessonOutline,
+  LessonPart,
+  Level,
+  LevelOutline,
+  LevelsManifest,
   OutlineGroup,
   SourceWord,
   Word,
@@ -247,4 +255,170 @@ export function makeContent(): ContentSet {
       },
     },
   };
+}
+
+/* ------------------------------------------------------------------ */
+/* A level in progress that keeps one part file per lesson             */
+/* ------------------------------------------------------------------ */
+
+/** One-character words with their pinyin and tone; ten per lesson. */
+const PART_WORDS: readonly (readonly [string, string, number])[] = [
+  ['一', 'yī', 1],
+  ['二', 'èr', 4],
+  ['三', 'sān', 1],
+  ['四', 'sì', 4],
+  ['五', 'wǔ', 3],
+  ['六', 'liù', 4],
+  ['七', 'qī', 1],
+  ['八', 'bā', 1],
+  ['九', 'jiǔ', 3],
+  ['十', 'shí', 2],
+  ['人', 'rén', 2],
+  ['大', 'dà', 4],
+  ['小', 'xiǎo', 3],
+  ['中', 'zhōng', 1],
+  ['上', 'shàng', 4],
+  ['下', 'xià', 4],
+  ['口', 'kǒu', 3],
+  ['日', 'rì', 4],
+  ['月', 'yuè', 4],
+  ['山', 'shān', 1],
+];
+
+export const PART_LEVEL: Level = 2;
+export const PART_LESSON_COUNT = 2;
+export const PART_WORDS_PER_LESSON = 10;
+
+const partWordId = (n: number): string => `h2-${pad(n, 4)}`;
+export const partLessonId = (n: number): string => `h2-l${pad(n)}`;
+export const partDialogueId = (n: number): string => `h2-d${pad(n)}`;
+
+/** A level 2 tree of an outline, a source list and one part per lesson. */
+export interface PartsTree {
+  levels: LevelsManifest;
+  characters: Character[];
+  source: SourceWord[];
+  outline: LevelOutline;
+  /** In lesson order; part n belongs in content/hsk2/parts/l<nn>.json. */
+  parts: LessonPart[];
+}
+
+function makePart(n: number): LessonPart {
+  const first = (n - 1) * PART_WORDS_PER_LESSON;
+  const specs = PART_WORDS.slice(first, first + PART_WORDS_PER_LESSON);
+  const words: Word[] = specs.map(([hanzi, pinyin, tone], i) => ({
+    id: partWordId(first + i + 1),
+    hanzi,
+    pinyin,
+    tones: [tone],
+    hanViet: 'hán việt',
+    meaningVi: ['nghĩa'],
+    pos: 'Num',
+    level: 2,
+    example: { zh: `${hanzi}。`, pinyin: `${pinyin}.`, vi: 'ví dụ' },
+    reviewed: false,
+  }));
+  const lines = Array.from({ length: 10 }, (_, k) => {
+    const trio = [0, 1, 2].map((d) => specs[(k + d) % specs.length]);
+    return {
+      speaker: k % 2 === 0 ? 'minh' : 'lan',
+      zh: `${trio.map((s) => s[0]).join('')}。`,
+      pinyin: `${trio.map((s) => s[1]).join(' ')}.`,
+      vi: 'dịch',
+    };
+  });
+  return {
+    lesson: {
+      id: partLessonId(n),
+      level: 2,
+      order: n,
+      title: `Bài ${n}`,
+      topic: 'chủ đề',
+      mapStop: `Trạm ${n}`,
+      wordIds: words.map((w) => w.id),
+      dialogueId: partDialogueId(n),
+      grammarNotes: ['Ghi chú một.', 'Ghi chú hai.'],
+    },
+    words,
+    dialogue: {
+      id: partDialogueId(n),
+      episode: n,
+      title: `Tập ${n}`,
+      characters: ['minh', 'lan'],
+      lines,
+      properNouns: [],
+    },
+  };
+}
+
+export function makePartsTree(): PartsTree {
+  const parts = Array.from({ length: PART_LESSON_COUNT }, (_, i) =>
+    makePart(i + 1),
+  );
+  return {
+    levels: [{ level: 2, status: 'in-progress' }],
+    characters: makeContent().characters?.data ?? [],
+    source: parts.flatMap((p) =>
+      p.words.map((w) => ({
+        id: w.id,
+        hanzi: w.hanzi,
+        pinyin: w.pinyin,
+        level: 2 as const,
+        pos: 'Num',
+      })),
+    ),
+    outline: {
+      level: 2,
+      groups: [
+        {
+          id: 'h2-g1',
+          order: 1,
+          title: 'Nhóm 1',
+          theme: 'Chủ đề.',
+          lessonIds: parts.map((p) => p.lesson.id),
+        },
+      ],
+      lessons: parts.map((p) => ({
+        id: p.lesson.id,
+        order: p.lesson.order,
+        title: p.lesson.title,
+        topic: p.lesson.topic,
+        mapStop: p.lesson.mapStop,
+        wordIds: [...p.lesson.wordIds],
+        synopsis: 'Tóm tắt.',
+      })),
+    },
+    parts,
+  };
+}
+
+/** Formats `data` the way `prettier --write` does for the file at `path`. */
+export async function formatJson(path: string, data: unknown): Promise<string> {
+  const config = await resolveConfig(path);
+  return format(JSON.stringify(data), { ...config, filepath: path });
+}
+
+/** Writes `data` as Prettier-formatted JSON to `<dir>/<relative>`. */
+export async function writeJson(
+  dir: string,
+  relative: string,
+  data: unknown,
+): Promise<void> {
+  const path = join(dir, relative);
+  mkdirSync(dirname(path), { recursive: true });
+  writeFileSync(path, await formatJson(path, data));
+}
+
+/** Writes the whole tree under `dir` (the stand-in for content/). */
+export async function writePartsTree(
+  dir: string,
+  tree: PartsTree,
+): Promise<void> {
+  await writeJson(dir, 'levels.json', tree.levels);
+  await writeJson(dir, 'characters.json', tree.characters);
+  await writeJson(dir, 'source/hsk2.json', tree.source);
+  await writeJson(dir, 'hsk2/outline.json', tree.outline);
+  for (const part of tree.parts) {
+    await writeJson(dir, `hsk2/parts/l${part.lesson.id.slice(-2)}.json`, part);
+  }
 }

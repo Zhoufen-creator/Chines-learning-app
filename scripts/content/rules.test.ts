@@ -1,6 +1,6 @@
 import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
-import { join } from 'node:path';
+import { join, resolve } from 'node:path';
 import { afterEach, describe, expect, it } from 'vitest';
 import {
   CharacterSchema,
@@ -16,6 +16,7 @@ import { dialogueId, lessonId, makeContent, wordId } from './fixtures';
 import { loadContent } from './load';
 import {
   CONTENT_FILES,
+  checkEpisodeNumbers,
   validateContent,
   type ContentSet,
   type Issue,
@@ -325,6 +326,55 @@ describe('rule 7: dialogue uses a word of a later lesson', () => {
     expect(
       mentions(warningsOf(issues), dialogueId(2), '一点儿', 'lesson 5'),
     ).toBe(true);
+  });
+});
+
+describe('rule 8: episode numbers', () => {
+  /** Adds level 2 lesson order 1 whose dialogue has the given episode. */
+  function withLevel2Episode(set: ContentSet, episode: number): void {
+    const lesson = structuredClone(level1(set).lessons.data[0]);
+    lesson.id = 'h2-l01';
+    lesson.level = 2;
+    lesson.order = 1;
+    lesson.dialogueId = 'h2-d01';
+    const dialogue = structuredClone(level1(set).dialogues.data[0]);
+    dialogue.id = 'h2-d01';
+    dialogue.episode = episode;
+    set.byLevel[2] = {
+      ...set.byLevel[2],
+      lessons: { file: CONTENT_FILES.lessons(2), data: [lesson] },
+      dialogues: { file: CONTENT_FILES.dialogues(2), data: [dialogue] },
+    };
+  }
+
+  it('passes episodes that follow the outline lessons of the lower levels', () => {
+    const set = makeContent();
+    withLevel2Episode(set, 6);
+    expect(checkEpisodeNumbers(set)).toEqual([]);
+  });
+
+  it('reports a wrong episode number with the expected one', () => {
+    const set = makeContent();
+    withLevel2Episode(set, 1);
+    const errors = errorsOf(validateContent(set));
+    expect(mentions(errors, 'h2-d01', 'episode 1 should be 6')).toBe(true);
+
+    level1(set).dialogues.data[2].episode = 9;
+    expect(
+      mentions(
+        errorsOf(validateContent(set)),
+        dialogueId(3),
+        'episode 9 should be 3',
+      ),
+    ).toBe(true);
+  });
+
+  it('accepts HSK 1 episodes 1 to 25 in the real content', () => {
+    const { content, issues } = loadContent(resolve(process.cwd(), 'content'));
+    expect(errorsOf(issues)).toEqual([]);
+    const episodes = content.byLevel[1]?.dialogues?.data.map((d) => d.episode);
+    expect(episodes).toEqual(Array.from({ length: 25 }, (_, i) => i + 1));
+    expect(checkEpisodeNumbers(content)).toEqual([]);
   });
 });
 

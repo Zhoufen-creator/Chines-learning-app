@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { segment } from './index';
+import { createSegmenter, segment } from './index';
 
 const texts = (tokens: { text: string }[]) => tokens.map((t) => t.text);
 const kinds = (tokens: { kind: string }[]) => tokens.map((t) => t.kind);
@@ -77,5 +77,51 @@ describe('segment', () => {
       ['阿明'],
     );
     expect(texts(tokens).join('')).toBe(input);
+  });
+});
+
+describe('createSegmenter', () => {
+  const cases: [string, string[], string[]][] = [
+    ['我是学生。', ['我', '是', '学生'], []],
+    ['学生', ['学', '生', '学生'], []],
+    ['阿明好', ['好'], ['阿明']],
+    ['明天', ['明天'], ['明天']],
+    ['阿明们', ['阿明们'], ['阿明']],
+    ['我猫', ['我'], []],
+    ['3个', ['个'], []],
+    ['你, 好！?', ['你', '好'], []],
+    ['', ['我'], []],
+    [
+      '阿明说：“我有3个苹果, 你呢?” 猫😀。',
+      ['我', '有', '个', '苹果', '你', '呢', '说'],
+      ['阿明'],
+    ],
+  ];
+
+  it('returns the same tokens as segment for the existing cases', () => {
+    for (const [text, words, nouns] of cases) {
+      expect(createSegmenter(words, nouns).segment(text)).toEqual(
+        segment(text, words, nouns),
+      );
+    }
+  });
+
+  it('can be reused for several sentences', () => {
+    const segmenter = createSegmenter(['我', '是', '学生']);
+    expect(texts(segmenter.segment('我是学生'))).toEqual(['我', '是', '学生']);
+    expect(texts(segmenter.segment('学生是我'))).toEqual(['学生', '是', '我']);
+  });
+
+  it('adds extra proper nouns for one call only', () => {
+    const segmenter = createSegmenter(['好']);
+    expect(segmenter.segment('阿明好', ['阿明'])).toEqual([
+      { text: '阿明', kind: 'properNoun' },
+      { text: '好', kind: 'word' },
+    ]);
+    expect(kinds(segmenter.segment('阿明好'))).toEqual([
+      'unknown',
+      'unknown',
+      'word',
+    ]);
   });
 });

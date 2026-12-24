@@ -3,6 +3,7 @@ import {
   CharacterSchema,
   DialogueSchema,
   LessonOutlineSchema,
+  LessonPartSchema,
   LessonSchema,
   LevelOutlineSchema,
   LevelsManifestSchema,
@@ -164,5 +165,46 @@ describe('content schemas', () => {
 
   it('allows an empty hanViet', () => {
     expect(WordSchema.safeParse({ ...word, hanViet: '' }).success).toBe(true);
+  });
+});
+
+describe('LessonPartSchema', () => {
+  const lesson = {
+    id: 'h1-l01',
+    level: 1,
+    order: 1,
+    title: 'Xin chào',
+    topic: 'greetings',
+    mapStop: 'Sân bay',
+    wordIds: ['h1-0001'],
+    dialogueId: 'h1-d01',
+    grammarNotes: [],
+  };
+  const dialogue = {
+    id: 'h1-d01',
+    episode: 1,
+    title: 'Tập 1',
+    characters: ['minh'],
+    lines: [{ speaker: 'minh', zh: '你好', pinyin: 'Nǐ hǎo', vi: 'Chào' }],
+    properNouns: [],
+  };
+
+  it('accepts an object with lesson, words and dialogue', () => {
+    expect(
+      LessonPartSchema.safeParse({ lesson, words: [word], dialogue }).success,
+    ).toBe(true);
+  });
+
+  it('rejects a part with a missing section or an invalid word', () => {
+    expect(LessonPartSchema.safeParse({ lesson, words: [word] }).success).toBe(
+      false,
+    );
+    expect(
+      LessonPartSchema.safeParse({
+        lesson,
+        words: [{ ...word, id: 'x' }],
+        dialogue,
+      }).success,
+    ).toBe(false);
   });
 });

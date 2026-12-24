@@ -75,6 +75,17 @@ export const DialogueSchema = z.object({
 });
 export type Dialogue = z.infer<typeof DialogueSchema>;
 
+/**
+ * One file of a level in progress: content/hsk<level>/parts/l<nn>.json.
+ * Holds a lesson with its words and its dialogue so writers can work in parallel.
+ */
+export const LessonPartSchema = z.object({
+  lesson: LessonSchema,
+  words: z.array(WordSchema),
+  dialogue: DialogueSchema,
+});
+export type LessonPart = z.infer<typeof LessonPartSchema>;
+
 export const CharacterSchema = z.object({
   id: nonEmpty,
   hanzi: nonEmpty,
