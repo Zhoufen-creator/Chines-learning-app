@@ -44,36 +44,33 @@ function waitForController(timeoutMs = 10_000): Promise<void> {
 }
 
 /**
- * On the first visit the content JSON is fetched before the service worker
- * controls the page, so its stale-while-revalidate cache stays empty. Once the
- * worker is in control and the browser is idle, refetch lessons.json and the
- * search index, then only the bundles of the levels lessons.json lists, one
- * after another, so lessons work offline. Errors are swallowed: this is best
- * effort and never blocks rendering.
+ * The content JSON can be fetched before the service worker controls the page
+ * (first visit, or a lesson opened directly), which leaves its runtime cache
+ * empty. On every start, once the worker is in control and the browser is idle,
+ * make sure lessons.json, the search index and the bundles of the levels
+ * lessons.json lists are cached, fetching one after another only what is
+ * missing. Errors are swallowed: this is best effort and never blocks rendering.
  */
 async function warmContentCache(): Promise<void> {
   try {
     await waitForController();
+    if (!navigator.serviceWorker.controller) return;
     await whenIdle();
     const base = import.meta.env.BASE_URL.endsWith('/')
       ? import.meta.env.BASE_URL
       : `${import.meta.env.BASE_URL}/`;
-    const get = (file: string): Promise<Response> =>
-      fetch(`${base}content/${file}`);
-    const [lessonsResult] = await Promise.allSettled([
-      get('lessons.json').then(
-        (response) => response.json() as Promise<unknown>,
-      ),
-      get('search-index.json'),
-    ]);
-    if (lessonsResult.status !== 'fulfilled') return;
-    const levels = listedLevels(lessonsResult.value);
-    for (const level of levels) {
-      try {
-        await get(`hsk${level}.json`);
-      } catch {
-        // Keep going with the next level.
-      }
+    // The cached response when there is one, otherwise a fetch the worker caches.
+    const get = async (file: string): Promise<Response> => {
+      const url = `${base}content/${file}`;
+      const cached = await caches.match(url);
+      return cached ?? fetch(url);
+    };
+    const lessons = await get('lessons.json')
+      .then((response) => response.json() as Promise<unknown>)
+      .catch(() => undefined);
+    await get('search-index.json').catch(() => undefined);
+    for (const level of listedLevels(lessons)) {
+      await get(`hsk${level}.json`).catch(() => undefined);
     }
   } catch {
     // Best effort only.
@@ -105,10 +102,6 @@ function listedLevels(lessons: unknown): number[] {
 
 // Register the service worker only in production builds (not dev server, not tests).
 if (import.meta.env.PROD && 'serviceWorker' in navigator) {
-  registerSW({
-    immediate: true,
-    onOfflineReady() {
-      void warmContentCache();
-    },
-  });
+  registerSW({ immediate: true });
+  void warmContentCache();
 }

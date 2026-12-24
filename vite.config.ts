@@ -60,7 +60,27 @@ export default defineConfig({
               url.pathname.startsWith('/content/') &&
               url.pathname.endsWith('.json'),
             handler: 'StaleWhileRevalidate',
-            options: { cacheName: 'content-json' },
+            options: {
+              cacheName: 'content-json',
+              plugins: [
+                {
+                  // Cache only successful JSON. A missing file falls back to index.html
+                  // (status 200 on static hosts), which must never enter the cache.
+                  // Serialised into the worker, so it must not use outer variables.
+                  cacheWillUpdate: async ({
+                    response,
+                  }: {
+                    response: Response;
+                  }) => {
+                    const type = response.headers.get('content-type') ?? '';
+                    return response.status === 200 &&
+                      type.toLowerCase().includes('json')
+                      ? response
+                      : null;
+                  },
+                },
+              ],
+            },
           },
         ],
       },
