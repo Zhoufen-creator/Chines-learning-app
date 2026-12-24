@@ -1,0 +1,465 @@
+{
+  "lesson": {
+    "id": "h3-l07",
+    "level": 3,
+    "order": 7,
+    "title": "Thư từ và tin nhắn",
+    "topic": "Thư từ, tin nhắn và liên lạc",
+    "mapStop": "望江楼公园",
+    "wordIds": [
+      "h3-0152",
+      "h3-0164",
+      "h3-0172",
+      "h3-0177",
+      "h3-0261",
+      "h3-0297",
+      "h3-0352",
+      "h3-0453",
+      "h3-0506",
+      "h3-0508",
+      "h3-0584",
+      "h3-0720",
+      "h3-0739",
+      "h3-0795",
+      "h3-0801",
+      "h3-0856",
+      "h3-0857",
+      "h3-0858",
+      "h3-0872",
+      "h3-0964"
+    ],
+    "dialogueId": "h3-d07",
+    "grammarNotes": [
+      "Câu hỏi chính phản dùng dạng khẳng định + phủ định đặt cạnh nhau: 能不能, 好不好, 是不是. Cách trả lời là chọn một vế: 你能不能每个星期给他们打一次电话？ - 能。(Mỗi tuần con có thể gọi điện cho họ không? - Được.) Không cần thêm 吗 ở cuối câu.",
+      "总 (总是, 总要) diễn tả việc lúc nào cũng xảy ra, thường hơi nhấn mạnh: 以前通信，总要写信 (ngày trước liên lạc là lúc nào cũng phải viết thư), 就是总下雨 (chỉ có điều trời cứ mưa mãi). 总 đứng trước động từ, sau chủ ngữ. Khác với 一直 (cứ liên tục, không ngừng) nhấn vào việc kéo dài mãi.",
+      "Động từ + 出 + 去 là bổ ngữ xu hướng ghép, chỉ hướng ra ngoài, xa người nói: 邮件发出去了 (email đã gửi đi rồi). Cấu trúc 把 + vật + động từ + 给 + người chỉ chuyển vật cho ai: 把照片发给他们 (gửi ảnh cho họ)."
+    ]
+  },
+  "words": [
+    {
+      "id": "h3-0152",
+      "hanzi": "电子邮件",
+      "pinyin": "diàn zǐ yóu jiàn",
+      "tones": [4, 3, 2, 4],
+      "hanViet": "điện tử bưu kiện",
+      "meaningVi": ["thư điện tử", "email"],
+      "pos": "",
+      "level": 3,
+      "example": {
+        "zh": "我给老师发了一封电子邮件。",
+        "pinyin": "Wǒ gěi lǎo shī fā le yī fēng diàn zǐ yóu jiàn.",
+        "vi": "Tôi đã gửi cho thầy giáo một email."
+      },
+      "emoji": "📧",
+      "mnemonic": "Gồm 电子 (điện tử) + 邮件 (thư).",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0164",
+      "hanzi": "断",
+      "pinyin": "duàn",
+      "tones": [4],
+      "hanViet": "đoạn",
+      "meaningVi": ["đứt, gãy", "bị ngắt (mạng, điện)"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "网断了，我不能上网。",
+        "pinyin": "Wǎng duàn le, wǒ bù néng shàng wǎng.",
+        "vi": "Mạng bị ngắt rồi, tôi không thể lên mạng."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0172",
+      "hanzi": "发出",
+      "pinyin": "fā chū",
+      "tones": [1, 1],
+      "hanViet": "phát xuất",
+      "meaningVi": ["phát ra", "gửi đi"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "房间里发出很大的声音。",
+        "pinyin": "Fáng jiān lǐ fā chū hěn dà de shēng yīn.",
+        "vi": "Trong phòng phát ra tiếng rất to."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0177",
+      "hanzi": "发送",
+      "pinyin": "fā sòng",
+      "tones": [1, 4],
+      "hanViet": "phát tống",
+      "meaningVi": ["gửi (thư, tin)", "truyền đi"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "请把这张照片发送给我。",
+        "pinyin": "Qǐng bǎ zhè zhāng zhào piàn fā sòng gěi wǒ.",
+        "vi": "Xin hãy gửi bức ảnh này cho tôi."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0261",
+      "hanzi": "关注",
+      "pinyin": "guān zhù",
+      "tones": [1, 4],
+      "hanViet": "quan chú",
+      "meaningVi": ["quan tâm, theo dõi", "chú ý"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "很多人都关注这条新闻。",
+        "pinyin": "Hěn duō rén dōu guān zhù zhè tiáo xīn wén.",
+        "vi": "Rất nhiều người quan tâm đến tin tức này."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0297",
+      "hanzi": "互联网",
+      "pinyin": "hù lián wǎng",
+      "tones": [4, 2, 3],
+      "hanViet": "hỗ liên võng",
+      "meaningVi": ["internet", "mạng toàn cầu"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "现在在互联网上买东西很方便。",
+        "pinyin": "Xiàn zài zài hù lián wǎng shàng mǎi dōng xi hěn fāng biàn.",
+        "vi": "Bây giờ mua đồ trên internet rất tiện."
+      },
+      "emoji": "🌐",
+      "mnemonic": "Gồm 互联 (nối với nhau) + 网 (mạng).",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0352",
+      "hanzi": "交流",
+      "pinyin": "jiāo liú",
+      "tones": [1, 2],
+      "hanViet": "giao lưu",
+      "meaningVi": ["giao lưu", "trao đổi"],
+      "pos": "V/N",
+      "level": 3,
+      "example": {
+        "zh": "我们常常用汉语交流。",
+        "pinyin": "Wǒ men cháng cháng yòng Hàn yǔ jiāo liú.",
+        "vi": "Chúng tôi thường trao đổi với nhau bằng tiếng Trung."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0453",
+      "hanzi": "联系",
+      "pinyin": "lián xì",
+      "tones": [2, 4],
+      "hanViet": "liên hệ",
+      "meaningVi": ["liên lạc", "mối liên hệ"],
+      "pos": "V/N",
+      "level": 3,
+      "example": {
+        "zh": "到了以后，请马上和我联系。",
+        "pinyin": "Dào le yǐ hòu, qǐng mǎ shàng hé wǒ lián xì.",
+        "vi": "Đến nơi rồi thì hãy liên lạc với tôi ngay."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0506",
+      "hanzi": "内容",
+      "pinyin": "nèi róng",
+      "tones": [4, 2],
+      "hanViet": "nội dung",
+      "meaningVi": ["nội dung"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这本书的内容很有意思。",
+        "pinyin": "Zhè běn shū de nèi róng hěn yǒu yì si.",
+        "vi": "Nội dung của cuốn sách này rất thú vị."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0508",
+      "hanzi": "能不能",
+      "pinyin": "néng bu néng",
+      "tones": [2, 0, 2],
+      "hanViet": "năng bất năng",
+      "meaningVi": ["có thể hay không", "có được không"],
+      "pos": "",
+      "level": 3,
+      "example": {
+        "zh": "你能不能再说一遍？",
+        "pinyin": "Nǐ néng bu néng zài shuō yī biàn?",
+        "vi": "Bạn có thể nói lại một lần nữa không?"
+      },
+      "mnemonic": "Dạng hỏi chính phản: 能 + 不 + 能.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0584",
+      "hanzi": "群",
+      "pinyin": "qún",
+      "tones": [2],
+      "hanViet": "quần",
+      "meaningVi": ["nhóm (chat)", "đàn, bầy"],
+      "pos": "M",
+      "level": 3,
+      "example": {
+        "zh": "我们班有一个群，大家都在里面。",
+        "pinyin": "Wǒ men bān yǒu yī ge qún, dà jiā dōu zài lǐ miàn.",
+        "vi": "Lớp chúng tôi có một nhóm chat, mọi người đều ở trong đó."
+      },
+      "emoji": "👥",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0720",
+      "hanzi": "通信",
+      "pinyin": "tōng xìn",
+      "tones": [1, 4],
+      "hanViet": "thông tín",
+      "meaningVi": ["liên lạc thư từ", "thông tin liên lạc"],
+      "pos": "",
+      "level": 3,
+      "example": {
+        "zh": "以前人们靠写信通信。",
+        "pinyin": "Yǐ qián rén men kào xiě xìn tōng xìn.",
+        "vi": "Ngày trước người ta liên lạc với nhau bằng cách viết thư."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0739",
+      "hanzi": "退出",
+      "pinyin": "tuì chū",
+      "tones": [4, 1],
+      "hanViet": "thoái xuất",
+      "meaningVi": ["thoát ra", "rời khỏi"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "他生气了，退出了我们的群。",
+        "pinyin": "Tā shēng qì le, tuì chū le wǒ men de qún.",
+        "vi": "Anh ấy giận rồi, rời khỏi nhóm của chúng tôi."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0795",
+      "hanzi": "消息",
+      "pinyin": "xiāo xi",
+      "tones": [1, 0],
+      "hanViet": "tiêu tức",
+      "meaningVi": ["tin tức", "tin nhắn"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "我有一个好消息要告诉你。",
+        "pinyin": "Wǒ yǒu yī ge hǎo xiāo xi yào gào su nǐ.",
+        "vi": "Tôi có một tin tốt muốn báo với bạn."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0801",
+      "hanzi": "信封",
+      "pinyin": "xìn fēng",
+      "tones": [4, 1],
+      "hanViet": "tín phong",
+      "meaningVi": ["phong bì"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "她把信放进信封里。",
+        "pinyin": "Tā bǎ xìn fàng jìn xìn fēng lǐ.",
+        "vi": "Cô ấy bỏ lá thư vào phong bì."
+      },
+      "emoji": "✉️",
+      "mnemonic": "Gồm 信 (thư) + 封 (niêm phong lại).",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0856",
+      "hanzi": "邮件",
+      "pinyin": "yóu jiàn",
+      "tones": [2, 4],
+      "hanViet": "bưu kiện",
+      "meaningVi": ["thư từ, bưu kiện", "email"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "我每天早上都看邮件。",
+        "pinyin": "Wǒ měi tiān zǎo shang dōu kàn yóu jiàn.",
+        "vi": "Mỗi sáng tôi đều xem thư."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0857",
+      "hanzi": "邮票",
+      "pinyin": "yóu piào",
+      "tones": [2, 4],
+      "hanViet": "bưu phiếu",
+      "meaningVi": ["tem thư"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这张邮票很漂亮。",
+        "pinyin": "Zhè zhāng yóu piào hěn piào liang.",
+        "vi": "Con tem này rất đẹp."
+      },
+      "emoji": "📮",
+      "mnemonic": "Gồm 邮 (bưu) + 票 (vé): cái vé để thư được đi.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0858",
+      "hanzi": "邮箱",
+      "pinyin": "yóu xiāng",
+      "tones": [2, 1],
+      "hanViet": "bưu tương",
+      "meaningVi": ["hộp thư (điện tử)"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "请告诉我你的邮箱。",
+        "pinyin": "Qǐng gào su wǒ nǐ de yóu xiāng.",
+        "vi": "Xin cho tôi biết hộp thư điện tử của bạn."
+      },
+      "emoji": "📬",
+      "mnemonic": "邮 (bưu) + 箱 (cái hòm): hòm thư.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0872",
+      "hanzi": "约",
+      "pinyin": "yuē",
+      "tones": [1],
+      "hanViet": "ước",
+      "meaningVi": ["hẹn", "khoảng chừng"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "我约朋友星期六去公园。",
+        "pinyin": "Wǒ yuē péng you xīng qī liù qù gōng yuán.",
+        "vi": "Tôi hẹn bạn thứ bảy đi công viên."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0964",
+      "hanzi": "总",
+      "pinyin": "zǒng",
+      "tones": [3],
+      "hanViet": "tổng",
+      "meaningVi": ["luôn, lúc nào cũng", "tóm lại"],
+      "pos": "Adv",
+      "level": 3,
+      "example": {
+        "zh": "他总说自己很忙。",
+        "pinyin": "Tā zǒng shuō zì jǐ hěn máng.",
+        "vi": "Anh ấy lúc nào cũng nói mình rất bận."
+      },
+      "reviewed": false
+    }
+  ],
+  "dialogue": {
+    "id": "h3-d07",
+    "episode": 68,
+    "title": "Thư từ và tin nhắn",
+    "characters": ["minh", "he-laoban", "xiaolin"],
+    "lines": [
+      {
+        "speaker": "minh",
+        "zh": "何老板，您看，我在公园里用手机给李老师和小王写了一封电子邮件。",
+        "pinyin": "Hé lǎo bǎn, nín kàn, wǒ zài gōng yuán lǐ yòng shǒu jī gěi Lǐ lǎo shī hé Xiǎo Wáng xiě le yī fēng diàn zǐ yóu jiàn.",
+        "vi": "Ông chủ Hà, ông xem, con đang ở trong công viên dùng điện thoại viết một email cho thầy Lý và Tiểu Vương."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "我来公园喝茶，看见你一直在写东西。邮件的内容是什么？",
+        "pinyin": "Wǒ lái gōng yuán hē chá, kàn jiàn nǐ yī zhí zài xiě dōng xi. Yóu jiàn de nèi róng shì shén me?",
+        "vi": "Tôi đến công viên uống trà, thấy cậu cứ viết mãi. Nội dung email là gì vậy?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "我写了我住的房子，还有您的茶店。我现在就发送，可是网断了。",
+        "pinyin": "Wǒ xiě le wǒ zhù de fáng zi, hái yǒu nín de chá diàn. Wǒ xiàn zài jiù fā sòng, kě shì wǎng duàn le.",
+        "vi": "Con viết về căn nhà con ở, và cả quán trà của ông. Con định gửi ngay, nhưng mạng bị ngắt rồi."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "公园里的互联网有时候不太好。你等等，再发一次。",
+        "pinyin": "Gōng yuán lǐ de hù lián wǎng yǒu shí hou bù tài hǎo. Nǐ děng deng, zài fā yī cì.",
+        "vi": "Internet trong công viên đôi lúc không tốt lắm. Cậu đợi một chút rồi gửi lại."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好了，邮件发出去了！我还想把公园的照片也发给他们。",
+        "pinyin": "Hǎo le, yóu jiàn fā chū qù le! Wǒ hái xiǎng bǎ gōng yuán de zhào piàn yě fā gěi tā men.",
+        "vi": "Xong rồi, email đã gửi đi! Con còn muốn gửi cả ảnh công viên cho họ."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "现在人们都用邮箱和手机交流。以前通信，总要写信，还要买邮票。",
+        "pinyin": "Xiàn zài rén men dōu yòng yóu xiāng hé shǒu jī jiāo liú. Yǐ qián tōng xìn, zǒng yào xiě xìn, hái yào mǎi yóu piào.",
+        "vi": "Bây giờ người ta đều dùng hộp thư điện tử và điện thoại để trao đổi. Ngày trước liên lạc thì luôn phải viết thư, còn phải mua tem."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我也买了信封和邮票，想给河内的爸爸妈妈写信。我还想在漂亮的卡上写几句话，一起放进去。",
+        "pinyin": "Wǒ yě mǎi le xìn fēng hé yóu piào, xiǎng gěi Hé nèi de bà ba mā ma xiě xìn. Wǒ hái xiǎng zài piào liang de kǎ shàng xiě jǐ jù huà, yī qǐ fàng jìn qù.",
+        "vi": "Con cũng mua phong bì và tem rồi, định viết thư cho bố mẹ ở Hà Nội. Con còn muốn viết vài câu lên một tấm thiệp đẹp, bỏ vào cùng."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "好孩子。不过你也要常常和家里联系。你能不能每个星期给他们打一次电话？",
+        "pinyin": "Hǎo hái zi. Bù guò nǐ yě yào cháng cháng hé jiā lǐ lián xì. Nǐ néng bu néng měi gè xīng qī gěi tā men dǎ yī cì diàn huà?",
+        "vi": "Đứa trẻ ngoan. Có điều cậu cũng phải thường xuyên liên lạc với gia đình. Mỗi tuần cậu có thể gọi điện cho họ một lần không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "能。今天我还弄了一个群，里边都是以前的老朋友。",
+        "pinyin": "Néng. Jīn tiān wǒ hái nòng le yī ge qún, lǐ biān dōu shì yǐ qián de lǎo péng you.",
+        "vi": "Được ạ. Hôm nay con còn tạo một nhóm, bên trong toàn là bạn cũ."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "阿明，我看到你的消息了！成都好玩儿吗？",
+        "pinyin": "Ā Míng, wǒ kàn dào nǐ de xiāo xi le! Chéng dū hǎo wánr ma?",
+        "vi": "A Minh, mình thấy tin nhắn của cậu rồi! Thành Đô có vui không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "很好玩儿，就是总下雨。你们都在群里，我很高兴。",
+        "pinyin": "Hěn hǎo wánr, jiù shì zǒng xià yǔ. Nǐ men dōu zài qún lǐ, wǒ hěn gāo xìng.",
+        "vi": "Vui lắm, chỉ có điều trời cứ mưa mãi. Mọi người đều ở trong nhóm, mình rất vui."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "我会一直关注你的新消息。这个星期我太忙，下次我们约一个时间，用手机看着你们的脸说话吧。",
+        "pinyin": "Wǒ huì yī zhí guān zhù nǐ de xīn xiāo xi. Zhè ge xīng qī wǒ tài máng, xià cì wǒ men yuē yī gè shí jiān, yòng shǒu jī kàn zhe nǐ men de liǎn shuō huà ba.",
+        "vi": "Mình sẽ luôn theo dõi tin mới của cậu. Tuần này mình bận quá, lần sau chúng ta hẹn một giờ, dùng điện thoại vừa nhìn mặt các cậu vừa nói chuyện nhé."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好！大家谁也别退出这个群啊。",
+        "pinyin": "Hǎo! Dà jiā shuí yě bié tuì chū zhè ge qún a.",
+        "vi": "Được! Mọi người ai cũng đừng rời nhóm nhé."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "年轻人的朋友真多。走吧，我们去茶店喝杯茶。",
+        "pinyin": "Nián qīng rén de péng you zhēn duō. Zǒu ba, wǒ men qù chá diàn hē bēi chá.",
+        "vi": "Người trẻ bạn bè thật nhiều. Đi nào, chúng ta về quán trà uống tách trà."
+      }
+    ],
+    "properNouns": ["河内", "成都"]
+  }
+}

@@ -1,0 +1,504 @@
+{
+  "lesson": {
+    "id": "h3-l10",
+    "level": 3,
+    "order": 10,
+    "title": "Chạy bộ buổi sáng",
+    "topic": "Thể thao và rèn luyện",
+    "mapStop": "活水公园",
+    "wordIds": [
+      "h3-0066",
+      "h3-0250",
+      "h3-0299",
+      "h3-0309",
+      "h3-0338",
+      "h3-0359",
+      "h3-0443",
+      "h3-0455",
+      "h3-0487",
+      "h3-0501",
+      "h3-0519",
+      "h3-0529",
+      "h3-0555",
+      "h3-0607",
+      "h3-0688",
+      "h3-0710",
+      "h3-0711",
+      "h3-0712",
+      "h3-0713",
+      "h3-0768",
+      "h3-0860",
+      "h3-0861"
+    ],
+    "dialogueId": "h3-d10",
+    "grammarNotes": [
+      "只要…就… nghĩa là chỉ cần … thì …, vế đầu nêu điều kiện đủ: 只要坚持，身体就会越来越强 (chỉ cần kiên trì thì cơ thể sẽ ngày càng khỏe). 越来越 + tính từ chỉ mức độ tăng dần theo thời gian: 越来越强, 越来越热.",
+      "Động từ + 得 + tính từ miêu tả mức độ của hành động: 跳高跳得很好 (nhảy cao nhảy rất giỏi), 跑得太多 (chạy nhiều quá). Khi động từ có tân ngữ thì lặp lại động từ: 跳高跳得…, 跳舞跳得…. Phủ định đặt 不 trước tính từ: 跳得不好.",
+      "了 đọc liǎo khi đứng sau 不 hoặc 得, chỉ có làm nổi hay không: 受不了 (không chịu nổi), 吃不了 (ăn không hết). Đây không phải trợ từ le. Ngoài ra tính từ + 死了 nhấn mạnh mức độ rất cao: 累死了 (mệt chết đi được), 热死了."
+    ]
+  },
+  "words": [
+    {
+      "id": "h3-0066",
+      "hanzi": "步",
+      "pinyin": "bù",
+      "tones": [4],
+      "hanViet": "bộ",
+      "meaningVi": ["bước", "bước chân"],
+      "pos": "N/M",
+      "level": 3,
+      "example": {
+        "zh": "他向前走了两步。",
+        "pinyin": "Tā xiàng qián zǒu le liǎng bù.",
+        "vi": "Anh ấy bước về phía trước hai bước."
+      },
+      "emoji": "👣",
+      "mnemonic": "Vừa là danh từ (bước chân) vừa là lượng từ cho bước đi: 两步, 一步一步.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0250",
+      "hanzi": "功夫",
+      "pinyin": "gōng fu",
+      "tones": [1, 0],
+      "hanViet": "công phu",
+      "meaningVi": ["võ thuật, công phu", "thời gian, công sức"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "他从小学功夫，身体很好。",
+        "pinyin": "Tā cóng xiǎo xué gōng fu, shēn tǐ hěn hǎo.",
+        "vi": "Anh ấy học võ từ nhỏ, người rất khỏe."
+      },
+      "emoji": "🥋",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0299",
+      "hanzi": "划船",
+      "pinyin": "huá chuán",
+      "tones": [2, 2],
+      "hanViet": "hoa thuyền",
+      "meaningVi": ["chèo thuyền"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "周末我们去公园划船。",
+        "pinyin": "Zhōu mò wǒ men qù gōng yuán huá chuán.",
+        "vi": "Cuối tuần chúng tôi đến công viên chèo thuyền."
+      },
+      "emoji": "🚣",
+      "mnemonic": "划 (chèo) + 船 (thuyền).",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0309",
+      "hanzi": "会员",
+      "pinyin": "huì yuán",
+      "tones": [4, 2],
+      "hanViet": "hội viên",
+      "meaningVi": ["hội viên", "thành viên"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "我是这家书店的会员。",
+        "pinyin": "Wǒ shì zhè jiā shū diàn de huì yuán.",
+        "vi": "Tôi là hội viên của hiệu sách này."
+      },
+      "mnemonic": "会 (hội) + 员 (người thuộc về): người thuộc một hội.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0338",
+      "hanzi": "坚持",
+      "pinyin": "jiān chí",
+      "tones": [1, 2],
+      "hanViet": "kiên trì",
+      "meaningVi": ["kiên trì", "bền bỉ"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "他每天坚持跑步。",
+        "pinyin": "Tā měi tiān jiān chí pǎo bù.",
+        "vi": "Ngày nào anh ấy cũng kiên trì chạy bộ."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0359",
+      "hanzi": "结实",
+      "pinyin": "jiē shi",
+      "tones": [1, 0],
+      "hanViet": "kết thực",
+      "meaningVi": ["rắn chắc", "bền chắc"],
+      "pos": "Adj",
+      "level": 3,
+      "example": {
+        "zh": "这张桌子很结实。",
+        "pinyin": "Zhè zhāng zhuō zi hěn jiē shi.",
+        "vi": "Cái bàn này rất chắc."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0443",
+      "hanzi": "力",
+      "pinyin": "lì",
+      "tones": [4],
+      "hanViet": "lực",
+      "meaningVi": ["sức, sức lực"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "他力很大，一个人搬了那张桌子。",
+        "pinyin": "Tā lì hěn dà, yī ge rén bān le nà zhāng zhuō zi.",
+        "vi": "Anh ấy rất khỏe, một mình khiêng cả cái bàn đó."
+      },
+      "mnemonic": "Hình cánh tay gồng cơ bắp: sức lực.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0455",
+      "hanzi": "了",
+      "pinyin": "liǎo",
+      "tones": [3],
+      "hanViet": "liễu",
+      "meaningVi": ["xong, hết", "có thể (sau 得 hoặc 不)"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "这么多菜，我吃不了。",
+        "pinyin": "Zhè me duō cài, wǒ chī bù liǎo.",
+        "vi": "Nhiều món thế này, tôi ăn không hết."
+      },
+      "mnemonic": "Chữ 了 đọc liǎo khi đứng sau 得 hoặc 不 để nói có làm nổi hay không (吃得了, 吃不了). Khi là trợ từ thì đọc le.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0487",
+      "hanzi": "米",
+      "pinyin": "mǐ",
+      "tones": [3],
+      "hanViet": "mễ",
+      "meaningVi": ["mét", "gạo"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "他一分钟能跑三百米。",
+        "pinyin": "Tā yī fēn zhōng néng pǎo sān bǎi mǐ.",
+        "vi": "Một phút anh ấy chạy được ba trăm mét."
+      },
+      "mnemonic": "Nghĩa gốc là hạt gạo; trong thể thao và đo đạc 米 là mét.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0501",
+      "hanzi": "男子",
+      "pinyin": "nán zǐ",
+      "tones": [2, 3],
+      "hanViet": "nam tử",
+      "meaningVi": ["nam giới", "người đàn ông"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "那个男子在公园里打球。",
+        "pinyin": "Nà ge nán zǐ zài gōng yuán lǐ dǎ qiú.",
+        "vi": "Người đàn ông kia đang chơi bóng trong công viên."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0519",
+      "hanzi": "女子",
+      "pinyin": "nǚ zǐ",
+      "tones": [3, 3],
+      "hanViet": "nữ tử",
+      "meaningVi": ["nữ giới", "người phụ nữ"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这个女子跳舞跳得很好。",
+        "pinyin": "Zhè ge nǚ zǐ tiào wǔ tiào de hěn hǎo.",
+        "vi": "Cô gái này nhảy rất đẹp."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0529",
+      "hanzi": "跑步",
+      "pinyin": "pǎo bù",
+      "tones": [3, 4],
+      "hanViet": "bào bộ",
+      "meaningVi": ["chạy bộ"],
+      "pos": "",
+      "level": 3,
+      "example": {
+        "zh": "我每天早上去公园跑步。",
+        "pinyin": "Wǒ měi tiān zǎo shang qù gōng yuán pǎo bù.",
+        "vi": "Mỗi sáng tôi ra công viên chạy bộ."
+      },
+      "emoji": "🏃",
+      "mnemonic": "跑 (chạy) + 步 (bước).",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0555",
+      "hanzi": "强",
+      "pinyin": "qiáng",
+      "tones": [2],
+      "hanViet": "cường",
+      "meaningVi": ["mạnh", "giỏi hơn"],
+      "pos": "Adj",
+      "level": 3,
+      "example": {
+        "zh": "他的身体比我强。",
+        "pinyin": "Tā de shēn tǐ bǐ wǒ qiáng.",
+        "vi": "Sức khỏe của anh ấy tốt hơn tôi."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0607",
+      "hanzi": "散步",
+      "pinyin": "sàn bù",
+      "tones": [4, 4],
+      "hanViet": "tản bộ",
+      "meaningVi": ["đi dạo", "đi bộ thư giãn"],
+      "pos": "",
+      "level": 3,
+      "example": {
+        "zh": "吃了晚饭，我们去河边散步。",
+        "pinyin": "Chī le wǎn fàn, wǒ men qù hé biān sàn bù.",
+        "vi": "Ăn tối xong, chúng tôi ra bờ sông đi dạo."
+      },
+      "emoji": "🚶",
+      "mnemonic": "Chú ý 散 đọc sàn (tản) trong từ này, khác với sǎn (rời rạc).",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0688",
+      "hanzi": "死",
+      "pinyin": "sǐ",
+      "tones": [3],
+      "hanViet": "tử",
+      "meaningVi": ["chết", "cực kỳ (đứng sau tính từ)"],
+      "pos": "V/Adj",
+      "level": 3,
+      "example": {
+        "zh": "今天热死了。",
+        "pinyin": "Jīn tiān rè sǐ le.",
+        "vi": "Hôm nay nóng chết đi được."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0710",
+      "hanzi": "跳",
+      "pinyin": "tiào",
+      "tones": [4],
+      "hanViet": "khiêu",
+      "meaningVi": ["nhảy"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "孩子在床上跳来跳去。",
+        "pinyin": "Hái zi zài chuáng shàng tiào lái tiào qù.",
+        "vi": "Đứa trẻ nhảy tới nhảy lui trên giường."
+      },
+      "mnemonic": "Bộ 足 (chân) bên trái: việc làm bằng chân.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0711",
+      "hanzi": "跳高",
+      "pinyin": "tiào gāo",
+      "tones": [4, 1],
+      "hanViet": "khiêu cao",
+      "meaningVi": ["nhảy cao"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "他跳高跳得比我高。",
+        "pinyin": "Tā tiào gāo tiào de bǐ wǒ gāo.",
+        "vi": "Anh ấy nhảy cao hơn tôi."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0712",
+      "hanzi": "跳舞",
+      "pinyin": "tiào wǔ",
+      "tones": [4, 3],
+      "hanViet": "khiêu vũ",
+      "meaningVi": ["nhảy múa", "khiêu vũ"],
+      "pos": "",
+      "level": 3,
+      "example": {
+        "zh": "她很喜欢跳舞。",
+        "pinyin": "Tā hěn xǐ huan tiào wǔ.",
+        "vi": "Cô ấy rất thích nhảy múa."
+      },
+      "emoji": "💃",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0713",
+      "hanzi": "跳远",
+      "pinyin": "tiào yuǎn",
+      "tones": [4, 3],
+      "hanViet": "khiêu viễn",
+      "meaningVi": ["nhảy xa"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "他跳远的成绩很好。",
+        "pinyin": "Tā tiào yuǎn de chéng jì hěn hǎo.",
+        "vi": "Thành tích nhảy xa của anh ấy rất tốt."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0768",
+      "hanzi": "武术",
+      "pinyin": "wǔ shù",
+      "tones": [3, 4],
+      "hanViet": "võ thuật",
+      "meaningVi": ["võ thuật"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "爷爷每天早上练武术。",
+        "pinyin": "Yé ye měi tiān zǎo shang liàn wǔ shù.",
+        "vi": "Ông nội sáng nào cũng tập võ thuật."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0860",
+      "hanzi": "游戏",
+      "pinyin": "yóu xì",
+      "tones": [2, 4],
+      "hanViet": "du hí",
+      "meaningVi": ["trò chơi", "game"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "孩子们在玩儿游戏。",
+        "pinyin": "Hái zi men zài wánr yóu xì.",
+        "vi": "Bọn trẻ đang chơi trò chơi."
+      },
+      "emoji": "🎮",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0861",
+      "hanzi": "游泳",
+      "pinyin": "yóu yǒng",
+      "tones": [2, 3],
+      "hanViet": "du vịnh",
+      "meaningVi": ["bơi", "môn bơi"],
+      "pos": "N/V",
+      "level": 3,
+      "example": {
+        "zh": "夏天我常常去游泳。",
+        "pinyin": "Xià tiān wǒ cháng cháng qù yóu yǒng.",
+        "vi": "Mùa hè tôi thường đi bơi."
+      },
+      "emoji": "🏊",
+      "reviewed": false
+    }
+  ],
+  "dialogue": {
+    "id": "h3-d10",
+    "episode": 71,
+    "title": "Chạy bộ buổi sáng",
+    "characters": ["minh", "he-laoban"],
+    "lines": [
+      {
+        "speaker": "minh",
+        "zh": "何老板，早上好！我今天五点半起床，来这里跑步。",
+        "pinyin": "Hé lǎo bǎn, zǎo shang hǎo! Wǒ jīn tiān wǔ diǎn bàn qǐ chuáng, lái zhè lǐ pǎo bù.",
+        "vi": "Ông chủ Hà, chào buổi sáng! Hôm nay con dậy lúc năm rưỡi, ra đây chạy bộ."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "好啊。你看那边，几位老人在练武术。我年轻的时候，功夫比他们还好。",
+        "pinyin": "Hǎo a. Nǐ kàn nà biān, jǐ wèi lǎo rén zài liàn wǔ shù. Wǒ nián qīng de shí hou, gōng fu bǐ tā men hái hǎo.",
+        "vi": "Tốt đấy. Cậu nhìn bên kia, mấy cụ đang tập võ thuật. Hồi trẻ, công phu của tôi còn giỏi hơn họ."
+      },
+      {
+        "speaker": "minh",
+        "zh": "真的吗？您的身体现在也很结实。我跑了一千米，就受不了了。",
+        "pinyin": "Zhēn de ma? Nín de shēn tǐ xiàn zài yě hěn jiē shi. Wǒ pǎo le yī qiān mǐ, jiù shòu bu liǎo le.",
+        "vi": "Thật sao? Giờ người ông cũng rất rắn chắc. Con chạy một nghìn mét là chịu không nổi rồi."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "别急。跑步要一步一步来，只要坚持，身体就会越来越强。",
+        "pinyin": "Bié jí. Pǎo bù yào yī bù yī bù lái, zhǐ yào jiān chí, shēn tǐ jiù huì yuè lái yuè qiáng.",
+        "vi": "Đừng vội. Chạy bộ phải từng bước một, chỉ cần kiên trì thì cơ thể sẽ ngày càng khỏe."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我会坚持的。您看，那边有人在划船，还有一群人在跳舞。",
+        "pinyin": "Wǒ huì jiān chí de. Nín kàn, nà biān yǒu rén zài huá chuán, hái yǒu yī qún rén zài tiào wǔ.",
+        "vi": "Con sẽ kiên trì. Ông xem, bên kia có người đang chèo thuyền, còn có một nhóm đang nhảy múa."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "中国人早上喜欢在公园里运动。男子打球，女子跳舞，老人散步、练武术。",
+        "pinyin": "Zhōng guó rén zǎo shang xǐ huan zài gōng yuán lǐ yùn dòng. Nán zǐ dǎ qiú, nǚ zǐ tiào wǔ, lǎo rén sàn bù, liàn wǔ shù.",
+        "vi": "Người Trung Quốc buổi sáng thích tập thể dục trong công viên. Nam giới chơi bóng, nữ giới nhảy múa, người già đi dạo và tập võ thuật."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我在学校的时候，跳高跳得很好，跳远也不错。",
+        "pinyin": "Wǒ zài xué xiào de shí hou, tiào gāo tiào de hěn hǎo, tiào yuǎn yě bù cuò.",
+        "vi": "Hồi ở trường con nhảy cao rất giỏi, nhảy xa cũng khá."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "那你更要坚持了。我们家旁边有一个体育馆，可以游泳，也可以打球，你可以去那里当会员。",
+        "pinyin": "Nà nǐ gèng yào jiān chí le. Wǒ men jiā páng biān yǒu yī ge tǐ yù guǎn, kě yǐ yóu yǒng, yě kě yǐ dǎ qiú, nǐ kě yǐ qù nà lǐ dāng huì yuán.",
+        "vi": "Thế thì cậu càng phải kiên trì. Cạnh nhà mình có một nhà thi đấu, có thể bơi, cũng có thể chơi bóng, cậu có thể đến đó làm hội viên."
+      },
+      {
+        "speaker": "minh",
+        "zh": "会员一个月多少钱？",
+        "pinyin": "Huì yuán yī gè yuè duō shǎo qián?",
+        "vi": "Hội viên một tháng bao nhiêu tiền ạ?"
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "学生一个月只要几十块钱。你们年轻人总玩儿手机游戏，也应该多运动。",
+        "pinyin": "Xué sheng yī gè yuè zhǐ yào jǐ shí kuài qián. Nǐ men nián qīng rén zǒng wánr shǒu jī yóu xì, yě yīng gāi duō yùn dòng.",
+        "vi": "Sinh viên một tháng chỉ mất vài chục tệ. Các cậu thanh niên cứ chơi game điện thoại hoài, cũng nên vận động nhiều hơn."
+      },
+      {
+        "speaker": "minh",
+        "zh": "您说得对。我今天就去办会员，也想学游泳。今天跑得太多，我累死了。",
+        "pinyin": "Nín shuō de duì. Wǒ jīn tiān jiù qù bàn huì yuán, yě xiǎng xué yóu yǒng. Jīn tiān pǎo de tài duō, wǒ lèi sǐ le.",
+        "vi": "Ông nói đúng. Hôm nay con sẽ đi đăng ký hội viên, và cũng muốn học bơi. Hôm nay chạy nhiều quá, con mệt chết đi được."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "先坐下休息。看，老人们的武术开始了，你也来试试。",
+        "pinyin": "Xiān zuò xià xiū xi. Kàn, lǎo rén men de wǔ shù kāi shǐ le, nǐ yě lái shì shi.",
+        "vi": "Ngồi xuống nghỉ đã. Xem kìa, các cụ bắt đầu tập võ rồi, cậu cũng thử xem."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我没有学过功夫，就会散步。",
+        "pinyin": "Wǒ méi yǒu xué guo gōng fu, jiù huì sàn bù.",
+        "vi": "Con chưa học công phu bao giờ, mới biết mỗi đi dạo thôi."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "那就从散步开始。明天早上还是这个时间，我在这里等你。",
+        "pinyin": "Nà jiù cóng sàn bù kāi shǐ. Míng tiān zǎo shang hái shì zhè ge shí jiān, wǒ zài zhè lǐ děng nǐ.",
+        "vi": "Vậy thì bắt đầu từ đi dạo. Sáng mai vẫn giờ này, tôi đợi cậu ở đây."
+      }
+    ],
+    "properNouns": []
+  }
+}

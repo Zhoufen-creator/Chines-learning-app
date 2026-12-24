@@ -1,0 +1,449 @@
+{
+  "lesson": {
+    "id": "h3-l09",
+    "level": 3,
+    "order": 9,
+    "title": "Một lần ốm nhẹ",
+    "topic": "Sức khỏe và bệnh viện",
+    "mapStop": "华西医院",
+    "wordIds": [
+      "h3-0022",
+      "h3-0030",
+      "h3-0130",
+      "h3-0182",
+      "h3-0220",
+      "h3-0374",
+      "h3-0387",
+      "h3-0393",
+      "h3-0566",
+      "h3-0610",
+      "h3-0675",
+      "h3-0676",
+      "h3-0722",
+      "h3-0724",
+      "h3-0798",
+      "h3-0799",
+      "h3-0866",
+      "h3-0913",
+      "h3-0952"
+    ],
+    "dialogueId": "h3-d09",
+    "grammarNotes": [
+      "只好 + động từ nghĩa là đành phải, vì không còn cách nào khác: 这是紧急情况，我们只好等一等 (đây là tình huống khẩn cấp, chúng ta đành phải đợi). Đứng sau chủ ngữ, trước động từ. Đừng nhầm với 只是 (chỉ là), một từ khác.",
+      "正在 + động từ diễn tả việc đang diễn ra: 大夫正在救他 (bác sĩ đang cứu anh ấy). Còn 又…才… cho thấy phải chờ lâu mới xảy ra: 又等了半个小时，大夫才叫你进去 (đợi thêm nửa tiếng bác sĩ mới gọi cậu vào). 才 đứng ngay trước động từ.",
+      "多 + động từ là lời khuyên làm việc đó nhiều hơn: 多喝水，多休息，多穿衣服. Lời khuyên tránh làm gì dùng 别 + động từ/tính từ: 别太累 (đừng mệt quá). 受伤 là động từ ly hợp kiểu 受 + 伤 nên trợ từ 了 đặt sau cả cụm: 他受伤了."
+    ]
+  },
+  "words": [
+    {
+      "id": "h3-0022",
+      "hanzi": "保险",
+      "pinyin": "bǎo xiǎn",
+      "tones": [3, 3],
+      "hanViet": "bảo hiểm",
+      "meaningVi": ["bảo hiểm", "an toàn, chắc chắn"],
+      "pos": "Adj/N",
+      "level": 3,
+      "example": {
+        "zh": "出国以前，我买了保险。",
+        "pinyin": "Chū guó yǐ qián, wǒ mǎi le bǎo xiǎn.",
+        "vi": "Trước khi ra nước ngoài, tôi đã mua bảo hiểm."
+      },
+      "mnemonic": "保 (giữ gìn) + 险 (nguy hiểm): giữ cho khi gặp nguy hiểm vẫn được bảo đảm.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0030",
+      "hanzi": "背",
+      "pinyin": "bèi",
+      "tones": [4],
+      "hanViet": "bối",
+      "meaningVi": ["lưng"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "我的背有点儿痛。",
+        "pinyin": "Wǒ de bèi yǒu diǎnr tòng.",
+        "vi": "Lưng tôi hơi đau."
+      },
+      "mnemonic": "Chữ 背 đọc bèi là lưng; còn đọc bēi là cõng, vác.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0130",
+      "hanzi": "大夫",
+      "pinyin": "dài fu",
+      "tones": [4, 0],
+      "hanViet": "đại phu",
+      "meaningVi": ["bác sĩ"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "大夫说我要多休息。",
+        "pinyin": "Dài fu shuō wǒ yào duō xiū xi.",
+        "vi": "Bác sĩ nói tôi phải nghỉ ngơi nhiều."
+      },
+      "emoji": "👨‍⚕️",
+      "mnemonic": "Cách gọi bác sĩ trong khẩu ngữ, gần với 医生.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0182",
+      "hanzi": "反应",
+      "pinyin": "fǎn yìng",
+      "tones": [3, 4],
+      "hanViet": "phản ứng",
+      "meaningVi": ["phản ứng"],
+      "pos": "V/N",
+      "level": 3,
+      "example": {
+        "zh": "他对这件事没有什么反应。",
+        "pinyin": "Tā duì zhè jiàn shì méi yǒu shén me fǎn yìng.",
+        "vi": "Anh ấy chẳng có phản ứng gì với chuyện này."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0220",
+      "hanzi": "感冒",
+      "pinyin": "gǎn mào",
+      "tones": [3, 4],
+      "hanViet": "cảm mạo",
+      "meaningVi": ["cảm cúm", "bị cảm"],
+      "pos": "N/V",
+      "level": 3,
+      "example": {
+        "zh": "天气冷了，很多人感冒了。",
+        "pinyin": "Tiān qì lěng le, hěn duō rén gǎn mào le.",
+        "vi": "Trời lạnh rồi, nhiều người bị cảm."
+      },
+      "emoji": "🤧",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0374",
+      "hanzi": "紧急",
+      "pinyin": "jǐn jí",
+      "tones": [3, 2],
+      "hanViet": "khẩn cấp",
+      "meaningVi": ["khẩn cấp", "cấp bách"],
+      "pos": "Adj",
+      "level": 3,
+      "example": {
+        "zh": "有紧急的事，请给我打电话。",
+        "pinyin": "Yǒu jǐn jí de shì, qǐng gěi wǒ dǎ diàn huà.",
+        "vi": "Có việc khẩn cấp thì xin gọi điện cho tôi."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0387",
+      "hanzi": "精神",
+      "pinyin": "jīng shen",
+      "tones": [1, 0],
+      "hanViet": "tinh thần",
+      "meaningVi": ["tinh thần", "tỉnh táo, khỏe khoắn"],
+      "pos": "Adj/N",
+      "level": 3,
+      "example": {
+        "zh": "他睡得很好，今天很有精神。",
+        "pinyin": "Tā shuì de hěn hǎo, jīn tiān hěn yǒu jīng shen.",
+        "vi": "Anh ấy ngủ rất ngon, hôm nay rất tỉnh táo."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0393",
+      "hanzi": "救",
+      "pinyin": "jiù",
+      "tones": [4],
+      "hanViet": "cứu",
+      "meaningVi": ["cứu"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "他跳进河里去救孩子。",
+        "pinyin": "Tā tiào jìn hé lǐ qù jiù hái zi.",
+        "vi": "Anh ấy nhảy xuống sông để cứu đứa trẻ."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0566",
+      "hanzi": "情况",
+      "pinyin": "qíng kuàng",
+      "tones": [2, 4],
+      "hanViet": "tình huống",
+      "meaningVi": ["tình hình", "tình trạng"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "请告诉我那里的情况。",
+        "pinyin": "Qǐng gào su wǒ nà lǐ de qíng kuàng.",
+        "vi": "Xin cho tôi biết tình hình ở đó."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0610",
+      "hanzi": "伤",
+      "pinyin": "shāng",
+      "tones": [1],
+      "hanViet": "thương",
+      "meaningVi": ["vết thương", "làm bị thương"],
+      "pos": "V/N",
+      "level": 3,
+      "example": {
+        "zh": "他的手有一个小伤。",
+        "pinyin": "Tā de shǒu yǒu yī ge xiǎo shāng.",
+        "vi": "Tay anh ấy có một vết thương nhỏ."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0675",
+      "hanzi": "受",
+      "pinyin": "shòu",
+      "tones": [4],
+      "hanViet": "thụ",
+      "meaningVi": ["chịu, bị", "nhận được"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "他很受大家欢迎。",
+        "pinyin": "Tā hěn shòu dà jiā huān yíng.",
+        "vi": "Anh ấy rất được mọi người yêu mến."
+      },
+      "mnemonic": "Chữ 受 trong 受伤 (bị thương), 受欢迎 (được yêu mến), 受到 (nhận được).",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0676",
+      "hanzi": "受伤",
+      "pinyin": "shòu shāng",
+      "tones": [4, 1],
+      "hanViet": "thụ thương",
+      "meaningVi": ["bị thương"],
+      "pos": "",
+      "level": 3,
+      "example": {
+        "zh": "他打球的时候手受伤了。",
+        "pinyin": "Tā dǎ qiú de shí hou shǒu shòu shāng le.",
+        "vi": "Anh ấy bị thương ở tay khi chơi bóng."
+      },
+      "mnemonic": "受 (chịu) + 伤 (vết thương): chịu vết thương.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0722",
+      "hanzi": "痛",
+      "pinyin": "tòng",
+      "tones": [4],
+      "hanViet": "thống",
+      "meaningVi": ["đau"],
+      "pos": "Adj",
+      "level": 3,
+      "example": {
+        "zh": "我的头很痛。",
+        "pinyin": "Wǒ de tóu hěn tòng.",
+        "vi": "Đầu tôi rất đau."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0724",
+      "hanzi": "头",
+      "pinyin": "tóu",
+      "tones": [2],
+      "hanViet": "đầu",
+      "meaningVi": ["đầu", "phần đầu"],
+      "pos": "Adj",
+      "level": 3,
+      "example": {
+        "zh": "我头痛，想睡觉。",
+        "pinyin": "Wǒ tóu tòng, xiǎng shuì jiào.",
+        "vi": "Tôi đau đầu, muốn ngủ."
+      },
+      "emoji": "🗣️",
+      "mnemonic": "Hình cái đầu có tóc. Trong bài này 头 đứng trước 痛: 头痛 (đau đầu).",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0798",
+      "hanzi": "血",
+      "pinyin": "xiě",
+      "tones": [3],
+      "hanViet": "huyết",
+      "meaningVi": ["máu"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "他手上有血，快去医院。",
+        "pinyin": "Tā shǒu shàng yǒu xiě, kuài qù yī yuàn.",
+        "vi": "Tay anh ấy có máu, mau đến bệnh viện."
+      },
+      "emoji": "🩸",
+      "mnemonic": "Hình cái bát đựng một giọt máu.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0799",
+      "hanzi": "心",
+      "pinyin": "xīn",
+      "tones": [1],
+      "hanViet": "tâm",
+      "meaningVi": ["trái tim", "lòng, tấm lòng"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "她心很好，常常帮助别人。",
+        "pinyin": "Tā xīn hěn hǎo, cháng cháng bāng zhù bié rén.",
+        "vi": "Cô ấy rất tốt bụng, thường giúp đỡ người khác."
+      },
+      "emoji": "❤️",
+      "mnemonic": "Hình quả tim có ba chấm máu đập.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0866",
+      "hanzi": "预防",
+      "pinyin": "yù fáng",
+      "tones": [4, 2],
+      "hanViet": "dự phòng",
+      "meaningVi": ["phòng ngừa"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "多洗手可以预防感冒。",
+        "pinyin": "Duō xǐ shǒu kě yǐ yù fáng gǎn mào.",
+        "vi": "Rửa tay nhiều có thể phòng cảm."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0913",
+      "hanzi": "只好",
+      "pinyin": "zhǐ hǎo",
+      "tones": [3, 3],
+      "hanViet": "chỉ hảo",
+      "meaningVi": ["đành phải"],
+      "pos": "Adv",
+      "level": 3,
+      "example": {
+        "zh": "车坏了，我们只好走路回家。",
+        "pinyin": "Chē huài le, wǒ men zhǐ hǎo zǒu lù huí jiā.",
+        "vi": "Xe hỏng rồi, chúng tôi đành phải đi bộ về nhà."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0952",
+      "hanzi": "状态",
+      "pinyin": "zhuàng tài",
+      "tones": [4, 4],
+      "hanViet": "trạng thái",
+      "meaningVi": ["trạng thái", "tình trạng"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "他今天的状态很好。",
+        "pinyin": "Tā jīn tiān de zhuàng tài hěn hǎo.",
+        "vi": "Hôm nay trạng thái của anh ấy rất tốt."
+      },
+      "reviewed": false
+    }
+  ],
+  "dialogue": {
+    "id": "h3-d09",
+    "episode": 70,
+    "title": "Một lần ốm nhẹ",
+    "characters": ["minh", "he-laoban", "zhang-ayi"],
+    "lines": [
+      {
+        "speaker": "minh",
+        "zh": "何老板，我头很痛，身上也很热，好像感冒了。",
+        "pinyin": "Hé lǎo bǎn, wǒ tóu hěn tòng, shēn shang yě hěn rè, hǎo xiàng gǎn mào le.",
+        "vi": "Ông chủ Hà, con đau đầu lắm, người cũng nóng, hình như bị cảm rồi."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "你的情况不太好，我们去华西医院。你有保险吗？",
+        "pinyin": "Nǐ de qíng kuàng bù tài hǎo, wǒ men qù Huá xī yī yuàn. Nǐ yǒu bǎo xiǎn ma?",
+        "vi": "Tình trạng của cậu không tốt lắm, chúng ta đến bệnh viện Hoa Tây. Cậu có bảo hiểm không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "有，保险卡在书包里。我的背也很痛，走路有点儿累。",
+        "pinyin": "Yǒu, bǎo xiǎn kǎ zài shū bāo lǐ. Wǒ de bèi yě hěn tòng, zǒu lù yǒu diǎnr lèi.",
+        "vi": "Có ạ, thẻ bảo hiểm ở trong cặp. Lưng con cũng đau, đi bộ hơi mệt."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "到医院了。你看，那边有人受伤了，流了很多血，大夫正在救他。这是紧急情况，我们只好等一等。",
+        "pinyin": "Dào yī yuàn le. Nǐ kàn, nà biān yǒu rén shòu shāng le, liú le hěn duō xiě, dài fu zhèng zài jiù tā. Zhè shì jǐn jí qíng kuàng, wǒ men zhǐ hǎo děng yī děng.",
+        "vi": "Đến bệnh viện rồi. Cậu xem, bên kia có người bị thương, chảy rất nhiều máu, bác sĩ đang cứu anh ấy. Đây là tình huống khẩn cấp, chúng ta đành phải đợi một chút."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我的病没什么，让大夫先救他吧。我坐在这里就好。",
+        "pinyin": "Wǒ de bìng méi shén me, ràng dài fu xiān jiù tā ba. Wǒ zuò zài zhè lǐ jiù hǎo.",
+        "vi": "Bệnh của con không có gì nặng, để bác sĩ cứu anh ấy trước đi. Con ngồi đây là được rồi."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "你这孩子心真好。又等了半个小时，大夫才叫你进去看病。",
+        "pinyin": "Nǐ zhè hái zi xīn zhēn hǎo. Yòu děng le bàn ge xiǎo shí, dài fu cái jiào nǐ jìn qù kàn bìng.",
+        "vi": "Cậu bé này thật tốt bụng. Đợi thêm nửa tiếng nữa, bác sĩ mới gọi cậu vào khám."
+      },
+      {
+        "speaker": "minh",
+        "zh": "大夫说我就是感冒，头痛和身上热都是感冒的反应。我的精神不太好，状态很差，要多休息。",
+        "pinyin": "Dài fu shuō wǒ jiù shì gǎn mào, tóu tòng hé shēn shang rè dōu shì gǎn mào de fǎn yìng. Wǒ de jīng shen bù tài hǎo, zhuàng tài hěn chà, yào duō xiū xi.",
+        "vi": "Bác sĩ nói con chỉ bị cảm, đau đầu và nóng người đều là phản ứng của cảm. Tinh thần con không tốt, trạng thái rất kém, cần nghỉ ngơi nhiều."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "大夫有没有给你药？",
+        "pinyin": "Dài fu yǒu méi yǒu gěi nǐ yào?",
+        "vi": "Bác sĩ có cho cậu thuốc không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "给了。他说一天吃三次，吃药以后如果不舒服，还要再来。",
+        "pinyin": "Gěi le. Tā shuō yī tiān chī sān cì, chī yào yǐ hòu rú guǒ bù shū fu, hái yào zài lái.",
+        "vi": "Có ạ. Bác sĩ dặn một ngày uống ba lần, uống thuốc xong nếu thấy không khỏe thì phải đến lại."
+      },
+      {
+        "speaker": "zhang-ayi",
+        "zh": "阿明，我听李老师说你感冒了。你自己在外面，别太累，多喝水，多休息。",
+        "pinyin": "Ā Míng, wǒ tīng Lǐ lǎo shī shuō nǐ gǎn mào le. Nǐ zì jǐ zài wài miàn, bié tài lèi, duō hē shuǐ, duō xiū xi.",
+        "vi": "A Minh, dì nghe thầy Lý nói con bị cảm. Con tự lo ở ngoài, đừng quá mệt, uống nhiều nước, nghỉ ngơi nhiều."
+      },
+      {
+        "speaker": "minh",
+        "zh": "谢谢张阿姨，我现在好多了。何老板每天都给我做好吃的。",
+        "pinyin": "Xiè xie Zhāng ā yí, wǒ xiàn zài hǎo duō le. Hé lǎo bǎn měi tiān dōu gěi wǒ zuò hǎo chī de.",
+        "vi": "Cảm ơn dì Trương, bây giờ con đỡ nhiều rồi. Ông chủ Hà ngày nào cũng nấu món ngon cho con."
+      },
+      {
+        "speaker": "zhang-ayi",
+        "zh": "以后要注意预防感冒，天冷了就多穿衣服。",
+        "pinyin": "Yǐ hòu yào zhù yì yù fáng gǎn mào, tiān lěng le jiù duō chuān yī fu.",
+        "vi": "Sau này phải chú ý phòng cảm, trời lạnh thì mặc thêm áo."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我知道了。我已经看了天气预报，以后出门会多穿一件。",
+        "pinyin": "Wǒ zhī dào le. Wǒ yǐ jīng kàn le tiān qì yù bào, yǐ hòu chū mén huì duō chuān yī jiàn.",
+        "vi": "Con biết rồi ạ. Con đã xem dự báo thời tiết, từ nay ra ngoài sẽ mặc thêm một cái."
+      },
+      {
+        "speaker": "zhang-ayi",
+        "zh": "好孩子。过几天身体好了，给我打个电话，我就放心了。",
+        "pinyin": "Hǎo hái zi. Guò jǐ tiān shēn tǐ hǎo le, gěi wǒ dǎ ge diàn huà, wǒ jiù fàng xīn le.",
+        "vi": "Ngoan lắm. Vài ngày nữa khỏe rồi thì gọi điện cho dì, dì mới yên tâm."
+      }
+    ],
+    "properNouns": ["华西医院"]
+  }
+}
