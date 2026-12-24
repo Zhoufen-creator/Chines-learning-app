@@ -15,7 +15,7 @@ export interface DialogueReaderProps {
 }
 
 const BUTTON_BASE =
-  'rounded-md border border-line-strong px-3 py-1.5 text-sm text-ink hover:bg-surface-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-ink';
+  'min-h-11 rounded-md border border-line-strong px-3 py-1.5 text-sm text-ink hover:bg-surface-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-ink';
 const BUTTON = `${BUTTON_BASE} bg-surface`;
 
 /**

@@ -48,7 +48,7 @@ export function WordPopover({ word, onClose }: WordPopoverProps) {
           ref={closeRef}
           type="button"
           onClick={() => onClose()}
-          className="rounded-md px-2 py-1 text-sm text-ink-muted hover:bg-surface-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-ink"
+          className="min-h-11 rounded-md px-2 py-1 text-sm text-ink-muted hover:bg-surface-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-ink"
         >
           {t.close}
         </button>
@@ -74,7 +74,7 @@ export function WordPopover({ word, onClose }: WordPopoverProps) {
       <button
         type="button"
         onClick={() => void speaker.speak(word.hanzi)}
-        className="mt-3 rounded-md bg-primary px-3 py-1.5 text-sm font-semibold text-on-primary hover:bg-primary/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-ink"
+        className="mt-3 min-h-11 rounded-md bg-primary px-3 py-1.5 text-sm font-semibold text-on-primary hover:bg-primary/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-ink"
       >
         {t.listen}
       </button>

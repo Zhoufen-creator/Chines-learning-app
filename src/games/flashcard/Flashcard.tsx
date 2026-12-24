@@ -49,7 +49,7 @@ function isControl(target: EventTarget | null): boolean {
 }
 
 const LISTEN_BUTTON_CLASS =
-  'rounded-lg border border-line-strong px-3 py-1 text-sm font-medium hover:bg-surface-muted';
+  'min-h-11 rounded-lg border border-line-strong px-3 py-1 text-sm font-medium hover:bg-surface-muted';
 
 function FlashcardCard({
   word,
@@ -233,7 +233,7 @@ function FlashcardCard({
               key={option.key}
               type="button"
               onClick={() => grade(option.rating)}
-              className="rounded-lg border border-line-strong px-2 py-2 font-medium hover:bg-surface-muted"
+              className="min-h-11 rounded-lg border border-line-strong px-2 py-2 font-medium hover:bg-surface-muted"
             >
               {option.label}
             </button>
@@ -245,7 +245,7 @@ function FlashcardCard({
           <button
             type="button"
             onClick={() => setFlipped(true)}
-            className="rounded-lg bg-primary px-4 py-2 font-medium text-on-primary"
+            className="min-h-11 rounded-lg bg-primary px-4 py-2 font-medium text-on-primary"
           >
             {t.flip}
           </button>

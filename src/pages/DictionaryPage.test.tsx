@@ -143,7 +143,7 @@ function renderDictionary(options: {
       </ContentProvider>
     </MemoryRouter>,
   );
-  return { speaker, user: userEvent.setup() };
+  return { speaker, store, user: userEvent.setup() };
 }
 
 async function results() {
@@ -249,6 +249,33 @@ describe('FR-10: DictionaryPage', () => {
       { text: '老师', rate: 'normal' },
       { text: '老师', rate: 'slow' },
     ]);
+  });
+
+  it('FR-17: a word can be reported from its detail and the report is saved', async () => {
+    const { user, store } = renderDictionary({});
+    const list = await results();
+    await user.click(list.getByText('老师'));
+
+    const detail = await screen.findByRole('article', { name: '老师' });
+    await user.click(
+      within(detail).getByRole('button', { name: viText.wordReport.open }),
+    );
+    const dialog = await screen.findByRole('dialog');
+    await user.type(
+      within(dialog).getByLabelText(viText.wordReport.noteLabel),
+      'Sai pinyin',
+    );
+    await user.click(
+      within(dialog).getByRole('button', { name: viText.wordReport.submit }),
+    );
+
+    expect(
+      await within(detail).findByText(viText.wordReport.saved),
+    ).toBeVisible();
+    expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
+    const reports = await store.getWordReports();
+    expect(reports).toHaveLength(1);
+    expect(reports[0]).toMatchObject({ wordId: 'h1-0001', note: 'Sai pinyin' });
   });
 
   it('FR-10: Quay lại closes the detail and focuses the result', async () => {

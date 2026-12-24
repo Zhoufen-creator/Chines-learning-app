@@ -1,8 +1,9 @@
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import type { Word } from '../../data/schema';
 import { vi } from '../../i18n/vi';
 import { useHasVoice, useSpeaker } from '../../speech/SpeakerContext';
 import { Pinyin } from '../Pinyin';
+import WordReportDialog from '../WordReportDialog';
 
 const BUTTON_CLASS =
   'min-h-11 rounded-lg border-2 border-primary px-4 py-2 font-medium focus-visible:outline-2 focus-visible:outline-offset-2 disabled:cursor-not-allowed disabled:opacity-50';
@@ -42,13 +43,23 @@ interface WordDetailProps {
   /** Whether the word has a card (FR-10 "learned"). */
   learned: boolean;
   onBack: () => void;
+  /** Saves a word report (FR-17) for this word. */
+  onReport: (note: string) => Promise<void>;
 }
 
-export default function WordDetail({ word, learned, onBack }: WordDetailProps) {
+export default function WordDetail({
+  word,
+  learned,
+  onBack,
+  onReport,
+}: WordDetailProps) {
   const t = vi.pages.dictionary;
   const speaker = useSpeaker();
   const hasVoice = useHasVoice();
   const noVoice = hasVoice === false;
+  const reportText = vi.wordReport;
+  const [reportOpen, setReportOpen] = useState(false);
+  const [reportSaved, setReportSaved] = useState(false);
 
   return (
     <article
@@ -152,6 +163,34 @@ export default function WordDetail({ word, learned, onBack }: WordDetailProps) {
           </dd>
         </div>
       </dl>
+
+      <div className="mt-4 flex flex-col items-start gap-1">
+        <button
+          type="button"
+          onClick={(event) => {
+            // Safari does not focus buttons on click; make sure focus can return here.
+            event.currentTarget.focus();
+            setReportSaved(false);
+            setReportOpen(true);
+          }}
+          className={BUTTON_CLASS}
+        >
+          {reportText.open}
+        </button>
+        {reportSaved ? (
+          <p className="text-sm text-success-ink">{reportText.saved}</p>
+        ) : null}
+      </div>
+      {reportOpen ? (
+        <WordReportDialog
+          hanzi={word.hanzi}
+          onSubmit={async (note) => {
+            await onReport(note);
+            setReportSaved(true);
+          }}
+          onClose={() => setReportOpen(false)}
+        />
+      ) : null}
     </article>
   );
 }

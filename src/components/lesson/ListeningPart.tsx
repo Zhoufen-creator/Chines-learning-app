@@ -231,7 +231,7 @@ export default function ListeningPart({ lesson }: { lesson: Lesson }) {
         ) : null}
         <Link
           to={nextPartHref}
-          className="rounded-lg bg-primary px-4 py-2 font-medium text-on-primary"
+          className="inline-flex min-h-11 items-center rounded-lg bg-primary px-4 py-2 font-medium text-on-primary"
         >
           {listening.nextPart}
         </Link>

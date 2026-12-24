@@ -81,7 +81,7 @@ export default function StageSummary({
         <button
           type="button"
           onClick={onNextStage}
-          className="mt-6 rounded-lg bg-primary px-4 py-2 font-medium text-on-primary"
+          className="mt-6 min-h-11 rounded-lg bg-primary px-4 py-2 font-medium text-on-primary"
         >
           {text.nextStage}
         </button>
@@ -90,7 +90,7 @@ export default function StageSummary({
           <p>{labels?.partDone ?? text.partDone}</p>
           <Link
             to={nextPartHref}
-            className="rounded-lg bg-primary px-4 py-2 font-medium text-on-primary"
+            className="inline-flex min-h-11 items-center rounded-lg bg-primary px-4 py-2 font-medium text-on-primary"
           >
             {labels?.nextPart ?? text.nextPart}
           </Link>

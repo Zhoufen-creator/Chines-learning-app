@@ -236,11 +236,16 @@ export default function DictionaryPage() {
         </div>
       );
     }
+    const word = detail.word;
     return (
       <WordDetail
-        word={detail.word}
+        key={word.id}
+        word={word}
         learned={selectedLearned}
         onBack={closeWord}
+        onReport={async (note) => {
+          await progress.addWordReport(word.id, note);
+        }}
       />
     );
   }
