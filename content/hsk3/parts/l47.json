@@ -1,0 +1,428 @@
+{
+  "lesson": {
+    "id": "h3-l47",
+    "order": 47,
+    "title": "Lời tạm biệt",
+    "topic": "Chia tay và dặn dò",
+    "mapStop": "青羊宫",
+    "dialogueId": "h3-d47",
+    "grammarNotes": [
+      "因此 là liên từ trang trọng \"vì thế, cho nên\", đứng đầu vế sau: 告别不是结束……因此我要尽量多和朋友在一起 (chia tay không phải là kết thúc… vì thế mình sẽ cố ở bên bạn bè nhiều nhất). Nghĩa giống 所以 nhưng dùng trong lời nói cân nhắc hoặc văn viết.",
+      "尽量 + động từ: 我们要尽量常联系 (chúng ta cố hết sức giữ liên lạc thường xuyên). 尽量 là phó từ \"cố hết mức có thể\", đứng ngay trước động từ chính, thường đi với 要 hoặc 请.",
+      "Mẫu 一……就是……: 一走就是几年没有消息 (hễ đi là mấy năm không có tin). 一 + động từ + 就是 + khoảng thời gian diễn tả một việc đã bắt đầu thì kéo dài rất lâu; có thể nói 一谈就是半天 (hễ nói chuyện là mất cả buổi)."
+    ],
+    "level": 3,
+    "wordIds": [
+      "h3-0101",
+      "h3-0226",
+      "h3-0340",
+      "h3-0372",
+      "h3-0379",
+      "h3-0495",
+      "h3-0550",
+      "h3-0551",
+      "h3-0602",
+      "h3-0605",
+      "h3-0641",
+      "h3-0651",
+      "h3-0752",
+      "h3-0842",
+      "h3-0889",
+      "h3-0894",
+      "h3-0966"
+    ]
+  },
+  "words": [
+    {
+      "id": "h3-0101",
+      "hanzi": "重",
+      "pinyin": "chóng",
+      "tones": [2],
+      "hanViet": "trùng",
+      "meaningVi": ["lại", "làm lại"],
+      "pos": "Adv",
+      "level": 3,
+      "example": {
+        "zh": "这个字写错了，请重写一次。",
+        "pinyin": "Zhè ge zì xiě cuò le, qǐng chóng xiě yī cì.",
+        "vi": "Chữ này viết sai rồi, hãy viết lại một lần."
+      },
+      "mnemonic": "Chú ý: đọc chóng (lại) khác với zhòng (nặng).",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0226",
+      "hanzi": "告别",
+      "pinyin": "gào bié",
+      "tones": [4, 2],
+      "hanViet": "cáo biệt",
+      "meaningVi": ["từ biệt", "chia tay"],
+      "pos": "",
+      "level": 3,
+      "example": {
+        "zh": "他明天要和朋友告别了。",
+        "pinyin": "Tā míng tiān yào hé péng you gào bié le.",
+        "vi": "Ngày mai anh ấy sẽ chia tay bạn bè."
+      },
+      "mnemonic": "Từ ly hợp: 告个别, 告了别.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0340",
+      "hanzi": "坚强",
+      "pinyin": "jiān qiáng",
+      "tones": [1, 2],
+      "hanViet": "kiên cường",
+      "meaningVi": ["kiên cường", "mạnh mẽ"],
+      "pos": "Adj",
+      "level": 3,
+      "example": {
+        "zh": "她是一个很坚强的人。",
+        "pinyin": "Tā shì yī gè hěn jiān qiáng de rén.",
+        "vi": "Cô ấy là người rất kiên cường."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0372",
+      "hanzi": "尽量",
+      "pinyin": "jǐn liàng",
+      "tones": [3, 4],
+      "hanViet": "tận lượng",
+      "meaningVi": ["cố hết mức", "cố gắng"],
+      "pos": "Adv",
+      "level": 3,
+      "example": {
+        "zh": "请尽量多说中文。",
+        "pinyin": "Qǐng jǐn liàng duō shuō Zhōng wén.",
+        "vi": "Hãy cố nói tiếng Trung nhiều nhất có thể."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0379",
+      "hanzi": "近期",
+      "pinyin": "jìn qī",
+      "tones": [4, 1],
+      "hanViet": "cận kỳ",
+      "meaningVi": ["thời gian gần đây", "sắp tới"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "近期我很忙，没有时间见你。",
+        "pinyin": "Jìn qī wǒ hěn máng, méi yǒu shí jiān jiàn nǐ.",
+        "vi": "Dạo gần đây mình rất bận, không có thời gian gặp bạn."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0495",
+      "hanzi": "某",
+      "pinyin": "mǒu",
+      "tones": [3],
+      "hanViet": "mỗ",
+      "meaningVi": ["nào đó", "một ..."],
+      "pos": "Pron",
+      "level": 3,
+      "example": {
+        "zh": "我在某个地方见过他。",
+        "pinyin": "Wǒ zài mǒu gè dì fang jiàn guò tā.",
+        "vi": "Mình đã gặp anh ấy ở một nơi nào đó."
+      },
+      "mnemonic": "Đứng trước lượng từ: 某个, 某天, 某人.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0550",
+      "hanzi": "千万",
+      "pinyin": "qiān wàn",
+      "tones": [1, 4],
+      "hanViet": "thiên vạn",
+      "meaningVi": ["nhất định", "ngàn vạn lần"],
+      "pos": "Adv",
+      "level": 3,
+      "example": {
+        "zh": "路上千万要小心。",
+        "pinyin": "Lù shàng qiān wàn yào xiǎo xīn.",
+        "vi": "Trên đường nhất định phải cẩn thận."
+      },
+      "mnemonic": "Dùng khi dặn dò, thường trước 要 hoặc 别.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0551",
+      "hanzi": "前后",
+      "pinyin": "qián hòu",
+      "tones": [2, 4],
+      "hanViet": "tiền hậu",
+      "meaningVi": ["tổng cộng thời gian", "trước sau"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这件事前后花了两个月。",
+        "pinyin": "Zhè jiàn shì qián hòu huā le liǎng gè yuè.",
+        "vi": "Việc này tính cả trước sau mất hai tháng."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0602",
+      "hanzi": "仍",
+      "pinyin": "réng",
+      "tones": [2],
+      "hanViet": "nhưng",
+      "meaningVi": ["vẫn", "vẫn còn"],
+      "pos": "Adv",
+      "level": 3,
+      "example": {
+        "zh": "太晚了，他仍在看书。",
+        "pinyin": "Tài wǎn le, tā réng zài kàn shū.",
+        "vi": "Muộn quá rồi mà anh ấy vẫn đang đọc sách."
+      },
+      "mnemonic": "Trang trọng hơn 还, thường gặp trong văn viết.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0605",
+      "hanzi": "容易",
+      "pinyin": "róng yì",
+      "tones": [2, 4],
+      "hanViet": "dung dị",
+      "meaningVi": ["dễ", "dễ dàng"],
+      "pos": "Adj",
+      "level": 3,
+      "example": {
+        "zh": "学汉字不太容易。",
+        "pinyin": "Xué Hàn zì bù tài róng yì.",
+        "vi": "Học chữ Hán không dễ lắm."
+      },
+      "mnemonic": "Đối nghĩa với 难; 不容易 còn có nghĩa \"vất vả\".",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0641",
+      "hanzi": "时",
+      "pinyin": "shí",
+      "tones": [2],
+      "hanViet": "thời",
+      "meaningVi": ["khi", "lúc"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "下雨时，我常常在家看书。",
+        "pinyin": "Xià yǔ shí, wǒ cháng cháng zài jiā kàn shū.",
+        "vi": "Khi trời mưa, mình thường ở nhà đọc sách."
+      },
+      "mnemonic": "Đứng sau cụm từ: ……时 = \"khi...\", giống ……的时候.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0651",
+      "hanzi": "始终",
+      "pinyin": "shǐ zhōng",
+      "tones": [3, 1],
+      "hanViet": "thủy chung",
+      "meaningVi": ["từ đầu đến cuối", "luôn luôn"],
+      "pos": "Adv",
+      "level": 3,
+      "example": {
+        "zh": "他始终没有说一句话。",
+        "pinyin": "Tā shǐ zhōng méi yǒu shuō yī jù huà.",
+        "vi": "Từ đầu đến cuối anh ấy không nói một câu nào."
+      },
+      "mnemonic": "始 (bắt đầu) + 终 (kết thúc).",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0752",
+      "hanzi": "为",
+      "pinyin": "wéi",
+      "tones": [2],
+      "hanViet": "vì",
+      "meaningVi": ["vì", "cho"],
+      "pos": "Prep",
+      "level": 3,
+      "example": {
+        "zh": "我为你高兴。",
+        "pinyin": "Wǒ wèi nǐ gāo xìng.",
+        "vi": "Mình vui cho bạn."
+      },
+      "mnemonic": "Chú ý: giới từ 为 đọc wèi; còn 为 đọc wéi khi nghĩa là \"là, làm\".",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0842",
+      "hanzi": "因此",
+      "pinyin": "yīn cǐ",
+      "tones": [1, 3],
+      "hanViet": "nhân thử",
+      "meaningVi": ["vì thế", "cho nên"],
+      "pos": "Conj",
+      "level": 3,
+      "example": {
+        "zh": "他很努力，因此考得很好。",
+        "pinyin": "Tā hěn nǔ lì, yīn cǐ kǎo de hěn hǎo.",
+        "vi": "Anh ấy rất chăm chỉ, vì thế thi rất tốt."
+      },
+      "mnemonic": "Trang trọng hơn 所以.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0889",
+      "hanzi": "整",
+      "pinyin": "zhěng",
+      "tones": [3],
+      "hanViet": "chỉnh",
+      "meaningVi": ["cả", "nguyên"],
+      "pos": "Adj/V",
+      "level": 3,
+      "example": {
+        "zh": "我学了整一年汉语。",
+        "pinyin": "Wǒ xué le zhěng yī nián Hàn yǔ.",
+        "vi": "Mình đã học tiếng Trung tròn một năm."
+      },
+      "mnemonic": "Đứng trước số từ + lượng từ, nghĩa là \"tròn, nguyên\".",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0894",
+      "hanzi": "整天",
+      "pinyin": "zhěng tiān",
+      "tones": [3, 1],
+      "hanViet": "chỉnh thiên",
+      "meaningVi": ["cả ngày"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "他整天在家看电视。",
+        "pinyin": "Tā zhěng tiān zài jiā kàn diàn shì.",
+        "vi": "Anh ấy ở nhà xem tivi cả ngày."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0966",
+      "hanzi": "总是",
+      "pinyin": "zǒng shì",
+      "tones": [3, 4],
+      "hanViet": "tổng thị",
+      "meaningVi": ["luôn luôn", "lúc nào cũng"],
+      "pos": "Adv",
+      "level": 3,
+      "example": {
+        "zh": "他总是第一个到教室。",
+        "pinyin": "Tā zǒng shì dì yī gè dào jiào shì.",
+        "vi": "Anh ấy lúc nào cũng là người đầu tiên đến lớp."
+      },
+      "reviewed": false
+    }
+  ],
+  "dialogue": {
+    "id": "h3-d47",
+    "episode": 108,
+    "title": "Lời tạm biệt",
+    "characters": ["minh", "xiaozhou", "chen-jingli"],
+    "lines": [
+      {
+        "speaker": "xiaozhou",
+        "zh": "阿明，你的手机响了。是不是陈经理？",
+        "pinyin": "Ā Míng, nǐ de shǒu jī xiǎng le. Shì bu shì Chén jīng lǐ?",
+        "vi": "Minh, điện thoại của bạn reo kìa. Có phải quản lý Trần không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "是！喂，陈经理，您好！",
+        "pinyin": "Shì! Wèi, Chén jīng lǐ, nín hǎo!",
+        "vi": "Đúng rồi! A lô, quản lý Trần, chào anh ạ!"
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "阿明，我听说你决定留在成都，我真为你高兴。近期公司也有新的机会，你想回上海，随时欢迎。",
+        "pinyin": "Ā Míng, wǒ tīng shuō nǐ jué dìng liú zài Chéng dū, wǒ zhēn wèi nǐ gāo xìng. Jìn qī gōng sī yě yǒu xīn de jī huì, nǐ xiǎng huí Shàng hǎi, suí shí huān yíng.",
+        "vi": "Minh, tôi nghe nói cậu quyết định ở lại Thành Đô, tôi thật sự mừng cho cậu. Gần đây công ty cũng có cơ hội mới, cậu muốn về Thượng Hải thì lúc nào cũng được chào đón."
+      },
+      {
+        "speaker": "minh",
+        "zh": "谢谢您。在上海实习时，您始终很照顾我，我不会忘。",
+        "pinyin": "Xiè xie nín. Zài Shàng hǎi shí xí shí, nín shǐ zhōng hěn zhào gù wǒ, wǒ bù huì wàng.",
+        "vi": "Cảm ơn anh. Hồi thực tập ở Thượng Hải, anh luôn chăm sóc em, em sẽ không quên."
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "千万别忘了我们。有空儿给我发消息，我们仍是朋友。",
+        "pinyin": "Qiān wàn bié wàng le wǒ men. Yǒu kòngr gěi wǒ fā xiāo xi, wǒ men réng shì péng you.",
+        "vi": "Đừng quên chúng tôi nhé. Rảnh thì nhắn tin cho tôi, chúng ta vẫn là bạn."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好，一定。再见，陈经理！",
+        "pinyin": "Hǎo, yī dìng. Zài jiàn, Chén jīng lǐ!",
+        "vi": "Vâng, nhất định ạ. Tạm biệt quản lý Trần!"
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "陈经理对你真好。老刘明天就要去深圳了，今天我们来青羊宫，就是想和他告别。他去买茶了，一会儿就回来。",
+        "pinyin": "Chén jīng lǐ duì nǐ zhēn hǎo. Lǎo Liú míng tiān jiù yào qù Shēn zhèn le, jīn tiān wǒ men lái Qīng yáng gōng, jiù shì xiǎng hé tā gào bié. Tā qù mǎi chá le, yī huìr jiù huí lái.",
+        "vi": "Quản lý Trần tốt với bạn thật. Ngày mai anh Lưu sẽ đi Thâm Quyến, hôm nay chúng ta đến Thanh Dương Cung là để chia tay anh ấy. Anh ấy đi mua trà, lát nữa sẽ về."
+      },
+      {
+        "speaker": "minh",
+        "zh": "他前后在成都工作了十年，现在要去新的城市，心里也不容易吧？",
+        "pinyin": "Tā qián hòu zài Chéng dū gōng zuò le shí nián, xiàn zài yào qù xīn de chéng shì, xīn lǐ yě bù róng yì ba?",
+        "vi": "Anh ấy làm việc ở Thành Đô tính cả trước sau mười năm, giờ phải đến thành phố mới, trong lòng chắc cũng không dễ dàng nhỉ?"
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "是不容易，不过他很坚强。他说，要重新开始，整天想着过去没有用。",
+        "pinyin": "Shì bù róng yì, bù guò tā hěn jiān qiáng. Tā shuō, yào chóng xīn kāi shǐ, zhěng tiān xiǎng zhe guò qù méi yǒu yòng.",
+        "vi": "Đúng là không dễ, nhưng anh ấy rất kiên cường. Anh ấy nói phải bắt đầu lại, cả ngày nghĩ về quá khứ cũng vô ích."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我们要尽量常联系。现在有手机，不像过去，一走就是几年没有消息。",
+        "pinyin": "Wǒ men yào jǐn liàng cháng lián xì. Xiàn zài yǒu shǒu jī, bù xiàng guò qù, yī zǒu jiù shì jǐ nián méi yǒu xiāo xi.",
+        "vi": "Chúng ta phải cố giữ liên lạc thường xuyên. Bây giờ có điện thoại, không như ngày xưa, hễ đi là mấy năm không có tin."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "对。也许某一天，我们会在深圳见面。",
+        "pinyin": "Duì. Yě xǔ mǒu yī tiān, wǒ men huì zài Shēn zhèn jiàn miàn.",
+        "vi": "Đúng. Biết đâu một ngày nào đó, chúng ta sẽ gặp nhau ở Thâm Quyến."
+      },
+      {
+        "speaker": "minh",
+        "zh": "老刘回来了！老刘，你总是第一个到公司的人，明天去机场也别晚了。",
+        "pinyin": "Lǎo Liú huí lái le! Lǎo Liú, nǐ zǒng shì dì yī gè dào gōng sī de rén, míng tiān qù jī chǎng yě bié wǎn le.",
+        "vi": "Anh Lưu về rồi! Anh Lưu, anh luôn là người đến công ty đầu tiên, ngày mai ra sân bay cũng đừng trễ nhé."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "来，喝茶。喝茶时，我们说好，每年都要见一次面。",
+        "pinyin": "Lái, hē chá. Hē chá shí, wǒ men shuō hǎo, měi nián dōu yào jiàn yī cì miàn.",
+        "vi": "Nào, uống trà. Lúc uống trà, chúng ta hẹn nhau, mỗi năm đều phải gặp một lần."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好。告别不是结束，只是路上的一个站。因此我要尽量多和朋友在一起。",
+        "pinyin": "Hǎo. Gào bié bù shì jié shù, zhǐ shì lù shàng de yī gè zhàn. Yīn cǐ wǒ yào jǐn liàng duō hé péng you zài yī qǐ.",
+        "vi": "Được. Chia tay không phải là kết thúc, chỉ là một trạm trên đường. Vì thế mình sẽ cố ở bên bạn bè nhiều hơn."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "说得好。小林他们周末就到了，我们一起好好过。",
+        "pinyin": "Shuō de hǎo. Xiǎo Lín tā men zhōu mò jiù dào le, wǒ men yī qǐ hǎo hǎo guò.",
+        "vi": "Nói hay lắm. Tiểu Lâm và mọi người cuối tuần sẽ đến, chúng ta cùng trải qua cho thật vui."
+      }
+    ],
+    "properNouns": [
+      "青羊宫",
+      "阿明",
+      "陈经理",
+      "老刘",
+      "深圳",
+      "上海",
+      "成都",
+      "小林"
+    ]
+  }
+}

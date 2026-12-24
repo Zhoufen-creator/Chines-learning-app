@@ -1,0 +1,460 @@
+{
+  "lesson": {
+    "id": "h3-l45",
+    "order": 45,
+    "title": "Nhìn về tương lai",
+    "topic": "Tương lai và mục tiêu",
+    "mapStop": "龙泉山城市森林公园",
+    "dialogueId": "h3-d45",
+    "grammarNotes": [
+      "基本上 là phó từ \"về cơ bản, nhìn chung\": 我基本上已经决定了 (về cơ bản mình đã quyết định rồi). 基本 đứng một mình là tính từ \"cơ bản\" như 基本方法; thêm 上 thì thành phó từ đứng trước động từ.",
+      "Mẫu 使 + người + tính từ/động từ: 这个决定使我很放心 (quyết định này làm mình rất yên tâm). 使 mang nghĩa \"khiến cho\", người hoặc vật gây ra đứng trước 使, người chịu tác động đứng sau.",
+      "Mẫu 有了……，才……: 有了目标，才会前进 (có mục tiêu thì mới tiến lên được). Vế đầu nêu điều kiện cần, 才 ở vế sau nhấn mạnh phải có điều kiện đó thì kết quả mới xảy ra."
+    ],
+    "level": 3,
+    "wordIds": [
+      "h3-0040",
+      "h3-0140",
+      "h3-0238",
+      "h3-0269",
+      "h3-0296",
+      "h3-0314",
+      "h3-0315",
+      "h3-0349",
+      "h3-0434",
+      "h3-0452",
+      "h3-0481",
+      "h3-0498",
+      "h3-0552",
+      "h3-0650",
+      "h3-0721",
+      "h3-0741",
+      "h3-0771",
+      "h3-0783",
+      "h3-0950",
+      "h3-0963"
+    ]
+  },
+  "words": [
+    {
+      "id": "h3-0040",
+      "hanzi": "必然",
+      "pinyin": "bì rán",
+      "tones": [4, 2],
+      "hanViet": "tất nhiên",
+      "meaningVi": ["tất nhiên", "chắc chắn sẽ"],
+      "pos": "Adj",
+      "level": 3,
+      "example": {
+        "zh": "努力学习必然会有进步。",
+        "pinyin": "Nǔ lì xué xí bì rán huì yǒu jìn bù.",
+        "vi": "Chăm chỉ học tập thì chắc chắn sẽ tiến bộ."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0140",
+      "hanzi": "当中",
+      "pinyin": "dāng zhōng",
+      "tones": [1, 1],
+      "hanViet": "đương trung",
+      "meaningVi": ["trong số đó", "trong đó"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这些书当中，我最喜欢这一本。",
+        "pinyin": "Zhè xiē shū dāng zhōng, wǒ zuì xǐ huan zhè yī běn.",
+        "vi": "Trong số những cuốn sách này, mình thích cuốn này nhất."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0238",
+      "hanzi": "更加",
+      "pinyin": "gèng jiā",
+      "tones": [4, 1],
+      "hanViet": "canh gia",
+      "meaningVi": ["càng thêm", "hơn nữa"],
+      "pos": "Adv",
+      "level": 3,
+      "example": {
+        "zh": "下雨以后，天气更加冷了。",
+        "pinyin": "Xià yǔ yǐ hòu, tiān qì gèng jiā lěng le.",
+        "vi": "Sau khi mưa, thời tiết càng lạnh hơn."
+      },
+      "mnemonic": "Gần nghĩa với 更, thường đứng trước tính từ hoặc động từ chỉ tâm lý.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0269",
+      "hanzi": "光明",
+      "pinyin": "guāng míng",
+      "tones": [1, 2],
+      "hanViet": "quang minh",
+      "meaningVi": ["sáng sủa", "tươi sáng"],
+      "pos": "Adj/N",
+      "level": 3,
+      "example": {
+        "zh": "前面有一条光明的路。",
+        "pinyin": "Qián miàn yǒu yī tiáo guāng míng de lù.",
+        "vi": "Phía trước có một con đường sáng sủa."
+      },
+      "mnemonic": "光 (ánh sáng) + 明 (sáng): tương lai tươi sáng.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0296",
+      "hanzi": "后年",
+      "pinyin": "hòu nián",
+      "tones": [4, 2],
+      "hanViet": "hậu niên",
+      "meaningVi": ["năm sau nữa", "hai năm nữa"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "我后年要去北京工作。",
+        "pinyin": "Wǒ hòu nián yào qù Běi jīng gōng zuò.",
+        "vi": "Hai năm nữa mình sẽ đến Bắc Kinh làm việc."
+      },
+      "mnemonic": "Dãy năm: 前年, 去年, 今年, 明年, 后年.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0314",
+      "hanzi": "基本",
+      "pinyin": "jī běn",
+      "tones": [1, 3],
+      "hanViet": "cơ bản",
+      "meaningVi": ["cơ bản", "căn bản"],
+      "pos": "Adj",
+      "level": 3,
+      "example": {
+        "zh": "这是学习汉语的基本方法。",
+        "pinyin": "Zhè shì xué xí Hàn yǔ de jī běn fāng fǎ.",
+        "vi": "Đây là phương pháp cơ bản để học tiếng Trung."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0315",
+      "hanzi": "基本上",
+      "pinyin": "jī běn shàng",
+      "tones": [1, 3, 4],
+      "hanViet": "cơ bản thượng",
+      "meaningVi": ["về cơ bản", "nhìn chung"],
+      "pos": "Adv",
+      "level": 3,
+      "example": {
+        "zh": "我基本上都听懂了。",
+        "pinyin": "Wǒ jī běn shàng dōu tīng dǒng le.",
+        "vi": "Về cơ bản mình đều nghe hiểu."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0349",
+      "hanzi": "将来",
+      "pinyin": "jiāng lái",
+      "tones": [1, 2],
+      "hanViet": "tương lai",
+      "meaningVi": ["tương lai"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "你将来想做什么工作？",
+        "pinyin": "Nǐ jiāng lái xiǎng zuò shén me gōng zuò?",
+        "vi": "Sau này bạn muốn làm công việc gì?"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0434",
+      "hanzi": "乐观",
+      "pinyin": "lè guān",
+      "tones": [4, 1],
+      "hanViet": "lạc quan",
+      "meaningVi": ["lạc quan"],
+      "pos": "Adj",
+      "level": 3,
+      "example": {
+        "zh": "他是一个很乐观的人。",
+        "pinyin": "Tā shì yī gè hěn lè guān de rén.",
+        "vi": "Anh ấy là người rất lạc quan."
+      },
+      "mnemonic": "Chú ý 乐 đọc lè (vui) trong 乐观.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0452",
+      "hanzi": "联合国",
+      "pinyin": "lián hé guó",
+      "tones": [2, 2, 2],
+      "hanViet": "liên hợp quốc",
+      "meaningVi": ["Liên Hợp Quốc"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "他爸爸在联合国工作。",
+        "pinyin": "Tā bà ba zài lián hé guó gōng zuò.",
+        "vi": "Bố anh ấy làm việc ở Liên Hợp Quốc."
+      },
+      "emoji": "🌐",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0481",
+      "hanzi": "美好",
+      "pinyin": "měi hǎo",
+      "tones": [3, 3],
+      "hanViet": "mỹ hảo",
+      "meaningVi": ["tươi đẹp", "tốt đẹp"],
+      "pos": "Adj",
+      "level": 3,
+      "example": {
+        "zh": "祝你有美好的一天。",
+        "pinyin": "Zhù nǐ yǒu měi hǎo de yī tiān.",
+        "vi": "Chúc bạn một ngày tốt đẹp."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0498",
+      "hanzi": "目标",
+      "pinyin": "mù biāo",
+      "tones": [4, 1],
+      "hanViet": "mục tiêu",
+      "meaningVi": ["mục tiêu"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "我的目标是学好中文。",
+        "pinyin": "Wǒ de mù biāo shì xué hǎo Zhōng wén.",
+        "vi": "Mục tiêu của mình là học giỏi tiếng Trung."
+      },
+      "emoji": "🎯",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0552",
+      "hanzi": "前进",
+      "pinyin": "qián jìn",
+      "tones": [2, 4],
+      "hanViet": "tiền tiến",
+      "meaningVi": ["tiến lên", "tiến bước"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "我们要不断前进。",
+        "pinyin": "Wǒ men yào bù duàn qián jìn.",
+        "vi": "Chúng ta phải không ngừng tiến lên."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0650",
+      "hanzi": "使",
+      "pinyin": "shǐ",
+      "tones": [3],
+      "hanViet": "sử",
+      "meaningVi": ["khiến", "làm cho"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "这个好消息使大家都很高兴。",
+        "pinyin": "Zhè ge hǎo xiāo xi shǐ dà jiā dōu hěn gāo xìng.",
+        "vi": "Tin tốt này khiến mọi người đều rất vui."
+      },
+      "mnemonic": "Mẫu 使 + người + tính từ/động từ.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0721",
+      "hanzi": "同意",
+      "pinyin": "tóng yì",
+      "tones": [2, 4],
+      "hanViet": "đồng ý",
+      "meaningVi": ["đồng ý"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "妈妈同意我去旅行。",
+        "pinyin": "Mā ma tóng yì wǒ qù lǚ xíng.",
+        "vi": "Mẹ đồng ý cho mình đi du lịch."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0741",
+      "hanzi": "外交",
+      "pinyin": "wài jiāo",
+      "tones": [4, 1],
+      "hanViet": "ngoại giao",
+      "meaningVi": ["ngoại giao"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "她在外交部门工作。",
+        "pinyin": "Tā zài wài jiāo bù mén gōng zuò.",
+        "vi": "Cô ấy làm việc ở bộ phận ngoại giao."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0771",
+      "hanzi": "希望",
+      "pinyin": "xī wàng",
+      "tones": [1, 4],
+      "hanViet": "hy vọng",
+      "meaningVi": ["hy vọng", "mong"],
+      "pos": "V/N",
+      "level": 3,
+      "example": {
+        "zh": "我希望明天天气好。",
+        "pinyin": "Wǒ xī wàng míng tiān tiān qì hǎo.",
+        "vi": "Mình hy vọng ngày mai thời tiết đẹp."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0783",
+      "hanzi": "现实",
+      "pinyin": "xiàn shí",
+      "tones": [4, 2],
+      "hanViet": "hiện thực",
+      "meaningVi": ["hiện thực", "thực tế"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "现实和想的不一样。",
+        "pinyin": "Xiàn shí hé xiǎng de bù yī yàng.",
+        "vi": "Thực tế không giống như mình nghĩ."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0950",
+      "hanzi": "转变",
+      "pinyin": "zhuǎn biàn",
+      "tones": [3, 4],
+      "hanViet": "chuyển biến",
+      "meaningVi": ["chuyển biến", "thay đổi"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "他的态度有了很大的转变。",
+        "pinyin": "Tā de tài dù yǒu le hěn dà de zhuǎn biàn.",
+        "vi": "Thái độ của anh ấy đã thay đổi rất nhiều."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0963",
+      "hanzi": "自主",
+      "pinyin": "zì zhǔ",
+      "tones": [4, 3],
+      "hanViet": "tự chủ",
+      "meaningVi": ["tự chủ", "tự quyết"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "孩子长大以后要学会自主。",
+        "pinyin": "Hái zi zhǎng dà yǐ hòu yào xué huì zì zhǔ.",
+        "vi": "Trẻ lớn lên rồi phải học cách tự chủ."
+      },
+      "reviewed": false
+    }
+  ],
+  "dialogue": {
+    "id": "h3-d45",
+    "episode": 106,
+    "title": "Nhìn về tương lai",
+    "characters": ["minh", "xiaozhou"],
+    "lines": [
+      {
+        "speaker": "xiaozhou",
+        "zh": "阿明，我们到最高的地方了！你看，整个成都都在脚下。",
+        "pinyin": "Ā Míng, wǒ men dào zuì gāo de dì fang le! Nǐ kàn, zhěng gè Chéng dū dōu zài jiǎo xià.",
+        "vi": "Minh, chúng ta lên đến chỗ cao nhất rồi! Bạn xem, cả Thành Đô đều nằm dưới chân."
+      },
+      {
+        "speaker": "minh",
+        "zh": "太美了。从这里看，这座城市比我想的更加美。",
+        "pinyin": "Tài měi le. Cóng zhè lǐ kàn, zhè zuò chéng shì bǐ wǒ xiǎng de gèng jiā měi.",
+        "vi": "Đẹp quá. Nhìn từ đây, thành phố này còn đẹp hơn mình nghĩ."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "那你想好了吗？你对将来有什么希望？",
+        "pinyin": "Nà nǐ xiǎng hǎo le ma? Nǐ duì jiāng lái yǒu shén me xī wàng?",
+        "vi": "Vậy bạn nghĩ xong chưa? Bạn có hy vọng gì cho tương lai?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "想好了。我基本上已经决定了：我要留在成都，继续学习，继续工作。",
+        "pinyin": "Xiǎng hǎo le. Wǒ jī běn shàng yǐ jīng jué dìng le: wǒ yào liú zài Chéng dū, jì xù xué xí, jì xù gōng zuò.",
+        "vi": "Nghĩ xong rồi. Về cơ bản mình đã quyết định: mình sẽ ở lại Thành Đô, tiếp tục học và tiếp tục làm việc."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "真的？我很同意！为什么做这个决定？",
+        "pinyin": "Zhēn de? Wǒ hěn tóng yì! Wèi shén me zuò zhè ge jué dìng?",
+        "vi": "Thật à? Mình rất đồng ý! Vì sao bạn quyết định như vậy?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "在这里，我学到的东西最多，当中最重要的是，我不再只是一个学生。这个决定使我很放心。",
+        "pinyin": "Zài zhè lǐ, wǒ xué dào de dōng xi zuì duō, dāng zhōng zuì zhòng yào de shì, wǒ bù zài zhǐ shì yī gè xué sheng. Zhè ge jué dìng shǐ wǒ hěn fàng xīn.",
+        "vi": "Ở đây mình học được nhiều nhất, trong đó quan trọng nhất là mình không còn chỉ là một học sinh. Quyết định này làm mình rất yên tâm."
+      },
+      {
+        "speaker": "minh",
+        "zh": "以前我常常听别人的安排，现在我想自主决定。这是我的一个转变。",
+        "pinyin": "Yǐ qián wǒ cháng cháng tīng bié rén de ān pái, xiàn zài wǒ xiǎng zì zhǔ jué dìng. Zhè shì wǒ de yī gè zhuǎn biàn.",
+        "vi": "Trước đây mình thường nghe theo sự sắp xếp của người khác, bây giờ mình muốn tự quyết định. Đó là một thay đổi của mình."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "变得更有信心，这是好事。可是现实也不简单，你要做好准备。",
+        "pinyin": "Biàn de gèng yǒu xìn xīn, zhè shì hǎo shì. Kě shì xiàn shí yě bù jiǎn dān, nǐ yào zuò hǎo zhǔn bèi.",
+        "vi": "Trở nên tự tin hơn là chuyện tốt. Nhưng thực tế cũng không đơn giản, bạn phải chuẩn bị cho tốt."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我知道。所以我要把目标写清楚：明年我要通过更高级的中文考试，还要自己负责一个任务。",
+        "pinyin": "Wǒ zhī dào. Suǒ yǐ wǒ yào bǎ mù biāo xiě qīng chu: míng nián wǒ yào tōng guò gèng gāo jí de Zhōng wén kǎo shì, hái yào zì jǐ fù zé yī gè rèn wù.",
+        "vi": "Mình biết. Vì thế mình phải viết rõ mục tiêu: năm sau mình sẽ thi đỗ kỳ thi tiếng Trung cao cấp hơn, và còn tự mình phụ trách một nhiệm vụ."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "很好！有了目标，才会前进。后年呢？你想过吗？",
+        "pinyin": "Hěn hǎo! Yǒu le mù biāo, cái huì qián jìn. Hòu nián ne? Nǐ xiǎng guò ma?",
+        "vi": "Tốt lắm! Có mục tiêu thì mới tiến lên được. Còn hai năm nữa thì sao? Bạn đã nghĩ chưa?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "后年我希望能用中文给大家介绍越南。也许将来，我还想做外交工作，去联合国工作。",
+        "pinyin": "Hòu nián wǒ xī wàng néng yòng Zhōng wén gěi dà jiā jiè shào Yuè nán. Yě xǔ jiāng lái, wǒ hái xiǎng zuò wài jiāo gōng zuò, qù lián hé guó gōng zuò.",
+        "vi": "Hai năm nữa mình hy vọng dùng tiếng Trung giới thiệu Việt Nam cho mọi người. Có thể sau này mình còn muốn làm công tác ngoại giao, đến Liên Hợp Quốc làm việc."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "想法真大！不过我很乐观。你这么努力，前面的路必然是光明的。",
+        "pinyin": "Xiǎng fǎ zhēn dà! Bù guò wǒ hěn lè guān. Nǐ zhè me nǔ lì, qián miàn de lù bì rán shì guāng míng de.",
+        "vi": "Ý tưởng lớn thật! Nhưng mình rất lạc quan. Bạn cố gắng như vậy, con đường phía trước chắc chắn sẽ sáng sủa."
+      },
+      {
+        "speaker": "minh",
+        "zh": "谢谢你，小周。看着这么美好的城市，我觉得什么都有可能。",
+        "pinyin": "Xiè xie nǐ, Xiǎo Zhōu. Kàn zhe zhè me měi hǎo de chéng shì, wǒ jué de shén me dōu yǒu kě néng.",
+        "vi": "Cảm ơn bạn, Tiểu Chu. Nhìn thành phố tươi đẹp thế này, mình thấy điều gì cũng có thể."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "走吧，我们往山下走。你的下一步，从明天开始。",
+        "pinyin": "Zǒu ba, wǒ men wǎng shān xià zǒu. Nǐ de xià yī bù, cóng míng tiān kāi shǐ.",
+        "vi": "Đi thôi, chúng mình xuống núi. Bước tiếp theo của bạn bắt đầu từ ngày mai."
+      }
+    ],
+    "properNouns": ["龙泉山", "阿明", "小周", "成都", "越南"]
+  }
+}

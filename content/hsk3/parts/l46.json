@@ -1,0 +1,453 @@
+{
+  "lesson": {
+    "id": "h3-l46",
+    "order": 46,
+    "title": "Chuẩn bị đón bạn",
+    "topic": "Tiệc đoàn tụ và đón khách",
+    "mapStop": "成都站",
+    "dialogueId": "h3-d46",
+    "grammarNotes": [
+      "Mẫu 要是……，……就/恐怕……: 要是你不来接我，我恐怕找不到路 (nếu cậu không đến đón thì e là mình không tìm được đường). 要是 là cách nói khẩu ngữ của 如果, vế sau hay có 就, 也 hoặc 恐怕 để nêu điều lo ngại.",
+      "并且 nối hai động từ hoặc hai vế cùng chủ ngữ với nghĩa \"và còn, hơn nữa\": 我们一起整理了房间，并且做了一顿饭 (chúng mình cùng dọn phòng, và còn nấu một bữa cơm). 并 đứng trước 不/没 để phủ định mạnh hơn.",
+      "Mẫu 难道……吗?: 难道你一点儿也不想上海吗？ (chẳng lẽ cậu không nhớ Thượng Hải chút nào sao?). 难道 tạo câu hỏi tu từ, người nói thật ra đã nghĩ câu trả lời là không như vậy; cuối câu thường có 吗."
+    ],
+    "level": 3,
+    "wordIds": [
+      "h3-0052",
+      "h3-0053",
+      "h3-0085",
+      "h3-0169",
+      "h3-0223",
+      "h3-0255",
+      "h3-0284",
+      "h3-0303",
+      "h3-0342",
+      "h3-0364",
+      "h3-0422",
+      "h3-0471",
+      "h3-0503",
+      "h3-0680",
+      "h3-0695",
+      "h3-0833",
+      "h3-0847",
+      "h3-0973"
+    ]
+  },
+  "words": [
+    {
+      "id": "h3-0052",
+      "hanzi": "并",
+      "pinyin": "bìng",
+      "tones": [4],
+      "hanViet": "tịnh",
+      "meaningVi": ["hoàn toàn (không)", "vốn dĩ"],
+      "pos": "Adv/Conj",
+      "level": 3,
+      "example": {
+        "zh": "我并不累。",
+        "pinyin": "Wǒ bìng bù lèi.",
+        "vi": "Mình đâu có mệt."
+      },
+      "mnemonic": "Đứng trước 不/没 để phủ định mạnh hơn: 并不, 并没有.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0053",
+      "hanzi": "并且",
+      "pinyin": "bìng qiě",
+      "tones": [4, 3],
+      "hanViet": "tịnh thả",
+      "meaningVi": ["và còn", "hơn nữa"],
+      "pos": "Conj",
+      "level": 3,
+      "example": {
+        "zh": "这家店的菜很好吃，并且很便宜。",
+        "pinyin": "Zhè jiā diàn de cài hěn hǎo chī, bìng qiě hěn pián yi.",
+        "vi": "Món ăn ở quán này rất ngon, hơn nữa còn rất rẻ."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0085",
+      "hanzi": "吵架",
+      "pinyin": "chǎo jià",
+      "tones": [3, 4],
+      "hanViet": "sảo giá",
+      "meaningVi": ["cãi nhau"],
+      "pos": "",
+      "level": 3,
+      "example": {
+        "zh": "他们昨天吵架了。",
+        "pinyin": "Tā men zuó tiān chǎo jià le.",
+        "vi": "Hôm qua họ đã cãi nhau."
+      },
+      "mnemonic": "Từ ly hợp: 吵了一架 (cãi nhau một trận).",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0169",
+      "hanzi": "对象",
+      "pinyin": "duì xiàng",
+      "tones": [4, 4],
+      "hanViet": "đối tượng",
+      "meaningVi": ["đối tượng", "người yêu"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "我在找一个练习中文的对象。",
+        "pinyin": "Wǒ zài zhǎo yī gè liàn xí Zhōng wén de duì xiàng.",
+        "vi": "Mình đang tìm một người để luyện tiếng Trung cùng."
+      },
+      "mnemonic": "Còn nghĩa khẩu ngữ là người yêu: 找对象.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0223",
+      "hanzi": "干吗",
+      "pinyin": "gàn má",
+      "tones": [4, 2],
+      "hanViet": "",
+      "meaningVi": ["làm gì", "sao lại"],
+      "pos": "Pron",
+      "level": 3,
+      "example": {
+        "zh": "你干吗不吃饭？",
+        "pinyin": "Nǐ gàn má bù chī fàn?",
+        "vi": "Sao bạn lại không ăn cơm?"
+      },
+      "mnemonic": "Khẩu ngữ, gần với 为什么 hoặc 做什么.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0255",
+      "hanzi": "姑娘",
+      "pinyin": "gū niang",
+      "tones": [1, 0],
+      "hanViet": "cô nương",
+      "meaningVi": ["cô gái", "cô bé"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "那个姑娘是我的同学。",
+        "pinyin": "Nà ge gū niang shì wǒ de tóng xué.",
+        "vi": "Cô gái đó là bạn học của mình."
+      },
+      "emoji": "👧",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0284",
+      "hanzi": "好好",
+      "pinyin": "hǎo hǎo",
+      "tones": [3, 3],
+      "hanViet": "hảo hảo",
+      "meaningVi": ["cẩn thận", "cho tử tế"],
+      "pos": "Adj/Adv",
+      "level": 3,
+      "example": {
+        "zh": "你要好好休息。",
+        "pinyin": "Nǐ yào hǎo hǎo xiū xi.",
+        "vi": "Bạn phải nghỉ ngơi cho tử tế."
+      },
+      "mnemonic": "Đứng trước động từ: 好好学习, 好好休息.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0303",
+      "hanzi": "话题",
+      "pinyin": "huà tí",
+      "tones": [4, 2],
+      "hanViet": "thoại đề",
+      "meaningVi": ["chủ đề nói chuyện"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "大家都喜欢这个话题。",
+        "pinyin": "Dà jiā dōu xǐ huan zhè ge huà tí.",
+        "vi": "Mọi người đều thích chủ đề này."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0342",
+      "hanzi": "简直",
+      "pinyin": "jiǎn zhí",
+      "tones": [3, 2],
+      "hanViet": "giản trực",
+      "meaningVi": ["đơn giản là", "quả thực"],
+      "pos": "Adv",
+      "level": 3,
+      "example": {
+        "zh": "这个菜简直太好吃了。",
+        "pinyin": "Zhè ge cài jiǎn zhí tài hǎo chī le.",
+        "vi": "Món này quả thực quá ngon."
+      },
+      "mnemonic": "Dùng để nhấn mạnh, thường kèm 太……了 hoặc 像.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0364",
+      "hanzi": "结婚",
+      "pinyin": "jié hūn",
+      "tones": [2, 1],
+      "hanViet": "kết hôn",
+      "meaningVi": ["kết hôn", "cưới"],
+      "pos": "",
+      "level": 3,
+      "example": {
+        "zh": "我姐姐明年要结婚了。",
+        "pinyin": "Wǒ jiě jie míng nián yào jié hūn le.",
+        "vi": "Sang năm chị mình sẽ kết hôn."
+      },
+      "emoji": "💒",
+      "mnemonic": "Từ ly hợp: 结了婚, 结过婚.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0422",
+      "hanzi": "恐怕",
+      "pinyin": "kǒng pà",
+      "tones": [3, 4],
+      "hanViet": "khủng phạ",
+      "meaningVi": ["e rằng", "chỉ sợ"],
+      "pos": "Adv",
+      "level": 3,
+      "example": {
+        "zh": "天这么黑，恐怕要下雨了。",
+        "pinyin": "Tiān zhè me hēi, kǒng pà yào xià yǔ le.",
+        "vi": "Trời tối thế này, e là sắp mưa."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0471",
+      "hanzi": "麻烦",
+      "pinyin": "má fan",
+      "tones": [2, 0],
+      "hanViet": "ma phiền",
+      "meaningVi": ["phiền", "làm phiền"],
+      "pos": "V/Adj",
+      "level": 3,
+      "example": {
+        "zh": "不好意思，麻烦你了。",
+        "pinyin": "Bù hǎo yì si, má fan nǐ le.",
+        "vi": "Ngại quá, làm phiền bạn rồi."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0503",
+      "hanzi": "难道",
+      "pinyin": "nán dào",
+      "tones": [2, 4],
+      "hanViet": "nan đạo",
+      "meaningVi": ["chẳng lẽ"],
+      "pos": "Adv",
+      "level": 3,
+      "example": {
+        "zh": "难道你不知道吗？",
+        "pinyin": "Nán dào nǐ bù zhī dào ma?",
+        "vi": "Chẳng lẽ bạn không biết sao?"
+      },
+      "mnemonic": "Câu hỏi tu từ, cuối câu thường có 吗.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0680",
+      "hanzi": "熟人",
+      "pinyin": "shú rén",
+      "tones": [2, 2],
+      "hanViet": "thục nhân",
+      "meaningVi": ["người quen"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "在这座城市，我有很多熟人。",
+        "pinyin": "Zài zhè zuò chéng shì, wǒ yǒu hěn duō shú rén.",
+        "vi": "Trong thành phố này, mình có rất nhiều người quen."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0695",
+      "hanzi": "谈话",
+      "pinyin": "tán huà",
+      "tones": [2, 4],
+      "hanViet": "đàm thoại",
+      "meaningVi": ["nói chuyện", "trò chuyện"],
+      "pos": "",
+      "level": 3,
+      "example": {
+        "zh": "老师在办公室和他谈话。",
+        "pinyin": "Lǎo shī zài bàn gōng shì hé tā tán huà.",
+        "vi": "Thầy giáo đang nói chuyện với cậu ấy ở văn phòng."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0833",
+      "hanzi": "要是",
+      "pinyin": "yào shi",
+      "tones": [4, 0],
+      "hanViet": "yếu thị",
+      "meaningVi": ["nếu", "giả sử"],
+      "pos": "Conj",
+      "level": 3,
+      "example": {
+        "zh": "要是明天下雨，我们就不去了。",
+        "pinyin": "Yào shi míng tiān xià yǔ, wǒ men jiù bù qù le.",
+        "vi": "Nếu ngày mai mưa thì chúng mình không đi nữa."
+      },
+      "mnemonic": "Cùng nghĩa với 如果, khẩu ngữ hơn.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0847",
+      "hanzi": "迎接",
+      "pinyin": "yíng jiē",
+      "tones": [2, 1],
+      "hanViet": "nghênh tiếp",
+      "meaningVi": ["đón", "đón tiếp"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "我们去机场迎接朋友。",
+        "pinyin": "Wǒ men qù jī chǎng yíng jiē péng you.",
+        "vi": "Chúng mình ra sân bay đón bạn."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0973",
+      "hanzi": "做客",
+      "pinyin": "zuò kè",
+      "tones": [4, 4],
+      "hanViet": "tố khách",
+      "meaningVi": ["đến chơi nhà", "làm khách"],
+      "pos": "",
+      "level": 3,
+      "example": {
+        "zh": "周末我去朋友家做客。",
+        "pinyin": "Zhōu mò wǒ qù péng you jiā zuò kè.",
+        "vi": "Cuối tuần mình đến nhà bạn chơi."
+      },
+      "mnemonic": "Từ ly hợp: 做客 hay đi với 去……家.",
+      "reviewed": false
+    }
+  ],
+  "dialogue": {
+    "id": "h3-d46",
+    "episode": 107,
+    "title": "Chuẩn bị đón bạn",
+    "characters": ["minh", "xiaolin", "he-laoban"],
+    "lines": [
+      {
+        "speaker": "xiaolin",
+        "zh": "阿明！我在这里！你是来迎接我的吗？",
+        "pinyin": "Ā Míng! Wǒ zài zhè lǐ! Nǐ shì lái yíng jiē wǒ de ma?",
+        "vi": "Minh! Mình ở đây này! Bạn đến đón mình à?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "小林！当然。火车晚了十分钟，我在成都站等了你好久。",
+        "pinyin": "Xiǎo Lín! Dāng rán. Huǒ chē wǎn le shí fēn zhōng, wǒ zài Chéng dū zhàn děng le nǐ hǎo jiǔ.",
+        "vi": "Tiểu Lâm! Tất nhiên rồi. Tàu muộn mười phút, mình đã đợi bạn ở ga Thành Đô khá lâu."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "你干吗一直看着我？我变了吗？",
+        "pinyin": "Nǐ gàn má yī zhí kàn zhe wǒ? Wǒ biàn le ma?",
+        "vi": "Sao bạn cứ nhìn mình mãi thế? Mình thay đổi à?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "没变。在成都看到熟人，我太高兴了。",
+        "pinyin": "Méi biàn. Zài Chéng dū kàn dào shú rén, wǒ tài gāo xìng le.",
+        "vi": "Không đổi. Ở Thành Đô gặp người quen, mình vui quá thôi."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "路上我带了很多礼物。要是你不来接我，我恐怕找不到路。",
+        "pinyin": "Lù shàng wǒ dài le hěn duō lǐ wù. Yào shi nǐ bù lái jiē wǒ, wǒ kǒng pà zhǎo bù dào lù.",
+        "vi": "Trên đường mình mang theo rất nhiều quà. Nếu bạn không ra đón, e là mình không tìm được đường."
+      },
+      {
+        "speaker": "minh",
+        "zh": "不麻烦，走吧。我们先去何老板的店，他是我的房东，已经答应帮我们准备一顿好饭。",
+        "pinyin": "Bù má fan, zǒu ba. Wǒ men xiān qù Hé lǎo bǎn de diàn, tā shì wǒ de fáng dōng, yǐ jīng dā yìng bāng wǒ men zhǔn bèi yī dùn hǎo fàn.",
+        "vi": "Không phiền đâu, đi thôi. Chúng mình đến quán của chú Hà trước, chú ấy là chủ nhà của mình, đã nhận lời giúp chúng mình chuẩn bị một bữa ngon."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "太好了！我还有一个消息：小王、李老师和张阿姨，周末也会来成都做客。",
+        "pinyin": "Tài hǎo le! Wǒ hái yǒu yī gè xiāo xi: Xiǎo Wáng, Lǐ lǎo shī hé Zhāng ā yí, zhōu mò yě huì lái Chéng dū zuò kè.",
+        "vi": "Tuyệt quá! Mình còn một tin nữa: Tiểu Vương, thầy Lý và dì Trương cuối tuần cũng sẽ đến Thành Đô chơi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "真的？大家都来，那我们要好好准备！",
+        "pinyin": "Zhēn de? Dà jiā dōu lái, nà wǒ men yào hǎo hǎo zhǔn bèi!",
+        "vi": "Thật à? Mọi người đều đến, vậy chúng mình phải chuẩn bị cho tử tế!"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "还记得吗？在上海的时候，我们两个人为了谁洗碗吵架，简直像小孩子。",
+        "pinyin": "Hái jì de ma? Zài Shàng hǎi de shí hou, wǒ men liǎng gè rén wèi le shéi xǐ wǎn chǎo jià, jiǎn zhí xiàng xiǎo hái zi.",
+        "vi": "Còn nhớ không? Hồi ở Thượng Hải, hai đứa mình cãi nhau xem ai rửa bát, đúng là như trẻ con."
+      },
+      {
+        "speaker": "minh",
+        "zh": "记得！后来我们一起整理了房间，并且做了一顿饭。",
+        "pinyin": "Jì de! Hòu lái wǒ men yī qǐ zhěng lǐ le fáng jiān, bìng qiě zuò le yī dùn fàn.",
+        "vi": "Nhớ chứ! Sau đó chúng mình cùng dọn phòng, và còn nấu một bữa cơm."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "现在你每天用中文说话，有说话的对象吗？",
+        "pinyin": "Xiàn zài nǐ měi tiān yòng Zhōng wén shuō huà, yǒu shuō huà de duì xiàng ma?",
+        "vi": "Bây giờ ngày nào bạn cũng nói tiếng Trung, có người để trò chuyện không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "有啊，何老板就是我最好的谈话对象。我们常常一谈就是半天。",
+        "pinyin": "Yǒu a, Hé lǎo bǎn jiù shì wǒ zuì hǎo de tán huà duì xiàng. Wǒ men cháng cháng yī tán jiù shì bàn tiān.",
+        "vi": "Có chứ, chú Hà chính là người trò chuyện tốt nhất của mình. Bọn mình thường nói chuyện cả buổi."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "难道你一点儿也不想上海吗？家里人都问你呢。",
+        "pinyin": "Nán dào nǐ yī diǎnr yě bù xiǎng Shàng hǎi ma? Jiā lǐ rén dōu wèn nǐ ne.",
+        "vi": "Chẳng lẽ bạn không nhớ Thượng Hải chút nào sao? Người nhà ai cũng hỏi thăm bạn."
+      },
+      {
+        "speaker": "minh",
+        "zh": "想！你们家里最近怎么样？",
+        "pinyin": "Xiǎng! Nǐ men jiā lǐ zuì jìn zěn me yàng?",
+        "vi": "Nhớ chứ! Nhà các bạn dạo này thế nào?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "我姐姐上个月结婚了，家里最近的话题都是她。",
+        "pinyin": "Wǒ jiě jie shàng ge yuè jié hūn le, jiā lǐ zuì jìn de huà tí dōu shì tā.",
+        "vi": "Chị gái mình tháng trước kết hôn, dạo này chủ đề ở nhà toàn là chị ấy."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "阿明，这位姑娘就是小林吧？欢迎来成都，快进来坐！",
+        "pinyin": "Ā Míng, zhè wèi gū niang jiù shì Xiǎo Lín ba? Huān yíng lái Chéng dū, kuài jìn lái zuò!",
+        "vi": "Minh, cô gái này chính là Tiểu Lâm phải không? Chào mừng đến Thành Đô, mau vào ngồi đi!"
+      }
+    ],
+    "properNouns": [
+      "成都站",
+      "阿明",
+      "小林",
+      "小王",
+      "李老师",
+      "张阿姨",
+      "何老板",
+      "上海",
+      "成都"
+    ]
+  }
+}

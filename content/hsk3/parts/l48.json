@@ -1,0 +1,431 @@
+{
+  "lesson": {
+    "id": "h3-l48",
+    "order": 48,
+    "title": "Đoàn viên ở Cẩm Lý",
+    "topic": "Đoàn tụ và hạnh phúc",
+    "mapStop": "锦里",
+    "dialogueId": "h3-d48",
+    "grammarNotes": [
+      "Mẫu 为了 + mục đích: 为了纪念今天，也纪念我们一路上的一切 (để kỷ niệm hôm nay, cũng để nhớ mọi điều trên suốt chặng đường). 为了 đứng đầu vế câu, nêu mục đích của hành động ở vế sau; 为 ở đây đọc wèi.",
+      "Mẫu 连……都……: 连方向都找不到 (đến cả phương hướng cũng không tìm được). 连 nhấn mạnh một trường hợp cực đoan, 都 hoặc 也 đứng sau; ở đây dùng để kể lại lúc Minh mới đến, rồi đối lập với hiện tại đã nói chuyện sôi nổi.",
+      "Mẫu 不只是……，也是……: 学语言不只是学字和词，也是学怎么和别人交朋友 (học ngôn ngữ không chỉ là học chữ và từ, mà còn là học cách kết bạn). 不只是 mở rộng ý, 也是 thêm điều quan trọng hơn ở vế sau."
+    ],
+    "level": 3,
+    "wordIds": [
+      "h3-0221",
+      "h3-0253",
+      "h3-0280",
+      "h3-0291",
+      "h3-0298",
+      "h3-0304",
+      "h3-0325",
+      "h3-0563",
+      "h3-0585",
+      "h3-0586",
+      "h3-0643",
+      "h3-0683",
+      "h3-0703",
+      "h3-0732",
+      "h3-0758",
+      "h3-0808",
+      "h3-0835"
+    ]
+  },
+  "words": [
+    {
+      "id": "h3-0221",
+      "hanzi": "感情",
+      "pinyin": "gǎn qíng",
+      "tones": [3, 2],
+      "hanViet": "cảm tình",
+      "meaningVi": ["tình cảm"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "他们的感情很好。",
+        "pinyin": "Tā men de gǎn qíng hěn hǎo.",
+        "vi": "Tình cảm của họ rất tốt."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0253",
+      "hanzi": "共同",
+      "pinyin": "gòng tóng",
+      "tones": [4, 2],
+      "hanViet": "cộng đồng",
+      "meaningVi": ["chung", "cùng nhau"],
+      "pos": "Adj",
+      "level": 3,
+      "example": {
+        "zh": "我们有共同的爱好。",
+        "pinyin": "Wǒ men yǒu gòng tóng de ài hào.",
+        "vi": "Chúng mình có chung sở thích."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0280",
+      "hanzi": "哈哈",
+      "pinyin": "hā hā",
+      "tones": [1, 1],
+      "hanViet": "",
+      "meaningVi": ["ha ha"],
+      "pos": "Phonetic",
+      "level": 3,
+      "example": {
+        "zh": "他听了笑话，哈哈大笑。",
+        "pinyin": "Tā tīng le xiào hua, hā hā dà xiào.",
+        "vi": "Nghe chuyện cười, anh ấy cười ha hả."
+      },
+      "emoji": "😄",
+      "mnemonic": "Từ tượng thanh tiếng cười.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0291",
+      "hanzi": "和平",
+      "pinyin": "hé píng",
+      "tones": [2, 2],
+      "hanViet": "hòa bình",
+      "meaningVi": ["hòa bình"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "大家都希望世界和平。",
+        "pinyin": "Dà jiā dōu xī wàng shì jiè hé píng.",
+        "vi": "Ai cũng mong thế giới hòa bình."
+      },
+      "emoji": "🕊️",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0298",
+      "hanzi": "互相",
+      "pinyin": "hù xiāng",
+      "tones": [4, 1],
+      "hanViet": "hỗ tương",
+      "meaningVi": ["lẫn nhau"],
+      "pos": "Adv",
+      "level": 3,
+      "example": {
+        "zh": "朋友应该互相帮助。",
+        "pinyin": "Péng you yīng gāi hù xiāng bāng zhù.",
+        "vi": "Bạn bè nên giúp đỡ lẫn nhau."
+      },
+      "mnemonic": "Đứng trước động từ: 互相帮助, 互相学习.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0304",
+      "hanzi": "欢乐",
+      "pinyin": "huān lè",
+      "tones": [1, 4],
+      "hanViet": "hoan lạc",
+      "meaningVi": ["vui vẻ", "hân hoan"],
+      "pos": "Adj",
+      "level": 3,
+      "example": {
+        "zh": "孩子们唱着欢乐的歌。",
+        "pinyin": "Hái zi men chàng zhe huān lè de gē.",
+        "vi": "Bọn trẻ hát những bài hát vui vẻ."
+      },
+      "mnemonic": "Chú ý 乐 đọc lè (vui), không phải yuè (nhạc).",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0325",
+      "hanzi": "纪念",
+      "pinyin": "jì niàn",
+      "tones": [4, 4],
+      "hanViet": "kỷ niệm",
+      "meaningVi": ["kỷ niệm", "lưu niệm"],
+      "pos": "V/N",
+      "level": 3,
+      "example": {
+        "zh": "这张照片是给你的纪念。",
+        "pinyin": "Zhè zhāng zhào piàn shì gěi nǐ de jì niàn.",
+        "vi": "Tấm ảnh này là món kỷ niệm tặng bạn."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0563",
+      "hanzi": "亲人",
+      "pinyin": "qīn rén",
+      "tones": [1, 2],
+      "hanViet": "thân nhân",
+      "meaningVi": ["người thân"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "过年时，亲人都回家了。",
+        "pinyin": "Guò nián shí, qīn rén dōu huí jiā le.",
+        "vi": "Dịp Tết, người thân đều về nhà."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0585",
+      "hanzi": "热爱",
+      "pinyin": "rè ài",
+      "tones": [4, 4],
+      "hanViet": "nhiệt ái",
+      "meaningVi": ["yêu tha thiết", "say mê"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "他热爱自己的工作。",
+        "pinyin": "Tā rè ài zì jǐ de gōng zuò.",
+        "vi": "Anh ấy yêu tha thiết công việc của mình."
+      },
+      "mnemonic": "热 (nóng) + 爱 (yêu): tình yêu nồng nhiệt.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0586",
+      "hanzi": "热烈",
+      "pinyin": "rè liè",
+      "tones": [4, 4],
+      "hanViet": "nhiệt liệt",
+      "meaningVi": ["nhiệt liệt", "sôi nổi"],
+      "pos": "Adj",
+      "level": 3,
+      "example": {
+        "zh": "大家热烈地欢迎他。",
+        "pinyin": "Dà jiā rè liè de huān yíng tā.",
+        "vi": "Mọi người nhiệt liệt chào đón anh ấy."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0643",
+      "hanzi": "时刻",
+      "pinyin": "shí kè",
+      "tones": [2, 4],
+      "hanViet": "thời khắc",
+      "meaningVi": ["thời khắc", "lúc nào cũng"],
+      "pos": "N/Adv",
+      "level": 3,
+      "example": {
+        "zh": "在最难的时刻，朋友帮了我。",
+        "pinyin": "Zài zuì nán de shí kè, péng you bāng le wǒ.",
+        "vi": "Vào lúc khó khăn nhất, bạn bè đã giúp mình."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0683",
+      "hanzi": "束",
+      "pinyin": "shù",
+      "tones": [4],
+      "hanViet": "thúc",
+      "meaningVi": ["bó", "chùm"],
+      "pos": "M",
+      "level": 3,
+      "example": {
+        "zh": "他送给妈妈一束花。",
+        "pinyin": "Tā sòng gěi mā ma yī shù huā.",
+        "vi": "Anh ấy tặng mẹ một bó hoa."
+      },
+      "emoji": "💐",
+      "mnemonic": "Lượng từ cho vật bó lại: 一束花, 一束光.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0703",
+      "hanzi": "体会",
+      "pinyin": "tǐ huì",
+      "tones": [3, 4],
+      "hanViet": "thể hội",
+      "meaningVi": ["thấu hiểu", "cảm nhận"],
+      "pos": "V/N",
+      "level": 3,
+      "example": {
+        "zh": "住在国外，我体会到了很多。",
+        "pinyin": "Zhù zài guó wài, wǒ tǐ huì dào le hěn duō.",
+        "vi": "Sống ở nước ngoài, mình cảm nhận được rất nhiều điều."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0732",
+      "hanzi": "团结",
+      "pinyin": "tuán jié",
+      "tones": [2, 2],
+      "hanViet": "đoàn kết",
+      "meaningVi": ["đoàn kết"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "我们团结起来，一定能做好。",
+        "pinyin": "Wǒ men tuán jié qǐ lái, yī dìng néng zuò hǎo.",
+        "vi": "Chúng ta đoàn kết lại thì nhất định làm tốt được."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0758",
+      "hanzi": "温暖",
+      "pinyin": "wēn nuǎn",
+      "tones": [1, 3],
+      "hanViet": "ôn noãn",
+      "meaningVi": ["ấm áp"],
+      "pos": "Adj/V",
+      "level": 3,
+      "example": {
+        "zh": "冬天里，这个房间很温暖。",
+        "pinyin": "Dōng tiān lǐ, zhè ge fáng jiān hěn wēn nuǎn.",
+        "vi": "Giữa mùa đông, căn phòng này rất ấm áp."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0808",
+      "hanzi": "幸福",
+      "pinyin": "xìng fú",
+      "tones": [4, 2],
+      "hanViet": "hạnh phúc",
+      "meaningVi": ["hạnh phúc"],
+      "pos": "Adj/N",
+      "level": 3,
+      "example": {
+        "zh": "一家人在一起，非常幸福。",
+        "pinyin": "Yī jiā rén zài yī qǐ, fēi cháng xìng fú.",
+        "vi": "Cả nhà ở bên nhau, vô cùng hạnh phúc."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0835",
+      "hanzi": "一切",
+      "pinyin": "yī qiè",
+      "tones": [1, 4],
+      "hanViet": "nhất thiết",
+      "meaningVi": ["tất cả", "mọi thứ"],
+      "pos": "Pron",
+      "level": 3,
+      "example": {
+        "zh": "他把一切都告诉了我。",
+        "pinyin": "Tā bǎ yī qiè dōu gào su le wǒ.",
+        "vi": "Anh ấy kể cho mình mọi chuyện."
+      },
+      "mnemonic": "Đại từ chỉ toàn bộ sự việc, hay đi với 都.",
+      "reviewed": false
+    }
+  ],
+  "dialogue": {
+    "id": "h3-d48",
+    "episode": 109,
+    "title": "Đoàn viên ở Cẩm Lý",
+    "characters": [
+      "minh",
+      "xiaowang",
+      "li-laoshi",
+      "zhang-ayi",
+      "xiaolin",
+      "xiaozhou",
+      "he-laoban"
+    ],
+    "lines": [
+      {
+        "speaker": "he-laoban",
+        "zh": "大家都到了！来，坐下，今天我请客。锦里晚上的灯真漂亮。",
+        "pinyin": "Dà jiā dōu dào le! Lái, zuò xià, jīn tiān wǒ qǐng kè. Jǐn lǐ wǎn shang de dēng zhēn piào liang.",
+        "vi": "Mọi người đến đủ rồi! Nào, ngồi xuống đi, hôm nay chú mời. Đèn ở Cẩm Lý buổi tối đẹp thật."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "我从北京飞来的，一下飞机就想见你们。阿明，你好像比以前更有精神了。",
+        "pinyin": "Wǒ cóng Běi jīng fēi lái de, yī xià fēi jī jiù xiǎng jiàn nǐ men. Ā Míng, nǐ hǎo xiàng bǐ yǐ qián gèng yǒu jīng shen le.",
+        "vi": "Mình bay từ Bắc Kinh đến, vừa xuống máy bay đã muốn gặp các bạn. Minh, bạn trông có tinh thần hơn trước nhiều."
+      },
+      {
+        "speaker": "li-laoshi",
+        "zh": "从北京到上海，再到成都，你的中文进步了很多，我真为你高兴。",
+        "pinyin": "Cóng Běi jīng dào Shàng hǎi, zài dào Chéng dū, nǐ de Zhōng wén jìn bù le hěn duō, wǒ zhēn wèi nǐ gāo xìng.",
+        "vi": "Từ Bắc Kinh đến Thượng Hải rồi đến Thành Đô, tiếng Trung của em tiến bộ rất nhiều, cô thật sự mừng cho em."
+      },
+      {
+        "speaker": "zhang-ayi",
+        "zh": "我带来了一束花，送给你们每个人。我看着阿明一点儿一点儿进步，心里很高兴。",
+        "pinyin": "Wǒ dài lái le yī shù huā, sòng gěi nǐ men měi gè rén. Wǒ kàn zhe Ā Míng yī diǎnr yī diǎnr jìn bù, xīn lǐ hěn gāo xìng.",
+        "vi": "Dì mang đến một bó hoa, tặng mỗi người trong các cháu. Dì nhìn Minh từng chút từng chút tiến bộ, trong lòng rất vui."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "还记得上海的雨吗？我们在家里互相帮助，一起做饭，一起复习。哈哈，你做的面条儿太甜了！",
+        "pinyin": "Hái jì de Shàng hǎi de yǔ ma? Wǒ men zài jiā lǐ hù xiāng bāng zhù, yī qǐ zuò fàn, yī qǐ fù xí. Hā hā, nǐ zuò de miàn tiáor tài tián le!",
+        "vi": "Còn nhớ mưa ở Thượng Hải không? Chúng mình ở nhà giúp đỡ lẫn nhau, cùng nấu cơm, cùng ôn bài. Ha ha, mì bạn nấu ngọt quá!"
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "在成都也一样。阿明第一次去地铁站，连方向都找不到，现在他已经能和何老板热烈地谈话了。",
+        "pinyin": "Zài Chéng dū yě yī yàng. Ā Míng dì yī cì qù dì tiě zhàn, lián fāng xiàng dōu zhǎo bù dào, xiàn zài tā yǐ jīng néng hé Hé lǎo bǎn rè liè de tán huà le.",
+        "vi": "Ở Thành Đô cũng vậy. Lần đầu Minh đến ga tàu điện ngầm, đến cả phương hướng cũng không tìm ra, bây giờ cậu ấy đã có thể trò chuyện sôi nổi với chú Hà."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "阿明住在我家，我们已经有了很深的感情。",
+        "pinyin": "Ā Míng zhù zài wǒ jiā, wǒ men yǐ jīng yǒu le hěn shēn de gǎn qíng.",
+        "vi": "Minh ở nhà chú, chúng ta đã có tình cảm rất sâu đậm."
+      },
+      {
+        "speaker": "minh",
+        "zh": "谢谢大家。从北京到成都，我认识了你们，也认识了很多好人。今天能见到所有的人，我觉得非常幸福。",
+        "pinyin": "Xiè xie dà jiā. Cóng Běi jīng dào Chéng dū, wǒ rèn shi le nǐ men, yě rèn shi le hěn duō hǎo rén. Jīn tiān néng jiàn dào suǒ yǒu de rén, wǒ jué de fēi cháng xìng fú.",
+        "vi": "Cảm ơn mọi người. Từ Bắc Kinh đến Thành Đô, mình đã quen các bạn, cũng quen rất nhiều người tốt. Hôm nay gặp được tất cả mọi người, mình thấy vô cùng hạnh phúc."
+      },
+      {
+        "speaker": "minh",
+        "zh": "这些年里，我体会到，一个人在外面，最需要的是温暖。你们就是我在中国的亲人。",
+        "pinyin": "Zhè xiē nián lǐ, wǒ tǐ huì dào, yī gè rén zài wài miàn, zuì xū yào de shì wēn nuǎn. Nǐ men jiù shì wǒ zài Zhōng guó de qīn rén.",
+        "vi": "Những năm qua, mình cảm nhận được rằng, một người ở xa nhà cần nhất là sự ấm áp. Các bạn chính là người thân của mình ở Trung Quốc."
+      },
+      {
+        "speaker": "zhang-ayi",
+        "zh": "好孩子，我们也要谢谢你。你让我们的生活更快乐。",
+        "pinyin": "Hǎo hái zi, wǒ men yě yào xiè xie nǐ. Nǐ ràng wǒ men de shēng huó gèng kuài lè.",
+        "vi": "Đứa trẻ ngoan, chúng ta cũng phải cảm ơn cháu. Cháu làm cuộc sống của chúng ta vui hơn."
+      },
+      {
+        "speaker": "li-laoshi",
+        "zh": "学语言不只是学字和词，也是学怎么和别人交朋友，怎么热爱生活。",
+        "pinyin": "Xué yǔ yán bù zhǐ shì xué zì hé cí, yě shì xué zěn me hé bié rén jiāo péng you, zěn me rè ài shēng huó.",
+        "vi": "Học ngôn ngữ không chỉ là học chữ và từ, mà còn là học cách kết bạn với người khác, cách yêu tha thiết cuộc sống."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "我们有这么多共同的故事，每一个时刻我都想记住。",
+        "pinyin": "Wǒ men yǒu zhè me duō gòng tóng de gù shi, měi yī gè shí kè wǒ dōu xiǎng jì zhù.",
+        "vi": "Chúng ta có nhiều câu chuyện chung như vậy, mỗi thời khắc mình đều muốn ghi nhớ."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "那我们拍张照片吧！为了纪念今天，也纪念我们一路上的一切。",
+        "pinyin": "Nà wǒ men pāi zhāng zhào piàn ba! Wèi le jì niàn jīn tiān, yě jì niàn wǒ men yī lù shàng de yī qiè.",
+        "vi": "Vậy chúng mình chụp một tấm ảnh nhé! Để kỷ niệm hôm nay, cũng để nhớ mọi điều trên suốt chặng đường."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "来，大家站在一起！我们要团结，站近一点儿，照出来才好看。",
+        "pinyin": "Lái, dà jiā zhàn zài yī qǐ! Wǒ men yào tuán jié, zhàn jìn yī diǎnr, zhào chū lái cái hǎo kàn.",
+        "vi": "Nào, mọi người đứng lại cùng nhau! Chúng ta phải đoàn kết, đứng gần một chút, chụp ra mới đẹp."
+      },
+      {
+        "speaker": "he-laoban",
+        "zh": "现在，让我们举起杯子。祝大家身体好，生活欢乐，也祝世界和平！",
+        "pinyin": "Xiàn zài, ràng wǒ men jǔ qǐ bēi zi. Zhù dà jiā shēn tǐ hǎo, shēng huó huān lè, yě zhù shì jiè hé píng!",
+        "vi": "Bây giờ, chúng ta cùng nâng ly. Chúc mọi người khỏe mạnh, cuộc sống vui vẻ, và chúc cả thế giới hòa bình!"
+      },
+      {
+        "speaker": "minh",
+        "zh": "干杯！谢谢你们，是你们让这一切变成了美好的故事。",
+        "pinyin": "Gān bēi! Xiè xie nǐ men, shì nǐ men ràng zhè yī qiè biàn chéng le měi hǎo de gù shi.",
+        "vi": "Cạn ly! Cảm ơn các bạn, chính các bạn đã biến tất cả thành một câu chuyện đẹp."
+      }
+    ],
+    "properNouns": ["锦里", "阿明", "何老板", "北京", "上海", "成都"]
+  }
+}
