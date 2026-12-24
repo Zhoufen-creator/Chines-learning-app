@@ -32,6 +32,9 @@ const content: ContentRepository = {
 
 const progress = new MemoryProgressStore();
 
+// Pages other than Today load as lazy chunks; the first import can take a moment.
+const WAIT = { timeout: 5_000 };
+
 function renderAt(path: string, persistent = true) {
   return render(
     <MemoryRouter initialEntries={[path]}>
@@ -65,17 +68,24 @@ const PAGES = [
 ] as const;
 
 describe('App shell', () => {
-  it.each(PAGES)('M0: renders the $title page at $path', ({ path, title }) => {
-    renderAt(path);
-    expect(
-      screen.getByRole('heading', { level: 1, name: title }),
-    ).toBeInTheDocument();
-  });
+  it.each(PAGES)(
+    'M0: renders the $title page at $path',
+    async ({ path, title }) => {
+      renderAt(path);
+      expect(
+        await screen.findByRole('heading', { level: 1, name: title }, WAIT),
+      ).toBeInTheDocument();
+    },
+  );
 
-  it('M0: redirects /hanh-trinh to /hanh-trinh/1 and shows HSK 1', () => {
+  it('M0: redirects /hanh-trinh to /hanh-trinh/1 and shows HSK 1', async () => {
     renderAt('/hanh-trinh');
     expect(
-      screen.getByRole('heading', { level: 1, name: 'Hành trình' }),
+      await screen.findByRole(
+        'heading',
+        { level: 1, name: 'Hành trình' },
+        WAIT,
+      ),
     ).toBeInTheDocument();
     expect(screen.getByText('HSK 1')).toBeInTheDocument();
     expect(screen.getByRole('link', { name: 'Hành trình' })).toHaveAttribute(
@@ -84,9 +94,9 @@ describe('App shell', () => {
     );
   });
 
-  it('M0: shows the level from the URL on the Journey page', () => {
+  it('M0: shows the level from the URL on the Journey page', async () => {
     renderAt('/hanh-trinh/3');
-    expect(screen.getByText('HSK 3')).toBeInTheDocument();
+    expect(await screen.findByText('HSK 3', {}, WAIT)).toBeInTheDocument();
     expect(screen.getByRole('link', { name: 'Hành trình' })).toHaveAttribute(
       'aria-current',
       'page',
@@ -119,7 +129,11 @@ describe('App shell', () => {
     for (const item of NAV) {
       await user.click(screen.getByRole('link', { name: item.label }));
       expect(
-        screen.getByRole('heading', { level: 1, name: item.label }),
+        await screen.findByRole(
+          'heading',
+          { level: 1, name: item.label },
+          WAIT,
+        ),
       ).toBeInTheDocument();
       const current = screen
         .getAllByRole('link')
@@ -142,8 +156,9 @@ describe('App shell', () => {
 });
 
 describe('Journey nav item on lesson pages', () => {
-  it('M2: /bai/h1-l01 marks only the Hành trình link as current', () => {
+  it('M2: /bai/h1-l01 marks only the Hành trình link as current', async () => {
     renderAt('/bai/h1-l01');
+    await screen.findByRole('heading', { level: 1 }, WAIT);
     const nav = screen.getByRole('navigation');
     const current = within(nav)
       .getAllByRole('link')

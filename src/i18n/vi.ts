@@ -22,6 +22,12 @@ export const vi = {
     notSaved:
       'Tiến độ chưa được lưu trên thiết bị này. Bạn vẫn học được, nhưng tiến độ sẽ mất khi đóng trang.',
   },
+  route: {
+    loading: 'Đang tải trang...',
+    loadError:
+      'Không tải được trang này. Hãy kiểm tra mạng rồi thử lại. Tiến độ của bạn vẫn còn.',
+    retry: 'Thử lại',
+  },
   sync: {
     /** Prefix of the accessible name of the status button. */
     buttonLabel: 'Trạng thái đồng bộ',
