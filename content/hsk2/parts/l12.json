@@ -32,8 +32,8 @@
     "dialogueId": "h2-d12",
     "grammarNotes": [
       "Bổ ngữ trạng thái với 得: động từ + 得 + tính từ, nhận xét cách làm. 我跑得很慢 (tôi chạy rất chậm). Nếu có tân ngữ thì lặp động từ: 打球打得不好.",
-      "在 + nơi chốn + động từ: làm việc gì ở đâu. 我们在体育场练习 (chúng tôi tập ở sân vận động). 骑自行车去 là hai động tác nối nhau: đạp xe rồi đi.",
-      "Từ 又 chỉ việc lặp lại đã xảy ra: 我又站在这里了 (tôi lại đứng ở đây rồi). Cặp 先 … 再 … cho thứ tự: 先跑一跑，再打球 (chạy trước, rồi chơi bóng)."
+      "在 + nơi chốn + động từ: làm việc gì ở đâu. 我们在体育场练习 (chúng tôi tập ở sân vận động). 骑自行车去 nghĩa là đi bằng xe đạp: động từ trước chỉ cách đi.",
+      "还是 nghĩa là vẫn, vẫn như cũ: 我站起来跑，还是坐在地上了 (tôi đứng dậy chạy tiếp mà vẫn ngã ngồi xuống đất). Cặp 先 … 再 … cho thứ tự: 先跑一跑，再打球 (chạy trước, rồi chơi bóng)."
     ]
   },
   "words": [
@@ -257,7 +257,7 @@
       "hanzi": "爬山",
       "pinyin": "pá shān",
       "tones": [2, 1],
-      "hanViet": "",
+      "hanViet": "bà sơn",
       "meaningVi": ["leo núi"],
       "pos": "",
       "level": 2,
@@ -274,7 +274,7 @@
       "hanzi": "爬",
       "pinyin": "pá",
       "tones": [2],
-      "hanViet": "",
+      "hanViet": "bà",
       "meaningVi": ["leo", "trèo"],
       "pos": "V",
       "level": 2,
@@ -424,15 +424,15 @@
       },
       {
         "speaker": "minh",
-        "zh": "到了体育场，球场上已经有很多人在运动。",
-        "pinyin": "Dào le tǐ yù chǎng, qiú chǎng shàng yǐ jīng yǒu hěn duō rén zài yùn dòng.",
-        "vi": "Đến sân vận động, trên sân bóng đã có rất nhiều người đang tập luyện."
+        "zh": "我们到了！球场上已经有很多人在运动。",
+        "pinyin": "Wǒ men dào le! Qiú chǎng shàng yǐ jīng yǒu hěn duō rén zài yùn dòng.",
+        "vi": "Bọn mình đến rồi! Trên sân bóng đã có rất nhiều người đang tập luyện."
       },
       {
         "speaker": "xiaolin",
-        "zh": "对，那是我们的球队。今天我们要和别的班打球，这是练习。",
-        "pinyin": "Duì, nà shì wǒ men de qiú duì. Jīn tiān wǒ men yào hé bié de bān dǎ qiú, zhè shì liàn xí.",
-        "vi": "Ừ, đó là đội bóng của bọn mình. Hôm nay bọn mình đấu bóng với lớp khác, đây là buổi tập."
+        "zh": "对，那是我们的球队。我们先练习，下午和别的班打球，一起玩儿。",
+        "pinyin": "Duì, nà shì wǒ men de qiú duì. Wǒ men xiān liàn xí, xià wǔ hé bié de bān dǎ qiú, yī qǐ wánr.",
+        "vi": "Ừ, đó là đội bóng của bọn mình. Bọn mình tập trước, buổi chiều đấu một trận giao hữu với lớp khác cho vui."
       },
       {
         "speaker": "minh",
@@ -448,27 +448,27 @@
       },
       {
         "speaker": "minh",
-        "zh": "我的腿和脚都很累了……",
-        "pinyin": "Wǒ de tuǐ hé jiǎo dōu hěn lèi le……",
-        "vi": "Chân của mình mỏi hết cả rồi……"
+        "zh": "啊！我坐在地上了……我的腿和脚都很累。",
+        "pinyin": "A! Wǒ zuò zài dì shàng le…… Wǒ de tuǐ hé jiǎo dōu hěn lèi.",
+        "vi": "Á! Mình ngã ngồi xuống đất rồi… Chân mình mỏi hết cả."
       },
       {
         "speaker": "xiaolin",
-        "zh": "站起来，加油！大家都在看你。",
-        "pinyin": "Zhàn qǐ lái, jiā yóu! Dà jiā dōu zài kàn nǐ.",
-        "vi": "Đứng dậy nào, cố lên! Mọi người đều đang nhìn bạn."
+        "zh": "站起来，加油！我们都在看你。",
+        "pinyin": "Zhàn qǐ lái, jiā yóu! Wǒ men dōu zài kàn nǐ.",
+        "vi": "Đứng dậy nào, cố lên! Bọn mình đều đang nhìn bạn."
       },
       {
         "speaker": "minh",
-        "zh": "对不起，我又倒在地上了。",
-        "pinyin": "Duì bu qǐ, wǒ yòu dǎo zài dì shàng le.",
-        "vi": "Xin lỗi, mình lại ngã xuống đất rồi."
+        "zh": "对不起，我站起来跑，还是坐在地上了。",
+        "pinyin": "Duì bu qǐ, wǒ zhàn qǐ lái pǎo, hái shi zuò zài dì shàng le.",
+        "vi": "Xin lỗi, mình đứng dậy chạy tiếp mà vẫn ngã ngồi xuống đất."
       },
       {
         "speaker": "xiaolin",
-        "zh": "没事儿，队里的人都对你说：加油！下个星期我们还要一起去爬山。",
-        "pinyin": "Méi shìr, duì lǐ de rén dōu duì nǐ shuō: jiā yóu! Xià ge xīng qī wǒ men hái yào yī qǐ qù pá shān.",
-        "vi": "Không sao, mọi người trong đội đều nói với bạn: cố lên! Tuần sau bọn mình còn cùng đi leo núi nữa."
+        "zh": "没事儿，队里的人都对你说：加油！下次我们还要一起去爬山。",
+        "pinyin": "Méi shìr, duì lǐ de rén dōu duì nǐ shuō: jiā yóu! Xià cì wǒ men hái yào yī qǐ qù pá shān.",
+        "vi": "Không sao, mọi người trong đội đều nói với bạn: cố lên! Lần sau bọn mình còn cùng đi leo núi nữa."
       },
       {
         "speaker": "minh",

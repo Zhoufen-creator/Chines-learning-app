@@ -380,9 +380,9 @@
     "lines": [
       {
         "speaker": "xiaolin",
-        "zh": "阿明，今天我请客！这个饭馆在城隍庙，上海人都喜欢来。",
-        "pinyin": "Ā Míng, jīn tiān wǒ qǐng kè! Zhè ge fàn guǎn zài Chéng huáng miào, Shàng hǎi rén dōu xǐ huan lái.",
-        "vi": "A Minh, hôm nay mình mời! Quán này ở khu Thành Hoàng Miếu, người Thượng Hải ai cũng thích đến."
+        "zh": "阿明，我们还没有一起在外边吃过饭。今天我请客！这个饭馆在城隍庙，上海人都喜欢来。",
+        "pinyin": "Ā Míng, wǒ men hái méi yǒu yī qǐ zài wài bian chī guo fàn. Jīn tiān wǒ qǐng kè! Zhè ge fàn guǎn zài Chéng huáng miào, Shàng hǎi rén dōu xǐ huan lái.",
+        "vi": "A Minh, chúng ta chưa đi ăn ngoài cùng nhau lần nào. Hôm nay mình mời! Quán này ở khu Thành Hoàng Miếu, người Thượng Hải ai cũng thích đến."
       },
       {
         "speaker": "minh",
@@ -392,9 +392,9 @@
       },
       {
         "speaker": "xiaolin",
-        "zh": "我来告诉你。这是中餐饭馆，不是西餐，也不是快餐。",
-        "pinyin": "Wǒ lái gào su nǐ. Zhè shì zhōng cān fàn guǎn, bù shì xī cān, yě bù shì kuài cān.",
-        "vi": "Để mình nói cho bạn. Đây là quán món Trung, không phải món Tây, cũng không phải đồ ăn nhanh."
+        "zh": "我来告诉你。菜单上边是饺子和面，下边是鱼和鸡。这是中餐饭馆，没有西餐，也没有快餐。",
+        "pinyin": "Wǒ lái gào su nǐ. Cài dān shàng bian shì jiǎo zi hé miàn, xià bian shì yú hé jī. Zhè shì zhōng cān fàn guǎn, méi yǒu xī cān, yě méi yǒu kuài cān.",
+        "vi": "Để mình chỉ cho. Phía trên thực đơn là sủi cảo và mì, phía dưới là cá và gà. Đây là quán món Trung, không có món Tây, cũng không có đồ ăn nhanh."
       },
       {
         "speaker": "minh",

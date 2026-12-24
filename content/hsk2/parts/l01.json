@@ -33,7 +33,7 @@
     ],
     "dialogueId": "h2-d01",
     "grammarNotes": [
-      "因为 A，所以 B: vì A nên B, giống cách nói \"vì… nên…\" của tiếng Việt: 因为飞机起飞晚了，所以我来晚了. 但是 (hay 但) đứng đầu vế sau để nói ý trái ngược: 很远，但是路上能看上海.",
+      "因为 A，所以 B: vì A nên B, giống cách nói \"vì… nên…\" của tiếng Việt: 因为飞机起飞晚了，所以我来晚了. 但是 (hay 但) đứng đầu vế sau để nói ý trái ngược: 很远，但是路上能看看上海.",
       "A 让 + người + động từ: A bảo hoặc nhờ ai làm gì: 张阿姨让我给你带了一些北京的水果.",
       "A 离 B + 远/近: A cách B xa hoặc gần, 离 chỉ khoảng cách giữa hai nơi, không chỉ hướng: 机场离五角场远吗？ Động từ + 到 báo kết quả đạt được: 接到 (đón/nhận được), 见到 (gặp được)."
     ]
@@ -44,7 +44,7 @@
       "hanzi": "因为",
       "pinyin": "yīn wèi",
       "tones": [1, 4],
-      "hanViet": "nhân vi",
+      "hanViet": "nhân vị",
       "meaningVi": ["vì", "bởi vì"],
       "pos": "Conj/Prep",
       "level": 2,
@@ -336,7 +336,7 @@
       "hanzi": "啊",
       "pinyin": "a",
       "tones": [0],
-      "hanViet": "",
+      "hanViet": "a",
       "meaningVi": ["à", "nhé", "đấy"],
       "pos": "Aux",
       "level": 2,
@@ -442,7 +442,7 @@
         "speaker": "minh",
         "zh": "谢谢你来接我。啊，机场真大！我是第一次来上海。",
         "pinyin": "Xiè xie nǐ lái jiē wǒ. A, jī chǎng zhēn dà! Wǒ shì dì yī cì lái Shàng hǎi.",
-        "vi": "Cảm ơn bạn đã ra đón mình. À, sân bay to thật! Mình đến Thượng Hải lần đầu tiên."
+        "vi": "Cảm ơn bạn đã ra đón mình. À, sân bay to thật! Đây là lần đầu mình đến Thượng Hải."
       },
       {
         "speaker": "xiaolin",
@@ -470,15 +470,15 @@
       },
       {
         "speaker": "xiaolin",
-        "zh": "很远，要一个多小时。但是路上能看上海。",
-        "pinyin": "Hěn yuǎn, yào yī ge duō xiǎo shí. Dàn shì lù shàng néng kàn Shàng hǎi.",
-        "vi": "Xa lắm, mất hơn một tiếng. Nhưng trên đường vẫn ngắm được Thượng Hải."
+        "zh": "很远，要一个多小时。但是路上能看看上海。",
+        "pinyin": "Hěn yuǎn, yào yī ge duō xiǎo shí. Dàn shì lù shàng néng kàn kan Shàng hǎi.",
+        "vi": "Xa lắm, mất hơn một tiếng. Nhưng trên đường bạn được ngắm Thượng Hải."
       },
       {
         "speaker": "minh",
         "zh": "好。我要给老朋友小王打个电话，告诉他我到了。",
         "pinyin": "Hǎo. Wǒ yào gěi lǎo péng you Xiǎo Wáng dǎ ge diàn huà, gào su tā wǒ dào le.",
-        "vi": "Được. Mình phải gọi cho người bạn cũ Tiểu Vương, báo là mình đến nơi rồi."
+        "vi": "Được. Mình phải gọi cho bạn cũ Tiểu Vương, báo là mình đến nơi rồi."
       },
       {
         "speaker": "xiaolin",

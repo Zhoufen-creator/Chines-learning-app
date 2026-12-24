@@ -417,9 +417,9 @@
       },
       {
         "speaker": "xiaolin",
-        "zh": "没关系，今天的课堂和学校不一样，说错也没关系。我先读，你重复。你看黑板，这个词有三个音节。",
-        "pinyin": "Méi guān xi, jīn tiān de kè táng hé xué xiào bù yī yàng, shuō cuò yě méi guān xi. Wǒ xiān dú, nǐ chóng fù. Nǐ kàn hēi bǎn, zhè ge cí yǒu sān ge yīn jié.",
-        "vi": "Không sao, lớp học hôm nay không như ở trường, nói sai cũng không sao. Mình đọc trước, bạn nhắc lại. Bạn nhìn bảng đen, từ này có ba âm tiết."
+        "zh": "没关系，这里和课堂上不一样，说错也没关系。我先读，你重复。你看黑板，这个词有三个音节。",
+        "pinyin": "Méi guān xi, zhè lǐ hé kè táng shàng bù yī yàng, shuō cuò yě méi guān xi. Wǒ xiān dú, nǐ chóng fù. Nǐ kàn hēi bǎn, zhè ge cí yǒu sān ge yīn jié.",
+        "vi": "Không sao, ở đây không giống trong giờ học, nói sai cũng không sao. Mình đọc trước, bạn nhắc lại. Bạn nhìn bảng đen, từ này có ba âm tiết."
       },
       {
         "speaker": "minh",
@@ -447,9 +447,9 @@
       },
       {
         "speaker": "minh",
-        "zh": "好，我举手了。你们好，我叫阿明，我在上海学习汉语。",
-        "pinyin": "Hǎo, wǒ jǔ shǒu le. Nǐ men hǎo, wǒ jiào Ā Míng, wǒ zài Shàng hǎi xué xí Hàn yǔ.",
-        "vi": "Được, mình giơ tay. Chào mọi người, mình là A Minh, mình đang học tiếng Hán ở Thượng Hải."
+        "zh": "好，我举手了。你们好，我叫阿明，我在上海学习汉语。我也想学英语。",
+        "pinyin": "Hǎo, wǒ jǔ shǒu le. Nǐ men hǎo, wǒ jiào Ā Míng, wǒ zài Shàng hǎi xué xí Hàn yǔ. Wǒ yě xiǎng xué Yīng yǔ.",
+        "vi": "Được, mình giơ tay. Chào mọi người, mình là A Minh, mình đang học tiếng Hán ở Thượng Hải. Mình cũng muốn học tiếng Anh."
       },
       {
         "speaker": "xiaolin",
@@ -465,21 +465,21 @@
       },
       {
         "speaker": "xiaolin",
-        "zh": "对，他们讲的是上海话，是上海人在家里说的语言。",
-        "pinyin": "Duì, tā men jiǎng de shì Shàng hǎi huà, shì Shàng hǎi rén zài jiā lǐ shuō de yǔ yán.",
-        "vi": "Ừ, họ nói tiếng Thượng Hải, là thứ tiếng người Thượng Hải nói trong nhà."
+        "zh": "对，他们讲的是上海话，是上海人在家里说的语言。我在家里也说上海话。",
+        "pinyin": "Duì, tā men jiǎng de shì Shàng hǎi huà, shì Shàng hǎi rén zài jiā lǐ shuō de yǔ yán. Wǒ zài jiā lǐ yě shuō Shàng hǎi huà.",
+        "vi": "Ừ, họ nói tiếng Thượng Hải, là thứ tiếng người Thượng Hải nói ở nhà. Ở nhà mình cũng nói tiếng Thượng Hải."
       },
       {
         "speaker": "minh",
-        "zh": "我懂得了，所以上海人说普通话，和北京人不一样。",
-        "pinyin": "Wǒ dǒng de le, suǒ yǐ Shàng hǎi rén shuō pǔ tōng huà, hé Běi jīng rén bù yī yàng.",
-        "vi": "Mình hiểu rồi, vì thế người Thượng Hải nói tiếng phổ thông khác với người Bắc Kinh."
+        "zh": "我懂了：上海人在家说上海话，所以他们说普通话和北京人不一样。",
+        "pinyin": "Wǒ dǒng le: Shàng hǎi rén zài jiā shuō Shàng hǎi huà, suǒ yǐ tā men shuō pǔ tōng huà hé Běi jīng rén bù yī yàng.",
+        "vi": "Mình hiểu rồi: người Thượng Hải ở nhà nói tiếng Thượng Hải, nên họ nói tiếng phổ thông khác người Bắc Kinh."
       },
       {
         "speaker": "xiaolin",
-        "zh": "对。回去要复习，还要背今天的生词。",
-        "pinyin": "Duì. Huí qù yào fù xí, hái yào bèi jīn tiān de shēng cí.",
-        "vi": "Đúng vậy. Về nhà phải ôn bài, còn phải học thuộc từ mới hôm nay."
+        "zh": "对。学语言要懂得多听多说。回去要复习，还要背今天的生词。",
+        "pinyin": "Duì. Xué yǔ yán yào dǒng de duō tīng duō shuō. Huí qù yào fù xí, hái yào bèi jīn tiān de shēng cí.",
+        "vi": "Đúng vậy. Học ngôn ngữ phải biết nghe nhiều nói nhiều. Về nhà phải ôn bài, còn phải học thuộc từ mới hôm nay."
       }
     ],
     "properNouns": ["上海外国语大学", "上海"]

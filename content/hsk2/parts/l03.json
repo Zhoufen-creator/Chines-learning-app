@@ -65,9 +65,9 @@
       "pos": "N",
       "level": 2,
       "example": {
-        "zh": "这个住房有两个房间。",
-        "pinyin": "Zhè ge zhù fáng yǒu liǎng ge fáng jiān.",
-        "vi": "Căn nhà này có hai phòng."
+        "zh": "这里的住房不太贵。",
+        "pinyin": "Zhè lǐ de zhù fáng bù tài guì.",
+        "vi": "Nhà ở chỗ này không đắt lắm."
       },
       "reviewed": false
     },
@@ -226,7 +226,7 @@
       "hanzi": "脏",
       "pinyin": "zāng",
       "tones": [1],
-      "hanViet": "tang",
+      "hanViet": "tảng",
       "meaningVi": ["bẩn", "dơ"],
       "pos": "Adj",
       "level": 2,
@@ -242,7 +242,7 @@
       "hanzi": "洗澡",
       "pinyin": "xǐ zǎo",
       "tones": [3, 3],
-      "hanViet": "tẩy tháo",
+      "hanViet": "tẩy táo",
       "meaningVi": ["tắm"],
       "pos": "",
       "level": 2,
@@ -425,21 +425,21 @@
     "lines": [
       {
         "speaker": "xiaolin",
-        "zh": "阿明，到了，这就是我们租的住房。你看，大门在这里。",
-        "pinyin": "Ā Míng, dào le, zhè jiù shì wǒ men zū de zhù fáng. Nǐ kàn, dà mén zài zhè lǐ.",
-        "vi": "A Minh, đến nơi rồi, đây là nhà chúng ta thuê. Bạn xem, cổng chính ở đây."
+        "zh": "阿明，我们到家了。昨天晚上太晚了，今天我带你看看我们租的房子。你看，大门在这里。",
+        "pinyin": "Ā Míng, wǒ men dào jiā le. Zuó tiān wǎn shang tài wǎn le, jīn tiān wǒ dài nǐ kàn kan wǒ men zū de fáng zi. Nǐ kàn, dà mén zài zhè lǐ.",
+        "vi": "A Minh, mình về đến nhà rồi. Tối qua muộn quá, hôm nay mình dẫn bạn xem căn nhà chúng ta thuê. Bạn xem, cổng chính ở đây."
       },
       {
         "speaker": "minh",
-        "zh": "门口有一个院子！这个花园真好看。",
-        "pinyin": "Mén kǒu yǒu yī ge yuàn zi! Zhè ge huā yuán zhēn hǎo kàn.",
-        "vi": "Ở cửa có cả một cái sân! Vườn hoa này đẹp thật."
+        "zh": "门口有一个院子，还有一个小花园，真好看！",
+        "pinyin": "Mén kǒu yǒu yī ge yuàn zi, hái yǒu yī ge xiǎo huā yuán, zhēn hǎo kàn!",
+        "vi": "Trước cửa có một cái sân, còn có một khu vườn nhỏ nữa, đẹp thật!"
       },
       {
         "speaker": "xiaolin",
-        "zh": "对，这里很安静，也很安全。我们先拿东西进去吧。",
-        "pinyin": "Duì, zhè lǐ hěn ān jìng, yě hěn ān quán. Wǒ men xiān ná dōng xi jìn qù ba.",
-        "vi": "Ừ, ở đây rất yên tĩnh, cũng rất an toàn. Chúng ta mang đồ vào trước nhé."
+        "zh": "对，这里很安静，也很安全。我们进去吧。",
+        "pinyin": "Duì, zhè lǐ hěn ān jìng, yě hěn ān quán. Wǒ men jìn qù ba.",
+        "vi": "Ừ, ở đây rất yên tĩnh, cũng rất an toàn. Chúng ta vào thôi."
       },
       {
         "speaker": "minh",
@@ -479,15 +479,15 @@
       },
       {
         "speaker": "minh",
-        "zh": "太好了。这个住房一个月多少钱？",
-        "pinyin": "Tài hǎo le. Zhè ge zhù fáng yī ge yuè duō shao qián?",
-        "vi": "Tuyệt quá. Căn nhà này một tháng bao nhiêu tiền?"
+        "zh": "太好了。上海的住房很贵吧？我们的房子一个月多少钱？",
+        "pinyin": "Tài hǎo le. Shàng hǎi de zhù fáng hěn guì ba? Wǒ men de fáng zi yī ge yuè duō shao qián?",
+        "vi": "Tuyệt quá. Nhà ở Thượng Hải đắt lắm nhỉ? Nhà của chúng ta một tháng bao nhiêu tiền?"
       },
       {
         "speaker": "xiaolin",
         "zh": "我们一人一半，你放心，不贵。",
         "pinyin": "Wǒ men yī rén yī bàn, nǐ fàng xīn, bù guì.",
-        "vi": "Chúng ta mỗi người một nửa, bạn yên tâm, không đắt đâu."
+        "vi": "Tiền nhà chúng ta chia đôi, mỗi người một nửa, bạn yên tâm, không đắt đâu."
       },
       {
         "speaker": "minh",
@@ -497,9 +497,9 @@
       },
       {
         "speaker": "xiaolin",
-        "zh": "不用，今天你累了。今天晚上我做饭，你休息吧。",
-        "pinyin": "Bù yòng, jīn tiān nǐ lèi le. Jīn tiān wǎn shang wǒ zuò fàn, nǐ xiū xi ba.",
-        "vi": "Không cần đâu, hôm nay bạn mệt rồi. Tối nay mình nấu cơm, bạn nghỉ đi."
+        "zh": "不用，今天你走了很多路，累了吧。今天晚上我做饭，你休息吧。",
+        "pinyin": "Bù yòng, jīn tiān nǐ zǒu le hěn duō lù, lèi le ba. Jīn tiān wǎn shang wǒ zuò fàn, nǐ xiū xi ba.",
+        "vi": "Không cần đâu, hôm nay bạn đi bộ nhiều, mệt rồi nhỉ. Tối nay mình nấu cơm, bạn nghỉ đi."
       },
       {
         "speaker": "minh",

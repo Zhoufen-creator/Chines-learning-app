@@ -32,7 +32,7 @@
     ],
     "dialogueId": "h2-d05",
     "grammarNotes": [
-      "Lượng từ đứng giữa số và danh từ: 一个杯子 (cái cốc), 一套杯子 (bộ cốc), 一条鱼 (con cá), 一瓶水 (chai nước), 两斤水果 (hai cân trái cây). Mỗi danh từ đi với lượng từ riêng, nên học theo cụm.",
+      "Lượng từ đứng giữa số và danh từ: 一个杯子 (cái cốc), 一套杯子 (bộ cốc), 一条路 (con đường), 一瓶水 (chai nước), 两斤水果 (hai cân trái cây). Mỗi danh từ đi với lượng từ riêng, nên học theo cụm.",
       "Giá cả: số tiền + 一斤 nghĩa là \"… đồng một cân\": 水果八块一斤. 一共 đứng trước số tiền để cộng tất cả: 一共一百块. Đòi giảm giá bằng 便宜一点儿.",
       "Mẫu 够不够 (hỏi chính phản): 钱够不够？ trả lời 够了 hoặc 不够. 花 làm động từ nghĩa là tiêu: 我花得太多了 (mình tiêu nhiều quá)."
     ]
@@ -143,7 +143,7 @@
       "hanzi": "够",
       "pinyin": "gòu",
       "tones": [4],
-      "hanViet": "cấu",
+      "hanViet": "cú",
       "meaningVi": ["đủ"],
       "pos": "V/Adv",
       "level": 2,
@@ -159,7 +159,7 @@
       "hanzi": "不够",
       "pinyin": "bù gòu",
       "tones": [4, 4],
-      "hanViet": "bất cấu",
+      "hanViet": "bất cú",
       "meaningVi": ["không đủ"],
       "pos": "V/Adv",
       "level": 2,
@@ -280,9 +280,9 @@
       "pos": "M",
       "level": 2,
       "example": {
-        "zh": "我买了一套新衣服。",
-        "pinyin": "Wǒ mǎi le yī tào xīn yī fu.",
-        "vi": "Tôi đã mua một bộ quần áo mới."
+        "zh": "这套书一共有五本。",
+        "pinyin": "Zhè tào shū yī gòng yǒu wǔ běn.",
+        "vi": "Bộ sách này có tất cả năm quyển."
       },
       "mnemonic": "Lượng từ cho một bộ gồm nhiều món: 一套杯子, 一套衣服.",
       "reviewed": false
@@ -421,7 +421,7 @@
         "speaker": "minh",
         "zh": "好。我要买一个杯子，还要一个本子，上课用。",
         "pinyin": "Hǎo. Wǒ yào mǎi yī ge bēi zi, hái yào yī ge běn zi, shàng kè yòng.",
-        "vi": "Ừ. Mình muốn mua một cái cốc và một quyển vở để dùng khi đi học."
+        "vi": "Ừ. Mình muốn mua một cái cốc, thêm một cuốn sổ để dùng khi đi học."
       },
       {
         "speaker": "xiaolin",
@@ -451,13 +451,13 @@
         "speaker": "xiaolin",
         "zh": "一公斤就是两斤，十六块。公斤也叫千克，五百克就是一斤。",
         "pinyin": "Yī gōng jīn jiù shì liǎng jīn, shí liù kuài. Gōng jīn yě jiào qiān kè, wǔ bǎi kè jiù shì yī jīn.",
-        "vi": "Một ki-lô-gam là hai cân, mười sáu đồng. Công cân cũng gọi là thiên khắc, năm trăm gam là một cân."
+        "vi": "Một ki-lô-gam là hai cân, mười sáu đồng. 公斤 cũng gọi là 千克, năm trăm gam là một cân."
       },
       {
         "speaker": "minh",
-        "zh": "我明白了。买两斤吧，再买一条鱼，晚上吃。",
-        "pinyin": "Wǒ míng bai le. Mǎi liǎng jīn ba, zài mǎi yī tiáo yú, wǎn shang chī.",
-        "vi": "Mình hiểu rồi. Mua hai cân đi, mua thêm một con cá, tối ăn."
+        "zh": "我明白了。买两斤吧，再买一些菜，晚上做饭。",
+        "pinyin": "Wǒ míng bai le. Mǎi liǎng jīn ba, zài mǎi yī xiē cài, wǎn shang zuò fàn.",
+        "vi": "Mình hiểu rồi. Mua hai cân đi, mua thêm ít rau, tối nấu cơm."
       },
       {
         "speaker": "xiaolin",
@@ -473,33 +473,33 @@
       },
       {
         "speaker": "xiaolin",
-        "zh": "那个商人说这个杯子二十块。我们是顾客，可以说：“便宜一点儿！”",
-        "pinyin": "Nà ge shāng rén shuō zhè ge bēi zi èr shí kuài. Wǒ men shì gù kè, kě yǐ shuō: “Pián yi yī diǎnr!”",
-        "vi": "Người bán nói cái cốc này hai mươi đồng. Chúng ta là khách, có thể nói: \"Rẻ một chút đi!\""
+        "zh": "在超市不能说“便宜一点儿”。外边那个商人也卖杯子，二十块一个。我们是顾客，可以跟他说。",
+        "pinyin": "Zài chāo shì bù néng shuō “pián yi yī diǎnr”. Wài bian nà ge shāng rén yě mài bēi zi, èr shí kuài yī ge. Wǒ men shì gù kè, kě yǐ gēn tā shuō.",
+        "vi": "Ở siêu thị thì không mặc cả được. Ông bán hàng ngoài kia cũng bán cốc, hai mươi đồng một cái. Chúng ta là khách, có thể nói với ông ấy: \"Rẻ một chút đi!\""
       },
       {
         "speaker": "minh",
-        "zh": "便宜一点儿吧！啊，他说十五块！太好了。",
-        "pinyin": "Pián yi yī diǎnr ba! A, tā shuō shí wǔ kuài! Tài hǎo le.",
-        "vi": "Rẻ một chút đi! A, ông ấy nói mười lăm đồng! Tuyệt quá."
+        "zh": "您好，便宜一点儿吧！……啊，他说十五块！太好了。",
+        "pinyin": "Nín hǎo, pián yi yī diǎnr ba! …… A, tā shuō shí wǔ kuài! Tài hǎo le.",
+        "vi": "Chào ông, bớt cho cháu một chút đi ạ! … A, ông ấy nói mười lăm đồng! Tuyệt quá."
       },
       {
         "speaker": "xiaolin",
-        "zh": "好，我们买了。杯子十五块，本子八块，你数数，一共多少钱？",
-        "pinyin": "Hǎo, wǒ men mǎi le. Bēi zi shí wǔ kuài, běn zi bā kuài, nǐ shǔ shu, yī gòng duō shao qián?",
-        "vi": "Được, chúng ta mua. Cốc mười lăm đồng, vở tám đồng, bạn đếm xem tổng cộng bao nhiêu tiền?"
+        "zh": "好，我们买吧。杯子十五块，本子八块，你数数，一共多少钱？",
+        "pinyin": "Hǎo, wǒ men mǎi ba. Bēi zi shí wǔ kuài, běn zi bā kuài, nǐ shǔ shu, yī gòng duō shao qián?",
+        "vi": "Được, mua thôi. Cốc mười lăm đồng, sổ tám đồng, bạn đếm xem tổng cộng bao nhiêu tiền?"
       },
       {
         "speaker": "minh",
-        "zh": "十五块和八块是二十三块，再买水果和鱼，数字大了。我花得太多了，钱够不够？",
-        "pinyin": "Shí wǔ kuài hé bā kuài shì èr shí sān kuài, zài mǎi shuǐ guǒ hé yú, shù zì dà le. Wǒ huā de tài duō le, qián gòu bu gòu?",
-        "vi": "Mười lăm đồng với tám đồng là hai mươi ba đồng, mua thêm trái cây và cá thì con số lớn lên rồi. Mình tiêu nhiều quá, tiền có đủ không?"
+        "zh": "十五块和八块是二十三块。还有水果十六块，菜三十块……我花得太多了吧？钱够不够？",
+        "pinyin": "Shí wǔ kuài hé bā kuài shì èr shí sān kuài. Hái yǒu shuǐ guǒ shí liù kuài, cài sān shí kuài …… Wǒ huā de tài duō le ba? Qián gòu bu gòu?",
+        "vi": "Mười lăm đồng với tám đồng là hai mươi ba đồng. Còn trái cây mười sáu đồng, rau ba mươi đồng… Mình tiêu nhiều quá rồi nhỉ? Tiền có đủ không?"
       },
       {
         "speaker": "xiaolin",
-        "zh": "放心，一共一百块，你的钱够了。我们回家做饭吧。",
-        "pinyin": "Fàng xīn, yī gòng yī bǎi kuài, nǐ de qián gòu le. Wǒ men huí jiā zuò fàn ba.",
-        "vi": "Yên tâm, tổng cộng một trăm đồng, tiền của bạn đủ rồi. Chúng ta về nhà nấu cơm thôi."
+        "zh": "放心，这个数字不大，一共六十九块，你的钱够了。我们回家做饭吧。",
+        "pinyin": "Fàng xīn, zhè ge shù zì bù dà, yī gòng liù shí jiǔ kuài, nǐ de qián gòu le. Wǒ men huí jiā zuò fàn ba.",
+        "vi": "Yên tâm, con số này không lớn đâu, tổng cộng sáu mươi chín đồng, tiền của bạn đủ rồi. Chúng ta về nhà nấu cơm thôi."
       }
     ],
     "properNouns": ["南京路步行街"]

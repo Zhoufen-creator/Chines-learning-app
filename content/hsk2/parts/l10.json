@@ -424,9 +424,9 @@
       },
       {
         "speaker": "minh",
-        "zh": "好，我想慢慢习惯。午餐几点？",
-        "pinyin": "Hǎo, wǒ xiǎng màn man xí guàn. Wǔ cān jǐ diǎn?",
-        "vi": "Được, mình muốn từ từ làm quen. Bữa trưa lúc mấy giờ?"
+        "zh": "好，我想慢慢习惯。上午八点上课，午餐几点？",
+        "pinyin": "Hǎo, wǒ xiǎng màn man xí guàn. Shàng wǔ bā diǎn shàng kè, wǔ cān jǐ diǎn?",
+        "vi": "Được, mình sẽ tập dần cho quen. Buổi sáng tám giờ vào học, còn bữa trưa lúc mấy giờ?"
       },
       {
         "speaker": "xiaolin",
@@ -444,13 +444,13 @@
         "speaker": "xiaolin",
         "zh": "下周六晚上有一个晚会，你想去吗？",
         "pinyin": "Xià zhōu liù wǎn shang yǒu yī ge wǎn huì, nǐ xiǎng qù ma?",
-        "vi": "Tối thứ Bảy tuần sau có một buổi dạ hội, bạn muốn đi không?"
+        "vi": "Tối thứ Bảy tuần sau có một buổi liên hoan, bạn muốn đi không?"
       },
       {
         "speaker": "minh",
         "zh": "想去！晚会到夜里几点？",
         "pinyin": "Xiǎng qù! Wǎn huì dào yè lǐ jǐ diǎn?",
-        "vi": "Muốn đi! Dạ hội đến mấy giờ đêm?"
+        "vi": "Muốn đi! Buổi liên hoan kéo dài đến mấy giờ đêm?"
       },
       {
         "speaker": "xiaolin",
@@ -478,15 +478,15 @@
       },
       {
         "speaker": "xiaolin",
-        "zh": "时间不早了，我们回去吧。晚安！",
-        "pinyin": "Shí jiān bù zǎo le, wǒ men huí qù ba. Wǎn ān!",
-        "vi": "Muộn rồi, chúng ta về thôi. Chúc ngủ ngon!"
+        "zh": "时间不早了，我们回家吧。今天你要早一点儿睡。",
+        "pinyin": "Shí jiān bù zǎo le, wǒ men huí jiā ba. Jīn tiān nǐ yào zǎo yī diǎnr shuì.",
+        "vi": "Muộn rồi, chúng ta về nhà thôi. Hôm nay bạn phải ngủ sớm một chút nhé."
       },
       {
         "speaker": "minh",
-        "zh": "晚安，明天早晨见！",
-        "pinyin": "Wǎn ān, míng tiān zǎo chen jiàn!",
-        "vi": "Chúc ngủ ngon, sáng mai gặp!"
+        "zh": "好，今天十点我就对你说晚安！",
+        "pinyin": "Hǎo, jīn tiān shí diǎn wǒ jiù duì nǐ shuō wǎn ān!",
+        "vi": "Được, hôm nay mười giờ là mình chúc bạn ngủ ngon luôn!"
       }
     ],
     "properNouns": ["静安寺"]

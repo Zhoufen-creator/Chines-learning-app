@@ -383,7 +383,7 @@
       "hanzi": "找出",
       "pinyin": "zhǎo chū",
       "tones": [3, 1],
-      "hanViet": "",
+      "hanViet": "trảo xuất",
       "meaningVi": ["tìm ra", "chỉ ra"],
       "pos": "",
       "level": 2,
@@ -422,9 +422,9 @@
       },
       {
         "speaker": "minh",
-        "zh": "有一个难题，我看了三次，也找不出错在哪儿。",
-        "pinyin": "Yǒu yī ge nán tí, wǒ kàn le sān cì, yě zhǎo bù chū cuò zài nǎr.",
-        "vi": "Có một bài khó, mình xem ba lần mà vẫn không tìm ra sai ở đâu."
+        "zh": "有一个难题，要写出一个数字。我做了三次，也找不出错在哪儿。",
+        "pinyin": "Yǒu yī ge nán tí, yào xiě chū yī ge shù zì. Wǒ zuò le sān cì, yě zhǎo bù chū cuò zài nǎr.",
+        "vi": "Có một bài khó phải tìm ra một con số. Mình làm ba lần mà vẫn không tìm ra sai ở đâu."
       },
       {
         "speaker": "xiaolin",
@@ -448,13 +448,13 @@
         "speaker": "li-laoshi",
         "zh": "阿明，我是李老师，现在在北京。你们快考试了，学习顺利吗？",
         "pinyin": "Ā Míng, wǒ shì Lǐ lǎo shī, xiàn zài zài Běi jīng. Nǐ men kuài kǎo shì le, xué xí shùn lì ma?",
-        "vi": "A Minh, cô là cô Lý, bây giờ đang ở Bắc Kinh. Các em sắp thi rồi, việc học có suôn sẻ không? (qua điện thoại)"
+        "vi": "A Minh, thầy Lý đây, bây giờ thầy đang ở Bắc Kinh. Các em sắp thi rồi, việc học có suôn sẻ không?"
       },
       {
         "speaker": "minh",
         "zh": "李老师好！我很努力，但是有些难题还不会做。",
         "pinyin": "Lǐ lǎo shī hǎo! Wǒ hěn nǔ lì, dàn shì yǒu xiē nán tí hái bù huì zuò.",
-        "vi": "Em chào cô Lý! Em rất cố gắng, nhưng còn một số bài khó em chưa biết làm ạ."
+        "vi": "Em chào thầy Lý! Em rất cố gắng, nhưng còn một số bài khó em chưa biết làm ạ."
       },
       {
         "speaker": "li-laoshi",
@@ -466,7 +466,7 @@
         "speaker": "minh",
         "zh": "谢谢老师！我会加油的！",
         "pinyin": "Xiè xie lǎo shī! Wǒ huì jiā yóu de!",
-        "vi": "Em cảm ơn cô! Em sẽ cố gắng ạ!"
+        "vi": "Em cảm ơn thầy! Em sẽ cố gắng ạ!"
       },
       {
         "speaker": "xiaolin",

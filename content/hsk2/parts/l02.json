@@ -32,7 +32,7 @@
     ],
     "dialogueId": "h2-d02",
     "grammarNotes": [
-      "Động từ + 过: đã từng làm gì (trải nghiệm đã có). 我已经看过地图了 nghĩa là mình đã từng xem bản đồ rồi. 已经 đứng trước động từ để nhấn mạnh việc đã xong: 你已经不在了.",
+      "Động từ + 过: đã làm gì, đã có trải nghiệm đó. 我已经看过地图了 là mình đã xem bản đồ rồi. 已经 đứng trước động từ, thường có 了 ở cuối câu, để nói việc đã xong.",
       "Động từ + 得 + bổ ngữ mức độ: 我走得太远了 (mình đi quá xa). 往 và 向 chỉ hướng đi: 往前走 (đi về phía trước), 向北走 (đi về hướng bắc).",
       "Mẫu 如果 A，(就) B: nếu A thì B, tiếng Việt cũng nói \"nếu… thì…\": 如果你向北走，东边就在你的右边. Câu hỏi đường thường mở đầu bằng 请问."
     ]
@@ -231,9 +231,9 @@
       "pos": "N",
       "level": 2,
       "example": {
-        "zh": "这里的道路很大。",
-        "pinyin": "Zhè lǐ de dào lù hěn dà.",
-        "vi": "Đường ở đây rất rộng."
+        "zh": "晚上道路上的车很少。",
+        "pinyin": "Wǎn shang dào lù shàng de chē hěn shǎo.",
+        "vi": "Buổi tối trên đường rất ít xe."
       },
       "reviewed": false
     },
@@ -407,39 +407,39 @@
     "lines": [
       {
         "speaker": "xiaolin",
-        "zh": "阿明，今天我们坐地铁去人民广场。上海的交通很好，你可以坐地铁，也可以坐公共汽车。",
-        "pinyin": "Ā Míng, jīn tiān wǒ men zuò dì tiě qù Rén mín guǎng chǎng. Shàng hǎi de jiāo tōng hěn hǎo, nǐ kě yǐ zuò dì tiě, yě kě yǐ zuò gōng gòng qì chē.",
-        "vi": "A Minh, hôm nay chúng ta đi tàu điện ngầm đến Quảng trường Nhân Dân. Giao thông ở Thượng Hải rất tốt, bạn có thể đi tàu điện ngầm, cũng có thể đi xe buýt."
+        "zh": "早，阿明！今天我们去人民广场。我们先坐公交车到地铁站，再坐地铁。",
+        "pinyin": "Zǎo, Ā Míng! Jīn tiān wǒ men qù Rén mín guǎng chǎng. Wǒ men xiān zuò gōng jiāo chē dào dì tiě zhàn, zài zuò dì tiě.",
+        "vi": "Chào buổi sáng, A Minh! Hôm nay chúng ta đi Quảng trường Nhân Dân. Mình đi xe buýt đến ga tàu điện ngầm trước, rồi đi tàu điện ngầm."
       },
       {
         "speaker": "minh",
-        "zh": "我已经看过地图了。地铁比公交车快，我们坐地铁吧。",
-        "pinyin": "Wǒ yǐ jīng kàn guo dì tú le. Dì tiě bǐ gōng jiāo chē kuài, wǒ men zuò dì tiě ba.",
-        "vi": "Mình đã xem bản đồ rồi. Tàu điện ngầm nhanh hơn xe buýt, chúng ta đi tàu điện ngầm nhé."
+        "zh": "我已经看过地图了。上海的交通真好，公共汽车和地铁都能到人民广场。",
+        "pinyin": "Wǒ yǐ jīng kàn guo dì tú le. Shàng hǎi de jiāo tōng zhēn hǎo, gōng gòng qì chē hé dì tiě dōu néng dào Rén mín guǎng chǎng.",
+        "vi": "Mình đã xem bản đồ rồi. Giao thông Thượng Hải tốt thật, đi xe buýt hay tàu điện ngầm đều đến được Quảng trường Nhân Dân."
       },
       {
         "speaker": "xiaolin",
-        "zh": "好。到了地铁站，你在这里等我，别走开，我去买水。",
-        "pinyin": "Hǎo. Dào le dì tiě zhàn, nǐ zài zhè lǐ děng wǒ, bié zǒu kāi, wǒ qù mǎi shuǐ.",
-        "vi": "Được. Đến ga rồi, bạn đứng đây đợi mình, đừng đi đâu nhé, mình đi mua nước."
+        "zh": "人民广场到了。你先出去，在八号口等我，别走开。我去买水。",
+        "pinyin": "Rén mín guǎng chǎng dào le. Nǐ xiān chū qù, zài bā hào kǒu děng wǒ, bié zǒu kāi. Wǒ qù mǎi shuǐ.",
+        "vi": "Đến Quảng trường Nhân Dân rồi. Bạn ra trước, đợi mình ở cửa ra số tám, đừng đi đâu nhé. Mình đi mua nước."
       },
       {
         "speaker": "minh",
-        "zh": "好的，我等你。",
-        "pinyin": "Hǎo de, wǒ děng nǐ.",
-        "vi": "Ừ, mình đợi bạn."
+        "zh": "好的，我在八号口等你。",
+        "pinyin": "Hǎo de, wǒ zài bā hào kǒu děng nǐ.",
+        "vi": "Ừ, mình đợi bạn ở cửa ra số tám."
       },
       {
         "speaker": "xiaolin",
-        "zh": "阿明，你在哪儿？我买水回来，你已经不在了！",
-        "pinyin": "Ā Míng, nǐ zài nǎr? Wǒ mǎi shuǐ huí lái, nǐ yǐ jīng bù zài le!",
-        "vi": "A Minh, bạn ở đâu vậy? Mình mua nước về thì bạn không còn ở đó nữa! (Gọi điện)"
+        "zh": "阿明，你在哪儿？我在八号口，没看到你！",
+        "pinyin": "Ā Míng, nǐ zài nǎr? Wǒ zài bā hào kǒu, méi kàn dào nǐ!",
+        "vi": "A Minh, bạn đang ở đâu vậy? Mình ở cửa ra số tám mà không thấy bạn! (Gọi điện)"
       },
       {
         "speaker": "minh",
-        "zh": "小林，对不起！我走过了一个路口，现在在广场的路边。我不知道往哪儿走。",
-        "pinyin": "Xiǎo Lín, duì bu qǐ! Wǒ zǒu guò le yī ge lù kǒu, xiàn zài zài guǎng chǎng de lù biān. Wǒ bù zhī dào wǎng nǎr zǒu.",
-        "vi": "Tiểu Lâm, xin lỗi bạn! Mình đã đi qua một ngã tư, giờ đang ở bên đường của quảng trường. Mình không biết đi hướng nào."
+        "zh": "小林，对不起！我从九号口出来了，还走过了一个路口。现在我在广场的路边，不知道往哪儿走。",
+        "pinyin": "Xiǎo Lín, duì bu qǐ! Wǒ cóng jiǔ hào kǒu chū lái le, hái zǒu guò le yī ge lù kǒu. Xiàn zài wǒ zài guǎng chǎng de lù biān, bù zhī dào wǎng nǎr zǒu.",
+        "vi": "Tiểu Lâm, xin lỗi bạn! Mình ra nhầm cửa số chín, còn đi qua một ngã tư nữa. Giờ mình đang ở ven đường cạnh quảng trường, không biết đi hướng nào."
       },
       {
         "speaker": "xiaolin",
@@ -449,9 +449,9 @@
       },
       {
         "speaker": "minh",
-        "zh": "好。我问了一个人，他说往前走，走过公路，对面就是地铁站。",
-        "pinyin": "Hǎo. Wǒ wèn le yī ge rén, tā shuō wǎng qián zǒu, zǒu guò gōng lù, duì miàn jiù shì dì tiě zhàn.",
-        "vi": "Ừ. Mình hỏi một người, anh ấy bảo đi thẳng về phía trước, đi qua đường cái, đối diện chính là ga tàu điện ngầm."
+        "zh": "好。我问了一个人，他说往前走，地铁站就在马路对面。",
+        "pinyin": "Hǎo. Wǒ wèn le yī ge rén, tā shuō wǎng qián zǒu, dì tiě zhàn jiù zài mǎ lù duì miàn.",
+        "vi": "Ừ. Mình hỏi một người, anh ấy bảo cứ đi thẳng về phía trước, ga tàu điện ngầm ở ngay bên kia đường."
       },
       {
         "speaker": "xiaolin",
@@ -485,9 +485,9 @@
       },
       {
         "speaker": "minh",
-        "zh": "我明白了。我会记住这里的道路，下次我一个人来。",
-        "pinyin": "Wǒ míng bai le. Wǒ huì jì zhù zhè lǐ de dào lù, xià cì wǒ yī ge rén lái.",
-        "vi": "Mình hiểu rồi. Mình sẽ nhớ đường ở đây, lần sau mình tự đến một mình."
+        "zh": "我明白了。我会记住这里的道路。下次我先看看是几号口，再出来。",
+        "pinyin": "Wǒ míng bai le. Wǒ huì jì zhù zhè lǐ de dào lù. Xià cì wǒ xiān kàn kan shì jǐ hào kǒu, zài chū lái.",
+        "vi": "Mình hiểu rồi. Mình sẽ nhớ đường sá ở đây. Lần sau mình xem trước là cửa số mấy rồi mới đi ra."
       }
     ],
     "properNouns": ["上海", "人民广场"]

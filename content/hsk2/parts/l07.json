@@ -31,8 +31,8 @@
     "dialogueId": "h2-d07",
     "grammarNotes": [
       "Lượng từ đi với sách vở: 本 cho cuốn sách (一本小说), 篇 cho bài văn, bài báo, truyện ngắn (一篇故事), 句 cho một câu nói (一句话). Dùng 份 cho một tờ báo: 一份晚报.",
-      "Lặp động từ để nói làm thử, làm nhẹ nhàng: 查一查 (tra thử xem), 看一看 (xem một chút). Câu đề nghị mềm hơn: 先查一查电脑吧.",
-      "越来越 + tính từ: ngày càng …. Ví dụ 你的汉语会越来越好 (tiếng Hán của bạn sẽ ngày càng tốt). 看不明白 là bổ ngữ khả năng phủ định: đọc mà không hiểu."
+      "Lặp động từ để nói làm thử, làm nhẹ nhàng: 查一查 (tra thử xem), 看一看 (xem một chút). Câu đề nghị mềm hơn: 先在电脑上查一查吧.",
+      "看不明白 là bổ ngữ khả năng phủ định: đọc mà không hiểu. Muốn nói sẽ hiểu được thì dùng 能 + động từ + 明白: 很快就能看明白了 (chẳng mấy chốc sẽ đọc hiểu được); 就 nhấn mạnh việc đến sớm."
     ]
   },
   "words": [
@@ -386,14 +386,14 @@
       },
       {
         "speaker": "xiaolin",
-        "zh": "没关系，我带你去办借书的事。你要用名字和电话。",
-        "pinyin": "Méi guān xi, wǒ dài nǐ qù bàn jiè shū de shì. Nǐ yào yòng míng zi hé diàn huà.",
-        "vi": "Không sao, mình dẫn bạn đi làm thủ tục mượn sách. Bạn cần dùng tên và số điện thoại."
+        "zh": "没关系，我带你去办借书的事。你要写名字和电话。",
+        "pinyin": "Méi guān xi, wǒ dài nǐ qù bàn jiè shū de shì. Nǐ yào xiě míng zi hé diàn huà.",
+        "vi": "Không sao, mình dẫn bạn đi làm thẻ mượn sách. Bạn phải ghi tên và số điện thoại."
       },
       {
         "speaker": "minh",
-        "zh": "办好了！我想借一本小说，先查一查电脑吧。",
-        "pinyin": "Bàn hǎo le! Wǒ xiǎng jiè yī běn xiǎo shuō, xiān chá yī chá diàn nǎo ba.",
+        "zh": "办好了！我想借一本小说，先在电脑上查一查吧。",
+        "pinyin": "Bàn hǎo le! Wǒ xiǎng jiè yī běn xiǎo shuō, xiān zài diàn nǎo shàng chá yī chá ba.",
         "vi": "Làm xong rồi! Mình muốn mượn một cuốn tiểu thuyết, tra thử trên máy tính trước đã."
       },
       {
@@ -424,7 +424,7 @@
         "speaker": "xiaolin",
         "zh": "现在去看报纸吧。这是今天的日报，旁边是昨天的晚报。",
         "pinyin": "Xiàn zài qù kàn bào zhǐ ba. Zhè shì jīn tiān de rì bào, páng biān shì zuó tiān de wǎn bào.",
-        "vi": "Giờ đi đọc báo nhé. Đây là nhật báo hôm nay, kia là báo chiều hôm qua."
+        "vi": "Giờ đi đọc báo nhé. Đây là nhật báo hôm nay, bên cạnh là báo chiều hôm qua."
       },
       {
         "speaker": "minh",
@@ -434,15 +434,15 @@
       },
       {
         "speaker": "xiaolin",
-        "zh": "慢慢看，一天读一篇，你的汉语会越来越好。",
-        "pinyin": "Màn man kàn, yī tiān dú yī piān, nǐ de Hàn yǔ huì yuè lái yuè hǎo.",
-        "vi": "Cứ đọc từ từ, mỗi ngày một bài, tiếng Hán của bạn sẽ ngày càng tốt."
+        "zh": "慢慢看，一天读一篇，很快就能看明白了。",
+        "pinyin": "Màn man kàn, yī tiān dú yī piān, hěn kuài jiù néng kàn míng bai le.",
+        "vi": "Cứ đọc từ từ, mỗi ngày một bài, chẳng mấy chốc bạn sẽ đọc hiểu được thôi."
       },
       {
         "speaker": "minh",
-        "zh": "谢谢你。下次我们一个星期来一次，一起看报纸，好吗？",
-        "pinyin": "Xiè xie nǐ. Xià cì wǒ men yī ge xīng qī lái yī cì, yī qǐ kàn bào zhǐ, hǎo ma?",
-        "vi": "Cảm ơn bạn. Lần sau mỗi tuần mình đến một lần, cùng đọc báo nhé?"
+        "zh": "谢谢你。我们一个星期来一次，一起看报纸，好吗？",
+        "pinyin": "Xiè xie nǐ. Wǒ men yī ge xīng qī lái yī cì, yī qǐ kàn bào zhǐ, hǎo ma?",
+        "vi": "Cảm ơn bạn. Mỗi tuần chúng ta đến đây một lần, cùng đọc báo nhé?"
       },
       {
         "speaker": "xiaolin",
