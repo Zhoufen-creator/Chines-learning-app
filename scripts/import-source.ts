@@ -12,6 +12,9 @@ import { isPinyinConsistent, getTones, stripTones } from '../src/lib/pinyin';
 /** Upstream file: ivankra/hsk30 `hsk30.csv`, saved unmodified. */
 export const UPSTREAM_CSV = 'content/source/upstream/hsk30.csv';
 
+/** The levels this script writes. */
+export const LEVELS: readonly Level[] = [1, 2, 3];
+
 /** Output file of one level, e.g. `content/source/hsk1.json`. */
 export function outputFile(level: Level): string {
   return `content/source/hsk${level}.json`;
@@ -250,14 +253,16 @@ function main(): void {
     console.error(`import-source: ${UPSTREAM_CSV} is missing.`);
     process.exit(1);
   }
-  const level: Level = 1;
-  const words = convertSourceWords(readFileSync(input, 'utf8'), level);
-  const output = resolve(root, outputFile(level));
-  mkdirSync(dirname(output), { recursive: true });
-  writeFileSync(output, serializeSourceWords(words));
-  console.log(
-    `import-source: wrote ${words.length} HSK ${level} words to ${outputFile(level)}.`,
-  );
+  const csvText = readFileSync(input, 'utf8');
+  for (const level of LEVELS) {
+    const words = convertSourceWords(csvText, level);
+    const output = resolve(root, outputFile(level));
+    mkdirSync(dirname(output), { recursive: true });
+    writeFileSync(output, serializeSourceWords(words));
+    console.log(
+      `import-source: wrote ${words.length} HSK ${level} words to ${outputFile(level)}.`,
+    );
+  }
 }
 
 if (
