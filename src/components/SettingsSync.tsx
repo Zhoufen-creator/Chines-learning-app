@@ -1,5 +1,5 @@
 /* eslint-disable react-refresh/only-export-components */
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import { useProgress } from '../data/progress/ProgressContext';
 import type {
   ProgressStore,
@@ -94,10 +94,31 @@ async function loadSaved(
   return result as Partial<SettingsValues>;
 }
 
+/**
+ * localStorage key of the theme mirror. The inline script in index.html reads it before the first
+ * paint, so the page does not flash light; IndexedDB stays the source of truth.
+ */
+export const THEME_MIRROR_KEY = 'hoc-tieng-trung:theme';
+
+/** Browser theme colour per theme; index.html uses the same values. */
+export const THEME_COLORS = { light: '#b91c1c', dark: '#0f172a' } as const;
+
 function applyTheme(dark: boolean): void {
   const root = document.documentElement;
   root.classList.toggle('dark', dark);
   root.style.colorScheme = dark ? 'dark' : '';
+  document
+    .querySelector('meta[name="theme-color"]')
+    ?.setAttribute('content', dark ? THEME_COLORS.dark : THEME_COLORS.light);
+}
+
+/** Storage may be blocked (private mode, disabled cookies): the mirror is then skipped. */
+function mirrorTheme(theme: SettingsValues['theme']): void {
+  try {
+    window.localStorage.setItem(THEME_MIRROR_KEY, theme);
+  } catch {
+    // The theme is still applied from the store; only the next start may flash.
+  }
 }
 
 /**
@@ -105,7 +126,7 @@ function applyTheme(dark: boolean): void {
  * the store, and saves each change the user makes. Renders nothing. Failures
  * keep the in-memory values.
  */
-function usePersistedSettings(): void {
+function usePersistedSettings(setLoaded: (loaded: boolean) => void): void {
   const progress = useProgress();
   useEffect(() => {
     let active = true;
@@ -137,7 +158,10 @@ function usePersistedSettings(): void {
           for (const key of changed) delete values[key];
           replaceSettings(values);
         })
-        .catch(() => undefined);
+        .catch(() => undefined)
+        .finally(() => {
+          if (active) setLoaded(true);
+        });
     };
 
     const unsubscribeSettings = useSettingsStore.subscribe(
@@ -160,12 +184,18 @@ function usePersistedSettings(): void {
       unsubscribeSettings();
       unsubscribeSync();
     };
-  }, [progress]);
+  }, [progress, setLoaded]);
 }
 
-function useThemeEffect(): void {
+/**
+ * Applies the theme once the saved settings were read; until then the class set by index.html
+ * stays, so the defaults do not flash over the saved theme.
+ */
+function useThemeEffect(ready: boolean): void {
   const theme = useSettingsStore((s) => s.theme);
   useEffect(() => {
+    if (!ready) return undefined;
+    mirrorTheme(theme);
     if (theme !== 'system') {
       applyTheme(theme === 'dark');
       return undefined;
@@ -179,11 +209,12 @@ function useThemeEffect(): void {
     update();
     query.addEventListener('change', update);
     return () => query.removeEventListener('change', update);
-  }, [theme]);
+  }, [theme, ready]);
 }
 
 export default function SettingsSync() {
-  usePersistedSettings();
-  useThemeEffect();
+  const [ready, setReady] = useState(false);
+  usePersistedSettings(setReady);
+  useThemeEffect(ready);
   return null;
 }

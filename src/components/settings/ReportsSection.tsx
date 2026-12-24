@@ -78,7 +78,7 @@ export default function ReportsSection() {
   }
 
   const buttonClass =
-    'min-h-11 rounded-md border border-slate-300 bg-white px-4 py-2.5 text-sm font-medium hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-600 disabled:opacity-60 dark:border-slate-600 dark:bg-slate-800 dark:hover:bg-slate-700';
+    'min-h-11 rounded-md border border-line-strong bg-surface px-4 py-2.5 text-sm font-medium hover:bg-surface-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-ink disabled:opacity-60';
 
   return (
     <section
@@ -91,15 +91,13 @@ export default function ReportsSection() {
       {error ? (
         <p
           role="alert"
-          className="rounded-md border border-red-300 bg-red-50 p-3 text-sm text-red-800 dark:border-red-800 dark:bg-red-950 dark:text-red-200"
+          className="rounded-md border border-danger-ink/40 bg-danger-soft p-3 text-sm text-danger-ink"
         >
           {error}
         </p>
       ) : null}
       {reports !== null && reports.length === 0 ? (
-        <p className="text-sm text-slate-600 dark:text-slate-400">
-          {text.empty}
-        </p>
+        <p className="text-sm text-ink-muted">{text.empty}</p>
       ) : null}
       {reports !== null && reports.length > 0 ? (
         <ul aria-label={text.listLabel} className="flex flex-col gap-3">
@@ -108,20 +106,17 @@ export default function ReportsSection() {
             return (
               <li
                 key={report.id}
-                className="flex flex-col gap-2 rounded-md border border-slate-200 p-3 dark:border-slate-700"
+                className="flex flex-col gap-2 rounded-md border border-line p-3"
               >
                 <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
                   <span lang="zh-Hans" className="text-xl font-semibold">
                     {hanzi}
                   </span>
-                  <time
-                    dateTime={report.at}
-                    className="text-sm text-slate-600 dark:text-slate-400"
-                  >
+                  <time dateTime={report.at} className="text-sm text-ink-muted">
                     {formatReportDate(report.at)}
                   </time>
                   <span
-                    className={`text-sm font-medium ${report.resolved ? 'text-green-700 dark:text-green-400' : 'text-amber-700 dark:text-amber-400'}`}
+                    className={`text-sm font-medium ${report.resolved ? 'text-success-ink' : 'text-warning-ink'}`}
                   >
                     {report.resolved ? text.resolved : text.open}
                   </span>

@@ -1,3 +1,5 @@
+import { readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
 import { act, cleanup, render, screen, waitFor } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
@@ -9,7 +11,7 @@ import { SpeakerProvider, useSpeaker } from '../speech/SpeakerContext';
 import { DEFAULT_SETTINGS, useSettingsStore } from '../state/settingsStore';
 import { useSyncStore } from '../state/syncStore';
 import PreferencesSection from './settings/PreferencesSection';
-import SettingsSync from './SettingsSync';
+import SettingsSync, { THEME_COLORS, THEME_MIRROR_KEY } from './SettingsSync';
 
 const text = viText.pages.settings.preferences;
 
@@ -20,9 +22,50 @@ beforeEach(() => {
 afterEach(() => {
   cleanup();
   vi.unstubAllGlobals();
+  vi.restoreAllMocks();
+  localStorage.clear();
   document.documentElement.classList.remove('dark');
   document.documentElement.style.colorScheme = '';
+  document.head.querySelector('meta[name="theme-color"]')?.remove();
 });
+
+/** A matchMedia stub whose result can be changed; listeners are kept in a set. */
+function stubMatchMedia(matches: boolean) {
+  const listeners = new Set<() => void>();
+  const media = {
+    matches,
+    addEventListener: (_: string, fn: () => void) => listeners.add(fn),
+    removeEventListener: (_: string, fn: () => void) => listeners.delete(fn),
+  };
+  vi.stubGlobal('matchMedia', () => media);
+  return { media, listeners };
+}
+
+function addThemeColorMeta(): HTMLMetaElement {
+  const meta = document.createElement('meta');
+  meta.name = 'theme-color';
+  meta.content = THEME_COLORS.light;
+  document.head.append(meta);
+  return meta;
+}
+
+/** Storage that throws on every access, as when the browser blocks it. */
+function blockStorage(): void {
+  const blocked = () => {
+    throw new DOMException('blocked', 'SecurityError');
+  };
+  vi.spyOn(Storage.prototype, 'getItem').mockImplementation(blocked);
+  vi.spyOn(Storage.prototype, 'setItem').mockImplementation(blocked);
+}
+
+const indexHtml = readFileSync(resolve(process.cwd(), 'index.html'), 'utf8');
+
+/** Runs the inline theme script of index.html, as the browser does before the first paint. */
+function runThemeScript(): void {
+  const match = /<script>([\s\S]*?)<\/script>/.exec(indexHtml);
+  if (!match) throw new Error('no inline script in index.html');
+  new Function(match[1])();
+}
 
 function Speak() {
   const speaker = useSpeaker();
@@ -229,6 +272,7 @@ describe('SettingsSync', () => {
 
   it('FR-13: theme dark adds the dark class and light removes it', async () => {
     renderSync(new MemoryProgressStore());
+    await loaded();
     const root = document.documentElement;
     const user = userEvent.setup();
     await user.click(
@@ -252,6 +296,7 @@ describe('SettingsSync', () => {
     };
     vi.stubGlobal('matchMedia', () => media);
     renderSync(new MemoryProgressStore());
+    await loaded();
     const root = document.documentElement;
     expect(root.classList.contains('dark')).toBe(true);
     expect(listeners.size).toBe(1);
@@ -289,5 +334,113 @@ describe('SettingsSync', () => {
       { text: '你好', rate: 'normal', rateFactor: 0.8 },
       { text: '你好', rate: 'normal', rateFactor: 1.2 },
     ]);
+  });
+  it('FR-13: keeps the theme set before the first paint until the saved settings are read', async () => {
+    const store = new MemoryProgressStore();
+    await store.putSetting('theme', 'dark');
+    const root = document.documentElement;
+    root.classList.add('dark');
+    stubMatchMedia(false);
+    renderSync(store);
+    // The defaults (system, light here) must not replace the class before loading.
+    expect(root.classList.contains('dark')).toBe(true);
+    await loaded();
+    expect(useSettingsStore.getState().theme).toBe('dark');
+    expect(root.classList.contains('dark')).toBe(true);
+  });
+
+  it('FR-13: mirrors the theme choice to localStorage once loaded and on each change', async () => {
+    const store = new MemoryProgressStore();
+    await store.putSetting('theme', 'dark');
+    renderSync(store);
+    await loaded();
+    expect(localStorage.getItem(THEME_MIRROR_KEY)).toBe('dark');
+    const user = userEvent.setup();
+    await user.click(
+      screen.getByRole('radio', { name: text.themeOptions.light }),
+    );
+    expect(localStorage.getItem(THEME_MIRROR_KEY)).toBe('light');
+    await user.click(
+      screen.getByRole('radio', { name: text.themeOptions.system }),
+    );
+    expect(localStorage.getItem(THEME_MIRROR_KEY)).toBe('system');
+    // IndexedDB stays the source of truth.
+    const saved = (await store.getSettings()).find((s) => s.key === 'theme');
+    expect(saved?.value).toBe('system');
+  });
+
+  it('FR-13: the browser theme colour follows the theme', async () => {
+    const meta = addThemeColorMeta();
+    renderSync(new MemoryProgressStore());
+    await loaded();
+    const user = userEvent.setup();
+    await user.click(
+      screen.getByRole('radio', { name: text.themeOptions.dark }),
+    );
+    expect(meta.content).toBe(THEME_COLORS.dark);
+    await user.click(
+      screen.getByRole('radio', { name: text.themeOptions.light }),
+    );
+    expect(meta.content).toBe(THEME_COLORS.light);
+  });
+
+  it('FR-13: when localStorage throws, the app still starts and applies the theme from the store', async () => {
+    blockStorage();
+    const store = new MemoryProgressStore();
+    await store.putSetting('theme', 'dark');
+    expect(() => runThemeScript()).not.toThrow();
+    expect(document.documentElement.classList.contains('dark')).toBe(false);
+    renderSync(store);
+    await loaded();
+    const root = document.documentElement;
+    expect(root.classList.contains('dark')).toBe(true);
+    await userEvent.click(
+      screen.getByRole('radio', { name: text.themeOptions.light }),
+    );
+    expect(root.classList.contains('dark')).toBe(false);
+    expect(useSettingsStore.getState().theme).toBe('light');
+  });
+});
+
+describe('index.html theme script', () => {
+  it('FR-13: sets the dark class and theme colour from the mirror', () => {
+    const meta = addThemeColorMeta();
+    stubMatchMedia(false);
+    localStorage.setItem(THEME_MIRROR_KEY, 'dark');
+    runThemeScript();
+    expect(document.documentElement.classList.contains('dark')).toBe(true);
+    expect(document.documentElement.style.colorScheme).toBe('dark');
+    expect(meta.content).toBe(THEME_COLORS.dark);
+  });
+
+  it('FR-13: stays light for light under a dark system preference', () => {
+    const meta = addThemeColorMeta();
+    stubMatchMedia(true);
+    localStorage.setItem(THEME_MIRROR_KEY, 'light');
+    runThemeScript();
+    expect(document.documentElement.classList.contains('dark')).toBe(false);
+    expect(meta.content).toBe(THEME_COLORS.light);
+  });
+
+  it('FR-13: follows the system preference for system or no saved value', () => {
+    stubMatchMedia(true);
+    runThemeScript();
+    expect(document.documentElement.classList.contains('dark')).toBe(true);
+    document.documentElement.classList.remove('dark');
+    localStorage.setItem(THEME_MIRROR_KEY, 'system');
+    runThemeScript();
+    expect(document.documentElement.classList.contains('dark')).toBe(true);
+  });
+
+  it('survives blocked storage and a missing matchMedia', () => {
+    blockStorage();
+    expect(() => runThemeScript()).not.toThrow();
+    expect(document.documentElement.classList.contains('dark')).toBe(false);
+  });
+
+  it('uses the same key and colours as SettingsSync', () => {
+    expect(indexHtml).toContain(`'${THEME_MIRROR_KEY}'`);
+    expect(indexHtml).toContain(`'${THEME_COLORS.dark}'`);
+    expect(indexHtml).toContain(`'${THEME_COLORS.light}'`);
   });
 });

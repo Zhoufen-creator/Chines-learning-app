@@ -17,7 +17,7 @@ function hasAuthError(hash: string, search: string): boolean {
 }
 
 const linkClass =
-  'inline-flex min-h-11 items-center rounded-md bg-red-700 px-4 font-bold text-white hover:bg-red-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-600';
+  'inline-flex min-h-11 items-center rounded-md bg-primary px-4 font-bold text-on-primary hover:bg-primary/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-ink';
 
 /**
  * Where the login link lands. It must not redirect or change the URL: supabase-js reads the

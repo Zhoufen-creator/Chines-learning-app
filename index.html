@@ -4,6 +4,34 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#b91c1c" />
+    <script>
+      // Sets the theme before the first paint (FR-13), from the mirror that SettingsSync keeps in
+      // localStorage, or from the system for "system" or no value. IndexedDB stays the source of
+      // truth; SettingsSync applies its value once loaded. Colours match THEME_COLORS there.
+      (function () {
+        var theme = null;
+        try {
+          theme = window.localStorage.getItem('hoc-tieng-trung:theme');
+        } catch (error) {
+          // Blocked storage: fall back to the system preference.
+        }
+        var dark = theme === 'dark';
+        if (theme !== 'dark' && theme !== 'light') {
+          try {
+            dark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          } catch (error) {
+            dark = false;
+          }
+        }
+        var root = document.documentElement;
+        if (dark) {
+          root.classList.add('dark');
+          root.style.colorScheme = 'dark';
+        }
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute('content', dark ? '#0f172a' : '#b91c1c');
+      })();
+    </script>
     <link rel="manifest" href="/manifest.webmanifest" />
     <link rel="apple-touch-icon" href="/icons/icon-192.png" />
     <title>Học tiếng Trung</title>

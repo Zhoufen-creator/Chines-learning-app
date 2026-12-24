@@ -46,7 +46,7 @@ function RadioGroup<T extends string | number>({
               />
               <label
                 htmlFor={id}
-                className="block min-h-11 cursor-pointer rounded-md border border-slate-300 bg-white px-4 py-2.5 text-sm peer-checked:border-red-600 peer-checked:bg-red-50 peer-checked:font-bold peer-checked:text-red-700 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-red-600 dark:border-slate-600 dark:bg-slate-800 dark:peer-checked:bg-red-950 dark:peer-checked:text-red-300"
+                className="block min-h-11 cursor-pointer rounded-md border border-line-strong bg-surface px-4 py-2.5 text-sm peer-checked:border-accent-ink peer-checked:bg-accent-soft peer-checked:font-bold peer-checked:text-accent-ink peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-accent-ink"
               >
                 {label(option)}
               </label>
@@ -76,13 +76,13 @@ function ToggleRow({ label, hint, checked, onChange }: ToggleRowProps) {
         checked={checked}
         aria-describedby={hintId}
         onChange={(event) => onChange(event.target.checked)}
-        className="mt-1 size-5 shrink-0 accent-red-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-600"
+        className="mt-1 size-5 shrink-0 accent-accent-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-ink"
       />
       <div>
         <label htmlFor={id} className="font-semibold">
           {label}
         </label>
-        <p id={hintId} className="text-sm text-slate-600 dark:text-slate-400">
+        <p id={hintId} className="text-sm text-ink-muted">
           {hint}
         </p>
       </div>
@@ -91,11 +91,7 @@ function ToggleRow({ label, hint, checked, onChange }: ToggleRowProps) {
 }
 
 function Group({ children }: { children: ReactNode }) {
-  return (
-    <div className="border-t border-slate-200 pt-4 dark:border-slate-700">
-      {children}
-    </div>
-  );
+  return <div className="border-t border-line pt-4">{children}</div>;
 }
 
 export default function PreferencesSection() {
