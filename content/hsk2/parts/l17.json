@@ -1,0 +1,501 @@
+{
+  "lesson": {
+    "id": "h2-l17",
+    "level": 2,
+    "order": 17,
+    "title": "Ngõ nghệ thuật",
+    "topic": "Điện thoại, ảnh và mạng",
+    "mapStop": "田子坊",
+    "wordIds": [
+      "h2-0201",
+      "h2-0310",
+      "h2-0141",
+      "h2-0566",
+      "h2-0568",
+      "h2-0618",
+      "h2-0619",
+      "h2-0719",
+      "h2-0552",
+      "h2-0600",
+      "h2-0720",
+      "h2-0088",
+      "h2-0254",
+      "h2-0205",
+      "h2-0497",
+      "h2-0234",
+      "h2-0235",
+      "h2-0236",
+      "h2-0678",
+      "h2-0383",
+      "h2-0617",
+      "h2-0309"
+    ],
+    "dialogueId": "h2-d17",
+    "grammarNotes": [
+      "Giới từ 用 + công cụ + động từ nghĩa là dùng … để làm gì: 我用手机照相 (tôi dùng điện thoại để chụp ảnh).",
+      "Cặp 先 … 再 … chỉ thứ tự hành động: 先关机，再开机 (tắt máy trước, rồi mới bật lại). Dùng khi hướng dẫn từng bước.",
+      "Câu hỏi khẳng định + phủ định: 有没有信号? (có tín hiệu không?), 可以不可以? (có được không?). Cách hỏi này cùng nghĩa với câu hỏi dùng 吗 nhưng nghe tự nhiên hơn khi đang trao đổi."
+    ]
+  },
+  "words": [
+    {
+      "id": "h2-0201",
+      "hanzi": "关机",
+      "pinyin": "guān jī",
+      "tones": [1, 1],
+      "hanViet": "quan cơ",
+      "meaningVi": ["tắt máy"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "上课的时候请关机。",
+        "pinyin": "Shàng kè de shí hou qǐng guān jī.",
+        "vi": "Lúc đang học xin hãy tắt máy."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0310",
+      "hanzi": "开机",
+      "pinyin": "kāi jī",
+      "tones": [1, 1],
+      "hanViet": "khai cơ",
+      "meaningVi": ["bật máy", "khởi động máy"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "我的电脑开机很慢。",
+        "pinyin": "Wǒ de diàn nǎo kāi jī hěn màn.",
+        "vi": "Máy tính của tôi khởi động rất chậm."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0141",
+      "hanzi": "短信",
+      "pinyin": "duǎn xìn",
+      "tones": [3, 4],
+      "hanViet": "đoản tín",
+      "meaningVi": ["tin nhắn"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "我给朋友写了一个短信。",
+        "pinyin": "Wǒ gěi péng you xiě le yī ge duǎn xìn.",
+        "vi": "Tôi đã nhắn một tin cho bạn."
+      },
+      "emoji": "💬",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0566",
+      "hanzi": "网",
+      "pinyin": "wǎng",
+      "tones": [3],
+      "hanViet": "võng",
+      "meaningVi": ["mạng", "lưới"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "我家没有网。",
+        "pinyin": "Wǒ jiā méi yǒu wǎng.",
+        "vi": "Nhà tôi không có mạng."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0568",
+      "hanzi": "网站",
+      "pinyin": "wǎng zhàn",
+      "tones": [3, 4],
+      "hanViet": "võng trạm",
+      "meaningVi": ["trang web", "website"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "这个网站有很多新闻。",
+        "pinyin": "Zhè ge wǎng zhàn yǒu hěn duō xīn wén.",
+        "vi": "Trang web này có rất nhiều tin tức."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0618",
+      "hanzi": "信号",
+      "pinyin": "xìn hào",
+      "tones": [4, 4],
+      "hanViet": "tín hiệu",
+      "meaningVi": ["tín hiệu", "sóng"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "山上手机没有信号。",
+        "pinyin": "Shān shàng shǒu jī méi yǒu xìn hào.",
+        "vi": "Trên núi điện thoại không có sóng."
+      },
+      "emoji": "📶",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0619",
+      "hanzi": "信息",
+      "pinyin": "xìn xī",
+      "tones": [4, 1],
+      "hanViet": "tín tức",
+      "meaningVi": ["thông tin", "tin nhắn"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "我看到了你的信息。",
+        "pinyin": "Wǒ kàn dào le nǐ de xìn xī.",
+        "vi": "Tôi đã thấy tin nhắn của bạn."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0719",
+      "hanzi": "照片",
+      "pinyin": "zhào piàn",
+      "tones": [4, 4],
+      "hanViet": "chiếu phiến",
+      "meaningVi": ["ảnh", "tấm ảnh"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "这是我在上海的照片。",
+        "pinyin": "Zhè shì wǒ zài Shàng hǎi de zhào piàn.",
+        "vi": "Đây là ảnh của tôi ở Thượng Hải."
+      },
+      "emoji": "📷",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0552",
+      "hanzi": "图片",
+      "pinyin": "tú piàn",
+      "tones": [2, 4],
+      "hanViet": "đồ phiến",
+      "meaningVi": ["hình ảnh", "ảnh minh họa"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "这个网站上有很多图片。",
+        "pinyin": "Zhè ge wǎng zhàn shàng yǒu hěn duō tú piàn.",
+        "vi": "Trang web này có rất nhiều hình ảnh."
+      },
+      "emoji": "🖼️",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0600",
+      "hanzi": "相机",
+      "pinyin": "xiàng jī",
+      "tones": [4, 1],
+      "hanViet": "tướng cơ",
+      "meaningVi": ["máy ảnh"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "我想买一个新相机。",
+        "pinyin": "Wǒ xiǎng mǎi yī ge xīn xiàng jī.",
+        "vi": "Tôi muốn mua một chiếc máy ảnh mới."
+      },
+      "emoji": "📷",
+      "mnemonic": "Ghép 相 (hình ảnh) + 机 (máy): máy chụp hình. Chú ý 相 ở đây đọc xiàng, không phải xiāng.",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0720",
+      "hanzi": "照相",
+      "pinyin": "zhào xiàng",
+      "tones": [4, 4],
+      "hanViet": "chiếu tướng",
+      "meaningVi": ["chụp ảnh"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "我们在公园照相吧。",
+        "pinyin": "Wǒ men zài gōng yuán zhào xiàng ba.",
+        "vi": "Chúng ta chụp ảnh ở công viên đi."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0088",
+      "hanzi": "打印",
+      "pinyin": "dǎ yìn",
+      "tones": [3, 4],
+      "hanViet": "đả ấn",
+      "meaningVi": ["in"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "请帮我打印这个。",
+        "pinyin": "Qǐng bāng wǒ dǎ yìn zhè ge.",
+        "vi": "Nhờ bạn in giúp tôi cái này."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0254",
+      "hanzi": "计算机",
+      "pinyin": "jì suàn jī",
+      "tones": [4, 4, 1],
+      "hanViet": "kế toán cơ",
+      "meaningVi": ["máy tính"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "我在计算机上写作业。",
+        "pinyin": "Wǒ zài jì suàn jī shàng xiě zuò yè.",
+        "vi": "Tôi làm bài tập trên máy tính."
+      },
+      "emoji": "💻",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0205",
+      "hanzi": "广告",
+      "pinyin": "guǎng gào",
+      "tones": [3, 4],
+      "hanViet": "quảng cáo",
+      "meaningVi": ["quảng cáo"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "电视上有很多广告。",
+        "pinyin": "Diàn shì shàng yǒu hěn duō guǎng gào.",
+        "vi": "Trên ti vi có rất nhiều quảng cáo."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0497",
+      "hanzi": "手表",
+      "pinyin": "shǒu biǎo",
+      "tones": [3, 3],
+      "hanViet": "thủ biểu",
+      "meaningVi": ["đồng hồ đeo tay"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "这是爸爸给我的手表。",
+        "pinyin": "Zhè shì bà ba gěi wǒ de shǒu biǎo.",
+        "vi": "Đây là chiếc đồng hồ bố tặng tôi."
+      },
+      "emoji": "⌚",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0234",
+      "hanzi": "画",
+      "pinyin": "huà",
+      "tones": [4],
+      "hanViet": "họa",
+      "meaningVi": ["vẽ", "tranh"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "她在画一个小孩儿。",
+        "pinyin": "Tā zài huà yī ge xiǎo háir.",
+        "vi": "Cô ấy đang vẽ một đứa bé."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0235",
+      "hanzi": "画家",
+      "pinyin": "huà jiā",
+      "tones": [4, 1],
+      "hanViet": "họa gia",
+      "meaningVi": ["họa sĩ"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "他是一个有名的画家。",
+        "pinyin": "Tā shì yī ge yǒu míng de huà jiā.",
+        "vi": "Ông ấy là một họa sĩ nổi tiếng."
+      },
+      "emoji": "🧑‍🎨",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0236",
+      "hanzi": "画儿",
+      "pinyin": "huàr",
+      "tones": [4],
+      "hanViet": "họa",
+      "meaningVi": ["bức tranh", "tranh"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "墙上有一个画儿。",
+        "pinyin": "Qiáng shàng yǒu yī ge huàr.",
+        "vi": "Trên tường có một bức tranh."
+      },
+      "emoji": "🖼️",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0678",
+      "hanzi": "影片",
+      "pinyin": "yǐng piàn",
+      "tones": [3, 4],
+      "hanViet": "ảnh phiến",
+      "meaningVi": ["phim", "bộ phim"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "这个影片很好看。",
+        "pinyin": "Zhè ge yǐng piàn hěn hǎo kàn.",
+        "vi": "Bộ phim này rất hay."
+      },
+      "emoji": "🎬",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0383",
+      "hanzi": "明星",
+      "pinyin": "míng xīng",
+      "tones": [2, 1],
+      "hanViet": "minh tinh",
+      "meaningVi": ["ngôi sao", "minh tinh"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "这个明星很有名。",
+        "pinyin": "Zhè ge míng xīng hěn yǒu míng.",
+        "vi": "Ngôi sao này rất nổi tiếng."
+      },
+      "emoji": "🌟",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0617",
+      "hanzi": "信",
+      "pinyin": "xìn",
+      "tones": [4],
+      "hanViet": "tín",
+      "meaningVi": ["thư", "tin"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "我给爷爷写信。",
+        "pinyin": "Wǒ gěi yé ye xiě xìn.",
+        "vi": "Tôi viết thư cho ông."
+      },
+      "emoji": "✉️",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0309",
+      "hanzi": "卡",
+      "pinyin": "kǎ",
+      "tones": [3],
+      "hanViet": "",
+      "meaningVi": ["thẻ", "card"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "我买了一个新手机卡。",
+        "pinyin": "Wǒ mǎi le yī ge xīn shǒu jī kǎ.",
+        "vi": "Tôi đã mua một thẻ SIM điện thoại mới."
+      },
+      "emoji": "💳",
+      "reviewed": false
+    }
+  ],
+  "dialogue": {
+    "id": "h2-d17",
+    "episode": 42,
+    "title": "Ngõ nghệ thuật",
+    "characters": ["minh", "xiaolin"],
+    "lines": [
+      {
+        "speaker": "xiaolin",
+        "zh": "阿明，这是田子坊，很多画家在这儿画画儿。你带相机了吗？",
+        "pinyin": "Ā Míng, zhè shì Tián zǐ fāng, hěn duō huà jiā zài zhèr huà huàr. Nǐ dài xiàng jī le ma?",
+        "vi": "A Minh, đây là Điền Tử Phường, có rất nhiều họa sĩ vẽ tranh ở đây. Bạn mang máy ảnh chưa?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "没带，我用手机照相。你看，这条小路真好看，墙上还有很多广告。",
+        "pinyin": "Méi dài, wǒ yòng shǒu jī zhào xiàng. Nǐ kàn, zhè tiáo xiǎo lù zhēn hǎo kàn, qiáng shàng hái yǒu hěn duō guǎng gào.",
+        "vi": "Chưa mang, mình dùng điện thoại chụp ảnh. Bạn xem, con ngõ nhỏ này đẹp thật, trên tường còn có nhiều quảng cáo."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "我们去那边看看，那个画家在卖画儿。",
+        "pinyin": "Wǒ men qù nà bian kàn kan, nà ge huà jiā zài mài huàr.",
+        "vi": "Mình qua bên kia xem, người họa sĩ đó đang bán tranh."
+      },
+      {
+        "speaker": "minh",
+        "zh": "这个画儿真漂亮，画的是下雨天的上海。",
+        "pinyin": "Zhè ge huàr zhēn piào liang, huà de shì xià yǔ tiān de Shàng hǎi.",
+        "vi": "Bức tranh này đẹp thật, vẽ Thượng Hải trong ngày mưa."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "您好，我们可以给您的画儿照相吗？",
+        "pinyin": "Nín hǎo, wǒ men kě yǐ gěi nín de huàr zhào xiàng ma?",
+        "vi": "Chào chú, bọn cháu chụp ảnh bức tranh của chú được không ạ?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "他笑了，说可以。太好了！我有了很多照片，我最喜欢这个图片。",
+        "pinyin": "Tā xiào le, shuō kě yǐ. Tài hǎo le! Wǒ yǒu le hěn duō zhào piàn, wǒ zuì xǐ huan zhè ge tú piàn.",
+        "vi": "Chú ấy cười, nói được. Tốt quá! Mình có nhiều ảnh rồi, mình thích nhất tấm này."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "你想打印出来吗？",
+        "pinyin": "Nǐ xiǎng dǎ yìn chū lái ma?",
+        "vi": "Bạn có muốn in ra không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "想。我还想让小王看看。他在北京，我给他写短信。",
+        "pinyin": "Xiǎng. Wǒ hái xiǎng ràng Xiǎo Wáng kàn kan. Tā zài Běi jīng, wǒ gěi tā xiě duǎn xìn.",
+        "vi": "Có. Mình còn muốn cho Tiểu Vương xem nữa. Cậu ấy ở Bắc Kinh, mình nhắn tin cho cậu ấy."
+      },
+      {
+        "speaker": "minh",
+        "zh": "啊，没有信号！手机上不了网。",
+        "pinyin": "A, méi yǒu xìn hào! Shǒu jī shàng bu liǎo wǎng.",
+        "vi": "Ôi, không có sóng! Điện thoại không vào mạng được."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "先关机，再开机，看看有没有信号。",
+        "pinyin": "Xiān guān jī, zài kāi jī, kàn kan yǒu méi yǒu xìn hào.",
+        "vi": "Tắt máy trước, rồi bật lại, xem có sóng không."
+      },
+      {
+        "speaker": "minh",
+        "zh": "开机了。有信号了！我写：小王，我在田子坊，这是我们的照片。",
+        "pinyin": "Kāi jī le. Yǒu xìn hào le! Wǒ xiě: Xiǎo Wáng, wǒ zài Tián zǐ fāng, zhè shì wǒ men de zhào piàn.",
+        "vi": "Bật máy rồi. Có sóng rồi! Mình viết: Tiểu Vương, mình đang ở Điền Tử Phường, đây là ảnh của bọn mình."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "好。有一个网站，可以看很多影片，还有明星的照片。你回去看看。",
+        "pinyin": "Hǎo. Yǒu yī ge wǎng zhàn, kě yǐ kàn hěn duō yǐng piàn, hái yǒu míng xīng de zhào piàn. Nǐ huí qù kàn kan.",
+        "vi": "Được. Có một trang web xem được nhiều phim, còn có cả ảnh của các ngôi sao. Bạn về xem thử nhé."
+      },
+      {
+        "speaker": "minh",
+        "zh": "小王来信息了：他说画儿很漂亮，也想要一个。",
+        "pinyin": "Xiǎo Wáng lái xìn xī le: tā shuō huàr hěn piào liang, yě xiǎng yào yī ge.",
+        "vi": "Tiểu Vương nhắn lại rồi: cậu ấy bảo tranh rất đẹp, cũng muốn có một bức."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "那我们买一个小的，下次你带去北京给他。",
+        "pinyin": "Nà wǒ men mǎi yī ge xiǎo de, xià cì nǐ dài qù Běi jīng gěi tā.",
+        "vi": "Vậy mình mua một bức nhỏ, lần sau bạn mang đến Bắc Kinh cho cậu ấy."
+      }
+    ],
+    "properNouns": ["田子坊", "上海"]
+  }
+}

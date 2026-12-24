@@ -1,0 +1,534 @@
+{
+  "lesson": {
+    "id": "h2-l13",
+    "level": 2,
+    "order": 13,
+    "title": "Gió thu bên sông",
+    "topic": "Thời tiết và bốn mùa",
+    "mapStop": "外滩",
+    "wordIds": [
+      "h2-0080",
+      "h2-0592",
+      "h2-0445",
+      "h2-0133",
+      "h2-0632",
+      "h2-0590",
+      "h2-0441",
+      "h2-0442",
+      "h2-0668",
+      "h2-0669",
+      "h2-0152",
+      "h2-0701",
+      "h2-0518",
+      "h2-0698",
+      "h2-0622",
+      "h2-0432",
+      "h2-0575",
+      "h2-0139",
+      "h2-0359",
+      "h2-0354",
+      "h2-0355",
+      "h2-0533",
+      "h2-0327",
+      "h2-0078"
+    ],
+    "dialogueId": "h2-d13",
+    "grammarNotes": [
+      "Có một chút + tính từ: 有一点儿 + tính từ nghĩa là hơi…, thường dùng cho điều không ưng ý. 外滩的风有一点儿凉 (gió ở Ngoại Than hơi lạnh).",
+      "Nhiệt độ: số + 度, dưới không thì thêm 零下. 今天是十二度 (hôm nay mười hai độ), 零下十度 (âm mười độ). Hỏi nhiệt độ: 多少度?",
+      "Cặp 有时候 … 有时候 … nghĩa là lúc thì …, lúc thì …: 太阳有时候出来，有时候不出来 (mặt trời lúc ló ra, lúc không). Tính từ + 得很 nhấn mạnh mức độ: 冷得很 (lạnh lắm)."
+    ]
+  },
+  "words": [
+    {
+      "id": "h2-0080",
+      "hanzi": "春天",
+      "pinyin": "chūn tiān",
+      "tones": [1, 1],
+      "hanViet": "xuân thiên",
+      "meaningVi": ["mùa xuân"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "春天来了，花开了。",
+        "pinyin": "Chūn tiān lái le, huā kāi le.",
+        "vi": "Mùa xuân đến rồi, hoa nở rồi."
+      },
+      "emoji": "🌸",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0592",
+      "hanzi": "夏天",
+      "pinyin": "xià tiān",
+      "tones": [4, 1],
+      "hanViet": "hạ thiên",
+      "meaningVi": ["mùa hè"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "夏天很热，我常常喝水。",
+        "pinyin": "Xià tiān hěn rè, wǒ cháng cháng hē shuǐ.",
+        "vi": "Mùa hè rất nóng, tôi hay uống nước."
+      },
+      "emoji": "🌞",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0445",
+      "hanzi": "秋天",
+      "pinyin": "qiū tiān",
+      "tones": [1, 1],
+      "hanViet": "thu thiên",
+      "meaningVi": ["mùa thu"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "秋天的天气不冷也不热。",
+        "pinyin": "Qiū tiān de tiān qì bù lěng yě bù rè.",
+        "vi": "Thời tiết mùa thu không lạnh cũng không nóng."
+      },
+      "emoji": "🍂",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0133",
+      "hanzi": "冬天",
+      "pinyin": "dōng tiān",
+      "tones": [1, 1],
+      "hanViet": "đông thiên",
+      "meaningVi": ["mùa đông"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "冬天我喜欢喝热茶。",
+        "pinyin": "Dōng tiān wǒ xǐ huan hē rè chá.",
+        "vi": "Mùa đông tôi thích uống trà nóng."
+      },
+      "emoji": "⛄",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0632",
+      "hanzi": "雪",
+      "pinyin": "xuě",
+      "tones": [3],
+      "hanViet": "tuyết",
+      "meaningVi": ["tuyết"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "地上有很多雪。",
+        "pinyin": "Dì shàng yǒu hěn duō xuě.",
+        "vi": "Trên mặt đất có rất nhiều tuyết."
+      },
+      "emoji": "❄️",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0590",
+      "hanzi": "下雪",
+      "pinyin": "xià xuě",
+      "tones": [4, 3],
+      "hanViet": "hạ tuyết",
+      "meaningVi": ["tuyết rơi", "có tuyết"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "北京昨天下雪了。",
+        "pinyin": "Běi jīng zuó tiān xià xuě le.",
+        "vi": "Hôm qua Bắc Kinh có tuyết rơi."
+      },
+      "mnemonic": "Giống 下雨 (mưa rơi): 下 + hiện tượng thời tiết.",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0441",
+      "hanzi": "晴",
+      "pinyin": "qíng",
+      "tones": [2],
+      "hanViet": "tình",
+      "meaningVi": ["trời quang", "nắng ráo"],
+      "pos": "Adj",
+      "level": 2,
+      "example": {
+        "zh": "天晴了，太阳出来了。",
+        "pinyin": "Tiān qíng le, tài yáng chū lái le.",
+        "vi": "Trời tạnh rồi, mặt trời ló ra rồi."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0442",
+      "hanzi": "晴天",
+      "pinyin": "qíng tiān",
+      "tones": [2, 1],
+      "hanViet": "tình thiên",
+      "meaningVi": ["trời nắng", "ngày quang đãng"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "明天是晴天，我们去公园吧。",
+        "pinyin": "Míng tiān shì qíng tiān, wǒ men qù gōng yuán ba.",
+        "vi": "Ngày mai trời nắng, chúng ta đi công viên đi."
+      },
+      "emoji": "🌤️",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0668",
+      "hanzi": "阴",
+      "pinyin": "yīn",
+      "tones": [1],
+      "hanViet": "âm",
+      "meaningVi": ["âm u", "râm"],
+      "pos": "Adj",
+      "level": 2,
+      "example": {
+        "zh": "今天天很阴，没有太阳。",
+        "pinyin": "Jīn tiān tiān hěn yīn, méi yǒu tài yáng.",
+        "vi": "Hôm nay trời rất âm u, không có mặt trời."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0669",
+      "hanzi": "阴天",
+      "pinyin": "yīn tiān",
+      "tones": [1, 1],
+      "hanViet": "âm thiên",
+      "meaningVi": ["trời âm u", "trời râm"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "阴天的时候，我不想出去。",
+        "pinyin": "Yīn tiān de shí hou, wǒ bù xiǎng chū qù.",
+        "vi": "Lúc trời âm u, tôi không muốn ra ngoài."
+      },
+      "emoji": "☁️",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0152",
+      "hanzi": "多云",
+      "pinyin": "duō yún",
+      "tones": [1, 2],
+      "hanViet": "đa vân",
+      "meaningVi": ["nhiều mây"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "今天多云，天气很好。",
+        "pinyin": "Jīn tiān duō yún, tiān qì hěn hǎo.",
+        "vi": "Hôm nay trời nhiều mây, thời tiết rất dễ chịu."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0701",
+      "hanzi": "云",
+      "pinyin": "yún",
+      "tones": [2],
+      "hanViet": "vân",
+      "meaningVi": ["mây"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "天上有很多白云。",
+        "pinyin": "Tiān shàng yǒu hěn duō bái yún.",
+        "vi": "Trên trời có rất nhiều mây trắng."
+      },
+      "emoji": "☁️",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0518",
+      "hanzi": "太阳",
+      "pinyin": "tài yáng",
+      "tones": [4, 2],
+      "hanViet": "thái dương",
+      "meaningVi": ["mặt trời"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "太阳从东边出来。",
+        "pinyin": "Tài yáng cóng dōng bian chū lái.",
+        "vi": "Mặt trời mọc từ phía đông."
+      },
+      "emoji": "☀️",
+      "mnemonic": "Chữ 阳 gắn với dương (ánh sáng, ban ngày), đối lại với 阴 (âm u, bóng râm).",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0698",
+      "hanzi": "月亮",
+      "pinyin": "yuè liang",
+      "tones": [4, 0],
+      "hanViet": "nguyệt lượng",
+      "meaningVi": ["mặt trăng", "trăng"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "今天晚上的月亮很大。",
+        "pinyin": "Jīn tiān wǎn shang de yuè liang hěn dà.",
+        "vi": "Trăng tối nay rất to."
+      },
+      "emoji": "🌙",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0622",
+      "hanzi": "星星",
+      "pinyin": "xīng xing",
+      "tones": [1, 0],
+      "hanViet": "tinh tinh",
+      "meaningVi": ["ngôi sao", "sao"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "晚上天上有很多星星。",
+        "pinyin": "Wǎn shang tiān shàng yǒu hěn duō xīng xing.",
+        "vi": "Buổi tối trên trời có rất nhiều sao."
+      },
+      "emoji": "⭐",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0432",
+      "hanzi": "气温",
+      "pinyin": "qì wēn",
+      "tones": [4, 1],
+      "hanViet": "khí ôn",
+      "meaningVi": ["nhiệt độ không khí", "khí ôn"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "今天的气温是二十度。",
+        "pinyin": "Jīn tiān de qì wēn shì èr shí dù.",
+        "vi": "Nhiệt độ hôm nay là hai mươi độ."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0575",
+      "hanzi": "温度",
+      "pinyin": "wēn dù",
+      "tones": [1, 4],
+      "hanViet": "ôn độ",
+      "meaningVi": ["nhiệt độ"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "你知道房间里的温度是多少度吗？",
+        "pinyin": "Nǐ zhī dào fáng jiān lǐ de wēn dù shì duō shao dù ma?",
+        "vi": "Bạn có biết nhiệt độ trong phòng là bao nhiêu độ không?"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0139",
+      "hanzi": "度",
+      "pinyin": "dù",
+      "tones": [4],
+      "hanViet": "độ",
+      "meaningVi": ["độ (nhiệt độ)", "độ (đơn vị đo)"],
+      "pos": "N/M",
+      "level": 2,
+      "example": {
+        "zh": "今天三十度，很热。",
+        "pinyin": "Jīn tiān sān shí dù, hěn rè.",
+        "vi": "Hôm nay ba mươi độ, rất nóng."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0359",
+      "hanzi": "零下",
+      "pinyin": "líng xià",
+      "tones": [2, 4],
+      "hanViet": "linh hạ",
+      "meaningVi": ["âm độ", "dưới không độ"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "冬天早上零下五度。",
+        "pinyin": "Dōng tiān zǎo shang líng xià wǔ dù.",
+        "vi": "Buổi sáng mùa đông là âm năm độ."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0354",
+      "hanzi": "凉",
+      "pinyin": "liáng",
+      "tones": [2],
+      "hanViet": "lương",
+      "meaningVi": ["mát", "lành lạnh"],
+      "pos": "Adj",
+      "level": 2,
+      "example": {
+        "zh": "水很凉，不要喝。",
+        "pinyin": "Shuǐ hěn liáng, bù yào hē.",
+        "vi": "Nước rất lạnh, đừng uống."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0355",
+      "hanzi": "凉快",
+      "pinyin": "liáng kuai",
+      "tones": [2, 0],
+      "hanViet": "lương khoái",
+      "meaningVi": ["mát mẻ", "dễ chịu"],
+      "pos": "Adj",
+      "level": 2,
+      "example": {
+        "zh": "晚上很凉快，我们出去走走吧。",
+        "pinyin": "Wǎn shang hěn liáng kuai, wǒ men chū qù zǒu zou ba.",
+        "vi": "Buổi tối rất mát, chúng ta ra ngoài đi dạo đi."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0533",
+      "hanzi": "天上",
+      "pinyin": "tiān shàng",
+      "tones": [1, 4],
+      "hanViet": "thiên thượng",
+      "meaningVi": ["trên trời", "trên không"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "你看，天上有飞机。",
+        "pinyin": "Nǐ kàn, tiān shàng yǒu fēi jī.",
+        "vi": "Bạn xem, trên trời có máy bay."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0327",
+      "hanzi": "空气",
+      "pinyin": "kōng qì",
+      "tones": [1, 4],
+      "hanViet": "không khí",
+      "meaningVi": ["không khí"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "公园里的空气很好。",
+        "pinyin": "Gōng yuán lǐ de kōng qì hěn hǎo.",
+        "vi": "Không khí trong công viên rất trong lành."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0078",
+      "hanzi": "吹",
+      "pinyin": "chuī",
+      "tones": [1],
+      "hanViet": "xuy",
+      "meaningVi": ["thổi"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "今天风很大，吹得我很冷。",
+        "pinyin": "Jīn tiān fēng hěn dà, chuī de wǒ hěn lěng.",
+        "vi": "Hôm nay gió rất to, thổi làm tôi rất lạnh."
+      },
+      "reviewed": false
+    }
+  ],
+  "dialogue": {
+    "id": "h2-d13",
+    "episode": 38,
+    "title": "Gió thu bên sông",
+    "characters": ["minh", "xiaolin"],
+    "lines": [
+      {
+        "speaker": "xiaolin",
+        "zh": "阿明，你看，今天多云，太阳有时候出来，有时候不出来。",
+        "pinyin": "Ā Míng, nǐ kàn, jīn tiān duō yún, tài yáng yǒu shí hou chū lái, yǒu shí hou bù chū lái.",
+        "vi": "A Minh, bạn xem, hôm nay trời nhiều mây, mặt trời lúc ló ra, lúc không."
+      },
+      {
+        "speaker": "minh",
+        "zh": "外滩的风吹在身上，有一点儿凉。今天的气温是多少度？",
+        "pinyin": "Wài tān de fēng chuī zài shēn shàng, yǒu yī diǎnr liáng. Jīn tiān de qì wēn shì duō shao dù?",
+        "vi": "Gió ở Ngoại Than thổi lên người, hơi lạnh. Nhiệt độ hôm nay là bao nhiêu độ?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "我看看手机……十二度。现在是秋天，冬天很快就来了。",
+        "pinyin": "Wǒ kàn kan shǒu jī…… shí èr dù. Xiàn zài shì qiū tiān, dōng tiān hěn kuài jiù lái le.",
+        "vi": "Để mình xem điện thoại… mười hai độ. Bây giờ là mùa thu, mùa đông sắp đến rồi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "十二度？河内的冬天最冷也有十几度，所以不下雪。",
+        "pinyin": "Shí èr dù? Hé nèi de dōng tiān zuì lěng yě yǒu shí jǐ dù, suǒ yǐ bù xià xuě.",
+        "vi": "Mười hai độ á? Mùa đông Hà Nội lạnh nhất cũng mười mấy độ, nên không có tuyết."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "真的？你在北京住过，北京的冬天冷不冷？",
+        "pinyin": "Zhēn de? Nǐ zài Běi jīng zhù guo, Běi jīng de dōng tiān lěng bu lěng?",
+        "vi": "Thật à? Bạn từng ở Bắc Kinh, mùa đông Bắc Kinh có lạnh không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "很冷。常常是零下十度，路上有很多雪，空气很干。",
+        "pinyin": "Hěn lěng. Cháng cháng shì líng xià shí dù, lù shàng yǒu hěn duō xuě, kōng qì hěn gān.",
+        "vi": "Rất lạnh. Thường là âm mười độ, trên đường có nhiều tuyết, không khí rất khô."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "上海的冬天不一样。很少下雪，但是空气里水很多，风一吹，冷得很。",
+        "pinyin": "Shàng hǎi de dōng tiān bù yī yàng. Hěn shǎo xià xuě, dàn shì kōng qì lǐ shuǐ hěn duō, fēng yī chuī, lěng de hěn.",
+        "vi": "Mùa đông Thượng Hải thì khác. Ít có tuyết, nhưng trong không khí nhiều hơi nước, gió vừa thổi là lạnh buốt."
+      },
+      {
+        "speaker": "minh",
+        "zh": "河内、北京和上海，天气都不一样！",
+        "pinyin": "Hé nèi, Běi jīng hé Shàng hǎi, tiān qì dōu bù yī yàng!",
+        "vi": "Hà Nội, Bắc Kinh và Thượng Hải, thời tiết đều khác nhau!"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "对。你最喜欢哪个？春天、夏天、秋天还是冬天？",
+        "pinyin": "Duì. Nǐ zuì xǐ huan nǎ ge? Chūn tiān, xià tiān, qiū tiān hái shi dōng tiān?",
+        "vi": "Đúng vậy. Bạn thích mùa nào nhất? Xuân, hạ, thu hay đông?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "我喜欢春天，但是上海的春天常常下雨。夏天太热，晚上在这儿吹吹风，就凉快了。",
+        "pinyin": "Wǒ xǐ huan chūn tiān, dàn shì Shàng hǎi de chūn tiān cháng cháng xià yǔ. Xià tiān tài rè, wǎn shang zài zhèr chuī chui fēng, jiù liáng kuai le.",
+        "vi": "Mình thích mùa xuân, nhưng xuân Thượng Hải hay mưa. Mùa hè nóng quá, tối ra đây hóng gió là mát ngay."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "我也是。夏天的晚上，天上有月亮，还有很多星星，真好看。",
+        "pinyin": "Wǒ yě shì. Xià tiān de wǎn shang, tiān shàng yǒu yuè liang, hái yǒu hěn duō xīng xing, zhēn hǎo kàn.",
+        "vi": "Mình cũng vậy. Tối mùa hè, trên trời có trăng, lại có thật nhiều sao, đẹp thật."
+      },
+      {
+        "speaker": "minh",
+        "zh": "现在天上都是云，没有月亮，也看不到星星。是阴天了吧？",
+        "pinyin": "Xiàn zài tiān shàng dōu shì yún, méi yǒu yuè liang, yě kàn bu dào xīng xing. Shì yīn tiān le ba?",
+        "vi": "Bây giờ trên trời toàn mây, không có trăng, cũng không thấy sao. Trời âm u rồi phải không?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "对，天阴了，晚上要下雨。我们回去吧，你穿得也不多。",
+        "pinyin": "Duì, tiān yīn le, wǎn shang yào xià yǔ. Wǒ men huí qù ba, nǐ chuān de yě bù duō.",
+        "vi": "Ừ, trời âm u rồi, tối sẽ mưa. Mình về thôi, bạn mặc cũng không nhiều."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好。如果明天是晴天，我们再来。下雪的时候，我们也要来看看。",
+        "pinyin": "Hǎo. Rú guǒ míng tiān shì qíng tiān, wǒ men zài lái. Xià xuě de shí hou, wǒ men yě yào lái kàn kan.",
+        "vi": "Được. Nếu mai trời nắng, mình lại đến. Lúc có tuyết, mình cũng sẽ đến xem."
+      }
+    ],
+    "properNouns": ["外滩", "河内", "上海"]
+  }
+}

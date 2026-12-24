@@ -1,0 +1,509 @@
+{
+  "lesson": {
+    "id": "h2-l15",
+    "level": 2,
+    "order": 15,
+    "title": "Đi khám bệnh",
+    "topic": "Sức khỏe và bệnh viện",
+    "mapStop": "华山医院",
+    "wordIds": [
+      "h2-0524",
+      "h2-0395",
+      "h2-0499",
+      "h2-0639",
+      "h2-0640",
+      "h2-0641",
+      "h2-0642",
+      "h2-0585",
+      "h2-0739",
+      "h2-0748",
+      "h2-0074",
+      "h2-0266",
+      "h2-0551",
+      "h2-0549",
+      "h2-0351",
+      "h2-0634",
+      "h2-0635",
+      "h2-0762",
+      "h2-0457",
+      "h2-0178",
+      "h2-0718",
+      "h2-0215",
+      "h2-0237"
+    ],
+    "dialogueId": "h2-d15",
+    "grammarNotes": [
+      "Cấu trúc 不用 + động từ nghĩa là không cần…: 我不用住院 (tôi không phải nằm viện), 这几天不用上课 (mấy ngày này không phải đi học).",
+      "Số lần mỗi ngày: 一天 + số + 次 đứng trước động từ. 一天三次 (một ngày ba lần), 我一天吃三次药 (một ngày tôi uống thuốc ba lần).",
+      "Câu hỏi lựa chọn dùng 还是: A 还是 B? 我们看西医还是中医？ (mình khám tây y hay đông y?). Động từ + 好 chỉ làm xong, làm tốt: 照顾好身体 (chăm sóc tốt sức khỏe)."
+    ]
+  },
+  "words": [
+    {
+      "id": "h2-0524",
+      "hanzi": "疼",
+      "pinyin": "téng",
+      "tones": [2],
+      "hanViet": "đông",
+      "meaningVi": ["đau"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "我的头很疼。",
+        "pinyin": "Wǒ de tóu hěn téng.",
+        "vi": "Đầu tôi rất đau."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0395",
+      "hanzi": "难受",
+      "pinyin": "nán shòu",
+      "tones": [2, 4],
+      "hanViet": "nan thụ",
+      "meaningVi": ["khó chịu", "không khỏe"],
+      "pos": "Adj",
+      "level": 2,
+      "example": {
+        "zh": "吃多了，我很难受。",
+        "pinyin": "Chī duō le, wǒ hěn nán shòu.",
+        "vi": "Ăn nhiều quá, tôi thấy rất khó chịu."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0499",
+      "hanzi": "舒服",
+      "pinyin": "shū fu",
+      "tones": [1, 0],
+      "hanViet": "thư phục",
+      "meaningVi": ["dễ chịu", "khỏe"],
+      "pos": "Adj",
+      "level": 2,
+      "example": {
+        "zh": "今天我不舒服，不想去上课。",
+        "pinyin": "Jīn tiān wǒ bù shū fu, bù xiǎng qù shàng kè.",
+        "vi": "Hôm nay tôi không khỏe, không muốn đi học."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0639",
+      "hanzi": "药",
+      "pinyin": "yào",
+      "tones": [4],
+      "hanViet": "dược",
+      "meaningVi": ["thuốc"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "你要吃药，不要上网。",
+        "pinyin": "Nǐ yào chī yào, bù yào shàng wǎng.",
+        "vi": "Bạn phải uống thuốc, đừng lên mạng."
+      },
+      "emoji": "💊",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0640",
+      "hanzi": "药店",
+      "pinyin": "yào diàn",
+      "tones": [4, 4],
+      "hanViet": "dược điếm",
+      "meaningVi": ["hiệu thuốc", "nhà thuốc"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "医院旁边有一个药店。",
+        "pinyin": "Yī yuàn páng biān yǒu yī ge yào diàn.",
+        "vi": "Cạnh bệnh viện có một hiệu thuốc."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0641",
+      "hanzi": "药片",
+      "pinyin": "yào piàn",
+      "tones": [4, 4],
+      "hanViet": "dược phiến",
+      "meaningVi": ["viên thuốc"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "这个药片很小，一天吃三次。",
+        "pinyin": "Zhè ge yào piàn hěn xiǎo, yī tiān chī sān cì.",
+        "vi": "Viên thuốc này rất nhỏ, một ngày uống ba lần."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0642",
+      "hanzi": "药水",
+      "pinyin": "yào shuǐ",
+      "tones": [4, 3],
+      "hanViet": "dược thủy",
+      "meaningVi": ["thuốc nước", "siro thuốc"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "孩子喜欢喝药水，不喜欢吃药片。",
+        "pinyin": "Hái zi xǐ huan hē yào shuǐ, bù xǐ huan chī yào piàn.",
+        "vi": "Trẻ con thích uống thuốc nước, không thích uống viên."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0585",
+      "hanzi": "西医",
+      "pinyin": "xī yī",
+      "tones": [1, 1],
+      "hanViet": "tây y",
+      "meaningVi": ["tây y", "bác sĩ tây y"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "我看西医，不看中医。",
+        "pinyin": "Wǒ kàn xī yī, bù kàn zhōng yī.",
+        "vi": "Tôi khám tây y, không khám đông y."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0739",
+      "hanzi": "中医",
+      "pinyin": "zhōng yī",
+      "tones": [1, 1],
+      "hanViet": "trung y",
+      "meaningVi": ["đông y", "thầy thuốc đông y"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "我奶奶喜欢看中医。",
+        "pinyin": "Wǒ nǎi nai xǐ huan kàn zhōng yī.",
+        "vi": "Bà tôi thích khám đông y."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0748",
+      "hanzi": "住院",
+      "pinyin": "zhù yuàn",
+      "tones": [4, 4],
+      "hanViet": "trú viện",
+      "meaningVi": ["nằm viện", "nhập viện"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "他生病了，要住院。",
+        "pinyin": "Tā shēng bìng le, yào zhù yuàn.",
+        "vi": "Anh ấy bị bệnh, phải nằm viện."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0074",
+      "hanzi": "出院",
+      "pinyin": "chū yuàn",
+      "tones": [1, 4],
+      "hanViet": "xuất viện",
+      "meaningVi": ["ra viện", "xuất viện"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "爷爷明天可以出院了。",
+        "pinyin": "Yé ye míng tiān kě yǐ chū yuàn le.",
+        "vi": "Ngày mai ông có thể ra viện rồi."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0266",
+      "hanzi": "健康",
+      "pinyin": "jiàn kāng",
+      "tones": [4, 1],
+      "hanViet": "kiện khang",
+      "meaningVi": ["khỏe mạnh", "sức khỏe"],
+      "pos": "Adj/N",
+      "level": 2,
+      "example": {
+        "zh": "身体健康最重要。",
+        "pinyin": "Shēn tǐ jiàn kāng zuì zhòng yào.",
+        "vi": "Sức khỏe là quan trọng nhất."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0551",
+      "hanzi": "头发",
+      "pinyin": "tóu fa",
+      "tones": [2, 0],
+      "hanViet": "đầu phát",
+      "meaningVi": ["tóc"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "她的头发很好看。",
+        "pinyin": "Tā de tóu fa hěn hǎo kàn.",
+        "vi": "Tóc cô ấy rất đẹp."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0549",
+      "hanzi": "头",
+      "pinyin": "tóu",
+      "tones": [2],
+      "hanViet": "đầu",
+      "meaningVi": ["đầu", "cái đầu"],
+      "pos": "N/M",
+      "level": 2,
+      "example": {
+        "zh": "我头疼，想睡觉。",
+        "pinyin": "Wǒ tóu téng, xiǎng shuì jiào.",
+        "vi": "Tôi đau đầu, muốn đi ngủ."
+      },
+      "emoji": "🤕",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0351",
+      "hanzi": "脸",
+      "pinyin": "liǎn",
+      "tones": [3],
+      "hanViet": "kiểm",
+      "meaningVi": ["mặt", "khuôn mặt"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "早上起床先洗手、洗脸。",
+        "pinyin": "Zǎo shang qǐ chuáng xiān xǐ shǒu, xǐ liǎn.",
+        "vi": "Sáng ngủ dậy trước hết rửa tay, rửa mặt."
+      },
+      "emoji": "🙂",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0634",
+      "hanzi": "眼",
+      "pinyin": "yǎn",
+      "tones": [3],
+      "hanViet": "nhãn",
+      "meaningVi": ["mắt"],
+      "pos": "N/M",
+      "level": 2,
+      "example": {
+        "zh": "我的左眼不舒服。",
+        "pinyin": "Wǒ de zuǒ yǎn bù shū fu.",
+        "vi": "Mắt trái của tôi không khỏe."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0635",
+      "hanzi": "眼睛",
+      "pinyin": "yǎn jing",
+      "tones": [3, 0],
+      "hanViet": "nhãn tinh",
+      "meaningVi": ["mắt", "con mắt"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "她的眼睛很大。",
+        "pinyin": "Tā de yǎn jing hěn dà.",
+        "vi": "Mắt cô ấy rất to."
+      },
+      "emoji": "👀",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0762",
+      "hanzi": "嘴",
+      "pinyin": "zuǐ",
+      "tones": [3],
+      "hanViet": "chủy",
+      "meaningVi": ["miệng"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "小孩儿的嘴里有一个包子。",
+        "pinyin": "Xiǎo háir de zuǐ lǐ yǒu yī ge bāo zi.",
+        "vi": "Trong miệng đứa bé có một cái bánh bao."
+      },
+      "emoji": "👄",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0457",
+      "hanzi": "全身",
+      "pinyin": "quán shēn",
+      "tones": [2, 1],
+      "hanViet": "toàn thân",
+      "meaningVi": ["cả người", "toàn thân"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "跑了一个小时，我全身都累。",
+        "pinyin": "Pǎo le yī ge xiǎo shí, wǒ quán shēn dōu lèi.",
+        "vi": "Chạy một tiếng, cả người tôi mệt rã rời."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0178",
+      "hanzi": "感觉",
+      "pinyin": "gǎn jué",
+      "tones": [3, 2],
+      "hanViet": "cảm giác",
+      "meaningVi": ["cảm thấy", "cảm giác"],
+      "pos": "V/N",
+      "level": 2,
+      "example": {
+        "zh": "我感觉很累，想睡觉。",
+        "pinyin": "Wǒ gǎn jué hěn lèi, xiǎng shuì jiào.",
+        "vi": "Tôi thấy rất mệt, muốn đi ngủ."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0718",
+      "hanzi": "照顾",
+      "pinyin": "zhào gù",
+      "tones": [4, 4],
+      "hanViet": "chiếu cố",
+      "meaningVi": ["chăm sóc"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "妈妈生病了，我在家照顾她。",
+        "pinyin": "Mā ma shēng bìng le, wǒ zài jiā zhào gù tā.",
+        "vi": "Mẹ bị ốm, tôi ở nhà chăm sóc mẹ."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0215",
+      "hanzi": "好处",
+      "pinyin": "hǎo chù",
+      "tones": [3, 4],
+      "hanViet": "hảo xứ",
+      "meaningVi": ["lợi ích", "điểm tốt"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "运动有很多好处。",
+        "pinyin": "Yùn dòng yǒu hěn duō hǎo chù.",
+        "vi": "Vận động có rất nhiều lợi ích."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0237",
+      "hanzi": "坏处",
+      "pinyin": "huài chù",
+      "tones": [4, 4],
+      "hanViet": "hoại xứ",
+      "meaningVi": ["tác hại", "điểm xấu"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "天天上网到半夜有坏处。",
+        "pinyin": "Tiān tiān shàng wǎng dào bàn yè yǒu huài chù.",
+        "vi": "Ngày nào cũng lên mạng đến nửa đêm là có hại."
+      },
+      "reviewed": false
+    }
+  ],
+  "dialogue": {
+    "id": "h2-d15",
+    "episode": 40,
+    "title": "Đi khám bệnh",
+    "characters": ["minh", "xiaolin", "zhang-ayi"],
+    "lines": [
+      {
+        "speaker": "xiaolin",
+        "zh": "阿明，你的脸很白，头发也没洗，哪儿不舒服吗？",
+        "pinyin": "Ā Míng, nǐ de liǎn hěn bái, tóu fa yě méi xǐ, nǎr bù shū fu ma?",
+        "vi": "A Minh, mặt bạn trắng bệch, tóc cũng chưa gội, bạn khó chịu ở đâu à?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "我头疼，眼睛也疼，全身都难受。",
+        "pinyin": "Wǒ tóu téng, yǎn jing yě téng, quán shēn dōu nán shòu.",
+        "vi": "Mình đau đầu, mắt cũng đau, cả người khó chịu."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "你生病了。我们去华山医院看病吧。",
+        "pinyin": "Nǐ shēng bìng le. Wǒ men qù Huá shān yī yuàn kàn bìng ba.",
+        "vi": "Bạn bị bệnh rồi. Mình đến Bệnh viện Hoa Sơn khám đi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我们看西医还是中医？",
+        "pinyin": "Wǒ men kàn xī yī hái shi zhōng yī?",
+        "vi": "Mình khám tây y hay đông y?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "看西医吧，快一点儿。我跟你一起去。",
+        "pinyin": "Kàn xī yī ba, kuài yī diǎnr. Wǒ gēn nǐ yī qǐ qù.",
+        "vi": "Khám tây y đi, nhanh hơn. Mình đi cùng bạn."
+      },
+      {
+        "speaker": "minh",
+        "zh": "医生看了我的眼睛和嘴，说我不用住院，吃药就行。",
+        "pinyin": "Yī shēng kàn le wǒ de yǎn jing hé zuǐ, shuō wǒ bù yòng zhù yuàn, chī yào jiù xíng.",
+        "vi": "Bác sĩ xem mắt và miệng mình, bảo mình không phải nằm viện, uống thuốc là được."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "太好了！吃药片还是喝药水？",
+        "pinyin": "Tài hǎo le! Chī yào piàn hái shi hē yào shuǐ?",
+        "vi": "Tốt quá! Uống viên hay uống thuốc nước?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "都要。一天三次。医院旁边有药店，我们去拿药吧。",
+        "pinyin": "Dōu yào. Yī tiān sān cì. Yī yuàn páng biān yǒu yào diàn, wǒ men qù ná yào ba.",
+        "vi": "Cả hai. Một ngày ba lần. Cạnh bệnh viện có hiệu thuốc, mình đi lấy thuốc đi."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "好。拿了药你回去休息，这几天不用上课，我给老师请假。",
+        "pinyin": "Hǎo. Ná le yào nǐ huí qù xiū xi, zhè jǐ tiān bù yòng shàng kè, wǒ gěi lǎo shī qǐng jià.",
+        "vi": "Được. Lấy thuốc xong bạn về nghỉ, mấy ngày này không phải đi học, mình xin phép thầy cô cho."
+      },
+      {
+        "speaker": "zhang-ayi",
+        "zh": "阿明，我给你打电话，小林告诉我你生病了。你要照顾好身体，多喝水，多休息。",
+        "pinyin": "Ā Míng, wǒ gěi nǐ dǎ diàn huà, Xiǎo Lín gào su wǒ nǐ shēng bìng le. Nǐ yào zhào gù hǎo shēn tǐ, duō hē shuǐ, duō xiū xi.",
+        "vi": "A Minh, dì gọi điện cho cháu, Tiểu Lâm bảo là cháu bị ốm. Cháu phải chăm sóc sức khỏe cho tốt, uống nhiều nước, nghỉ ngơi nhiều."
+      },
+      {
+        "speaker": "minh",
+        "zh": "谢谢您。我一天吃三次药，现在感觉好一点儿了，头也不疼了。",
+        "pinyin": "Xiè xie nín. Wǒ yī tiān chī sān cì yào, xiàn zài gǎn jué hǎo yī diǎnr le, tóu yě bù téng le.",
+        "vi": "Cháu cảm ơn dì. Một ngày cháu uống thuốc ba lần, giờ thấy đỡ hơn rồi, đầu cũng hết đau."
+      },
+      {
+        "speaker": "zhang-ayi",
+        "zh": "吃药有好处，但是吃得太多也有坏处。吃饭的时候，吃面条儿和米饭就行。",
+        "pinyin": "Chī yào yǒu hǎo chù, dàn shì chī de tài duō yě yǒu huài chù. Chī fàn de shí hou, chī miàn tiáor hé mǐ fàn jiù xíng.",
+        "vi": "Uống thuốc có lợi, nhưng uống quá nhiều cũng có hại. Lúc ăn cơm, ăn mì với cơm trắng là được."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我知道了。小林也很照顾我，天天给我买吃的。",
+        "pinyin": "Wǒ zhī dào le. Xiǎo Lín yě hěn zhào gù wǒ, tiān tiān gěi wǒ mǎi chī de.",
+        "vi": "Cháu biết rồi ạ. Tiểu Lâm cũng chăm sóc cháu lắm, ngày nào cũng mua đồ ăn cho cháu."
+      },
+      {
+        "speaker": "zhang-ayi",
+        "zh": "身体健康最重要。你好了，就来我这儿坐坐。",
+        "pinyin": "Shēn tǐ jiàn kāng zuì zhòng yào. Nǐ hǎo le, jiù lái wǒ zhèr zuò zuo.",
+        "vi": "Sức khỏe là quan trọng nhất. Cháu khỏi rồi thì ghé tiệm của dì chơi nhé."
+      }
+    ],
+    "properNouns": ["华山医院", "上海"]
+  }
+}

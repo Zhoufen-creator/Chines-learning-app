@@ -1,0 +1,500 @@
+{
+  "lesson": {
+    "id": "h2-l14",
+    "level": 2,
+    "order": 14,
+    "title": "Tết xa nhà",
+    "topic": "Lễ tết và sinh nhật",
+    "mapStop": "新天地",
+    "wordIds": [
+      "h2-0290",
+      "h2-0079",
+      "h2-0208",
+      "h2-0288",
+      "h2-0289",
+      "h2-0671",
+      "h2-0672",
+      "h2-0346",
+      "h2-0477",
+      "h2-0072",
+      "h2-0467",
+      "h2-0331",
+      "h2-0311",
+      "h2-0306",
+      "h2-0325",
+      "h2-0745",
+      "h2-0461",
+      "h2-0683",
+      "h2-0271",
+      "h2-0744",
+      "h2-0177",
+      "h2-0213"
+    ],
+    "dialogueId": "h2-d14",
+    "grammarNotes": [
+      "Kết cấu 快……了 nghĩa là sắp…: 春节快到了 (Tết sắp đến rồi). Từ 了 ở cuối câu báo hiệu tình hình sắp thay đổi.",
+      "Động từ/cụm từ + 的 + danh từ làm định ngữ: 出生的日子 (ngày sinh), 好听的节目 (tiết mục hay). Định ngữ đứng trước danh từ, nối bằng 的.",
+      "Giới từ 给 + người + động từ: làm việc gì cho ai. 我们给你举行了一个晚会 (bọn mình tổ chức cho bạn một buổi tiệc), 我给你打电话 (mình gọi điện cho bạn)."
+    ]
+  },
+  "words": [
+    {
+      "id": "h2-0290",
+      "hanzi": "节日",
+      "pinyin": "jié rì",
+      "tones": [2, 4],
+      "hanViet": "tiết nhật",
+      "meaningVi": ["ngày lễ"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "春节是中国最大的节日。",
+        "pinyin": "Chūn jié shì Zhōng guó zuì dà de jié rì.",
+        "vi": "Tết là ngày lễ lớn nhất của Trung Quốc."
+      },
+      "emoji": "🎉",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0079",
+      "hanzi": "春节",
+      "pinyin": "chūn jié",
+      "tones": [1, 2],
+      "hanViet": "xuân tiết",
+      "meaningVi": ["Tết Nguyên đán", "Tết Âm lịch"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "春节的时候，我们一起吃饺子。",
+        "pinyin": "Chūn jié de shí hou, wǒ men yī qǐ chī jiǎo zi.",
+        "vi": "Vào dịp Tết, chúng tôi cùng nhau ăn sủi cảo."
+      },
+      "emoji": "🧧",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0208",
+      "hanzi": "过年",
+      "pinyin": "guò nián",
+      "tones": [4, 2],
+      "hanViet": "quá niên",
+      "meaningVi": ["đón Tết", "ăn Tết"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "今年我在北京过年。",
+        "pinyin": "Jīn nián wǒ zài Běi jīng guò nián.",
+        "vi": "Năm nay tôi đón Tết ở Bắc Kinh."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0288",
+      "hanzi": "节",
+      "pinyin": "jié",
+      "tones": [2],
+      "hanViet": "tiết",
+      "meaningVi": ["lễ, ngày lễ", "tiết (học)"],
+      "pos": "N/M",
+      "level": 2,
+      "example": {
+        "zh": "我们今天上午有两节课。",
+        "pinyin": "Wǒ men jīn tiān shàng wǔ yǒu liǎng jié kè.",
+        "vi": "Sáng nay chúng tôi có hai tiết học."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0289",
+      "hanzi": "节目",
+      "pinyin": "jié mù",
+      "tones": [2, 4],
+      "hanViet": "tiết mục",
+      "meaningVi": ["tiết mục", "chương trình"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "这个节目很好看。",
+        "pinyin": "Zhè ge jié mù hěn hǎo kàn.",
+        "vi": "Tiết mục này rất hay."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0671",
+      "hanzi": "音乐",
+      "pinyin": "yīn yuè",
+      "tones": [1, 4],
+      "hanViet": "âm nhạc",
+      "meaningVi": ["âm nhạc"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "我喜欢听音乐。",
+        "pinyin": "Wǒ xǐ huan tīng yīn yuè.",
+        "vi": "Tôi thích nghe nhạc."
+      },
+      "emoji": "🎵",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0672",
+      "hanzi": "音乐会",
+      "pinyin": "yīn yuè huì",
+      "tones": [1, 4, 4],
+      "hanViet": "âm nhạc hội",
+      "meaningVi": ["buổi hòa nhạc"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "星期六晚上有音乐会。",
+        "pinyin": "Xīng qī liù wǎn shang yǒu yīn yuè huì.",
+        "vi": "Tối thứ bảy có buổi hòa nhạc."
+      },
+      "emoji": "🎶",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0346",
+      "hanzi": "礼物",
+      "pinyin": "lǐ wù",
+      "tones": [3, 4],
+      "hanViet": "lễ vật",
+      "meaningVi": ["quà", "món quà"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "这是给你的生日礼物。",
+        "pinyin": "Zhè shì gěi nǐ de shēng rì lǐ wù.",
+        "vi": "Đây là quà sinh nhật tặng bạn."
+      },
+      "emoji": "🎁",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0477",
+      "hanzi": "生",
+      "pinyin": "shēng",
+      "tones": [1],
+      "hanViet": "sinh",
+      "meaningVi": ["sinh", "đẻ"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "她生了一个女儿。",
+        "pinyin": "Tā shēng le yī ge nǚ ér.",
+        "vi": "Cô ấy sinh một bé gái."
+      },
+      "mnemonic": "Chữ 生 còn nằm trong 学生 (người đang học) và 生日 (ngày sinh).",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0072",
+      "hanzi": "出生",
+      "pinyin": "chū shēng",
+      "tones": [1, 1],
+      "hanViet": "xuất sinh",
+      "meaningVi": ["ra đời", "sinh ra"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "他是在上海出生的。",
+        "pinyin": "Tā shì zài Shàng hǎi chū shēng de.",
+        "vi": "Anh ấy sinh ra ở Thượng Hải."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0467",
+      "hanzi": "日子",
+      "pinyin": "rì zi",
+      "tones": [4, 0],
+      "hanViet": "nhật tử",
+      "meaningVi": ["ngày", "ngày tháng"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "今天是个好日子。",
+        "pinyin": "Jīn tiān shì ge hǎo rì zi.",
+        "vi": "Hôm nay là một ngày đẹp."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0331",
+      "hanzi": "快乐",
+      "pinyin": "kuài lè",
+      "tones": [4, 4],
+      "hanViet": "khoái lạc",
+      "meaningVi": ["vui vẻ", "vui sướng"],
+      "pos": "Adj",
+      "level": 2,
+      "example": {
+        "zh": "新年快乐！你今天过得快乐吗？",
+        "pinyin": "Xīn nián kuài lè! Nǐ jīn tiān guò de kuài lè ma?",
+        "vi": "Chúc mừng năm mới! Hôm nay bạn có vui không?"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0311",
+      "hanzi": "开心",
+      "pinyin": "kāi xīn",
+      "tones": [1, 1],
+      "hanViet": "khai tâm",
+      "meaningVi": ["vui", "vui lòng", "làm cho vui"],
+      "pos": "Adj/V",
+      "level": 2,
+      "example": {
+        "zh": "今天我们都很开心。",
+        "pinyin": "Jīn tiān wǒ men dōu hěn kāi xīn.",
+        "vi": "Hôm nay chúng tôi đều rất vui."
+      },
+      "mnemonic": "开 (mở) + 心 (lòng): mở lòng ra là vui.",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0306",
+      "hanzi": "举行",
+      "pinyin": "jǔ xíng",
+      "tones": [3, 2],
+      "hanViet": "cử hành",
+      "meaningVi": ["tổ chức", "cử hành"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "学校明天举行晚会。",
+        "pinyin": "Xué xiào míng tiān jǔ xíng wǎn huì.",
+        "vi": "Ngày mai trường tổ chức tiệc tối."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0325",
+      "hanzi": "客人",
+      "pinyin": "kè rén",
+      "tones": [4, 2],
+      "hanViet": "khách nhân",
+      "meaningVi": ["khách"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "我家来客人了。",
+        "pinyin": "Wǒ jiā lái kè rén le.",
+        "vi": "Nhà tôi có khách đến rồi."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0745",
+      "hanzi": "主人",
+      "pinyin": "zhǔ rén",
+      "tones": [3, 2],
+      "hanViet": "chủ nhân",
+      "meaningVi": ["chủ nhà", "chủ"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "主人请客人坐下。",
+        "pinyin": "Zhǔ rén qǐng kè rén zuò xià.",
+        "vi": "Chủ nhà mời khách ngồi xuống."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0461",
+      "hanzi": "热情",
+      "pinyin": "rè qíng",
+      "tones": [4, 2],
+      "hanViet": "nhiệt tình",
+      "meaningVi": ["nhiệt tình", "nồng hậu"],
+      "pos": "N/Adj",
+      "level": 2,
+      "example": {
+        "zh": "我们的老师对学生很热情。",
+        "pinyin": "Wǒ men de lǎo shī duì xué sheng hěn rè qíng.",
+        "vi": "Cô giáo của chúng tôi rất nhiệt tình với học sinh."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0683",
+      "hanzi": "友好",
+      "pinyin": "yǒu hǎo",
+      "tones": [3, 3],
+      "hanViet": "hữu hảo",
+      "meaningVi": ["thân thiện", "hữu nghị"],
+      "pos": "Adj",
+      "level": 2,
+      "example": {
+        "zh": "上海人对我很友好。",
+        "pinyin": "Shàng hǎi rén duì wǒ hěn yǒu hǎo.",
+        "vi": "Người Thượng Hải rất thân thiện với tôi."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0271",
+      "hanzi": "交朋友",
+      "pinyin": "jiāo péng you",
+      "tones": [1, 2, 0],
+      "hanViet": "giao bằng hữu",
+      "meaningVi": ["kết bạn"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "我想在中国交很多朋友。",
+        "pinyin": "Wǒ xiǎng zài Zhōng guó jiāo hěn duō péng you.",
+        "vi": "Tôi muốn kết thật nhiều bạn ở Trung Quốc."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0744",
+      "hanzi": "周年",
+      "pinyin": "zhōu nián",
+      "tones": [1, 2],
+      "hanViet": "chu niên",
+      "meaningVi": ["tròn một năm", "kỷ niệm năm"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "明天是我来中国一周年。",
+        "pinyin": "Míng tiān shì wǒ lái Zhōng guó yī zhōu nián.",
+        "vi": "Ngày mai tròn một năm tôi đến Trung Quốc."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0177",
+      "hanzi": "感动",
+      "pinyin": "gǎn dòng",
+      "tones": [3, 4],
+      "hanViet": "cảm động",
+      "meaningVi": ["xúc động", "cảm động"],
+      "pos": "Adj/V",
+      "level": 2,
+      "example": {
+        "zh": "听到这个故事，我很感动。",
+        "pinyin": "Tīng dào zhè ge gù shi, wǒ hěn gǎn dòng.",
+        "vi": "Nghe câu chuyện này, tôi rất xúc động."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0213",
+      "hanzi": "喊",
+      "pinyin": "hǎn",
+      "tones": [3],
+      "hanViet": "hám",
+      "meaningVi": ["gọi to", "hô"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "他在门口喊我的名字。",
+        "pinyin": "Tā zài mén kǒu hǎn wǒ de míng zi.",
+        "vi": "Anh ấy đứng ở cửa gọi to tên tôi."
+      },
+      "reviewed": false
+    }
+  ],
+  "dialogue": {
+    "id": "h2-d14",
+    "episode": 39,
+    "title": "Tết xa nhà",
+    "characters": ["minh", "xiaolin", "xiaowang", "zhang-ayi"],
+    "lines": [
+      {
+        "speaker": "xiaolin",
+        "zh": "阿明，春节快到了，你不回家过年吗？",
+        "pinyin": "Ā Míng, chūn jié kuài dào le, nǐ bù huí jiā guò nián ma?",
+        "vi": "A Minh, Tết sắp đến rồi, bạn không về nhà ăn Tết sao?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "不回了。今年我想在上海过年。这是我第一次不在家里过节日，有一点儿想家。",
+        "pinyin": "Bù huí le. Jīn nián wǒ xiǎng zài Shàng hǎi guò nián. Zhè shì wǒ dì yī cì bù zài jiā lǐ guò jié rì, yǒu yī diǎnr xiǎng jiā.",
+        "vi": "Không về đâu. Năm nay mình muốn ăn Tết ở Thượng Hải. Đây là lần đầu mình đón lễ không ở nhà, hơi nhớ nhà."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "别想家。今天晚上我带你去新天地，那儿有春节音乐会，有很多好听的节目。",
+        "pinyin": "Bié xiǎng jiā. Jīn tiān wǎn shang wǒ dài nǐ qù Xīn tiān dì, nàr yǒu chūn jié yīn yuè huì, yǒu hěn duō hǎo tīng de jié mù.",
+        "vi": "Đừng nhớ nhà. Tối nay mình đưa bạn đến Tân Thiên Địa, ở đó có buổi hòa nhạc đón xuân, nhiều tiết mục hay lắm."
+      },
+      {
+        "speaker": "minh",
+        "zh": "太好了！新天地的人真多，他们都很热情，音乐也很好听，我很开心。",
+        "pinyin": "Tài hǎo le! Xīn tiān dì de rén zhēn duō, tā men dōu hěn rè qíng, yīn yuè yě hěn hǎo tīng, wǒ hěn kāi xīn.",
+        "vi": "Tuyệt quá! Ở Tân Thiên Địa đông người thật, họ đều nhiệt tình, nhạc cũng hay, mình rất vui."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "阿明，再去一个地方吧，那儿有很多客人在等你。",
+        "pinyin": "Ā Míng, zài qù yī ge dì fang ba, nàr yǒu hěn duō kè rén zài děng nǐ.",
+        "vi": "A Minh, mình đến một nơi nữa đi, ở đó có nhiều khách đang đợi bạn."
+      },
+      {
+        "speaker": "minh",
+        "zh": "客人？等我？",
+        "pinyin": "Kè rén? Děng wǒ?",
+        "vi": "Khách? Đợi mình á?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "对，今天是你出生的日子。我们给你举行了一个生日晚会。",
+        "pinyin": "Duì, jīn tiān shì nǐ chū shēng de rì zi. Wǒ men gěi nǐ jǔ xíng le yī ge shēng rì wǎn huì.",
+        "vi": "Ừ, hôm nay là ngày bạn ra đời. Bọn mình tổ chức cho bạn một buổi tiệc sinh nhật."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "来，我们一起喊：阿明，生日快乐！",
+        "pinyin": "Lái, wǒ men yī qǐ hǎn: Ā Míng, shēng rì kuài lè!",
+        "vi": "Nào, cùng hô to: A Minh, chúc mừng sinh nhật!"
+      },
+      {
+        "speaker": "minh",
+        "zh": "我真的忘了！你们对我真友好。今天我是主人，你们是客人，请坐。",
+        "pinyin": "Wǒ zhēn de wàng le! Nǐ men duì wǒ zhēn yǒu hǎo. Jīn tiān wǒ shì zhǔ rén, nǐ men shì kè rén, qǐng zuò.",
+        "vi": "Mình quên thật mà! Các bạn thân thiện với mình quá. Hôm nay mình là chủ nhà, các bạn là khách, mời ngồi."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "阿明，生日快乐！春节快乐！我在北京给你打电话，我很想你。",
+        "pinyin": "Ā Míng, shēng rì kuài lè! Chūn jié kuài lè! Wǒ zài Běi jīng gěi nǐ dǎ diàn huà, wǒ hěn xiǎng nǐ.",
+        "vi": "A Minh, sinh nhật vui vẻ! Chúc mừng năm mới! Mình gọi điện cho bạn từ Bắc Kinh, mình nhớ bạn lắm."
+      },
+      {
+        "speaker": "minh",
+        "zh": "是小王吗？你也记得今天，谢谢你！",
+        "pinyin": "Shì Xiǎo Wáng ma? Nǐ yě jì de jīn tiān, xiè xie nǐ!",
+        "vi": "Là Tiểu Vương à? Bạn cũng nhớ ngày hôm nay, cảm ơn bạn!"
+      },
+      {
+        "speaker": "zhang-ayi",
+        "zh": "阿明，新年快乐！我也给你打电话了。在上海要多交朋友，别一个人。",
+        "pinyin": "Ā Míng, xīn nián kuài lè! Wǒ yě gěi nǐ dǎ diàn huà le. Zài Shàng hǎi yào duō jiāo péng you, bié yī ge rén.",
+        "vi": "A Minh, chúc mừng năm mới! Dì cũng gọi điện cho cháu đây. Ở Thượng Hải nhớ kết thêm bạn, đừng ở một mình."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "阿明，这是朋友们给你的礼物。明年的今天，是你来上海一周年。",
+        "pinyin": "Ā Míng, zhè shì péng you men gěi nǐ de lǐ wù. Míng nián de jīn tiān, shì nǐ lái Shàng hǎi yī zhōu nián.",
+        "vi": "A Minh, đây là quà mọi người tặng bạn. Ngày này năm sau là tròn một năm bạn đến Thượng Hải."
+      },
+      {
+        "speaker": "minh",
+        "zh": "有朋友，有电话，还有礼物，我真感动。",
+        "pinyin": "Yǒu péng you, yǒu diàn huà, hái yǒu lǐ wù, wǒ zhēn gǎn dòng.",
+        "vi": "Có bạn bè, có điện thoại, lại có quà, mình xúc động quá."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "明年春节，你还来我家过年吧。",
+        "pinyin": "Míng nián chūn jié, nǐ hái lái wǒ jiā guò nián ba.",
+        "vi": "Tết năm sau, bạn lại đến nhà mình ăn Tết nhé."
+      }
+    ],
+    "properNouns": ["新天地", "上海"]
+  }
+}

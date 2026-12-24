@@ -1,0 +1,476 @@
+{
+  "lesson": {
+    "id": "h2-l18",
+    "level": 2,
+    "order": 18,
+    "title": "Mở thẻ ở Lục Gia Chủy",
+    "topic": "Ngân hàng và tiền",
+    "mapStop": "陆家嘴",
+    "wordIds": [
+      "h2-0673",
+      "h2-0674",
+      "h2-0621",
+      "h2-0494",
+      "h2-0495",
+      "h2-0496",
+      "h2-0450",
+      "h2-0451",
+      "h2-0482",
+      "h2-0509",
+      "h2-0273",
+      "h2-0269",
+      "h2-0270",
+      "h2-0507",
+      "h2-0508",
+      "h2-0385",
+      "h2-0386",
+      "h2-0565",
+      "h2-0433",
+      "h2-0664",
+      "h2-0059"
+    ],
+    "dialogueId": "h2-d18",
+    "grammarNotes": [
+      "Động từ + 到 là bổ ngữ kết quả, báo việc đã đạt được hay đến nơi: 收到 (nhận được), 拿到 (lấy được), 送到 (đưa tới). Phủ định dùng 没: 没收到 (chưa nhận được).",
+      "Số lớn: 万 là mười nghìn, 亿 là trăm triệu. 三万 = 30.000, 十几亿 = hơn mười tỉ. Số hàng nghìn có thể nói gọn: 一千二 = 1200, 两千七 = 2700. Tiền: 块 (đồng), 角 (hào, viết; khẩu ngữ là 毛), 六块五角 = 6,5 đồng.",
+      "Mẫu 就可以 nghĩa là thế là có thể, thường theo sau điều kiện: 收到钱，你就可以去取了 (nhận được tiền là bạn có thể đi rút). 算一算 (động từ lặp) là tính thử một chút."
+    ]
+  },
+  "words": [
+    {
+      "id": "h2-0673",
+      "hanzi": "银行",
+      "pinyin": "yín háng",
+      "tones": [2, 2],
+      "hanViet": "ngân hàng",
+      "meaningVi": ["ngân hàng"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "银行在学校旁边。",
+        "pinyin": "Yín háng zài xué xiào páng biān.",
+        "vi": "Ngân hàng ở cạnh trường học."
+      },
+      "emoji": "🏦",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0674",
+      "hanzi": "银行卡",
+      "pinyin": "yín háng kǎ",
+      "tones": [2, 2, 3],
+      "hanViet": "",
+      "meaningVi": ["thẻ ngân hàng"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "我有两个银行卡。",
+        "pinyin": "Wǒ yǒu liǎng ge yín háng kǎ.",
+        "vi": "Tôi có hai thẻ ngân hàng."
+      },
+      "emoji": "💳",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0621",
+      "hanzi": "信用卡",
+      "pinyin": "xìn yòng kǎ",
+      "tones": [4, 4, 3],
+      "hanViet": "",
+      "meaningVi": ["thẻ tín dụng"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "他用信用卡买东西。",
+        "pinyin": "Tā yòng xìn yòng kǎ mǎi dōng xi.",
+        "vi": "Anh ấy dùng thẻ tín dụng để mua đồ."
+      },
+      "emoji": "💳",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0494",
+      "hanzi": "收",
+      "pinyin": "shōu",
+      "tones": [1],
+      "hanViet": "thu",
+      "meaningVi": ["nhận", "thu"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "老师在收作业。",
+        "pinyin": "Lǎo shī zài shōu zuò yè.",
+        "vi": "Thầy cô đang thu bài tập."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0495",
+      "hanzi": "收到",
+      "pinyin": "shōu dào",
+      "tones": [1, 4],
+      "hanViet": "thu đáo",
+      "meaningVi": ["nhận được"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "我收到了你的短信。",
+        "pinyin": "Wǒ shōu dào le nǐ de duǎn xìn.",
+        "vi": "Tôi đã nhận được tin nhắn của bạn."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0496",
+      "hanzi": "收入",
+      "pinyin": "shōu rù",
+      "tones": [1, 4],
+      "hanViet": "thu nhập",
+      "meaningVi": ["thu nhập", "thu vào"],
+      "pos": "V/N",
+      "level": 2,
+      "example": {
+        "zh": "他的收入很高。",
+        "pinyin": "Tā de shōu rù hěn gāo.",
+        "vi": "Thu nhập của anh ấy rất cao."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0450",
+      "hanzi": "取",
+      "pinyin": "qǔ",
+      "tones": [3],
+      "hanViet": "thủ",
+      "meaningVi": ["lấy", "rút"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "我去银行取钱。",
+        "pinyin": "Wǒ qù yín háng qǔ qián.",
+        "vi": "Tôi đến ngân hàng rút tiền."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0451",
+      "hanzi": "取得",
+      "pinyin": "qǔ dé",
+      "tones": [3, 2],
+      "hanViet": "thủ đắc",
+      "meaningVi": ["đạt được", "giành được"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "他在考试中取得了好成绩。",
+        "pinyin": "Tā zài kǎo shì zhōng qǔ dé le hǎo chéng jì.",
+        "vi": "Anh ấy đạt kết quả tốt trong kỳ thi."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0482",
+      "hanzi": "省",
+      "pinyin": "shěng",
+      "tones": [3],
+      "hanViet": "tỉnh",
+      "meaningVi": ["tiết kiệm", "bớt"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "买东西要省一点儿。",
+        "pinyin": "Mǎi dōng xi yào shěng yī diǎnr.",
+        "vi": "Mua đồ phải tiết kiệm một chút."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0509",
+      "hanzi": "算",
+      "pinyin": "suàn",
+      "tones": [4],
+      "hanViet": "toán",
+      "meaningVi": ["tính", "tính toán"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "请你算一算，一共多少钱。",
+        "pinyin": "Qǐng nǐ suàn yī suàn, yī gòng duō shao qián.",
+        "vi": "Bạn tính giúp xem tổng cộng bao nhiêu tiền."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0273",
+      "hanzi": "角",
+      "pinyin": "jiǎo",
+      "tones": [3],
+      "hanViet": "giác",
+      "meaningVi": ["hào", "góc"],
+      "pos": "M/N",
+      "level": 2,
+      "example": {
+        "zh": "一块钱有十角。",
+        "pinyin": "Yī kuài qián yǒu shí jiǎo.",
+        "vi": "Một đồng có mười hào."
+      },
+      "mnemonic": "Trên bảng giá viết 角, còn khi nói thường dùng 毛 (đã học ở HSK 1).",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0269",
+      "hanzi": "交",
+      "pinyin": "jiāo",
+      "tones": [1],
+      "hanViet": "giao",
+      "meaningVi": ["nộp", "giao"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "明天要交作业。",
+        "pinyin": "Míng tiān yào jiāo zuò yè.",
+        "vi": "Ngày mai phải nộp bài tập."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0270",
+      "hanzi": "交给",
+      "pinyin": "jiāo gěi",
+      "tones": [1, 3],
+      "hanViet": "giao cấp",
+      "meaningVi": ["giao cho", "nộp cho"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "作业要交给老师。",
+        "pinyin": "Zuò yè yào jiāo gěi lǎo shī.",
+        "vi": "Bài tập phải nộp cho thầy cô."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0507",
+      "hanzi": "送到",
+      "pinyin": "sòng dào",
+      "tones": [4, 4],
+      "hanViet": "tống đáo",
+      "meaningVi": ["đưa đến", "gửi đến"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "请你送到我家。",
+        "pinyin": "Qǐng nǐ sòng dào wǒ jiā.",
+        "vi": "Nhờ bạn đưa đến nhà tôi."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0508",
+      "hanzi": "送给",
+      "pinyin": "sòng gěi",
+      "tones": [4, 3],
+      "hanViet": "tống cấp",
+      "meaningVi": ["tặng cho", "biếu"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "我想送给妈妈一个礼物。",
+        "pinyin": "Wǒ xiǎng sòng gěi mā ma yī ge lǐ wù.",
+        "vi": "Tôi muốn tặng mẹ một món quà."
+      },
+      "emoji": "🎁",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0385",
+      "hanzi": "拿出",
+      "pinyin": "ná chū",
+      "tones": [2, 1],
+      "hanViet": "nã xuất",
+      "meaningVi": ["lấy ra", "rút ra"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "他从书包里拿出一本书。",
+        "pinyin": "Tā cóng shū bāo lǐ ná chū yī běn shū.",
+        "vi": "Anh ấy lấy một quyển sách từ cặp ra."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0386",
+      "hanzi": "拿到",
+      "pinyin": "ná dào",
+      "tones": [2, 4],
+      "hanViet": "nã đáo",
+      "meaningVi": ["lấy được", "nhận được"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "我拿到了你的信。",
+        "pinyin": "Wǒ ná dào le nǐ de xìn.",
+        "vi": "Tôi đã nhận được thư của bạn."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0565",
+      "hanzi": "万",
+      "pinyin": "wàn",
+      "tones": [4],
+      "hanViet": "vạn",
+      "meaningVi": ["mười nghìn", "vạn"],
+      "pos": "Num",
+      "level": 2,
+      "example": {
+        "zh": "这个学校有两万个学生。",
+        "pinyin": "Zhè ge xué xiào yǒu liǎng wàn ge xué sheng.",
+        "vi": "Trường này có hai vạn học sinh."
+      },
+      "mnemonic": "Người Việt nói \"mười nghìn\" nhưng người Trung nói \"một vạn\": 三万 = 30.000.",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0433",
+      "hanzi": "千",
+      "pinyin": "qiān",
+      "tones": [1],
+      "hanViet": "thiên",
+      "meaningVi": ["nghìn"],
+      "pos": "Num",
+      "level": 2,
+      "example": {
+        "zh": "这个手表三千块。",
+        "pinyin": "Zhè ge shǒu biǎo sān qiān kuài.",
+        "vi": "Chiếc đồng hồ này ba nghìn đồng."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0664",
+      "hanzi": "亿",
+      "pinyin": "yì",
+      "tones": [4],
+      "hanViet": "ức",
+      "meaningVi": ["trăm triệu"],
+      "pos": "Num",
+      "level": 2,
+      "example": {
+        "zh": "中国有十几亿人。",
+        "pinyin": "Zhōng guó yǒu shí jǐ yì rén.",
+        "vi": "Trung Quốc có hơn mười tỉ người, tức mười mấy lần trăm triệu."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0059",
+      "hanzi": "超过",
+      "pinyin": "chāo guò",
+      "tones": [1, 4],
+      "hanViet": "siêu quá",
+      "meaningVi": ["vượt quá", "hơn"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "这个班的学生超过四十个。",
+        "pinyin": "Zhè ge bān de xué sheng chāo guò sì shí ge.",
+        "vi": "Lớp này có hơn bốn mươi học sinh."
+      },
+      "reviewed": false
+    }
+  ],
+  "dialogue": {
+    "id": "h2-d18",
+    "episode": 43,
+    "title": "Mở thẻ ở Lục Gia Chủy",
+    "characters": ["minh", "xiaolin"],
+    "lines": [
+      {
+        "speaker": "xiaolin",
+        "zh": "阿明，这是陆家嘴，银行很多。你想办哪个银行的卡？",
+        "pinyin": "Ā Míng, zhè shì Lù jiā zuǐ, yín háng hěn duō. Nǐ xiǎng bàn nǎ ge yín háng de kǎ?",
+        "vi": "A Minh, đây là Lục Gia Chủy, có rất nhiều ngân hàng. Bạn muốn làm thẻ của ngân hàng nào?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "我想办银行卡。家里的钱要送到卡里，学校的钱我也要收到。",
+        "pinyin": "Wǒ xiǎng bàn yín háng kǎ. Jiā lǐ de qián yào sòng dào kǎ lǐ, xué xiào de qián wǒ yě yào shōu dào.",
+        "vi": "Mình muốn làm thẻ ngân hàng. Tiền nhà sẽ gửi vào thẻ, tiền của trường mình cũng phải nhận được."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "那你要拿出学校给你的通知，交给银行的人。",
+        "pinyin": "Nà nǐ yào ná chū xué xiào gěi nǐ de tōng zhī, jiāo gěi yín háng de rén.",
+        "vi": "Vậy bạn phải lấy giấy thông báo của trường ra, đưa cho nhân viên ngân hàng."
+      },
+      {
+        "speaker": "minh",
+        "zh": "银行的人说，我可以办银行卡，但是信用卡要有收入，我现在不能办。",
+        "pinyin": "Yín háng de rén shuō, wǒ kě yǐ bàn yín háng kǎ, dàn shì xìn yòng kǎ yào yǒu shōu rù, wǒ xiàn zài bù néng bàn.",
+        "vi": "Nhân viên ngân hàng bảo mình làm được thẻ ngân hàng, nhưng thẻ tín dụng phải có thu nhập, bây giờ mình chưa làm được."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "没关系，先办银行卡吧。",
+        "pinyin": "Méi guān xi, xiān bàn yín háng kǎ ba.",
+        "vi": "Không sao, cứ làm thẻ ngân hàng trước đi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好了！我拿到卡了。银行的人说，两三天，家里的钱就可以送到。",
+        "pinyin": "Hǎo le! Wǒ ná dào kǎ le. Yín háng de rén shuō, liǎng sān tiān, jiā lǐ de qián jiù kě yǐ sòng dào.",
+        "vi": "Xong rồi! Mình lấy được thẻ rồi. Nhân viên bảo hai ba ngày là tiền nhà gửi tới."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "收到钱，你就可以去取了。今天银行里的人超过一百个，真多！",
+        "pinyin": "Shōu dào qián, nǐ jiù kě yǐ qù qǔ le. Jīn tiān yín háng lǐ de rén chāo guò yī bǎi ge, zhēn duō!",
+        "vi": "Nhận được tiền là bạn có thể đi rút. Hôm nay trong ngân hàng có hơn một trăm người, đông thật!"
+      },
+      {
+        "speaker": "minh",
+        "zh": "中国有十几亿人，很多人都有银行卡吧？",
+        "pinyin": "Zhōng guó yǒu shí jǐ yì rén, hěn duō rén dōu yǒu yín háng kǎ ba?",
+        "vi": "Trung Quốc có hơn mười tỉ người, chắc nhiều người có thẻ ngân hàng nhỉ?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "对。你在上海一个月要用多少钱？你算一算。",
+        "pinyin": "Duì. Nǐ zài Shàng hǎi yī ge yuè yào yòng duō shao qián? Nǐ suàn yī suàn.",
+        "vi": "Đúng vậy. Ở Thượng Hải một tháng bạn tiêu hết bao nhiêu tiền? Bạn thử tính xem."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我算一算：住房一千二，吃饭一千，买东西五百，一共两千七。",
+        "pinyin": "Wǒ suàn yī suàn: zhù fáng yī qiān èr, chī fàn yī qiān, mǎi dōng xi wǔ bǎi, yī gòng liǎng qiān qī.",
+        "vi": "Để mình tính: tiền nhà 1200, tiền ăn 1000, mua đồ 500, tổng cộng 2700."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "一个月两千七，一年三万多。你要省一点儿。",
+        "pinyin": "Yī ge yuè liǎng qiān qī, yī nián sān wàn duō. Nǐ yào shěng yī diǎnr.",
+        "vi": "Một tháng 2700, một năm hơn ba vạn. Bạn phải tiết kiệm một chút."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好，我会省。一杯茶六块五角，我在家喝水。",
+        "pinyin": "Hǎo, wǒ huì shěng. Yī bēi chá liù kuài wǔ jiǎo, wǒ zài jiā hē shuǐ.",
+        "vi": "Được, mình sẽ tiết kiệm. Một cốc trà sáu đồng rưỡi, mình ở nhà uống nước."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "对了，我有一个好朋友在这个楼里工作，他们那儿想找一个学生，来工作几个月。",
+        "pinyin": "Duì le, wǒ yǒu yī ge hǎo péng you zài zhè ge lóu lǐ gōng zuò, tā men nàr xiǎng zhǎo yī ge xué sheng, lái gōng zuò jǐ ge yuè.",
+        "vi": "À này, mình có một người bạn thân làm việc trong tòa nhà này, chỗ họ muốn tìm một sinh viên đến làm vài tháng."
+      },
+      {
+        "speaker": "minh",
+        "zh": "几个月？我也想试试。我想用第一个月的钱，送给爸爸妈妈一个礼物。",
+        "pinyin": "Jǐ ge yuè? Wǒ yě xiǎng shì shi. Wǒ xiǎng yòng dì yī ge yuè de qián, sòng gěi bà ba mā ma yī ge lǐ wù.",
+        "vi": "Vài tháng á? Mình cũng muốn thử. Mình muốn dùng tiền tháng đầu để tặng bố mẹ một món quà."
+      }
+    ],
+    "properNouns": ["陆家嘴", "上海"]
+  }
+}
