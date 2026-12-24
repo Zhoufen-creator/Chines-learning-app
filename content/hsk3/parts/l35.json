@@ -1,0 +1,545 @@
+{
+  "lesson": {
+    "id": "h3-l35",
+    "order": 35,
+    "title": "Trận bóng đá cuối tuần",
+    "topic": "Thể thao và thi đấu",
+    "mapStop": "东安湖体育公园",
+    "dialogueId": "h3-d35",
+    "grammarNotes": [
+      "Mẫu 哪个……哪个…… (nghi vấn đại từ hô ứng): 看哪个队员得分多，哪个队就赢 (xem cầu thủ nào ghi nhiều điểm, đội đó sẽ thắng). Hai từ nghi vấn giống nhau cùng chỉ một đối tượng.",
+      "Mẫu A了就A了, 不过……: 输了就输了，不过这场比赛真精彩 (thua thì thôi, nhưng trận đấu thật hay). Lặp lại động từ với 了 để chấp nhận một việc đã rồi, vế sau nêu mặt tốt.",
+      "Tỉ số dùng 比: 三比二 (3-2), 成都队三比二胜了 (đội Thành Đô thắng 3-2). Cũng có thể nói 还有十分钟 (còn mười phút) với 还有 + khoảng thời gian."
+    ],
+    "level": 3,
+    "wordIds": [
+      "h3-0039",
+      "h3-0125",
+      "h3-0145",
+      "h3-0165",
+      "h3-0168",
+      "h3-0324",
+      "h3-0358",
+      "h3-0369",
+      "h3-0402",
+      "h3-0458",
+      "h3-0569",
+      "h3-0574",
+      "h3-0636",
+      "h3-0637",
+      "h3-0645",
+      "h3-0654",
+      "h3-0678",
+      "h3-0819",
+      "h3-0843",
+      "h3-0844",
+      "h3-0849",
+      "h3-0943",
+      "h3-0953",
+      "h3-0968"
+    ]
+  },
+  "words": [
+    {
+      "id": "h3-0039",
+      "hanzi": "比赛",
+      "pinyin": "bǐ sài",
+      "tones": [3, 4],
+      "hanViet": "bỉ tái",
+      "meaningVi": ["thi đấu", "trận đấu"],
+      "pos": "V/N",
+      "level": 3,
+      "example": {
+        "zh": "我们明天有一场足球比赛。",
+        "pinyin": "Wǒ men míng tiān yǒu yī chǎng zú qiú bǐ sài.",
+        "vi": "Ngày mai chúng mình có một trận bóng đá."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0125",
+      "hanzi": "打破",
+      "pinyin": "dǎ pò",
+      "tones": [3, 4],
+      "hanViet": "đả phá",
+      "meaningVi": ["đánh vỡ", "phá (kỷ lục)"],
+      "pos": "",
+      "level": 3,
+      "example": {
+        "zh": "他不小心打破了一个杯子。",
+        "pinyin": "Tā bù xiǎo xīn dǎ pò le yī gè bēi zi.",
+        "vi": "Anh ấy lỡ làm vỡ một cái cốc."
+      },
+      "mnemonic": "打 + 破 (bổ ngữ kết quả): làm vỡ; còn nói 打破纪录 (phá kỷ lục).",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0145",
+      "hanzi": "得分",
+      "pinyin": "dé fēn",
+      "tones": [2, 1],
+      "hanViet": "đắc phân",
+      "meaningVi": ["ghi điểm", "điểm số"],
+      "pos": "V/N",
+      "level": 3,
+      "example": {
+        "zh": "他在比赛中得了十分。",
+        "pinyin": "Tā zài bǐ sài zhōng dé le shí fēn.",
+        "vi": "Anh ấy ghi được mười điểm trong trận đấu."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0165",
+      "hanzi": "队员",
+      "pinyin": "duì yuán",
+      "tones": [4, 2],
+      "hanViet": "đội viên",
+      "meaningVi": ["đội viên", "thành viên đội"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "每个队员都跑得很快。",
+        "pinyin": "Měi gè duì yuán dōu pǎo de hěn kuài.",
+        "vi": "Đội viên nào cũng chạy rất nhanh."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0168",
+      "hanzi": "对手",
+      "pinyin": "duì shǒu",
+      "tones": [4, 3],
+      "hanViet": "đối thủ",
+      "meaningVi": ["đối thủ"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这次的对手很难赢。",
+        "pinyin": "Zhè cì de duì shǒu hěn nán yíng.",
+        "vi": "Đối thủ lần này rất khó thắng."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0324",
+      "hanzi": "纪录",
+      "pinyin": "jì lù",
+      "tones": [4, 4],
+      "hanViet": "kỷ lục",
+      "meaningVi": ["kỷ lục"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "她打破了学校的纪录。",
+        "pinyin": "Tā dǎ pò le xué xiào de jì lù.",
+        "vi": "Cô ấy đã phá kỷ lục của trường."
+      },
+      "mnemonic": "Hay đi với 打破 (phá) và 创 (lập). Còn 记录 là \"ghi chép\".",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0358",
+      "hanzi": "教练",
+      "pinyin": "jiào liàn",
+      "tones": [4, 4],
+      "hanViet": "giáo luyện",
+      "meaningVi": ["huấn luyện viên"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "教练让我们每天跑步。",
+        "pinyin": "Jiào liàn ràng wǒ men měi tiān pǎo bù.",
+        "vi": "Huấn luyện viên bảo chúng mình ngày nào cũng chạy bộ."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0369",
+      "hanzi": "金牌",
+      "pinyin": "jīn pái",
+      "tones": [1, 2],
+      "hanViet": "kim bài",
+      "meaningVi": ["huy chương vàng"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "他在比赛中得了一块金牌。",
+        "pinyin": "Tā zài bǐ sài zhōng dé le yī kuài jīn pái.",
+        "vi": "Anh ấy giành được một huy chương vàng trong cuộc thi."
+      },
+      "emoji": "🥇",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0402",
+      "hanzi": "决赛",
+      "pinyin": "jué sài",
+      "tones": [2, 4],
+      "hanViet": "quyết tái",
+      "meaningVi": ["trận chung kết", "vòng chung kết"],
+      "pos": "V/N",
+      "level": 3,
+      "example": {
+        "zh": "明天晚上是决赛，我有点儿紧张。",
+        "pinyin": "Míng tiān wǎn shang shì jué sài, wǒ yǒu diǎnr jǐn zhāng.",
+        "vi": "Tối mai là chung kết, mình hơi hồi hộp."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0458",
+      "hanzi": "领先",
+      "pinyin": "lǐng xiān",
+      "tones": [3, 1],
+      "hanViet": "lĩnh tiên",
+      "meaningVi": ["dẫn đầu", "dẫn trước"],
+      "pos": "",
+      "level": 3,
+      "example": {
+        "zh": "他的成绩比别人领先很多。",
+        "pinyin": "Tā de chéng jì bǐ bié rén lǐng xiān hěn duō.",
+        "vi": "Thành tích của anh ấy dẫn trước người khác rất nhiều."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0569",
+      "hanzi": "球迷",
+      "pinyin": "qiú mí",
+      "tones": [2, 2],
+      "hanViet": "cầu mê",
+      "meaningVi": ["cổ động viên", "người hâm mộ bóng"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "球迷们都在大声喊。",
+        "pinyin": "Qiú mí men dōu zài dà shēng hǎn.",
+        "vi": "Các cổ động viên đều đang hò reo lớn."
+      },
+      "mnemonic": "球 (bóng) + 迷 (mê): người mê bóng.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0574",
+      "hanzi": "全场",
+      "pinyin": "quán chǎng",
+      "tones": [2, 3],
+      "hanViet": "toàn trường",
+      "meaningVi": ["cả sân", "toàn trường"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "全场的人都在看他。",
+        "pinyin": "Quán chǎng de rén dōu zài kàn tā.",
+        "vi": "Mọi người cả sân đều đang nhìn anh ấy."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0636",
+      "hanzi": "胜",
+      "pinyin": "shèng",
+      "tones": [4],
+      "hanViet": "thắng",
+      "meaningVi": ["thắng"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "我们队二比一胜了。",
+        "pinyin": "Wǒ men duì èr bǐ yī shèng le.",
+        "vi": "Đội chúng mình thắng với tỉ số hai một."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0637",
+      "hanzi": "胜利",
+      "pinyin": "shèng lì",
+      "tones": [4, 4],
+      "hanViet": "thắng lợi",
+      "meaningVi": ["thắng lợi", "chiến thắng"],
+      "pos": "V/N",
+      "level": 3,
+      "example": {
+        "zh": "这次胜利让大家很高兴。",
+        "pinyin": "Zhè cì shèng lì ràng dà jiā hěn gāo xìng.",
+        "vi": "Chiến thắng lần này khiến mọi người rất vui."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0645",
+      "hanzi": "实力",
+      "pinyin": "shí lì",
+      "tones": [2, 4],
+      "hanViet": "thực lực",
+      "meaningVi": ["thực lực", "sức mạnh thực sự"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这个队很有实力。",
+        "pinyin": "Zhè ge duì hěn yǒu shí lì.",
+        "vi": "Đội này rất có thực lực."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0654",
+      "hanzi": "世界杯",
+      "pinyin": "shì jiè bēi",
+      "tones": [4, 4, 1],
+      "hanViet": "thế giới bôi",
+      "meaningVi": ["World Cup", "cúp thế giới"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "他每四年都看世界杯。",
+        "pinyin": "Tā měi sì nián dōu kàn shì jiè bēi.",
+        "vi": "Cứ bốn năm anh ấy lại xem World Cup một lần."
+      },
+      "emoji": "🏆",
+      "mnemonic": "世界 (thế giới) + 杯 (cúp, cốc).",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0678",
+      "hanzi": "输",
+      "pinyin": "shū",
+      "tones": [1],
+      "hanViet": "thâu",
+      "meaningVi": ["thua"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "这次我们输了，但是不难过。",
+        "pinyin": "Zhè cì wǒ men shū le, dàn shì bù nán guò.",
+        "vi": "Lần này chúng mình thua nhưng không buồn."
+      },
+      "mnemonic": "Trái nghĩa với 赢 (thắng).",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0819",
+      "hanzi": "选手",
+      "pinyin": "xuǎn shǒu",
+      "tones": [3, 3],
+      "hanViet": "tuyển thủ",
+      "meaningVi": ["tuyển thủ", "vận động viên"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这位选手跑得最快。",
+        "pinyin": "Zhè wèi xuǎn shǒu pǎo de zuì kuài.",
+        "vi": "Tuyển thủ này chạy nhanh nhất."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0843",
+      "hanzi": "银",
+      "pinyin": "yín",
+      "tones": [2],
+      "hanViet": "ngân",
+      "meaningVi": ["bạc"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这个杯子是银做的。",
+        "pinyin": "Zhè ge bēi zi shì yín zuò de.",
+        "vi": "Chiếc cốc này làm bằng bạc."
+      },
+      "mnemonic": "Có trong 银行 (ngân hàng) và 银牌 (huy chương bạc).",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0844",
+      "hanzi": "银牌",
+      "pinyin": "yín pái",
+      "tones": [2, 2],
+      "hanViet": "ngân bài",
+      "meaningVi": ["huy chương bạc"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "他得了银牌，不是金牌。",
+        "pinyin": "Tā dé le yín pái, bù shì jīn pái.",
+        "vi": "Anh ấy giành huy chương bạc chứ không phải vàng."
+      },
+      "emoji": "🥈",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0849",
+      "hanzi": "赢",
+      "pinyin": "yíng",
+      "tones": [2],
+      "hanViet": "doanh",
+      "meaningVi": ["thắng"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "谁赢了这场比赛？",
+        "pinyin": "Shéi yíng le zhè chǎng bǐ sài?",
+        "vi": "Ai đã thắng trận đấu này?"
+      },
+      "mnemonic": "Trái nghĩa với 输 (thua).",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0943",
+      "hanzi": "抓",
+      "pinyin": "zhuā",
+      "tones": [1],
+      "hanViet": "trảo",
+      "meaningVi": ["nắm", "bắt"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "孩子抓着妈妈的手。",
+        "pinyin": "Hái zi zhuā zhe mā ma de shǒu.",
+        "vi": "Đứa trẻ nắm tay mẹ."
+      },
+      "mnemonic": "Có trong 抓紧 (nắm chặt, tranh thủ), như 抓紧时间 (tranh thủ thời gian).",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0953",
+      "hanzi": "追",
+      "pinyin": "zhuī",
+      "tones": [1],
+      "hanViet": "truy",
+      "meaningVi": ["đuổi theo", "đuổi kịp"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "小狗在后面追我。",
+        "pinyin": "Xiǎo gǒu zài hòu miàn zhuī wǒ.",
+        "vi": "Con chó nhỏ chạy theo sau mình."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0968",
+      "hanzi": "足球",
+      "pinyin": "zú qiú",
+      "tones": [2, 2],
+      "hanViet": "túc cầu",
+      "meaningVi": ["bóng đá", "quả bóng đá"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "我弟弟很喜欢足球。",
+        "pinyin": "Wǒ dì di hěn xǐ huan zú qiú.",
+        "vi": "Em trai mình rất thích bóng đá."
+      },
+      "emoji": "⚽",
+      "reviewed": false
+    }
+  ],
+  "dialogue": {
+    "id": "h3-d35",
+    "episode": 96,
+    "title": "Trận bóng đá cuối tuần",
+    "characters": ["minh", "xiaowang", "xiaozhou"],
+    "lines": [
+      {
+        "speaker": "xiaozhou",
+        "zh": "你们终于来了！比赛马上开始，球迷都进来了。",
+        "pinyin": "Nǐ men zhōng yú lái le! Bǐ sài mǎ shàng kāi shǐ, qiú mí dōu jìn lái le.",
+        "vi": "Các bạn cuối cùng cũng đến! Trận đấu sắp bắt đầu, cổ động viên vào hết rồi."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "我最爱北京队，今天当然要给他们加油！",
+        "pinyin": "Wǒ zuì ài Běi jīng duì, jīn tiān dāng rán yào gěi tā men jiā yóu!",
+        "vi": "Mình thích đội Bắc Kinh nhất, hôm nay đương nhiên phải cổ vũ họ!"
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "那你要小声一点，这里全是成都队的球迷！",
+        "pinyin": "Nà nǐ yào xiǎo shēng yī diǎn, zhè lǐ quán shì Chéng dū duì de qiú mí!",
+        "vi": "Vậy bạn nói nhỏ thôi, ở đây toàn là cổ động viên đội Thành Đô!"
+      },
+      {
+        "speaker": "minh",
+        "zh": "我不太懂足球。哪个队会赢呢？",
+        "pinyin": "Wǒ bù tài dǒng zú qiú. Nǎ ge duì huì yíng ne?",
+        "vi": "Mình không hiểu lắm về bóng đá. Đội nào sẽ thắng nhỉ?"
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "很简单。看哪个队员得分多，哪个队就赢。",
+        "pinyin": "Hěn jiǎn dān. Kàn nǎ ge duì yuán dé fēn duō, nǎ ge duì jiù yíng.",
+        "vi": "Rất đơn giản. Xem cầu thủ nào ghi nhiều điểm thì đội đó thắng."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "你们看，成都队先得分了！他们领先了！",
+        "pinyin": "Nǐ men kàn, Chéng dū duì xiān dé fēn le! Tā men lǐng xiān le!",
+        "vi": "Các bạn xem, đội Thành Đô ghi điểm trước rồi! Họ dẫn trước rồi!"
+      },
+      {
+        "speaker": "minh",
+        "zh": "北京队的对手很有实力，不过他们的选手跑得也很快。",
+        "pinyin": "Běi jīng duì de duì shǒu hěn yǒu shí lì, bù guò tā men de xuǎn shǒu pǎo de yě hěn kuài.",
+        "vi": "Đối thủ của đội Bắc Kinh rất có thực lực, nhưng tuyển thủ của họ cũng chạy rất nhanh."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "看，教练在边上喊呢，他一定想让队员们抓紧时间。",
+        "pinyin": "Kàn, jiào liàn zài biān shàng hǎn ne, tā yī dìng xiǎng ràng duì yuán men zhuā jǐn shí jiān.",
+        "vi": "Nhìn kìa, huấn luyện viên đang hét ở bên cạnh, chắc muốn các cầu thủ tranh thủ thời gian."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "北京队在追！还有十分钟，他们能追上吗？",
+        "pinyin": "Běi jīng duì zài zhuī! Hái yǒu shí fēn zhōng, tā men néng zhuī shàng ma?",
+        "vi": "Đội Bắc Kinh đang đuổi theo! Còn mười phút, họ đuổi kịp không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "全场的球迷都站起来了，大家一起喊！",
+        "pinyin": "Quán chǎng de qiú mí dōu zhàn qǐ lái le, dà jiā yī qǐ hǎn!",
+        "vi": "Cổ động viên cả sân đều đứng dậy, mọi người cùng hò reo!"
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "比赛结束了！成都队三比二胜了！",
+        "pinyin": "Bǐ sài jié shù le! Chéng dū duì sān bǐ èr shèng le!",
+        "vi": "Trận đấu kết thúc rồi! Đội Thành Đô thắng ba hai!"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "输了就输了，不过这场比赛真精彩。",
+        "pinyin": "Shū le jiù shū le, bù guò zhè chǎng bǐ sài zhēn jīng cǎi.",
+        "vi": "Thua thì thôi, nhưng trận này thật hay."
+      },
+      {
+        "speaker": "minh",
+        "zh": "听说成都队今年已经赢了八场，打破了自己的纪录。",
+        "pinyin": "Tīng shuō Chéng dū duì jīn nián yǐ jīng yíng le bā chǎng, dǎ pò le zì jǐ de jì lù.",
+        "vi": "Nghe nói năm nay đội Thành Đô đã thắng tám trận, phá kỷ lục của chính mình."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "如果他们进了决赛，可能拿到金牌。拿不到金牌，也有银牌。",
+        "pinyin": "Rú guǒ tā men jìn le jué sài, kě néng ná dào jīn pái. Ná bù dào jīn pái, yě yǒu yín pái.",
+        "vi": "Nếu họ vào chung kết thì có thể giành huy chương vàng. Không được vàng thì cũng có bạc."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "我小时候看世界杯，就想有一天来球场看足球。今天终于实现了。",
+        "pinyin": "Wǒ xiǎo shí hou kàn shì jiè bēi, jiù xiǎng yǒu yī tiān lái qiú chǎng kàn zú qiú. Jīn tiān zhōng yú shí xiàn le.",
+        "vi": "Hồi nhỏ xem World Cup, mình đã mong một ngày được đến sân xem bóng đá. Hôm nay cuối cùng cũng thành hiện thực."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我也是第一次来球场，真开心。我们为这场胜利干杯吧！",
+        "pinyin": "Wǒ yě shì dì yī cì lái qiú chǎng, zhēn kāi xīn. Wǒ men wèi zhè chǎng shèng lì gān bēi ba!",
+        "vi": "Mình cũng là lần đầu đến sân, vui thật. Mình nâng ly mừng chiến thắng này nhé!"
+      }
+    ],
+    "properNouns": ["东安湖体育公园", "成都队", "北京队", "小王", "小周"]
+  }
+}

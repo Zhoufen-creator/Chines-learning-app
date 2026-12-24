@@ -1,0 +1,424 @@
+{
+  "lesson": {
+    "id": "h3-l36",
+    "order": 36,
+    "title": "Đêm hòa nhạc",
+    "topic": "Âm nhạc và hòa nhạc",
+    "mapStop": "东郊记忆",
+    "dialogueId": "h3-d36",
+    "grammarNotes": [
+      "Mẫu 连……都/也……: 连路上都站满了人 (đến cả trên đường cũng đứng đầy người), 我连一句都听不懂 (mình đến một câu cũng không hiểu). 连 nhấn mạnh một trường hợp cực đoan, 都 hoặc 也 đứng sau.",
+      "Mẫu 传来: 里边已经传来歌声了 (bên trong đã vọng ra tiếng hát). Động từ + 来 chỉ âm thanh hay vật từ nơi khác đến phía người nói; danh từ chỉ âm thanh đứng sau 传来.",
+      "Mẫu 太……了 với 迷: 我太迷这个乐队了 (mình quá mê ban nhạc này). 迷 là động từ \"mê\", cũng ghép thành 歌迷 (người hâm mộ ca nhạc) và 球迷 (người hâm mộ bóng đá)."
+    ],
+    "level": 3,
+    "wordIds": [
+      "h3-0100",
+      "h3-0111",
+      "h3-0227",
+      "h3-0228",
+      "h3-0229",
+      "h3-0263",
+      "h3-0447",
+      "h3-0469",
+      "h3-0486",
+      "h3-0558",
+      "h3-0565",
+      "h3-0717",
+      "h3-0780",
+      "h3-0827",
+      "h3-0828",
+      "h3-0873",
+      "h3-0969"
+    ]
+  },
+  "words": [
+    {
+      "id": "h3-0100",
+      "hanzi": "充满",
+      "pinyin": "chōng mǎn",
+      "tones": [1, 3],
+      "hanViet": "sung mãn",
+      "meaningVi": ["đầy", "tràn đầy"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "房间里充满了快乐。",
+        "pinyin": "Fáng jiān lǐ chōng mǎn le kuài lè.",
+        "vi": "Căn phòng tràn đầy niềm vui."
+      },
+      "mnemonic": "Thường đi với 了 và danh từ trừu tượng: 充满希望, 充满快乐.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0111",
+      "hanzi": "传来",
+      "pinyin": "chuán lái",
+      "tones": [2, 2],
+      "hanViet": "truyền lai",
+      "meaningVi": ["vọng đến", "truyền đến"],
+      "pos": "",
+      "level": 3,
+      "example": {
+        "zh": "楼下传来大声的音乐。",
+        "pinyin": "Lóu xià chuán lái dà shēng de yīn yuè.",
+        "vi": "Dưới lầu vọng lên tiếng nhạc lớn."
+      },
+      "mnemonic": "传 (truyền) + 来 (đến): âm thanh, tin tức từ xa đến.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0227",
+      "hanzi": "歌迷",
+      "pinyin": "gē mí",
+      "tones": [1, 2],
+      "hanViet": "ca mê",
+      "meaningVi": ["người hâm mộ ca nhạc"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这位歌手有很多歌迷。",
+        "pinyin": "Zhè wèi gē shǒu yǒu hěn duō gē mí.",
+        "vi": "Ca sĩ này có rất nhiều người hâm mộ."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0228",
+      "hanzi": "歌声",
+      "pinyin": "gē shēng",
+      "tones": [1, 1],
+      "hanViet": "ca thanh",
+      "meaningVi": ["tiếng hát"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "我听到了孩子们的歌声。",
+        "pinyin": "Wǒ tīng dào le hái zi men de gē shēng.",
+        "vi": "Mình nghe thấy tiếng hát của bọn trẻ."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0229",
+      "hanzi": "歌手",
+      "pinyin": "gē shǒu",
+      "tones": [1, 3],
+      "hanViet": "ca thủ",
+      "meaningVi": ["ca sĩ"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "她从小就想当歌手。",
+        "pinyin": "Tā cóng xiǎo jiù xiǎng dāng gē shǒu.",
+        "vi": "Từ nhỏ cô ấy đã muốn làm ca sĩ."
+      },
+      "emoji": "🎤",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0263",
+      "hanzi": "观看",
+      "pinyin": "guān kàn",
+      "tones": [1, 4],
+      "hanViet": "quan khán",
+      "meaningVi": ["xem", "theo dõi"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "大家一起观看这场比赛。",
+        "pinyin": "Dà jiā yī qǐ guān kàn zhè chǎng bǐ sài.",
+        "vi": "Mọi người cùng xem trận đấu này."
+      },
+      "mnemonic": "Trang trọng hơn 看, hay dùng với biểu diễn, trận đấu.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0447",
+      "hanzi": "连",
+      "pinyin": "lián",
+      "tones": [2],
+      "hanViet": "liên",
+      "meaningVi": ["đến cả", "ngay cả"],
+      "pos": "V/Adv",
+      "level": 3,
+      "example": {
+        "zh": "他忙得连饭都没吃。",
+        "pinyin": "Tā máng de lián fàn dōu méi chī.",
+        "vi": "Anh ấy bận đến cả cơm cũng chưa ăn."
+      },
+      "mnemonic": "Mẫu 连……都/也…… là \"đến cả… cũng…\".",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0469",
+      "hanzi": "乱",
+      "pinyin": "luàn",
+      "tones": [4],
+      "hanViet": "loạn",
+      "meaningVi": ["lộn xộn", "bừa bộn"],
+      "pos": "Adj",
+      "level": 3,
+      "example": {
+        "zh": "你的房间太乱了，快整理一下。",
+        "pinyin": "Nǐ de fáng jiān tài luàn le, kuài zhěng lǐ yī xià.",
+        "vi": "Phòng bạn bừa bộn quá, mau dọn dẹp đi."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0486",
+      "hanzi": "迷",
+      "pinyin": "mí",
+      "tones": [2],
+      "hanViet": "mê",
+      "meaningVi": ["mê", "say mê"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "弟弟迷上了足球。",
+        "pinyin": "Dì di mí shàng le zú qiú.",
+        "vi": "Em trai mê bóng đá rồi."
+      },
+      "mnemonic": "Đứng sau danh từ tạo thành người hâm mộ: 歌迷, 球迷, 书迷.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0558",
+      "hanzi": "强烈",
+      "pinyin": "qiáng liè",
+      "tones": [2, 4],
+      "hanViet": "cường liệt",
+      "meaningVi": ["mạnh mẽ", "mãnh liệt"],
+      "pos": "Adj",
+      "level": 3,
+      "example": {
+        "zh": "他对这件事有很强烈的想法。",
+        "pinyin": "Tā duì zhè jiàn shì yǒu hěn qiáng liè de xiǎng fǎ.",
+        "vi": "Anh ấy có suy nghĩ rất mạnh mẽ về việc này."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0565",
+      "hanzi": "情感",
+      "pinyin": "qíng gǎn",
+      "tones": [2, 3],
+      "hanViet": "tình cảm",
+      "meaningVi": ["tình cảm", "cảm xúc"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "这个故事里有很深的情感。",
+        "pinyin": "Zhè ge gù shi lǐ yǒu hěn shēn de qíng gǎn.",
+        "vi": "Câu chuyện này chứa đựng tình cảm rất sâu."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0717",
+      "hanzi": "听众",
+      "pinyin": "tīng zhòng",
+      "tones": [1, 4],
+      "hanViet": "thính chúng",
+      "meaningVi": ["thính giả", "người nghe"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "听众们都安静地听着。",
+        "pinyin": "Tīng zhòng men dōu ān jìng de tīng zhe.",
+        "vi": "Các thính giả đều lặng lẽ lắng nghe."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0780",
+      "hanzi": "现场",
+      "pinyin": "xiàn chǎng",
+      "tones": [4, 3],
+      "hanViet": "hiện trường",
+      "meaningVi": ["hiện trường", "tại chỗ"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "我想去现场看比赛。",
+        "pinyin": "Wǒ xiǎng qù xiàn chǎng kàn bǐ sài.",
+        "vi": "Mình muốn đến tận nơi xem trận đấu."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0827",
+      "hanzi": "演唱",
+      "pinyin": "yǎn chàng",
+      "tones": [3, 4],
+      "hanViet": "diễn xướng",
+      "meaningVi": ["biểu diễn hát", "hát"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "她在晚会上演唱了一个中文歌。",
+        "pinyin": "Tā zài wǎn huì shàng yǎn chàng le yī gè Zhōng wén gē.",
+        "vi": "Cô ấy hát một bài tiếng Trung trong buổi tối giao lưu."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0828",
+      "hanzi": "演唱会",
+      "pinyin": "yǎn chàng huì",
+      "tones": [3, 4, 4],
+      "hanViet": "diễn xướng hội",
+      "meaningVi": ["buổi hòa nhạc", "show ca nhạc"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "我买了两张演唱会的票。",
+        "pinyin": "Wǒ mǎi le liǎng zhāng yǎn chàng huì de piào.",
+        "vi": "Mình đã mua hai vé xem hòa nhạc."
+      },
+      "emoji": "🎶",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0873",
+      "hanzi": "乐队",
+      "pinyin": "yuè duì",
+      "tones": [4, 4],
+      "hanViet": "nhạc đội",
+      "meaningVi": ["ban nhạc"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "他们学校有一个很大的乐队。",
+        "pinyin": "Tā men xué xiào yǒu yī gè hěn dà de yuè duì.",
+        "vi": "Trường họ có một ban nhạc rất lớn."
+      },
+      "emoji": "🎸",
+      "mnemonic": "Chú ý 乐 đọc yuè (nhạc) chứ không phải lè (vui).",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0969",
+      "hanzi": "组合",
+      "pinyin": "zǔ hé",
+      "tones": [3, 2],
+      "hanViet": "tổ hợp",
+      "meaningVi": ["kết hợp", "nhóm nhạc"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "这四个人组合在一起，唱得很好。",
+        "pinyin": "Zhè sì gè rén zǔ hé zài yī qǐ, chàng de hěn hǎo.",
+        "vi": "Bốn người này kết hợp với nhau hát rất hay."
+      },
+      "mnemonic": "Cũng là danh từ: 歌唱组合 (nhóm ca nhạc).",
+      "reviewed": false
+    }
+  ],
+  "dialogue": {
+    "id": "h3-d36",
+    "episode": 97,
+    "title": "Đêm hòa nhạc",
+    "characters": ["minh", "xiaowang", "xiaozhou"],
+    "lines": [
+      {
+        "speaker": "xiaozhou",
+        "zh": "快进来！演唱会马上开始了，你听，里边已经传来歌声了。",
+        "pinyin": "Kuài jìn lái! Yǎn chàng huì mǎ shàng kāi shǐ le, nǐ tīng, lǐ bian yǐ jīng chuán lái gē shēng le.",
+        "vi": "Mau vào đi! Buổi hòa nhạc sắp bắt đầu rồi, bạn nghe này, bên trong đã vọng ra tiếng hát rồi."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "现场人真多！到处都是歌迷，连路上都站满了人。",
+        "pinyin": "Xiàn chǎng rén zhēn duō! Dào chù dōu shì gē mí, lián lù shàng dōu zhàn mǎn le rén.",
+        "vi": "Đông người thật! Đâu đâu cũng là người hâm mộ, đến cả trên đường cũng đứng đầy người."
+      },
+      {
+        "speaker": "minh",
+        "zh": "这个乐队就是你最喜欢的吗？",
+        "pinyin": "Zhè ge yuè duì jiù shì nǐ zuì xǐ huan de ma?",
+        "vi": "Ban nhạc này chính là ban nhạc bạn thích nhất à?"
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "对，我太迷这个乐队了！他们的歌我都会唱。",
+        "pinyin": "Duì, wǒ tài mí zhè ge yuè duì le! Tā men de gē wǒ dōu huì chàng.",
+        "vi": "Đúng, mình quá mê ban nhạc này! Bài nào của họ mình cũng biết hát."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "在手机上观看和在现场听，感觉一样吗？",
+        "pinyin": "Zài shǒu jī shàng guān kàn hé zài xiàn chǎng tīng, gǎn jué yī yàng ma?",
+        "vi": "Xem trên điện thoại và nghe tại chỗ, cảm giác có giống nhau không?"
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "不一样！在现场，你会觉得大家的心都在一起。",
+        "pinyin": "Bù yī yàng! Zài xiàn chǎng, nǐ huì jué de dà jiā de xīn dōu zài yī qǐ.",
+        "vi": "Không giống! Ở đây bạn sẽ thấy lòng mọi người đều ở bên nhau."
+      },
+      {
+        "speaker": "minh",
+        "zh": "你们看，歌手出来了！他们四个人是怎么组合成乐队的？",
+        "pinyin": "Nǐ men kàn, gē shǒu chū lái le! Tā men sì gè rén shì zěn me zǔ hé chéng yuè duì de?",
+        "vi": "Các bạn nhìn kìa, ca sĩ ra rồi! Bốn người họ lập thành ban nhạc như thế nào vậy?"
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "他们是大学同学，从大学开始就组合在一起，已经一起演唱十年了。",
+        "pinyin": "Tā men shì dà xué tóng xué, cóng dà xué kāi shǐ jiù zǔ hé zài yī qǐ, yǐ jīng yī qǐ yǎn chàng shí nián le.",
+        "vi": "Họ là bạn đại học, từ hồi đại học đã lập nhóm, đã cùng hát được mười năm rồi."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "他的歌声真好听，里边充满了情感。",
+        "pinyin": "Tā de gē shēng zhēn hǎo tīng, lǐ bian chōng mǎn le qíng gǎn.",
+        "vi": "Tiếng hát của anh ấy thật hay, bên trong tràn đầy cảm xúc."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "唱到最后的时候，情感会很强烈，好多听众都会哭。",
+        "pinyin": "Chàng dào zuì hòu de shí hou, qíng gǎn huì hěn qiáng liè, hǎo duō tīng zhòng dōu huì kū.",
+        "vi": "Hát đến cuối thì cảm xúc rất mãnh liệt, nhiều thính giả sẽ khóc."
+      },
+      {
+        "speaker": "minh",
+        "zh": "听众都在跟着唱，我连一句都听不懂，可是我也想跟着唱。",
+        "pinyin": "Tīng zhòng dōu zài gēn zhe chàng, wǒ lián yī jù dōu tīng bù dǒng, kě shì wǒ yě xiǎng gēn zhe chàng.",
+        "vi": "Thính giả đều hát theo, mình đến một câu cũng không hiểu, nhưng mình cũng muốn hát theo."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "唱吧！现在场里有点儿乱，不过大家都很开心。",
+        "pinyin": "Chàng ba! Xiàn zài chǎng lǐ yǒu diǎnr luàn, bù guò dà jiā dōu hěn kāi xīn.",
+        "vi": "Hát đi! Giờ trong sân hơi lộn xộn, nhưng ai cũng rất vui."
+      },
+      {
+        "speaker": "xiaozhou",
+        "zh": "小王，你明天几点的飞机？",
+        "pinyin": "Xiǎo Wáng, nǐ míng tiān jǐ diǎn de fēi jī?",
+        "vi": "Tiểu Vương, ngày mai bạn đi chuyến bay mấy giờ?"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "明天早上九点。今天是我在成都的最后一个晚上，我真不想走。",
+        "pinyin": "Míng tiān zǎo shang jiǔ diǎn. Jīn tiān shì wǒ zài Chéng dū de zuì hòu yī gè wǎn shang, wǒ zhēn bù xiǎng zǒu.",
+        "vi": "Chín giờ sáng mai. Hôm nay là đêm cuối của mình ở Thành Đô, mình thật không muốn đi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "等我们大家都有时间，再一起来听演唱会，好吗？",
+        "pinyin": "Děng wǒ men dà jiā dōu yǒu shí jiān, zài yī qǐ lái tīng yǎn chàng huì, hǎo ma?",
+        "vi": "Đợi khi mọi người đều có thời gian, mình lại cùng đến xem hòa nhạc nhé?"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "好，说好了！下次我在北京等你们。",
+        "pinyin": "Hǎo, shuō hǎo le! Xià cì wǒ zài Běi jīng děng nǐ men.",
+        "vi": "Được, hẹn nhé! Lần sau mình đợi các bạn ở Bắc Kinh."
+      }
+    ],
+    "properNouns": ["东郊记忆", "小王", "成都", "北京"]
+  }
+}

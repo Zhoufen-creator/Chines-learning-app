@@ -1,0 +1,443 @@
+{
+  "lesson": {
+    "id": "h3-l34",
+    "order": 34,
+    "title": "Leo núi Thanh Thành",
+    "topic": "Leo núi và cảnh đẹp",
+    "mapStop": "青城山",
+    "dialogueId": "h3-d34",
+    "grammarNotes": [
+      "Bổ ngữ xu hướng 上来 / 下去: 上来 là đi lên về phía người nói (快上来!), 下去 là đi xuống ra xa người nói (带我们下去). 来 nghĩa là hướng về người nói, 去 là rời xa người nói.",
+      "Mẫu 反正 nghĩa là \"dù sao thì, dù thế nào\", đưa ra lý do không đổi để trấn an hoặc quyết định: 别怕，反正我在你旁边 (đừng sợ, dù sao mình cũng ở bên cạnh bạn).",
+      "Mẫu A是A，可是…… nghĩa là \"A thì có A, nhưng…\": 累是累，可是值得 (mệt thì có mệt, nhưng đáng). Vế đầu thừa nhận một điều, vế sau chuyển ý."
+    ],
+    "level": 3,
+    "wordIds": [
+      "h3-0183",
+      "h3-0219",
+      "h3-0282",
+      "h3-0388",
+      "h3-0420",
+      "h3-0482",
+      "h3-0521",
+      "h3-0522",
+      "h3-0560",
+      "h3-0614",
+      "h3-0616",
+      "h3-0705",
+      "h3-0750",
+      "h3-0773",
+      "h3-0775",
+      "h3-0825",
+      "h3-0840",
+      "h3-0884",
+      "h3-0910"
+    ]
+  },
+  "words": [
+    {
+      "id": "h3-0183",
+      "hanzi": "反正",
+      "pinyin": "fǎn zhèng",
+      "tones": [3, 4],
+      "hanViet": "phản chính",
+      "meaningVi": ["dù sao", "dù thế nào"],
+      "pos": "Adv",
+      "level": 3,
+      "example": {
+        "zh": "你去不去，反正我要去。",
+        "pinyin": "Nǐ qù bù qù, fǎn zhèng wǒ yào qù.",
+        "vi": "Bạn đi hay không thì mình vẫn đi."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0219",
+      "hanzi": "敢",
+      "pinyin": "gǎn",
+      "tones": [3],
+      "hanViet": "cảm",
+      "meaningVi": ["dám"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "他不敢一个人走夜路。",
+        "pinyin": "Tā bù gǎn yī gè rén zǒu yè lù.",
+        "vi": "Anh ấy không dám đi đường đêm một mình."
+      },
+      "mnemonic": "Phủ định thường gặp: 不敢 (không dám).",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0282",
+      "hanzi": "害怕",
+      "pinyin": "hài pà",
+      "tones": [4, 4],
+      "hanViet": "hại phạ",
+      "meaningVi": ["sợ", "e sợ"],
+      "pos": "",
+      "level": 3,
+      "example": {
+        "zh": "我害怕一个人在家。",
+        "pinyin": "Wǒ hài pà yī gè rén zài jiā.",
+        "vi": "Mình sợ ở nhà một mình."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0388",
+      "hanzi": "景色",
+      "pinyin": "jǐng sè",
+      "tones": [3, 4],
+      "hanViet": "cảnh sắc",
+      "meaningVi": ["cảnh sắc", "phong cảnh"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "山上的景色很好看。",
+        "pinyin": "Shān shàng de jǐng sè hěn hǎo kàn.",
+        "vi": "Cảnh sắc trên núi rất đẹp."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0420",
+      "hanzi": "空",
+      "pinyin": "kōng",
+      "tones": [1],
+      "hanViet": "không",
+      "meaningVi": ["trống", "rỗng"],
+      "pos": "Adj/Adv",
+      "level": 3,
+      "example": {
+        "zh": "房间是空的，一个人也没有。",
+        "pinyin": "Fáng jiān shì kōng de, yī gè rén yě méi yǒu.",
+        "vi": "Căn phòng trống, không có ai cả."
+      },
+      "mnemonic": "Đọc kōng (thanh 1) khi là \"trống\"; đọc kòng (thanh 4) khi là \"rảnh\" như 有空.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0482",
+      "hanzi": "美丽",
+      "pinyin": "měi lì",
+      "tones": [3, 4],
+      "hanViet": "mỹ lệ",
+      "meaningVi": ["đẹp", "xinh đẹp"],
+      "pos": "Adj",
+      "level": 3,
+      "example": {
+        "zh": "这个城市又干净又美丽。",
+        "pinyin": "Zhè ge chéng shì yòu gān jìng yòu měi lì.",
+        "vi": "Thành phố này vừa sạch vừa đẹp."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0521",
+      "hanzi": "怕",
+      "pinyin": "pà",
+      "tones": [4],
+      "hanViet": "phạ",
+      "meaningVi": ["sợ", "lo"],
+      "pos": "Adv",
+      "level": 3,
+      "example": {
+        "zh": "我怕冷，所以多穿了一件衣服。",
+        "pinyin": "Wǒ pà lěng, suǒ yǐ duō chuān le yī jiàn yī fu.",
+        "vi": "Mình sợ lạnh nên mặc thêm một cái áo."
+      },
+      "mnemonic": "怕 + danh từ/động từ: sợ điều gì. 别怕 là \"đừng sợ\".",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0522",
+      "hanzi": "拍",
+      "pinyin": "pāi",
+      "tones": [1],
+      "hanViet": "phách",
+      "meaningVi": ["chụp", "vỗ"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "他喜欢拍花和小鸟的照片。",
+        "pinyin": "Tā xǐ huan pāi huā hé xiǎo niǎo de zhào piàn.",
+        "vi": "Anh ấy thích chụp ảnh hoa và chim nhỏ."
+      },
+      "mnemonic": "Vỗ tay (拍手) và chụp ảnh (拍照) đều dùng 拍.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0560",
+      "hanzi": "巧",
+      "pinyin": "qiǎo",
+      "tones": [3],
+      "hanViet": "xảo",
+      "meaningVi": ["khéo", "trùng hợp"],
+      "pos": "Adj",
+      "level": 3,
+      "example": {
+        "zh": "真巧，我们在这儿又见面了。",
+        "pinyin": "Zhēn qiǎo, wǒ men zài zhèr yòu jiàn miàn le.",
+        "vi": "Trùng hợp thật, chúng ta lại gặp nhau ở đây."
+      },
+      "mnemonic": "Thường nói 真巧 / 太巧了 khi gặp may hoặc gặp tình cờ.",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0614",
+      "hanzi": "上来",
+      "pinyin": "shàng lái",
+      "tones": [4, 2],
+      "hanViet": "thượng lai",
+      "meaningVi": ["đi lên đây", "lên đến"],
+      "pos": "",
+      "level": 3,
+      "example": {
+        "zh": "你快上来，我在楼上等你。",
+        "pinyin": "Nǐ kuài shàng lái, wǒ zài lóu shàng děng nǐ.",
+        "vi": "Bạn mau lên đây, mình đợi ở trên lầu."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0616",
+      "hanzi": "上去",
+      "pinyin": "shàng qù",
+      "tones": [4, 4],
+      "hanViet": "thượng khứ",
+      "meaningVi": ["đi lên đó", "đi lên"],
+      "pos": "",
+      "level": 3,
+      "example": {
+        "zh": "这座山不太高，我们走上去吧。",
+        "pinyin": "Zhè zuò shān bù tài gāo, wǒ men zǒu shàng qù ba.",
+        "vi": "Ngọn núi này không cao lắm, mình đi bộ lên nhé."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0705",
+      "hanzi": "体验",
+      "pinyin": "tǐ yàn",
+      "tones": [3, 4],
+      "hanViet": "thể nghiệm",
+      "meaningVi": ["trải nghiệm"],
+      "pos": "V",
+      "level": 3,
+      "example": {
+        "zh": "我想体验一下中国人的生活。",
+        "pinyin": "Wǒ xiǎng tǐ yàn yī xià Zhōng guó rén de shēng huó.",
+        "vi": "Mình muốn trải nghiệm cuộc sống của người Trung Quốc."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0750",
+      "hanzi": "危险",
+      "pinyin": "wēi xiǎn",
+      "tones": [1, 3],
+      "hanViet": "nguy hiểm",
+      "meaningVi": ["nguy hiểm"],
+      "pos": "Adj/N",
+      "level": 3,
+      "example": {
+        "zh": "马路上车多，很危险。",
+        "pinyin": "Mǎ lù shàng chē duō, hěn wēi xiǎn.",
+        "vi": "Trên đường nhiều xe, rất nguy hiểm."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0773",
+      "hanzi": "下来",
+      "pinyin": "xià lái",
+      "tones": [4, 2],
+      "hanViet": "hạ lai",
+      "meaningVi": ["xuống đây", "xuống"],
+      "pos": "",
+      "level": 3,
+      "example": {
+        "zh": "孩子从树上下来了。",
+        "pinyin": "Hái zi cóng shù shàng xià lái le.",
+        "vi": "Đứa trẻ đã từ trên cây xuống rồi."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0775",
+      "hanzi": "下去",
+      "pinyin": "xià qù",
+      "tones": [4, 4],
+      "hanViet": "hạ khứ",
+      "meaningVi": ["đi xuống đó", "tiếp tục"],
+      "pos": "",
+      "level": 3,
+      "example": {
+        "zh": "你先下去，我马上来。",
+        "pinyin": "Nǐ xiān xià qù, wǒ mǎ shàng lái.",
+        "vi": "Bạn xuống trước đi, mình lên ngay."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0825",
+      "hanzi": "眼前",
+      "pinyin": "yǎn qián",
+      "tones": [3, 2],
+      "hanViet": "nhãn tiền",
+      "meaningVi": ["trước mắt", "ngay trước mắt"],
+      "pos": "N",
+      "level": 3,
+      "example": {
+        "zh": "眼前是一片大草地。",
+        "pinyin": "Yǎn qián shì yī piàn dà cǎo dì.",
+        "vi": "Trước mắt là một bãi cỏ rộng."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0840",
+      "hanzi": "意外",
+      "pinyin": "yì wài",
+      "tones": [4, 4],
+      "hanViet": "ý ngoại",
+      "meaningVi": ["bất ngờ", "ngoài ý muốn"],
+      "pos": "Adj/N",
+      "level": 3,
+      "example": {
+        "zh": "这件事真让人意外。",
+        "pinyin": "Zhè jiàn shì zhēn ràng rén yì wài.",
+        "vi": "Việc này thật khiến người ta bất ngờ."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h3-0884",
+      "hanzi": "照",
+      "pinyin": "zhào",
+      "tones": [4],
+      "hanViet": "chiếu",
+      "meaningVi": ["chụp", "chiếu"],
+      "pos": "V/Prep",
+      "level": 3,
+      "example": {
+        "zh": "太阳照在山上，很暖和。",
+        "pinyin": "Tài yáng zhào zài shān shàng, hěn nuǎn huo.",
+        "vi": "Mặt trời chiếu trên núi, rất ấm áp."
+      },
+      "mnemonic": "照相 (chụp ảnh), 照片 (bức ảnh). Cũng có nghĩa \"chiếu sáng\".",
+      "reviewed": false
+    },
+    {
+      "id": "h3-0910",
+      "hanzi": "值得",
+      "pinyin": "zhí dé",
+      "tones": [2, 2],
+      "hanViet": "trị đắc",
+      "meaningVi": ["đáng", "xứng đáng"],
+      "pos": "",
+      "level": 3,
+      "example": {
+        "zh": "这个电影值得看。",
+        "pinyin": "Zhè ge diàn yǐng zhí dé kàn.",
+        "vi": "Bộ phim này đáng xem."
+      },
+      "mnemonic": "值得 + động từ: đáng để làm gì.",
+      "reviewed": false
+    }
+  ],
+  "dialogue": {
+    "id": "h3-d34",
+    "episode": 95,
+    "title": "Leo núi Thanh Thành",
+    "characters": ["minh", "xiaowang"],
+    "lines": [
+      {
+        "speaker": "xiaowang",
+        "zh": "阿明，快上来！我们已经爬了一半了，这里的景色美丽极了！",
+        "pinyin": "Ā Míng, kuài shàng lái! Wǒ men yǐ jīng pá le yī bàn le, zhè lǐ de jǐng sè měi lì jí le!",
+        "vi": "A Minh, mau lên đây! Mình đã leo được một nửa rồi, cảnh sắc ở đây đẹp cực kỳ!"
+      },
+      {
+        "speaker": "minh",
+        "zh": "我不敢往下看，这里太高了，我有点儿害怕。",
+        "pinyin": "Wǒ bù gǎn wǎng xià kàn, zhè lǐ tài gāo le, wǒ yǒu diǎnr hài pà.",
+        "vi": "Mình không dám nhìn xuống, ở đây cao quá, mình hơi sợ."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "别怕，反正我在你旁边。你看眼前的山，一层一层的，多美！",
+        "pinyin": "Bié pà, fǎn zhèng wǒ zài nǐ páng biān. Nǐ kàn yǎn qián de shān, yī céng yī céng de, duō měi!",
+        "vi": "Đừng sợ, dù sao mình cũng ở bên cạnh bạn. Bạn nhìn núi trước mắt xem, từng lớp từng lớp, đẹp biết bao!"
+      },
+      {
+        "speaker": "minh",
+        "zh": "真的很美。你站在那儿，我给你照一张，再拍几张山。",
+        "pinyin": "Zhēn de hěn měi. Nǐ zhàn zài nàr, wǒ gěi nǐ zhào yī zhāng, zài pāi jǐ zhāng shān.",
+        "vi": "Thật sự rất đẹp. Bạn đứng ở đó, mình chụp cho bạn một tấm, rồi chụp thêm vài tấm núi."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "好。你看，我们这次真的在体验爬山，不是坐车上去的。",
+        "pinyin": "Hǎo. Nǐ kàn, wǒ men zhè cì zhēn de zài tǐ yàn pá shān, bù shì zuò chē shàng qù de.",
+        "vi": "Được. Bạn xem, lần này mình thật sự đang trải nghiệm leo núi, không phải đi xe lên."
+      },
+      {
+        "speaker": "minh",
+        "zh": "累是累，可是值得。你看，下雨了！",
+        "pinyin": "Lèi shì lèi, kě shì zhí dé. Nǐ kàn, xià yǔ le!",
+        "vi": "Mệt thì có mệt, nhưng đáng. Bạn xem, trời mưa rồi!"
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "真意外，早上天气预报说是晴天。我们快走吧，路上有水，不好走。",
+        "pinyin": "Zhēn yì wài, zǎo shang tiān qì yù bào shuō shì qíng tiān. Wǒ men kuài zǒu ba, lù shàng yǒu shuǐ, bù hǎo zǒu.",
+        "vi": "Bất ngờ thật, sáng nay dự báo thời tiết nói trời nắng. Mình đi nhanh thôi, đường có nước, khó đi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "这么高的路，下雨以后很危险，我们小心点，慢慢走。",
+        "pinyin": "Zhè me gāo de lù, xià yǔ yǐ hòu hěn wēi xiǎn, wǒ men xiǎo xīn diǎn, màn màn zǒu.",
+        "vi": "Đường cao thế này, mưa xong rất nguy hiểm, mình cẩn thận một chút, đi từ từ."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "加油，快到了。我们空着手上来的，什么也没带，不过我们不怕雨！",
+        "pinyin": "Jiā yóu, kuài dào le. Wǒ men kōng zhe shǒu shàng lái de, shén me yě méi dài, bù guò wǒ men bù pà yǔ!",
+        "vi": "Cố lên, sắp đến rồi. Mình lên tay không, chẳng mang gì, nhưng mình không sợ mưa!"
+      },
+      {
+        "speaker": "minh",
+        "zh": "到了！雨小了，云也走了。你看，这里真高，下面的人都很小。",
+        "pinyin": "Dào le! Yǔ xiǎo le, yún yě zǒu le. Nǐ kàn, zhè lǐ zhēn gāo, xià miàn de rén dōu hěn xiǎo.",
+        "vi": "Đến nơi rồi! Mưa nhỏ lại, mây cũng đi rồi. Bạn xem, ở đây cao thật, người bên dưới đều nhỏ xíu."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "太巧了！那边有一位老爷爷，他说这里有一条近路，可以带我们下去。",
+        "pinyin": "Tài qiǎo le! Nà biān yǒu yī wèi lǎo yé ye, tā shuō zhè lǐ yǒu yī tiáo jìn lù, kě yǐ dài wǒ men xià qù.",
+        "vi": "Trùng hợp quá! Bên kia có một cụ già, cụ nói ở đây có một lối tắt, có thể dẫn mình đi xuống."
+      },
+      {
+        "speaker": "minh",
+        "zh": "真的吗？我正怕下山的路更不好走。",
+        "pinyin": "Zhēn de ma? Wǒ zhèng pà xià shān de lù gèng bù hǎo zǒu.",
+        "vi": "Thật sao? Mình đang lo đường xuống núi còn khó đi hơn."
+      },
+      {
+        "speaker": "xiaowang",
+        "zh": "老爷爷说，他年轻的时候天天上上下下，每一块石头都认得。",
+        "pinyin": "Lǎo yé ye shuō, tā nián qīng de shí hou tiān tiān shàng shàng xià xià, měi yī kuài shí tou dōu rèn de.",
+        "vi": "Cụ nói hồi trẻ mỗi ngày cụ đều lên lên xuống xuống, hòn đá nào cũng thuộc."
+      },
+      {
+        "speaker": "minh",
+        "zh": "那我们跟着他走吧。今天的景色、雨，还有老爷爷，都是很好的体验。",
+        "pinyin": "Nà wǒ men gēn zhe tā zǒu ba. Jīn tiān de jǐng sè, yǔ, hái yǒu lǎo yé ye, dōu shì hěn hǎo de tǐ yàn.",
+        "vi": "Vậy mình đi theo cụ nhé. Cảnh sắc, cơn mưa và cả cụ già hôm nay đều là trải nghiệm rất hay."
+      }
+    ],
+    "properNouns": ["青城山"]
+  }
+}
