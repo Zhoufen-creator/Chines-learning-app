@@ -1,0 +1,487 @@
+{
+  "lesson": {
+    "id": "h2-l24",
+    "level": 2,
+    "order": 24,
+    "title": "Nhìn lại thời gian",
+    "topic": "Thời gian và ký ức",
+    "mapStop": "中华艺术宫",
+    "wordIds": [
+      "h2-0654",
+      "h2-0653",
+      "h2-0655",
+      "h2-0658",
+      "h2-0656",
+      "h2-0294",
+      "h2-0108",
+      "h2-0390",
+      "h2-0388",
+      "h2-0722",
+      "h2-0604",
+      "h2-0084",
+      "h2-0435",
+      "h2-0456",
+      "h2-0697",
+      "h2-0167",
+      "h2-0662",
+      "h2-0680",
+      "h2-0228",
+      "h2-0209",
+      "h2-0763",
+      "h2-0037"
+    ],
+    "dialogueId": "h2-d24",
+    "grammarNotes": [
+      "以 + 前/后/上/下/外 đứng sau một mốc để chỉ phạm vi: 两个月以前 (hai tháng trước), 六十岁以上 (từ sáu mươi tuổi trở lên), 十二岁以下 (mười hai tuổi trở xuống), 公司以外 (ngoài công ty). Đứng một mình, 以前 và 以后 cũng có nghĩa là trước đây và sau này.",
+      "Các từ chỉ thời điểm như 小时候, 那时候, 那会儿, 这时候, 当时 thường đặt đầu câu, trước chủ ngữ: 小时候我家很小 (hồi nhỏ nhà tôi rất nhỏ). 后来 chỉ nói về điều xảy ra sau một mốc trong quá khứ: 当时我想成为画家，后来我做了经理. Còn 今后 và 以后 nói về tương lai.",
+      "从小 và 永远 là phó từ, đứng trước động từ hoặc sau chủ ngữ: 我从小就住在这里 (từ nhỏ tôi đã sống ở đây), 我永远喜欢画 (tôi mãi mãi thích vẽ). 过去 đặt sau động từ hoặc chủ ngữ để nói thời gian đã trôi qua: 两个月很快就过去了 (hai tháng nhanh chóng trôi qua rồi)."
+    ]
+  },
+  "words": [
+    {
+      "id": "h2-0654",
+      "hanzi": "以前",
+      "pinyin": "yǐ qián",
+      "tones": [3, 2],
+      "hanViet": "dĩ tiền",
+      "meaningVi": ["trước đây", "trước kia"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "以前我不会说汉语。",
+        "pinyin": "Yǐ qián wǒ bù huì shuō Hàn yǔ.",
+        "vi": "Trước đây mình không biết nói tiếng Trung."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0653",
+      "hanzi": "以后",
+      "pinyin": "yǐ hòu",
+      "tones": [3, 4],
+      "hanViet": "dĩ hậu",
+      "meaningVi": ["sau này", "sau khi"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "下课以后，我们去吃饭。",
+        "pinyin": "Xià kè yǐ hòu, wǒ men qù chī fàn.",
+        "vi": "Tan học xong, chúng mình đi ăn cơm."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0655",
+      "hanzi": "以上",
+      "pinyin": "yǐ shàng",
+      "tones": [3, 4],
+      "hanViet": "dĩ thượng",
+      "meaningVi": ["trở lên", "trên"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "十八岁以上的人可以开车。",
+        "pinyin": "Shí bā suì yǐ shàng de rén kě yǐ kāi chē.",
+        "vi": "Người từ mười tám tuổi trở lên được lái xe."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0658",
+      "hanzi": "以下",
+      "pinyin": "yǐ xià",
+      "tones": [3, 4],
+      "hanViet": "dĩ hạ",
+      "meaningVi": ["trở xuống", "dưới"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "十岁以下的孩子要和爸爸妈妈一起来。",
+        "pinyin": "Shí suì yǐ xià de hái zi yào hé bà ba mā ma yī qǐ lái.",
+        "vi": "Trẻ em dưới mười tuổi phải đi cùng bố mẹ."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0656",
+      "hanzi": "以外",
+      "pinyin": "yǐ wài",
+      "tones": [3, 4],
+      "hanViet": "dĩ ngoại",
+      "meaningVi": ["ngoài", "bên ngoài"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "学校以外的地方，我也想去看看。",
+        "pinyin": "Xué xiào yǐ wài de dì fang, wǒ yě xiǎng qù kàn kan.",
+        "vi": "Những nơi ngoài trường, mình cũng muốn đi xem."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0294",
+      "hanzi": "今后",
+      "pinyin": "jīn hòu",
+      "tones": [1, 4],
+      "hanViet": "kim hậu",
+      "meaningVi": ["từ nay về sau", "sau này"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "今后我天天练习写字。",
+        "pinyin": "Jīn hòu wǒ tiān tiān liàn xí xiě zì.",
+        "vi": "Từ nay mình sẽ luyện viết chữ mỗi ngày."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0108",
+      "hanzi": "当时",
+      "pinyin": "dāng shí",
+      "tones": [1, 2],
+      "hanViet": "đương thời",
+      "meaningVi": ["lúc đó", "hồi đó"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "当时我不知道他是谁。",
+        "pinyin": "Dāng shí wǒ bù zhī dào tā shì shéi.",
+        "vi": "Lúc đó mình không biết anh ấy là ai."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0390",
+      "hanzi": "那时候",
+      "pinyin": "nà shí hou",
+      "tones": [4, 2, 0],
+      "hanViet": "na thời hậu",
+      "meaningVi": ["lúc đó", "hồi đó"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "那时候我还是小学生。",
+        "pinyin": "Nà shí hou wǒ hái shì xiǎo xué shēng.",
+        "vi": "Hồi đó mình vẫn là học sinh tiểu học."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0388",
+      "hanzi": "那会儿",
+      "pinyin": "nà huìr",
+      "tones": [4, 4],
+      "hanViet": "na hội nhi",
+      "meaningVi": ["lúc đó", "hồi ấy"],
+      "pos": "Pron",
+      "level": 2,
+      "example": {
+        "zh": "那会儿我家还没有电脑。",
+        "pinyin": "Nà huìr wǒ jiā hái méi yǒu diàn nǎo.",
+        "vi": "Hồi ấy nhà mình chưa có máy tính."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0722",
+      "hanzi": "这时候",
+      "pinyin": "zhè shí hou",
+      "tones": [4, 2, 0],
+      "hanViet": "giá thời hậu",
+      "meaningVi": ["lúc này", "bây giờ"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "这时候外边下雨了。",
+        "pinyin": "Zhè shí hou wài biān xià yǔ le.",
+        "vi": "Lúc này bên ngoài trời mưa rồi."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0604",
+      "hanzi": "小时候",
+      "pinyin": "xiǎo shí hou",
+      "tones": [3, 2, 0],
+      "hanViet": "tiểu thời hậu",
+      "meaningVi": ["hồi nhỏ", "lúc còn bé"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "我小时候爱吃面包。",
+        "pinyin": "Wǒ xiǎo shí hou ài chī miàn bāo.",
+        "vi": "Hồi nhỏ mình thích ăn bánh mì."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0084",
+      "hanzi": "从小",
+      "pinyin": "cóng xiǎo",
+      "tones": [2, 3],
+      "hanViet": "tòng tiểu",
+      "meaningVi": ["từ nhỏ"],
+      "pos": "Adv",
+      "level": 2,
+      "example": {
+        "zh": "他从小就喜欢唱歌。",
+        "pinyin": "Tā cóng xiǎo jiù xǐ huan chàng gē.",
+        "vi": "Anh ấy từ nhỏ đã thích hát."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0435",
+      "hanzi": "前年",
+      "pinyin": "qián nián",
+      "tones": [2, 2],
+      "hanViet": "tiền niên",
+      "meaningVi": ["năm kia"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "我前年去了北京。",
+        "pinyin": "Wǒ qián nián qù le Běi jīng.",
+        "vi": "Năm kia mình đã đến Bắc Kinh."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0456",
+      "hanzi": "全年",
+      "pinyin": "quán nián",
+      "tones": [2, 2],
+      "hanViet": "toàn niên",
+      "meaningVi": ["cả năm"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "图书馆全年都开门。",
+        "pinyin": "Tú shū guǎn quán nián dōu kāi mén.",
+        "vi": "Thư viện mở cửa quanh năm."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0697",
+      "hanzi": "月份",
+      "pinyin": "yuè fèn",
+      "tones": [4, 4],
+      "hanViet": "nguyệt phần",
+      "meaningVi": ["tháng (trong năm)"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "十二月份很冷。",
+        "pinyin": "Shí èr yuè fèn hěn lěng.",
+        "vi": "Tháng mười hai rất lạnh."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0167",
+      "hanzi": "分钟",
+      "pinyin": "fēn zhōng",
+      "tones": [1, 1],
+      "hanViet": "phân chung",
+      "meaningVi": ["phút"],
+      "pos": "M",
+      "level": 2,
+      "example": {
+        "zh": "我走路去学校要八分钟。",
+        "pinyin": "Wǒ zǒu lù qù xué xiào yào bā fēn zhōng.",
+        "vi": "Mình đi bộ đến trường mất tám phút."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0662",
+      "hanzi": "一生",
+      "pinyin": "yī shēng",
+      "tones": [1, 1],
+      "hanViet": "nhất sinh",
+      "meaningVi": ["cả đời", "suốt đời"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "爷爷一生都住在这个房子里。",
+        "pinyin": "Yé ye yī shēng dōu zhù zài zhè ge fáng zi lǐ.",
+        "vi": "Ông cả đời sống trong ngôi nhà này."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0680",
+      "hanzi": "永远",
+      "pinyin": "yǒng yuǎn",
+      "tones": [3, 3],
+      "hanViet": "vĩnh viễn",
+      "meaningVi": ["mãi mãi", "vĩnh viễn"],
+      "pos": "Adv",
+      "level": 2,
+      "example": {
+        "zh": "我永远爱我的家人。",
+        "pinyin": "Wǒ yǒng yuǎn ài wǒ de jiā rén.",
+        "vi": "Mình mãi mãi yêu gia đình mình."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0228",
+      "hanzi": "后来",
+      "pinyin": "hòu lái",
+      "tones": [4, 2],
+      "hanViet": "hậu lai",
+      "meaningVi": ["sau đó", "về sau"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "他先学英语，后来学汉语。",
+        "pinyin": "Tā xiān xué Yīng yǔ, hòu lái xué Hàn yǔ.",
+        "vi": "Anh ấy học tiếng Anh trước, sau đó học tiếng Trung."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0209",
+      "hanzi": "过去",
+      "pinyin": "guò qù",
+      "tones": [4, 4],
+      "hanViet": "quá khứ",
+      "meaningVi": ["trôi qua", "đi qua"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "一年很快就过去了。",
+        "pinyin": "Yī nián hěn kuài jiù guò qù le.",
+        "vi": "Một năm nhanh chóng trôi qua rồi."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0763",
+      "hanzi": "最近",
+      "pinyin": "zuì jìn",
+      "tones": [4, 4],
+      "hanViet": "tối cận",
+      "meaningVi": ["gần đây", "dạo này"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "最近我很忙。",
+        "pinyin": "Zuì jìn wǒ hěn máng.",
+        "vi": "Dạo này mình rất bận."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0037",
+      "hanzi": "不久",
+      "pinyin": "bù jiǔ",
+      "tones": [4, 3],
+      "hanViet": "bất cửu",
+      "meaningVi": ["không lâu", "chẳng bao lâu"],
+      "pos": "Adj",
+      "level": 2,
+      "example": {
+        "zh": "他来了不久，就走了。",
+        "pinyin": "Tā lái le bù jiǔ, jiù zǒu le.",
+        "vi": "Anh ấy đến chưa được bao lâu thì đi rồi."
+      },
+      "reviewed": false
+    }
+  ],
+  "dialogue": {
+    "id": "h2-d24",
+    "episode": 49,
+    "title": "Nhìn lại thời gian",
+    "characters": ["minh", "chen-jingli"],
+    "lines": [
+      {
+        "speaker": "minh",
+        "zh": "陈经理，这里六十岁以上的人和十二岁以下的孩子都不用买票，真好！",
+        "pinyin": "Chén jīng lǐ, zhè lǐ liù shí suì yǐ shàng de rén hé shí èr suì yǐ xià de hái zi dōu bù yòng mǎi piào, zhēn hǎo!",
+        "vi": "Quản lý Trần, ở đây người từ sáu mươi tuổi trở lên và trẻ em dưới mười hai tuổi đều không cần mua vé, thích quá!"
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "是的，这里全年都有活动，前年我也带孩子来过一回。你看，这是很多年以前的上海。",
+        "pinyin": "Shì de, zhè lǐ quán nián dōu yǒu huó dòng, qián nián wǒ yě dài hái zi lái guo yī huí. Nǐ kàn, zhè shì hěn duō nián yǐ qián de Shàng hǎi.",
+        "vi": "Đúng vậy, ở đây quanh năm đều có hoạt động, năm kia tôi cũng dẫn con đến một lần. Bạn xem, đây là Thượng Hải của nhiều năm trước."
+      },
+      {
+        "speaker": "minh",
+        "zh": "那时候路上的车很少，也没有高楼。您小时候也住在上海吗？",
+        "pinyin": "Nà shí hou lù shàng de chē hěn shǎo, yě méi yǒu gāo lóu. Nín xiǎo shí hou yě zhù zài Shàng hǎi ma?",
+        "vi": "Hồi đó xe trên đường rất ít, cũng chưa có nhà cao tầng. Hồi nhỏ bác cũng sống ở Thượng Hải ạ?"
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "是的，我从小就住在这里。小时候我家很小，我和哥哥住一个房间。",
+        "pinyin": "Shì de, wǒ cóng xiǎo jiù zhù zài zhè lǐ. Xiǎo shí hou wǒ jiā hěn xiǎo, wǒ hé gē ge zhù yī ge fáng jiān.",
+        "vi": "Đúng thế, từ nhỏ tôi đã sống ở đây. Hồi nhỏ nhà tôi rất nhỏ, tôi và anh trai ở chung một phòng."
+      },
+      {
+        "speaker": "minh",
+        "zh": "那会儿您喜欢做什么？",
+        "pinyin": "Nà huìr nín xǐ huan zuò shén me?",
+        "vi": "Hồi ấy bác thích làm gì ạ?"
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "我喜欢画画儿。当时我想成为画家，后来我做了经理。但是我永远喜欢画。",
+        "pinyin": "Wǒ xǐ huan huà huàr. Dāng shí wǒ xiǎng chéng wéi huà jiā, hòu lái wǒ zuò le jīng lǐ. Dàn shì wǒ yǒng yuǎn xǐ huan huà.",
+        "vi": "Tôi thích vẽ tranh. Lúc đó tôi muốn trở thành họa sĩ, về sau tôi làm quản lý. Nhưng tôi mãi mãi thích vẽ."
+      },
+      {
+        "speaker": "minh",
+        "zh": "画画儿是您一生的爱好吗？",
+        "pinyin": "Huà huàr shì nín yī shēng de ài hào ma?",
+        "vi": "Vẽ tranh là sở thích cả đời của bác sao ạ?"
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "是啊，是我一生的爱好。好了，以前的事就说到这里。这时候，我想说说你的实习。",
+        "pinyin": "Shì a, shì wǒ yī shēng de ài hào. Hǎo le, yǐ qián de shì jiù shuō dào zhè lǐ. Zhè shí hou, wǒ xiǎng shuō shuo nǐ de shí xí.",
+        "vi": "Đúng vậy, là sở thích cả đời của tôi. Thôi, chuyện ngày xưa nói đến đây. Lúc này, tôi muốn nói về kỳ thực tập của bạn."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好的。两个月很快就过去了，现在已经是七月份了。",
+        "pinyin": "Hǎo de. Liǎng ge yuè hěn kuài jiù guò qù le, xiàn zài yǐ jīng shì qī yuè fèn le.",
+        "vi": "Vâng ạ. Hai tháng trôi qua rất nhanh, bây giờ đã là tháng bảy rồi."
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "最近你做事很认真，同事们都说你不错。你第一天来，找办公室就找了五分钟呢！",
+        "pinyin": "Zuì jìn nǐ zuò shì hěn rèn zhēn, tóng shì men dōu shuō nǐ bù cuò. Nǐ dì yī tiān lái, zhǎo bàn gōng shì jiù zhǎo le wǔ fēn zhōng ne!",
+        "vi": "Gần đây bạn làm việc rất nghiêm túc, các đồng nghiệp đều nói bạn không tệ. Ngày đầu bạn đến, tìm văn phòng mất tận năm phút đấy!"
+      },
+      {
+        "speaker": "minh",
+        "zh": "是啊，真不好意思。我和两个月以前不一样了，在公司以外的地方，我也学会了很多事。",
+        "pinyin": "Shì a, zhēn bù hǎo yì si. Wǒ hé liǎng ge yuè yǐ qián bù yī yàng le, zài gōng sī yǐ wài de dì fang, wǒ yě xué huì le hěn duō shì.",
+        "vi": "Vâng ạ, ngại quá. Cháu bây giờ khác với hai tháng trước rồi, ở những nơi ngoài công ty, cháu cũng học được nhiều điều."
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "是的，你和以前不一样了。不久，你的实习时间就到了。今后一个月，你愿意留下来，做到最后一天吗？",
+        "pinyin": "Shì de, nǐ hé yǐ qián bù yī yàng le. Bù jiǔ, nǐ de shí xí shí jiān jiù dào le. Jīn hòu yī ge yuè, nǐ yuàn yì liú xià lái, zuò dào zuì hòu yī tiān ma?",
+        "vi": "Đúng thế, bạn không còn như trước nữa. Chẳng bao lâu nữa, thời gian thực tập của bạn sẽ hết. Một tháng tới, bạn có muốn ở lại làm đến ngày cuối cùng không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "我愿意！以后我会好好做，我永远不会忘记这里。",
+        "pinyin": "Wǒ yuàn yì! Yǐ hòu wǒ huì hǎo hǎo zuò, wǒ yǒng yuǎn bù huì wàng jì zhè lǐ.",
+        "vi": "Cháu đồng ý ạ! Sau này cháu sẽ cố gắng làm cho tốt, cháu mãi mãi không quên nơi này."
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "太好了。我们去楼上看看吧。",
+        "pinyin": "Tài hǎo le. Wǒ men qù lóu shàng kàn kan ba.",
+        "vi": "Tuyệt quá. Chúng ta lên lầu xem thử nhé."
+      }
+    ],
+    "properNouns": ["中华艺术宫", "上海"]
+  }
+}

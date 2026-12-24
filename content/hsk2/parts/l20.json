@@ -1,0 +1,472 @@
+{
+  "lesson": {
+    "id": "h2-l20",
+    "level": 2,
+    "order": 20,
+    "title": "Ngày đầu đi làm",
+    "topic": "Công việc văn phòng",
+    "mapStop": "金茂大厦",
+    "wordIds": [
+      "h2-0493",
+      "h2-0490",
+      "h2-0295",
+      "h2-0296",
+      "h2-0558",
+      "h2-0155",
+      "h2-0067",
+      "h2-0159",
+      "h2-0771",
+      "h2-0770",
+      "h2-0512",
+      "h2-0511",
+      "h2-0045",
+      "h2-0746",
+      "h2-0154",
+      "h2-0749",
+      "h2-0360",
+      "h2-0361",
+      "h2-0525",
+      "h2-0738",
+      "h2-0684"
+    ],
+    "dialogueId": "h2-d20",
+    "grammarNotes": [
+      "正在 + động từ nói việc đang diễn ra: 我正在进行这部分的工作 (tôi đang làm phần việc này). Muốn nhấn mạnh hơn có thể thêm 呢 ở cuối câu.",
+      "别 + động từ nghĩa là đừng, dùng để nhắc hoặc khuyên: 别随便改 (đừng tự ý sửa). Câu nhắc nhở thường ngắn như vậy.",
+      "Bổ ngữ kết quả đặt sau động từ để báo kết quả: 装好了 (cài xong rồi), 写错了 (viết sai rồi), 做到最好 (làm đến mức tốt nhất). Phủ định dùng 没: 没写错 (chưa viết sai)."
+    ]
+  },
+  "words": [
+    {
+      "id": "h2-0493",
+      "hanzi": "事情",
+      "pinyin": "shì qing",
+      "tones": [4, 0],
+      "hanViet": "sự tình",
+      "meaningVi": ["việc", "sự việc"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "今天我有很多事情要做。",
+        "pinyin": "Jīn tiān wǒ yǒu hěn duō shì qing yào zuò.",
+        "vi": "Hôm nay mình có rất nhiều việc phải làm."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0490",
+      "hanzi": "使用",
+      "pinyin": "shǐ yòng",
+      "tones": [3, 4],
+      "hanViet": "sử dụng",
+      "meaningVi": ["sử dụng", "dùng"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "这个手机很好使用。",
+        "pinyin": "Zhè ge shǒu jī hěn hǎo shǐ yòng.",
+        "vi": "Chiếc điện thoại này rất dễ dùng."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0295",
+      "hanzi": "进入",
+      "pinyin": "jìn rù",
+      "tones": [4, 4],
+      "hanViet": "tiến nhập",
+      "meaningVi": ["đi vào", "bước vào"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "请从这个门进入。",
+        "pinyin": "Qǐng cóng zhè ge mén jìn rù.",
+        "vi": "Mời đi vào từ cửa này."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0296",
+      "hanzi": "进行",
+      "pinyin": "jìn xíng",
+      "tones": [4, 2],
+      "hanViet": "tiến hành",
+      "meaningVi": ["tiến hành", "đang diễn ra"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "我们正在进行考试。",
+        "pinyin": "Wǒ men zhèng zài jìn xíng kǎo shì.",
+        "vi": "Chúng tôi đang tiến hành kỳ thi."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0558",
+      "hanzi": "完成",
+      "pinyin": "wán chéng",
+      "tones": [2, 2],
+      "hanViet": "hoàn thành",
+      "meaningVi": ["hoàn thành", "làm xong"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "我已经完成作业了。",
+        "pinyin": "Wǒ yǐ jīng wán chéng zuò yè le.",
+        "vi": "Mình đã làm xong bài tập rồi."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0155",
+      "hanzi": "发现",
+      "pinyin": "fā xiàn",
+      "tones": [1, 4],
+      "hanViet": "phát hiện",
+      "meaningVi": ["phát hiện", "nhận ra"],
+      "pos": "V/N",
+      "level": 2,
+      "example": {
+        "zh": "我发现我忘了带钱包。",
+        "pinyin": "Wǒ fā xiàn wǒ wàng le dài qián bāo.",
+        "vi": "Mình nhận ra là mình quên mang ví."
+      },
+      "mnemonic": "发 (phát ra) + 现 (hiện ra): điều gì đó hiện ra trước mắt thì ta phát hiện nó.",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0067",
+      "hanzi": "重新",
+      "pinyin": "chóng xīn",
+      "tones": [2, 1],
+      "hanViet": "trùng tân",
+      "meaningVi": ["làm lại", "lại từ đầu"],
+      "pos": "Adv",
+      "level": 2,
+      "example": {
+        "zh": "这个字写错了，请重新写。",
+        "pinyin": "Zhè ge zì xiě cuò le, qǐng chóng xīn xiě.",
+        "vi": "Chữ này viết sai rồi, hãy viết lại từ đầu."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0159",
+      "hanzi": "方法",
+      "pinyin": "fāng fǎ",
+      "tones": [1, 3],
+      "hanViet": "phương pháp",
+      "meaningVi": ["cách", "phương pháp"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "这是学汉语的好方法。",
+        "pinyin": "Zhè shì xué Hàn yǔ de hǎo fāng fǎ.",
+        "vi": "Đây là một cách hay để học tiếng Trung."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0771",
+      "hanzi": "做法",
+      "pinyin": "zuò fǎ",
+      "tones": [4, 3],
+      "hanViet": "tố pháp",
+      "meaningVi": ["cách làm"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "他的做法很好。",
+        "pinyin": "Tā de zuò fǎ hěn hǎo.",
+        "vi": "Cách làm của anh ấy rất hay."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0770",
+      "hanzi": "做到",
+      "pinyin": "zuò dào",
+      "tones": [4, 4],
+      "hanViet": "tố đáo",
+      "meaningVi": ["làm được", "đạt được"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "说到就要做到。",
+        "pinyin": "Shuō dào jiù yào zuò dào.",
+        "vi": "Đã nói là phải làm được."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0512",
+      "hanzi": "随时",
+      "pinyin": "suí shí",
+      "tones": [2, 2],
+      "hanViet": "tùy thời",
+      "meaningVi": ["bất cứ lúc nào"],
+      "pos": "Adv",
+      "level": 2,
+      "example": {
+        "zh": "有问题可以随时问我。",
+        "pinyin": "Yǒu wèn tí kě yǐ suí shí wèn wǒ.",
+        "vi": "Có thắc mắc thì cứ hỏi mình bất cứ lúc nào."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0511",
+      "hanzi": "随便",
+      "pinyin": "suí biàn",
+      "tones": [2, 4],
+      "hanViet": "tùy tiện",
+      "meaningVi": ["tùy ý", "tự nhiên"],
+      "pos": "Adj",
+      "level": 2,
+      "example": {
+        "zh": "请随便坐。",
+        "pinyin": "Qǐng suí biàn zuò.",
+        "vi": "Mời bạn cứ ngồi tự nhiên."
+      },
+      "mnemonic": "随 (theo) + 便 (tiện): làm theo chỗ nào tiện, tức là tùy ý, tùy tiện.",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0045",
+      "hanzi": "部分",
+      "pinyin": "bù fen",
+      "tones": [4, 0],
+      "hanViet": "bộ phận",
+      "meaningVi": ["phần", "bộ phận"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "我看了这个故事的一部分。",
+        "pinyin": "Wǒ kàn le zhè ge gù shi de yī bù fen.",
+        "vi": "Mình đã đọc một phần của câu chuyện này."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0746",
+      "hanzi": "主要",
+      "pinyin": "zhǔ yào",
+      "tones": [3, 4],
+      "hanViet": "chủ yếu",
+      "meaningVi": ["chủ yếu", "chính"],
+      "pos": "Adj",
+      "level": 2,
+      "example": {
+        "zh": "他的主要工作是教汉语。",
+        "pinyin": "Tā de zhǔ yào gōng zuò shì jiāo Hàn yǔ.",
+        "vi": "Công việc chính của anh ấy là dạy tiếng Trung."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0154",
+      "hanzi": "发",
+      "pinyin": "fā",
+      "tones": [1],
+      "hanViet": "phát",
+      "meaningVi": ["gửi", "phát"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "我给朋友发了一条短信。",
+        "pinyin": "Wǒ gěi péng you fā le yī tiáo duǎn xìn.",
+        "vi": "Mình đã gửi cho bạn một tin nhắn."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0749",
+      "hanzi": "装",
+      "pinyin": "zhuāng",
+      "tones": [1],
+      "hanViet": "trang",
+      "meaningVi": ["đựng", "cho vào", "cài đặt"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "书包里装着很多书。",
+        "pinyin": "Shū bāo lǐ zhuāng zhe hěn duō shū.",
+        "vi": "Trong cặp sách đựng rất nhiều sách."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0360",
+      "hanzi": "留",
+      "pinyin": "liú",
+      "tones": [2],
+      "hanViet": "lưu",
+      "meaningVi": ["để lại", "giữ lại"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "请留一点儿饭给我。",
+        "pinyin": "Qǐng liú yī diǎnr fàn gěi wǒ.",
+        "vi": "Hãy để lại cho mình một ít cơm."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0361",
+      "hanzi": "留下",
+      "pinyin": "liú xia",
+      "tones": [2, 0],
+      "hanViet": "lưu hạ",
+      "meaningVi": ["để lại", "ở lại"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "他留下了电话。",
+        "pinyin": "Tā liú xia le diàn huà.",
+        "vi": "Anh ấy đã để lại số điện thoại."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0525",
+      "hanzi": "提",
+      "pinyin": "tí",
+      "tones": [2],
+      "hanViet": "đề",
+      "meaningVi": ["nêu", "đưa ra", "xách"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "老师提了一个问题。",
+        "pinyin": "Lǎo shī tí le yī ge wèn tí.",
+        "vi": "Cô giáo đã nêu một câu hỏi."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0738",
+      "hanzi": "中心",
+      "pinyin": "zhōng xīn",
+      "tones": [1, 1],
+      "hanViet": "trung tâm",
+      "meaningVi": ["trung tâm"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "体育中心在学校旁边。",
+        "pinyin": "Tǐ yù zhōng xīn zài xué xiào páng biān.",
+        "vi": "Trung tâm thể thao ở cạnh trường học."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0684",
+      "hanzi": "有空儿",
+      "pinyin": "yǒu kòngr",
+      "tones": [3, 4],
+      "hanViet": "hữu không",
+      "meaningVi": ["rảnh", "có thời gian rảnh"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "你明天有空儿吗？",
+        "pinyin": "Nǐ míng tiān yǒu kòngr ma?",
+        "vi": "Ngày mai bạn có rảnh không?"
+      },
+      "reviewed": false
+    }
+  ],
+  "dialogue": {
+    "id": "h2-d20",
+    "episode": 45,
+    "title": "Ngày đầu đi làm",
+    "characters": ["minh", "chen-jingli"],
+    "lines": [
+      {
+        "speaker": "minh",
+        "zh": "陈经理，早上好！我八点就到了。",
+        "pinyin": "Chén jīng lǐ, zǎo shang hǎo! Wǒ bā diǎn jiù dào le.",
+        "vi": "Chào quản lý Trần ạ! Cháu đến lúc tám giờ rồi ạ."
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "早，阿明。欢迎来到金茂大厦。我们公司的办公室在五十楼。",
+        "pinyin": "Zǎo, Ā Míng. Huān yíng lái dào Jīn mào dà shà. Wǒ men gōng sī de bàn gōng shì zài wǔ shí lóu.",
+        "vi": "Chào A Minh. Chào mừng đến Tòa nhà Kim Mậu. Văn phòng công ty chúng tôi ở tầng năm mươi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "这个楼真高！我进入大门的时候，看见很多人。",
+        "pinyin": "Zhè ge lóu zhēn gāo! Wǒ jìn rù dà mén de shí hou, kàn jiàn hěn duō rén.",
+        "vi": "Tòa nhà này cao thật! Lúc cháu đi vào cổng, cháu thấy rất đông người."
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "先说今天的事情。你的电脑我已经装好了，网站也可以使用了。你今天的主要工作是给客人发信息，告诉他们明天几点到。你先完成这部分。",
+        "pinyin": "Xiān shuō jīn tiān de shì qing. Nǐ de diàn nǎo wǒ yǐ jīng zhuāng hǎo le, wǎng zhàn yě kě yǐ shǐ yòng le. Nǐ jīn tiān de zhǔ yào gōng zuò shì gěi kè rén fā xìn xī, gào su tā men míng tiān jǐ diǎn dào. Nǐ xiān wán chéng zhè bù fen.",
+        "vi": "Trước hết nói chuyện hôm nay. Máy tính của bạn tôi đã cài xong, trang web cũng dùng được rồi. Công việc chính hôm nay của bạn là gửi tin nhắn cho khách, báo cho họ mai mấy giờ đến. Bạn hoàn thành phần này trước nhé."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好的。发信息的时候，要用什么方法？这件事我想做到最好。",
+        "pinyin": "Hǎo de. Fā xìn xī de shí hou, yào yòng shén me fāng fǎ? Zhè jiàn shì wǒ xiǎng zuò dào zuì hǎo.",
+        "vi": "Vâng ạ. Lúc gửi tin nhắn thì cần dùng cách nào ạ? Việc này cháu muốn làm cho thật tốt."
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "方法不难：先进入网站，再写客人的姓名和时间。做法就是这些，你试试吧。旁边的同事都很热情，你随时可以问他们。",
+        "pinyin": "Fāng fǎ bù nán: xiān jìn rù wǎng zhàn, zài xiě kè rén de xìng míng hé shí jiān. Zuò fǎ jiù shì zhè xiē, nǐ shì shi ba. Páng biān de tóng shì dōu hěn rè qíng, nǐ suí shí kě yǐ wèn tā men.",
+        "vi": "Cách làm không khó: vào trang web trước, rồi ghi tên khách và giờ. Cách làm chỉ có những bước này thôi, bạn thử đi. Các đồng nghiệp bên cạnh đều rất nhiệt tình, bạn có thể hỏi họ bất cứ lúc nào."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我正在进行这部分的工作……啊，我发现有一个名字写错了，我重新写一次。",
+        "pinyin": "Wǒ zhèng zài jìn xíng zhè bù fen de gōng zuò…… A, wǒ fā xiàn yǒu yī ge míng zi xiě cuò le, wǒ chóng xīn xiě yī cì.",
+        "vi": "Cháu đang làm phần việc này… Á, cháu phát hiện có một cái tên viết sai rồi, cháu viết lại một lần nữa."
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "做得好。别随便改，有问题随时问我，也可以问旁边的同事。",
+        "pinyin": "Zuò de hǎo. Bié suí biàn gǎi, yǒu wèn tí suí shí wèn wǒ, yě kě yǐ wèn páng biān de tóng shì.",
+        "vi": "Làm tốt lắm. Đừng tự ý sửa, có thắc mắc thì cứ hỏi tôi bất cứ lúc nào, hoặc hỏi đồng nghiệp bên cạnh."
+      },
+      {
+        "speaker": "minh",
+        "zh": "陈经理，这件事我还不太清楚，我可以再问一次吗？",
+        "pinyin": "Chén jīng lǐ, zhè jiàn shì wǒ hái bù tài qīng chu, wǒ kě yǐ zài wèn yī cì ma?",
+        "vi": "Quản lý Trần, việc này cháu vẫn chưa rõ lắm, cháu hỏi lại một lần nữa được không ạ?"
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "可以。你提的问题很好。你留下电话，明天有空儿，我带你去楼下的体育中心看看。",
+        "pinyin": "Kě yǐ. Nǐ tí de wèn tí hěn hǎo. Nǐ liú xia diàn huà, míng tiān yǒu kòngr, wǒ dài nǐ qù lóu xià de tǐ yù zhōng xīn kàn kan.",
+        "vi": "Được. Câu hỏi bạn nêu rất hay. Bạn để lại số điện thoại, ngày mai rảnh thì tôi dẫn bạn xuống xem trung tâm thể thao ở dưới lầu."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好！谢谢陈经理。",
+        "pinyin": "Hǎo! Xiè xie Chén jīng lǐ.",
+        "vi": "Vâng! Cảm ơn quản lý Trần."
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "下班了。今天你完成了这部分，做得不错。",
+        "pinyin": "Xià bān le. Jīn tiān nǐ wán chéng le zhè bù fen, zuò de bù cuò.",
+        "vi": "Tan làm rồi. Hôm nay bạn đã hoàn thành phần này, làm khá tốt."
+      },
+      {
+        "speaker": "minh",
+        "zh": "今天做了很多事情，我很累，但是很开心。",
+        "pinyin": "Jīn tiān zuò le hěn duō shì qing, wǒ hěn lèi, dàn shì hěn kāi xīn.",
+        "vi": "Hôm nay cháu làm nhiều việc, cháu rất mệt nhưng rất vui."
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "明天见，阿明！",
+        "pinyin": "Míng tiān jiàn, Ā Míng!",
+        "vi": "Mai gặp, A Minh!"
+      }
+    ],
+    "properNouns": ["金茂大厦"]
+  }
+}

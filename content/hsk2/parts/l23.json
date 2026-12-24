@@ -1,0 +1,467 @@
+{
+  "lesson": {
+    "id": "h2-l23",
+    "level": 2,
+    "order": 23,
+    "title": "Đi xem kịch cùng đồng nghiệp",
+    "topic": "Vé và chỗ ngồi",
+    "mapStop": "上海大剧院",
+    "wordIds": [
+      "h2-0769",
+      "h2-0768",
+      "h2-0572",
+      "h2-0407",
+      "h2-0058",
+      "h2-0415",
+      "h2-0142",
+      "h2-0027",
+      "h2-0052",
+      "h2-0112",
+      "h2-0169",
+      "h2-0243",
+      "h2-0589",
+      "h2-0358",
+      "h2-0324",
+      "h2-0356",
+      "h2-0380",
+      "h2-0381",
+      "h2-0382",
+      "h2-0246",
+      "h2-0365"
+    ],
+    "dialogueId": "h2-d23",
+    "grammarNotes": [
+      "Lượng từ đứng giữa số từ và danh từ: 一座楼 (một tòa nhà), 两道门 (hai cánh cửa), 一封信 (một bức thư), 一辆车 (một chiếc xe), 十一位同事 (mười một đồng nghiệp). Khi đếm số lượng trước lượng từ, dùng 两 chứ không dùng 二: 两位同事, nhưng 第二排, 十二个座位 thì vẫn dùng 二.",
+      "Động lượng từ đặt sau động từ để nói số lần: 看一遍 (xem một lượt), 读两遍 (đọc hai lượt), 写了一回 (viết một lần). 动词 + 一下 nghĩa là làm thử một chút, nghe nhẹ nhàng hơn: 看一下票 (xem vé một chút), 问一下 (hỏi một chút).",
+      "Số thứ tự thêm 第 phía trước: 第五排 (hàng thứ năm), 第六排. Giờ kém hay hơn một khắc: 七点一刻 là 7 giờ 15, vì 一刻 là mười lăm phút (三刻 là bốn mươi lăm phút)."
+    ]
+  },
+  "words": [
+    {
+      "id": "h2-0769",
+      "hanzi": "座位",
+      "pinyin": "zuò wèi",
+      "tones": [4, 4],
+      "hanViet": "tọa vị",
+      "meaningVi": ["chỗ ngồi", "ghế"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "这里的座位很舒服。",
+        "pinyin": "Zhè lǐ de zuò wèi hěn shū fu.",
+        "vi": "Chỗ ngồi ở đây rất thoải mái."
+      },
+      "emoji": "💺",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0768",
+      "hanzi": "座",
+      "pinyin": "zuò",
+      "tones": [4],
+      "hanViet": "tọa",
+      "meaningVi": ["tòa", "ngọn (lượng từ)"],
+      "pos": "M",
+      "level": 2,
+      "example": {
+        "zh": "那座山很高。",
+        "pinyin": "Nà zuò shān hěn gāo.",
+        "vi": "Ngọn núi kia rất cao."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0572",
+      "hanzi": "位",
+      "pinyin": "wèi",
+      "tones": [4],
+      "hanViet": "vị",
+      "meaningVi": ["vị", "người (lượng từ lịch sự)"],
+      "pos": "M",
+      "level": 2,
+      "example": {
+        "zh": "这三位是我的朋友。",
+        "pinyin": "Zhè sān wèi shì wǒ de péng you.",
+        "vi": "Ba vị này là bạn của mình."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0407",
+      "hanzi": "排",
+      "pinyin": "pái",
+      "tones": [2],
+      "hanViet": "bài",
+      "meaningVi": ["hàng", "dãy"],
+      "pos": "N/M",
+      "level": 2,
+      "example": {
+        "zh": "我坐在第二排。",
+        "pinyin": "Wǒ zuò zài dì èr pái.",
+        "vi": "Mình ngồi ở hàng thứ hai."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0058",
+      "hanzi": "场",
+      "pinyin": "chǎng",
+      "tones": [3],
+      "hanViet": "trường",
+      "meaningVi": ["trận", "buổi (lượng từ)"],
+      "pos": "M",
+      "level": 2,
+      "example": {
+        "zh": "昨天下了一场大雨。",
+        "pinyin": "Zuó tiān xià le yī chǎng dà yǔ.",
+        "vi": "Hôm qua có một trận mưa lớn."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0415",
+      "hanzi": "片",
+      "pinyin": "piàn",
+      "tones": [4],
+      "hanViet": "phiến",
+      "meaningVi": ["lát", "mảng"],
+      "pos": "M",
+      "level": 2,
+      "example": {
+        "zh": "桌子上有一片面包。",
+        "pinyin": "Zhuō zi shàng yǒu yī piàn miàn bāo.",
+        "vi": "Trên bàn có một lát bánh mì."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0142",
+      "hanzi": "段",
+      "pinyin": "duàn",
+      "tones": [4],
+      "hanViet": "đoạn",
+      "meaningVi": ["đoạn", "khoảng"],
+      "pos": "M",
+      "level": 2,
+      "example": {
+        "zh": "请再读一段课文。",
+        "pinyin": "Qǐng zài dú yī duàn kè wén.",
+        "vi": "Xin đọc thêm một đoạn bài khóa."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0027",
+      "hanzi": "遍",
+      "pinyin": "biàn",
+      "tones": [4],
+      "hanViet": "biến",
+      "meaningVi": ["lượt", "lần (từ đầu đến cuối)"],
+      "pos": "M",
+      "level": 2,
+      "example": {
+        "zh": "这个字我写了三遍。",
+        "pinyin": "Zhè ge zì wǒ xiě le sān biàn.",
+        "vi": "Chữ này mình đã viết ba lượt."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0052",
+      "hanzi": "层",
+      "pinyin": "céng",
+      "tones": [2],
+      "hanViet": "tằng",
+      "meaningVi": ["tầng", "lớp"],
+      "pos": "M",
+      "level": 2,
+      "example": {
+        "zh": "我家在六层。",
+        "pinyin": "Wǒ jiā zài liù céng.",
+        "vi": "Nhà mình ở tầng sáu."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0112",
+      "hanzi": "道",
+      "pinyin": "dào",
+      "tones": [4],
+      "hanViet": "đạo",
+      "meaningVi": ["cái (cửa, câu hỏi)", "món (ăn)"],
+      "pos": "M",
+      "level": 2,
+      "example": {
+        "zh": "这道题很难。",
+        "pinyin": "Zhè dào tí hěn nán.",
+        "vi": "Câu hỏi này rất khó."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0169",
+      "hanzi": "封",
+      "pinyin": "fēng",
+      "tones": [1],
+      "hanViet": "phong",
+      "meaningVi": ["bức (thư)"],
+      "pos": "M",
+      "level": 2,
+      "example": {
+        "zh": "我给妈妈写了一封信。",
+        "pinyin": "Wǒ gěi mā ma xiě le yī fēng xìn.",
+        "vi": "Mình đã viết một bức thư cho mẹ."
+      },
+      "emoji": "✉️",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0243",
+      "hanzi": "回",
+      "pinyin": "huí",
+      "tones": [2],
+      "hanViet": "hồi",
+      "meaningVi": ["lần", "chuyến"],
+      "pos": "M",
+      "level": 2,
+      "example": {
+        "zh": "我去过北京两回。",
+        "pinyin": "Wǒ qù guo Běi jīng liǎng huí.",
+        "vi": "Mình đã đến Bắc Kinh hai lần."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0589",
+      "hanzi": "下",
+      "pinyin": "xià",
+      "tones": [4],
+      "hanViet": "hạ",
+      "meaningVi": ["một chút (sau động từ)", "lần (động tác)"],
+      "pos": "M",
+      "level": 2,
+      "example": {
+        "zh": "请等一下。",
+        "pinyin": "Qǐng děng yī xià.",
+        "vi": "Xin chờ một chút."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0358",
+      "hanzi": "辆",
+      "pinyin": "liàng",
+      "tones": [4],
+      "hanViet": "lượng",
+      "meaningVi": ["chiếc (xe)"],
+      "pos": "M",
+      "level": 2,
+      "example": {
+        "zh": "路上有三辆车。",
+        "pinyin": "Lù shàng yǒu sān liàng chē.",
+        "vi": "Trên đường có ba chiếc xe."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0324",
+      "hanzi": "刻",
+      "pinyin": "kè",
+      "tones": [4],
+      "hanViet": "khắc",
+      "meaningVi": ["mười lăm phút", "một khắc"],
+      "pos": "M",
+      "level": 2,
+      "example": {
+        "zh": "现在是三点一刻。",
+        "pinyin": "Xiàn zài shì sān diǎn yī kè.",
+        "vi": "Bây giờ là ba giờ mười lăm."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0356",
+      "hanzi": "两",
+      "pinyin": "liǎng",
+      "tones": [3],
+      "hanViet": "lưỡng",
+      "meaningVi": ["hai (trước lượng từ)"],
+      "pos": "M",
+      "level": 2,
+      "example": {
+        "zh": "我有两个哥哥。",
+        "pinyin": "Wǒ yǒu liǎng ge gē ge.",
+        "vi": "Mình có hai người anh."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0380",
+      "hanzi": "名",
+      "pinyin": "míng",
+      "tones": [2],
+      "hanViet": "danh",
+      "meaningVi": ["người (lượng từ)", "tên"],
+      "pos": "N/M",
+      "level": 2,
+      "example": {
+        "zh": "我们班有二十名学生。",
+        "pinyin": "Wǒ men bān yǒu èr shí míng xué sheng.",
+        "vi": "Lớp chúng mình có hai mươi học sinh."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0381",
+      "hanzi": "名称",
+      "pinyin": "míng chēng",
+      "tones": [2, 1],
+      "hanViet": "danh xưng",
+      "meaningVi": ["tên gọi", "tên"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "这家商店的名称很好记。",
+        "pinyin": "Zhè jiā shāng diàn de míng chēng hěn hǎo jì.",
+        "vi": "Tên của cửa hàng này rất dễ nhớ."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0382",
+      "hanzi": "名单",
+      "pinyin": "míng dān",
+      "tones": [2, 1],
+      "hanViet": "danh đơn",
+      "meaningVi": ["danh sách"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "你的名字在名单上。",
+        "pinyin": "Nǐ de míng zi zài míng dān shàng.",
+        "vi": "Tên bạn có trong danh sách."
+      },
+      "emoji": "📋",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0246",
+      "hanzi": "活动",
+      "pinyin": "huó dòng",
+      "tones": [2, 4],
+      "hanViet": "hoạt động",
+      "meaningVi": ["hoạt động", "vận động"],
+      "pos": "V/N",
+      "level": 2,
+      "example": {
+        "zh": "周末学校有一个活动。",
+        "pinyin": "Zhōu mò xué xiào yǒu yī ge huó dòng.",
+        "vi": "Cuối tuần trường có một hoạt động."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0365",
+      "hanzi": "流行",
+      "pinyin": "liú xíng",
+      "tones": [2, 2],
+      "hanViet": "lưu hành",
+      "meaningVi": ["thịnh hành", "phổ biến"],
+      "pos": "V/Adj",
+      "level": 2,
+      "example": {
+        "zh": "这个颜色现在很流行。",
+        "pinyin": "Zhè ge yán sè xiàn zài hěn liú xíng.",
+        "vi": "Màu này bây giờ rất thịnh hành."
+      },
+      "reviewed": false
+    }
+  ],
+  "dialogue": {
+    "id": "h2-d23",
+    "episode": 48,
+    "title": "Đi xem kịch cùng đồng nghiệp",
+    "characters": ["minh", "chen-jingli"],
+    "lines": [
+      {
+        "speaker": "chen-jingli",
+        "zh": "阿明，票买好了吗？我们七点一刻要进去。",
+        "pinyin": "Ā Míng, piào mǎi hǎo le ma? Wǒ men qī diǎn yī kè yào jìn qù.",
+        "vi": "A Minh, bạn mua vé xong chưa? Bảy giờ mười lăm chúng ta phải vào rồi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "买好了。名单上有十一名同事，我买了十一个座位，都在三层第五排。",
+        "pinyin": "Mǎi hǎo le. Míng dān shàng yǒu shí yī míng tóng shì, wǒ mǎi le shí yī ge zuò wèi, dōu zài sān céng dì wǔ pái.",
+        "vi": "Xong rồi ạ. Trên danh sách có mười một đồng nghiệp, cháu mua mười một chỗ ngồi, đều ở tầng ba, hàng thứ năm."
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "很好。今天晚上这场节目的名称你知道吗？",
+        "pinyin": "Hěn hǎo. Jīn wǎn zhè chǎng jié mù de míng chēng nǐ zhī dào ma?",
+        "vi": "Tốt lắm. Tên của chương trình tối nay bạn biết chứ?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "我看一下票。名称很长，我读了两遍，现在记住了。这个节目现在在上海很流行。",
+        "pinyin": "Wǒ kàn yī xià piào. Míng chēng hěn cháng, wǒ dú le liǎng biàn, xiàn zài jì zhù le. Zhè ge jié mù xiàn zài zài Shàng hǎi hěn liú xíng.",
+        "vi": "Để cháu xem vé một chút. Tên rất dài, cháu đọc hai lượt, giờ nhớ rồi. Chương trình này bây giờ rất thịnh hành ở Thượng Hải."
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "对，公司这次活动，同事们都很高兴。这座楼有四层，三层有两道门，我们走左边那道门。",
+        "pinyin": "Duì, gōng sī zhè cì huó dòng, tóng shì men dōu hěn gāo xìng. Zhè zuò lóu yǒu sì céng, sān céng yǒu liǎng dào mén, wǒ men zǒu zuǒ biān nà dào mén.",
+        "vi": "Đúng thế, hoạt động lần này của công ty, các đồng nghiệp đều rất vui. Tòa nhà này có bốn tầng, tầng ba có hai cửa, chúng ta đi cửa bên trái."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好的。您看，门口有一片花，真漂亮！同事们坐的那辆车也到了，我去叫他们。",
+        "pinyin": "Hǎo de. Nín kàn, mén kǒu yǒu yī piàn huā, zhēn piào liang! Tóng shì men zuò de nà liàng chē yě dào le, wǒ qù jiào tā men.",
+        "vi": "Vâng ạ. Bác xem, ở cửa có một mảng hoa, đẹp quá! Chiếc xe các đồng nghiệp ngồi cũng đến rồi, cháu đi gọi họ."
+      },
+      {
+        "speaker": "minh",
+        "zh": "陈经理，我再看一遍名单，发现我忘了算我，一共要十二个座位！",
+        "pinyin": "Chén jīng lǐ, wǒ zài kàn yī biàn míng dān, fā xiàn wǒ wàng le suàn wǒ, yī gòng yào shí èr ge zuò wèi!",
+        "vi": "Quản lý Trần, cháu xem lại danh sách một lượt thì phát hiện cháu quên tính cả cháu, tổng cộng cần mười hai chỗ ngồi!"
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "别急。有两位同事还在门口，你先去前边问一下，看看还有没有座位。",
+        "pinyin": "Bié jí. Yǒu liǎng wèi tóng shì hái zài mén kǒu, nǐ xiān qù qián biān wèn yī xià, kàn kan hái yǒu méi yǒu zuò wèi.",
+        "vi": "Đừng vội. Còn hai đồng nghiệp đang ở cửa, bạn đi hỏi phía trước một chút trước đi, xem còn chỗ ngồi không."
+      },
+      {
+        "speaker": "minh",
+        "zh": "有了！第六排有一个座位，就在我们后边。我去换票。",
+        "pinyin": "Yǒu le! Dì liù pái yǒu yī ge zuò wèi, jiù zài wǒ men hòu biān. Wǒ qù huàn piào.",
+        "vi": "Có rồi ạ! Hàng thứ sáu có một chỗ ngồi, ngay phía sau chúng ta. Cháu đi đổi vé."
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "你发现错了，马上就改，这很好。我也错过。上周我给客人写了一封信，名字写错了，重新写了一回。",
+        "pinyin": "Nǐ fā xiàn cuò le, mǎ shàng jiù gǎi, zhè hěn hǎo. Wǒ yě cuò guo. Shàng zhōu wǒ gěi kè rén xiě le yī fēng xìn, míng zi xiě cuò le, chóng xīn xiě le yī huí.",
+        "vi": "Bạn phát hiện sai là sửa ngay, như vậy rất tốt. Tôi cũng từng sai. Tuần trước tôi viết cho khách một bức thư, viết sai tên, phải viết lại một lần."
+      },
+      {
+        "speaker": "minh",
+        "zh": "谢谢陈经理。下次我会再看一遍。",
+        "pinyin": "Xiè xie Chén jīng lǐ. Xià cì wǒ huì zài kàn yī biàn.",
+        "vi": "Cảm ơn quản lý Trần. Lần sau cháu sẽ xem lại một lượt."
+      },
+      {
+        "speaker": "chen-jingli",
+        "zh": "好了。这段时间你做得不错，我们进去吧。",
+        "pinyin": "Hǎo le. Zhè duàn shí jiān nǐ zuò de bù cuò, wǒ men jìn qù ba.",
+        "vi": "Được rồi. Thời gian này bạn làm không tệ, chúng ta vào thôi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "谢谢您！我很想看今天晚上的节目。",
+        "pinyin": "Xiè xie nín! Wǒ hěn xiǎng kàn jīn tiān wǎn shang de jié mù.",
+        "vi": "Cảm ơn bác! Cháu rất muốn xem chương trình tối nay."
+      }
+    ],
+    "properNouns": ["上海大剧院", "上海"]
+  }
+}
