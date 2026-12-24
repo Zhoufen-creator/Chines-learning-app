@@ -40,5 +40,19 @@
     "pinyin": "Chén jīnglǐ",
     "nameVi": "Quản lý Trần",
     "roleVi": "Quản lý nơi Minh thực tập ở Thượng Hải"
+  },
+  {
+    "id": "xiaozhou",
+    "hanzi": "小周",
+    "pinyin": "Xiǎo Zhōu",
+    "nameVi": "Tiểu Chu",
+    "roleVi": "Đồng nghiệp và bạn của Minh ở Thành Đô, người Thành Đô"
+  },
+  {
+    "id": "he-laoban",
+    "hanzi": "何老板",
+    "pinyin": "Hé lǎobǎn",
+    "nameVi": "Ông chủ Hà",
+    "roleVi": "Chủ nhà của Minh ở Thành Đô, chủ một quán trà"
   }
 ]
