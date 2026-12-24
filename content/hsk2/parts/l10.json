@@ -1,0 +1,494 @@
+{
+  "lesson": {
+    "id": "h2-l10",
+    "level": 2,
+    "order": 10,
+    "title": "Một ngày của Minh",
+    "topic": "Thời gian biểu",
+    "mapStop": "静安寺",
+    "wordIds": [
+      "h2-0707",
+      "h2-0706",
+      "h2-0579",
+      "h2-0562",
+      "h2-0580",
+      "h2-0563",
+      "h2-0644",
+      "h2-0645",
+      "h2-0011",
+      "h2-0421",
+      "h2-0419",
+      "h2-0298",
+      "h2-0660",
+      "h2-0586",
+      "h2-0743",
+      "h2-0742",
+      "h2-0472",
+      "h2-0591",
+      "h2-0649",
+      "h2-0044",
+      "h2-0708",
+      "h2-0560"
+    ],
+    "dialogueId": "h2-d10",
+    "grammarNotes": [
+      "Từ chỉ thời gian đứng trước động từ: 我平时六点起床 (ngày thường tôi dậy lúc sáu giờ), 上周经常睡到七点 (tuần trước thường ngủ đến bảy giờ). Thứ tự là chủ ngữ + thời gian + cách thức + động từ.",
+      "Cách nói tuần: 上周 (tuần trước), 这周 (tuần này), 下周 (tuần sau), ghép với thứ: 下周六 (thứ Bảy tuần sau). 周末 là cuối tuần, 一周 là một tuần.",
+      "一会儿 đứng sau động từ để nói thời gian ngắn: 午睡一会儿 (ngủ trưa một lát). 不一会儿 đứng trước động từ, nghĩa là chỉ lát sau, chẳng bao lâu: 不一会儿我们就写好了."
+    ]
+  },
+  "words": [
+    {
+      "id": "h2-0707",
+      "hanzi": "早晨",
+      "pinyin": "zǎo chen",
+      "tones": [3, 0],
+      "hanViet": "tảo thần",
+      "meaningVi": ["buổi sáng sớm", "sáng sớm"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "我喜欢在早晨看书。",
+        "pinyin": "Wǒ xǐ huan zài zǎo chen kàn shū.",
+        "vi": "Tôi thích đọc sách vào buổi sáng sớm."
+      },
+      "emoji": "🌅",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0706",
+      "hanzi": "早餐",
+      "pinyin": "zǎo cān",
+      "tones": [3, 1],
+      "hanViet": "tảo xan",
+      "meaningVi": ["bữa sáng"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "我的早餐是面包和牛奶。",
+        "pinyin": "Wǒ de zǎo cān shì miàn bāo hé niú nǎi.",
+        "vi": "Bữa sáng của tôi là bánh mì và sữa."
+      },
+      "emoji": "🥐",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0579",
+      "hanzi": "午餐",
+      "pinyin": "wǔ cān",
+      "tones": [3, 1],
+      "hanViet": "ngọ xan",
+      "meaningVi": ["bữa trưa"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "午餐我常常在学校吃。",
+        "pinyin": "Wǔ cān wǒ cháng cháng zài xué xiào chī.",
+        "vi": "Bữa trưa tôi thường ăn ở trường."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0562",
+      "hanzi": "晚餐",
+      "pinyin": "wǎn cān",
+      "tones": [3, 1],
+      "hanViet": "vãn xan",
+      "meaningVi": ["bữa tối"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "今天的晚餐是饺子。",
+        "pinyin": "Jīn tiān de wǎn cān shì jiǎo zi.",
+        "vi": "Bữa tối hôm nay là sủi cảo."
+      },
+      "mnemonic": "Ba bữa theo giờ: 早餐 sáng, 午餐 trưa, 晚餐 tối; 餐 là bữa ăn.",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0580",
+      "hanzi": "午睡",
+      "pinyin": "wǔ shuì",
+      "tones": [3, 4],
+      "hanViet": "ngọ thụy",
+      "meaningVi": ["ngủ trưa"],
+      "pos": "N/V",
+      "level": 2,
+      "example": {
+        "zh": "吃了午饭，他要午睡。",
+        "pinyin": "Chī le wǔ fàn, tā yào wǔ shuì.",
+        "vi": "Ăn trưa xong, anh ấy phải ngủ trưa."
+      },
+      "emoji": "😴",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0563",
+      "hanzi": "晚会",
+      "pinyin": "wǎn huì",
+      "tones": [3, 4],
+      "hanViet": "vãn hội",
+      "meaningVi": ["buổi tối giao lưu", "dạ tiệc"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "今天晚上有一个晚会。",
+        "pinyin": "Jīn tiān wǎn shang yǒu yī ge wǎn huì.",
+        "vi": "Tối nay có một buổi dạ hội."
+      },
+      "emoji": "🎉",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0644",
+      "hanzi": "夜",
+      "pinyin": "yè",
+      "tones": [4],
+      "hanViet": "dạ",
+      "meaningVi": ["đêm"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "夜很安静。",
+        "pinyin": "Yè hěn ān jìng.",
+        "vi": "Đêm rất yên tĩnh."
+      },
+      "emoji": "🌙",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0645",
+      "hanzi": "夜里",
+      "pinyin": "yè lǐ",
+      "tones": [4, 3],
+      "hanViet": "dạ lý",
+      "meaningVi": ["ban đêm", "trong đêm"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "夜里我睡得很好。",
+        "pinyin": "Yè lǐ wǒ shuì de hěn hǎo.",
+        "vi": "Ban đêm tôi ngủ rất ngon."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0011",
+      "hanzi": "半夜",
+      "pinyin": "bàn yè",
+      "tones": [4, 4],
+      "hanViet": "bán dạ",
+      "meaningVi": ["nửa đêm"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "他半夜还在工作。",
+        "pinyin": "Tā bàn yè hái zài gōng zuò.",
+        "vi": "Nửa đêm anh ấy vẫn đang làm việc."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0421",
+      "hanzi": "平时",
+      "pinyin": "píng shí",
+      "tones": [2, 2],
+      "hanViet": "bình thời",
+      "meaningVi": ["ngày thường", "bình thường"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "平时他不喝酒。",
+        "pinyin": "Píng shí tā bù hē jiǔ.",
+        "vi": "Ngày thường anh ấy không uống rượu."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0419",
+      "hanzi": "平常",
+      "pinyin": "píng cháng",
+      "tones": [2, 2],
+      "hanViet": "bình thường",
+      "meaningVi": ["bình thường", "thường ngày"],
+      "pos": "N/Adj",
+      "level": 2,
+      "example": {
+        "zh": "他平常很忙。",
+        "pinyin": "Tā píng cháng hěn máng.",
+        "vi": "Anh ấy thường ngày rất bận."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0298",
+      "hanzi": "经常",
+      "pinyin": "jīng cháng",
+      "tones": [1, 2],
+      "hanViet": "kinh thường",
+      "meaningVi": ["thường xuyên"],
+      "pos": "Adv",
+      "level": 2,
+      "example": {
+        "zh": "她经常给我打电话。",
+        "pinyin": "Tā jīng cháng gěi wǒ dǎ diàn huà.",
+        "vi": "Cô ấy thường xuyên gọi điện cho tôi."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0660",
+      "hanzi": "一般",
+      "pinyin": "yī bān",
+      "tones": [1, 1],
+      "hanViet": "nhất ban",
+      "meaningVi": ["thường", "bình thường"],
+      "pos": "Adj",
+      "level": 2,
+      "example": {
+        "zh": "我一般坐地铁去学校。",
+        "pinyin": "Wǒ yī bān zuò dì tiě qù xué xiào.",
+        "vi": "Tôi thường đi tàu điện ngầm đến trường."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0586",
+      "hanzi": "习惯",
+      "pinyin": "xí guàn",
+      "tones": [2, 4],
+      "hanViet": "tập quán",
+      "meaningVi": ["thói quen", "quen với"],
+      "pos": "N/V",
+      "level": 2,
+      "example": {
+        "zh": "我习惯早一点儿睡觉。",
+        "pinyin": "Wǒ xí guàn zǎo yī diǎnr shuì jiào.",
+        "vi": "Tôi quen đi ngủ sớm."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0743",
+      "hanzi": "周末",
+      "pinyin": "zhōu mò",
+      "tones": [1, 4],
+      "hanViet": "chu mạt",
+      "meaningVi": ["cuối tuần"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "周末我想去公园玩儿。",
+        "pinyin": "Zhōu mò wǒ xiǎng qù gōng yuán wánr.",
+        "vi": "Cuối tuần tôi muốn đi công viên chơi."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0742",
+      "hanzi": "周",
+      "pinyin": "zhōu",
+      "tones": [1],
+      "hanViet": "chu",
+      "meaningVi": ["tuần"],
+      "pos": "M",
+      "level": 2,
+      "example": {
+        "zh": "一周有七天。",
+        "pinyin": "Yī zhōu yǒu qī tiān.",
+        "vi": "Một tuần có bảy ngày."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0472",
+      "hanzi": "上周",
+      "pinyin": "shàng zhōu",
+      "tones": [4, 1],
+      "hanViet": "thượng chu",
+      "meaningVi": ["tuần trước"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "上周我去了北京。",
+        "pinyin": "Shàng zhōu wǒ qù le Běi jīng.",
+        "vi": "Tuần trước tôi đã đi Bắc Kinh."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0591",
+      "hanzi": "下周",
+      "pinyin": "xià zhōu",
+      "tones": [4, 1],
+      "hanViet": "hạ chu",
+      "meaningVi": ["tuần sau"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "下周我们考试。",
+        "pinyin": "Xià zhōu wǒ men kǎo shì.",
+        "vi": "Tuần sau chúng tôi thi."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0649",
+      "hanzi": "一会儿",
+      "pinyin": "yī huìr",
+      "tones": [1, 4],
+      "hanViet": "nhất hội nhi",
+      "meaningVi": ["một lát", "một chút"],
+      "pos": "Adv",
+      "level": 2,
+      "example": {
+        "zh": "请等一会儿。",
+        "pinyin": "Qǐng děng yī huìr.",
+        "vi": "Xin đợi một lát."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0044",
+      "hanzi": "不一会儿",
+      "pinyin": "bù yī huìr",
+      "tones": [4, 1, 4],
+      "hanViet": "bất nhất hội nhi",
+      "meaningVi": ["chỉ lát sau", "chẳng bao lâu"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "他不一会儿就回来了。",
+        "pinyin": "Tā bù yī huìr jiù huí lái le.",
+        "vi": "Chỉ lát sau anh ấy đã quay lại."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0708",
+      "hanzi": "早就",
+      "pinyin": "zǎo jiù",
+      "tones": [3, 4],
+      "hanViet": "tảo tựu",
+      "meaningVi": ["đã từ lâu", "từ sớm"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "我早就知道这件事了。",
+        "pinyin": "Wǒ zǎo jiù zhī dào zhè jiàn shì le.",
+        "vi": "Tôi đã biết chuyện này từ lâu rồi."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0560",
+      "hanzi": "晚安",
+      "pinyin": "wǎn ān",
+      "tones": [3, 1],
+      "hanViet": "vãn an",
+      "meaningVi": ["chúc ngủ ngon"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "晚安，明天见！",
+        "pinyin": "Wǎn ān, míng tiān jiàn!",
+        "vi": "Chúc ngủ ngon, mai gặp!"
+      },
+      "emoji": "🌛",
+      "reviewed": false
+    }
+  ],
+  "dialogue": {
+    "id": "h2-d10",
+    "episode": 35,
+    "title": "Một ngày của Minh",
+    "characters": ["minh", "xiaolin"],
+    "lines": [
+      {
+        "speaker": "xiaolin",
+        "zh": "阿明，这个地方在静安寺旁边，周末人很多。今天我们来做一个时间表吧。",
+        "pinyin": "Ā Míng, zhè ge dì fang zài Jìng ān sì páng biān, zhōu mò rén hěn duō. Jīn tiān wǒ men lái zuò yī ge shí jiān biǎo ba.",
+        "vi": "A Minh, chỗ này ở cạnh chùa Tĩnh An, cuối tuần rất đông người. Hôm nay chúng ta làm một thời gian biểu nhé."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好，先写早晨。我平时六点起床，但是上周经常睡到七点。",
+        "pinyin": "Hǎo, xiān xiě zǎo chen. Wǒ píng shí liù diǎn qǐ chuáng, dàn shì shàng zhōu jīng cháng shuì dào qī diǎn.",
+        "vi": "Được, viết buổi sáng trước. Ngày thường mình dậy lúc sáu giờ, nhưng tuần trước thường ngủ đến bảy giờ."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "我一般七点吃早餐。你要习惯早一点儿起床。",
+        "pinyin": "Wǒ yī bān qī diǎn chī zǎo cān. Nǐ yào xí guàn zǎo yī diǎnr qǐ chuáng.",
+        "vi": "Mình thường ăn sáng lúc bảy giờ. Bạn phải tập dậy sớm hơn."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好，我想慢慢习惯。午餐几点？",
+        "pinyin": "Hǎo, wǒ xiǎng màn man xí guàn. Wǔ cān jǐ diǎn?",
+        "vi": "Được, mình muốn từ từ làm quen. Bữa trưa lúc mấy giờ?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "午餐十二点，吃了饭可以午睡一会儿。晚餐你平常几点吃？",
+        "pinyin": "Wǔ cān shí èr diǎn, chī le fàn kě yǐ wǔ shuì yī huìr. Wǎn cān nǐ píng cháng jǐ diǎn chī?",
+        "vi": "Bữa trưa mười hai giờ, ăn xong có thể ngủ trưa một lát. Bữa tối bạn thường ăn lúc mấy giờ?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "我平常六点吃晚餐。周末呢，我们可以去哪儿玩儿？",
+        "pinyin": "Wǒ píng cháng liù diǎn chī wǎn cān. Zhōu mò ne, wǒ men kě yǐ qù nǎr wánr?",
+        "vi": "Mình thường ăn tối lúc sáu giờ. Còn cuối tuần thì chúng ta đi chơi đâu?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "下周六晚上有一个晚会，你想去吗？",
+        "pinyin": "Xià zhōu liù wǎn shang yǒu yī ge wǎn huì, nǐ xiǎng qù ma?",
+        "vi": "Tối thứ Bảy tuần sau có một buổi dạ hội, bạn muốn đi không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "想去！晚会到夜里几点？",
+        "pinyin": "Xiǎng qù! Wǎn huì dào yè lǐ jǐ diǎn?",
+        "vi": "Muốn đi! Dạ hội đến mấy giờ đêm?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "到夜里十一点。你经常半夜看书，我早就想说了，这个习惯不好。",
+        "pinyin": "Dào yè lǐ shí yī diǎn. Nǐ jīng cháng bàn yè kàn shū, wǒ zǎo jiù xiǎng shuō le, zhè ge xí guàn bù hǎo.",
+        "vi": "Đến mười một giờ đêm. Bạn hay đọc sách lúc nửa đêm, mình đã muốn nói từ lâu rồi, thói quen này không tốt."
+      },
+      {
+        "speaker": "minh",
+        "zh": "对，上周半夜我还在看书，早晨很累。我想十点就睡。",
+        "pinyin": "Duì, shàng zhōu bàn yè wǒ hái zài kàn shū, zǎo chen hěn lèi. Wǒ xiǎng shí diǎn jiù shuì.",
+        "vi": "Ừ, tuần trước nửa đêm mình còn đọc sách, sáng ra rất mệt. Mình muốn mười giờ là đi ngủ."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "好。我们也要休息，一周有一个晚上，我们不学习，出去玩儿，好吗？",
+        "pinyin": "Hǎo. Wǒ men yě yào xiū xi, yī zhōu yǒu yī ge wǎn shang, wǒ men bù xué xí, chū qù wánr, hǎo ma?",
+        "vi": "Được. Chúng ta cũng cần nghỉ ngơi, mỗi tuần có một buổi tối không học, ra ngoài chơi, được không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "太好了，就星期五晚上吧。你看，不一会儿我们就写好了。",
+        "pinyin": "Tài hǎo le, jiù xīng qī wǔ wǎn shang ba. Nǐ kàn, bù yī huìr wǒ men jiù xiě hǎo le.",
+        "vi": "Hay quá, vậy tối thứ Sáu nhé. Bạn xem, chỉ lát sau chúng ta đã viết xong rồi."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "时间不早了，我们回去吧。晚安！",
+        "pinyin": "Shí jiān bù zǎo le, wǒ men huí qù ba. Wǎn ān!",
+        "vi": "Muộn rồi, chúng ta về thôi. Chúc ngủ ngon!"
+      },
+      {
+        "speaker": "minh",
+        "zh": "晚安，明天早晨见！",
+        "pinyin": "Wǎn ān, míng tiān zǎo chen jiàn!",
+        "vi": "Chúc ngủ ngon, sáng mai gặp!"
+      }
+    ],
+    "properNouns": ["静安寺"]
+  }
+}

@@ -1,0 +1,487 @@
+{
+  "lesson": {
+    "id": "h2-l08",
+    "level": 2,
+    "order": 8,
+    "title": "Giờ nói chuyện",
+    "topic": "Phát âm và ngôn ngữ",
+    "mapStop": "上海外国语大学",
+    "wordIds": [
+      "h2-0425",
+      "h2-0677",
+      "h2-0676",
+      "h2-0690",
+      "h2-0670",
+      "h2-0138",
+      "h2-0364",
+      "h2-0750",
+      "h2-0727",
+      "h2-0440",
+      "h2-0066",
+      "h2-0134",
+      "h2-0135",
+      "h2-0267",
+      "h2-0268",
+      "h2-0536",
+      "h2-0305",
+      "h2-0304",
+      "h2-0326",
+      "h2-0017",
+      "h2-0171",
+      "h2-0224"
+    ],
+    "dialogueId": "h2-d08",
+    "grammarNotes": [
+      "Bổ ngữ trạng thái: Động từ + 得 + tính từ nói về mức độ làm việc đó. 你讲得很流利 (bạn nói rất lưu loát), 要读得再清楚一点儿 (phải đọc rõ hơn một chút).",
+      "听懂 / 听不懂: bổ ngữ kết quả và khả năng. 听 + 懂 là nghe mà hiểu, 听不懂 là nghe mà không hiểu. 懂得 thường dùng với điều gì đó trừu tượng, như 懂得为什么 hay 懂得怎么学.",
+      "Câu điều kiện ngắn: … 就 …. 你想说，就举手吧 nghĩa là muốn nói thì giơ tay. Khi có thứ tự, dùng 先 … 再/就 …: 我先读，你重复."
+    ]
+  },
+  "words": [
+    {
+      "id": "h2-0425",
+      "hanzi": "普通话",
+      "pinyin": "pǔ tōng huà",
+      "tones": [3, 1, 4],
+      "hanViet": "phổ thông thoại",
+      "meaningVi": ["tiếng phổ thông", "tiếng Trung chuẩn"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "他说普通话说得很好。",
+        "pinyin": "Tā shuō pǔ tōng huà shuō de hěn hǎo.",
+        "vi": "Anh ấy nói tiếng phổ thông rất tốt."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0677",
+      "hanzi": "英语",
+      "pinyin": "yīng yǔ",
+      "tones": [1, 3],
+      "hanViet": "Anh ngữ",
+      "meaningVi": ["tiếng Anh"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "我在学校学英语。",
+        "pinyin": "Wǒ zài xué xiào xué Yīng yǔ.",
+        "vi": "Tôi học tiếng Anh ở trường."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0676",
+      "hanzi": "英文",
+      "pinyin": "yīng wén",
+      "tones": [1, 2],
+      "hanViet": "Anh văn",
+      "meaningVi": ["tiếng Anh (chữ viết)", "văn bản tiếng Anh"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "这本书是英文的。",
+        "pinyin": "Zhè běn shū shì Yīng wén de.",
+        "vi": "Cuốn sách này bằng tiếng Anh."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0690",
+      "hanzi": "语言",
+      "pinyin": "yǔ yán",
+      "tones": [3, 2],
+      "hanViet": "ngữ ngôn",
+      "meaningVi": ["ngôn ngữ"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "学习语言很有意思。",
+        "pinyin": "Xué xí yǔ yán hěn yǒu yì si.",
+        "vi": "Học ngôn ngữ rất thú vị."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0670",
+      "hanzi": "音节",
+      "pinyin": "yīn jié",
+      "tones": [1, 2],
+      "hanViet": "âm tiết",
+      "meaningVi": ["âm tiết"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "“你好”有两个音节。",
+        "pinyin": "Nǐ hǎo yǒu liǎng ge yīn jié.",
+        "vi": "“Nǐ hǎo” có hai âm tiết."
+      },
+      "mnemonic": "Trong tiếng Trung, mỗi chữ thường là một âm tiết.",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0138",
+      "hanzi": "读音",
+      "pinyin": "dú yīn",
+      "tones": [2, 1],
+      "hanViet": "độc âm",
+      "meaningVi": ["cách đọc", "phát âm"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "这个字的读音很难。",
+        "pinyin": "Zhè ge zì de dú yīn hěn nán.",
+        "vi": "Cách đọc của chữ này rất khó."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0364",
+      "hanzi": "流利",
+      "pinyin": "liú lì",
+      "tones": [2, 4],
+      "hanViet": "lưu lợi",
+      "meaningVi": ["lưu loát", "trôi chảy"],
+      "pos": "Adj",
+      "level": 2,
+      "example": {
+        "zh": "他的汉语说得很流利。",
+        "pinyin": "Tā de Hàn yǔ shuō de hěn liú lì.",
+        "vi": "Tiếng Hán của anh ấy nói rất lưu loát."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0750",
+      "hanzi": "准确",
+      "pinyin": "zhǔn què",
+      "tones": [3, 4],
+      "hanViet": "chuẩn xác",
+      "meaningVi": ["chính xác", "chuẩn"],
+      "pos": "Adj",
+      "level": 2,
+      "example": {
+        "zh": "这个时间不准确。",
+        "pinyin": "Zhè ge shí jiān bù zhǔn què.",
+        "vi": "Thời gian này không chính xác."
+      },
+      "mnemonic": "Phân biệt với 正确: 准确 là chuẩn, khít với thực tế; 正确 là đúng, không sai.",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0727",
+      "hanzi": "正确",
+      "pinyin": "zhèng què",
+      "tones": [4, 4],
+      "hanViet": "chính xác",
+      "meaningVi": ["đúng", "chính xác"],
+      "pos": "Adj",
+      "level": 2,
+      "example": {
+        "zh": "你的回答很正确。",
+        "pinyin": "Nǐ de huí dá hěn zhèng què.",
+        "vi": "Câu trả lời của bạn rất đúng."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0440",
+      "hanzi": "清楚",
+      "pinyin": "qīng chu",
+      "tones": [1, 0],
+      "hanViet": "thanh sở",
+      "meaningVi": ["rõ ràng", "rõ"],
+      "pos": "Adj",
+      "level": 2,
+      "example": {
+        "zh": "请你说清楚。",
+        "pinyin": "Qǐng nǐ shuō qīng chu.",
+        "vi": "Mời bạn nói cho rõ."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0066",
+      "hanzi": "重复",
+      "pinyin": "chóng fù",
+      "tones": [2, 4],
+      "hanViet": "trùng phục",
+      "meaningVi": ["lặp lại", "nhắc lại"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "请再重复一次。",
+        "pinyin": "Qǐng zài chóng fù yī cì.",
+        "vi": "Xin nhắc lại một lần nữa."
+      },
+      "mnemonic": "Đọc là chóng (trùng) khi nghĩa là lặp lại, khác zhòng trong 重要.",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0134",
+      "hanzi": "懂",
+      "pinyin": "dǒng",
+      "tones": [3],
+      "hanViet": "đổng",
+      "meaningVi": ["hiểu"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "老师说的话我都懂。",
+        "pinyin": "Lǎo shī shuō de huà wǒ dōu dǒng.",
+        "vi": "Lời thầy nói tôi đều hiểu."
+      },
+      "mnemonic": "Hay đi với 听 và 看: 听懂 (nghe hiểu), 看不懂 (đọc không hiểu).",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0135",
+      "hanzi": "懂得",
+      "pinyin": "dǒng de",
+      "tones": [3, 0],
+      "hanViet": "đổng đắc",
+      "meaningVi": ["hiểu được", "biết cách"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "他懂得怎么学汉语。",
+        "pinyin": "Tā dǒng de zěn me xué Hàn yǔ.",
+        "vi": "Anh ấy biết cách học tiếng Hán."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0267",
+      "hanzi": "讲",
+      "pinyin": "jiǎng",
+      "tones": [3],
+      "hanViet": "giảng",
+      "meaningVi": ["nói", "giảng giải"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "老师在讲课文。",
+        "pinyin": "Lǎo shī zài jiǎng kè wén.",
+        "vi": "Thầy giáo đang giảng bài khoá."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0268",
+      "hanzi": "讲话",
+      "pinyin": "jiǎng huà",
+      "tones": [3, 4],
+      "hanViet": "giảng thoại",
+      "meaningVi": ["nói chuyện", "phát biểu"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "上课的时候不能讲话。",
+        "pinyin": "Shàng kè de shí hou bù néng jiǎng huà.",
+        "vi": "Lúc đang học không được nói chuyện."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0536",
+      "hanzi": "听讲",
+      "pinyin": "tīng jiǎng",
+      "tones": [1, 3],
+      "hanViet": "thính giảng",
+      "meaningVi": ["nghe giảng"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "学生们在教室里听讲。",
+        "pinyin": "Xué sheng men zài jiào shì lǐ tīng jiǎng.",
+        "vi": "Các học sinh đang nghe giảng trong lớp."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0305",
+      "hanzi": "举手",
+      "pinyin": "jǔ shǒu",
+      "tones": [3, 3],
+      "hanViet": "cử thủ",
+      "meaningVi": ["giơ tay"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "想问老师，就请举手。",
+        "pinyin": "Xiǎng wèn lǎo shī, jiù qǐng jǔ shǒu.",
+        "vi": "Muốn hỏi thầy thì xin giơ tay."
+      },
+      "emoji": "🙋",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0304",
+      "hanzi": "举",
+      "pinyin": "jǔ",
+      "tones": [3],
+      "hanViet": "cử",
+      "meaningVi": ["giơ", "nâng lên"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "他举着一本书。",
+        "pinyin": "Tā jǔ zhe yī běn shū.",
+        "vi": "Anh ấy giơ một cuốn sách lên."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0326",
+      "hanzi": "课堂",
+      "pinyin": "kè táng",
+      "tones": [4, 2],
+      "hanViet": "khóa đường",
+      "meaningVi": ["lớp học", "giờ học"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "课堂上很安静。",
+        "pinyin": "Kè táng shàng hěn ān jìng.",
+        "vi": "Trong lớp rất yên tĩnh."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0017",
+      "hanzi": "背",
+      "pinyin": "bèi",
+      "tones": [4],
+      "hanViet": "bối",
+      "meaningVi": ["học thuộc", "đọc thuộc lòng"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "我在背今天的生词。",
+        "pinyin": "Wǒ zài bèi jīn tiān de shēng cí.",
+        "vi": "Tôi đang học thuộc từ mới hôm nay."
+      },
+      "mnemonic": "Cũng có nghĩa là lưng (背后); nghĩa học thuộc là đọc “quay lưng” không nhìn sách.",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0171",
+      "hanzi": "复习",
+      "pinyin": "fù xí",
+      "tones": [4, 2],
+      "hanViet": "phục tập",
+      "meaningVi": ["ôn tập"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "明天考试，今天要复习。",
+        "pinyin": "Míng tiān kǎo shì, jīn tiān yào fù xí.",
+        "vi": "Mai thi, hôm nay phải ôn bài."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0224",
+      "hanzi": "黑板",
+      "pinyin": "hēi bǎn",
+      "tones": [1, 3],
+      "hanViet": "hắc bản",
+      "meaningVi": ["bảng đen"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "老师在黑板上写字。",
+        "pinyin": "Lǎo shī zài hēi bǎn shàng xiě zì.",
+        "vi": "Thầy giáo viết chữ lên bảng."
+      },
+      "reviewed": false
+    }
+  ],
+  "dialogue": {
+    "id": "h2-d08",
+    "episode": 33,
+    "title": "Giờ nói chuyện",
+    "characters": ["minh", "xiaolin"],
+    "lines": [
+      {
+        "speaker": "xiaolin",
+        "zh": "阿明，到了，这就是上海外国语大学。今天这里可以讲英语，也可以讲普通话。",
+        "pinyin": "Ā Míng, dào le, zhè jiù shì Shàng hǎi wài guó yǔ dà xué. Jīn tiān zhè lǐ kě yǐ jiǎng Yīng yǔ, yě kě yǐ jiǎng pǔ tōng huà.",
+        "vi": "A Minh, đến rồi, đây chính là Đại học Ngoại ngữ Thượng Hải. Hôm nay ở đây có thể nói tiếng Anh, cũng có thể nói tiếng phổ thông."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我的普通话还不流利，英语也不好。",
+        "pinyin": "Wǒ de pǔ tōng huà hái bù liú lì, Yīng yǔ yě bù hǎo.",
+        "vi": "Tiếng phổ thông của mình còn chưa lưu loát, tiếng Anh cũng không giỏi."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "没关系，今天的课堂和学校不一样，说错也没关系。我先读，你重复。你看黑板，这个词有三个音节。",
+        "pinyin": "Méi guān xi, jīn tiān de kè táng hé xué xiào bù yī yàng, shuō cuò yě méi guān xi. Wǒ xiān dú, nǐ chóng fù. Nǐ kàn hēi bǎn, zhè ge cí yǒu sān ge yīn jié.",
+        "vi": "Không sao, lớp học hôm nay không như ở trường, nói sai cũng không sao. Mình đọc trước, bạn nhắc lại. Bạn nhìn bảng đen, từ này có ba âm tiết."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我再读一次，我的读音准确吗？",
+        "pinyin": "Wǒ zài dú yī cì, wǒ de dú yīn zhǔn què ma?",
+        "vi": "Mình đọc lại lần nữa, phát âm của mình chuẩn chưa?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "第二个音节不准确，要读得再清楚一点儿。",
+        "pinyin": "Dì èr ge yīn jié bù zhǔn què, yào dú de zài qīng chu yī diǎnr.",
+        "vi": "Âm tiết thứ hai chưa chuẩn, phải đọc rõ hơn một chút."
+      },
+      {
+        "speaker": "minh",
+        "zh": "现在对不对？",
+        "pinyin": "Xiàn zài duì bu duì?",
+        "vi": "Giờ thì đúng chưa?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "对了，这次很正确！现在有一个人在前边讲话，很多人都在听讲。你想说，就举手吧。",
+        "pinyin": "Duì le, zhè cì hěn zhèng què! Xiàn zài yǒu yī ge rén zài qián bian jiǎng huà, hěn duō rén dōu zài tīng jiǎng. Nǐ xiǎng shuō, jiù jǔ shǒu ba.",
+        "vi": "Đúng rồi, lần này rất chính xác! Bây giờ có một người đang nói ở phía trước, nhiều người đang nghe. Bạn muốn nói thì giơ tay nhé."
+      },
+      {
+        "speaker": "minh",
+        "zh": "好，我举手了。你们好，我叫阿明，我在上海学习汉语。",
+        "pinyin": "Hǎo, wǒ jǔ shǒu le. Nǐ men hǎo, wǒ jiào Ā Míng, wǒ zài Shàng hǎi xué xí Hàn yǔ.",
+        "vi": "Được, mình giơ tay. Chào mọi người, mình là A Minh, mình đang học tiếng Hán ở Thượng Hải."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "你讲得很流利，他们都听懂了。",
+        "pinyin": "Nǐ jiǎng de hěn liú lì, tā men dōu tīng dǒng le.",
+        "vi": "Bạn nói rất lưu loát, họ đều nghe hiểu cả rồi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "但是旁边的人在说什么，我听不懂，这不是普通话吧？",
+        "pinyin": "Dàn shì páng biān de rén zài shuō shén me, wǒ tīng bù dǒng, zhè bù shì pǔ tōng huà ba?",
+        "vi": "Nhưng người bên cạnh nói gì mình nghe không hiểu, đây không phải tiếng phổ thông nhỉ?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "对，他们讲的是上海话，是上海人在家里说的语言。",
+        "pinyin": "Duì, tā men jiǎng de shì Shàng hǎi huà, shì Shàng hǎi rén zài jiā lǐ shuō de yǔ yán.",
+        "vi": "Ừ, họ nói tiếng Thượng Hải, là thứ tiếng người Thượng Hải nói trong nhà."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我懂得了，所以上海人说普通话，和北京人不一样。",
+        "pinyin": "Wǒ dǒng de le, suǒ yǐ Shàng hǎi rén shuō pǔ tōng huà, hé Běi jīng rén bù yī yàng.",
+        "vi": "Mình hiểu rồi, vì thế người Thượng Hải nói tiếng phổ thông khác với người Bắc Kinh."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "对。回去要复习，还要背今天的生词。",
+        "pinyin": "Duì. Huí qù yào fù xí, hái yào bèi jīn tiān de shēng cí.",
+        "vi": "Đúng vậy. Về nhà phải ôn bài, còn phải học thuộc từ mới hôm nay."
+      }
+    ],
+    "properNouns": ["上海外国语大学", "上海"]
+  }
+}

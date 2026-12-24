@@ -1,0 +1,492 @@
+{
+  "lesson": {
+    "id": "h2-l09",
+    "level": 2,
+    "order": 9,
+    "title": "Bài kiểm tra giữa kỳ",
+    "topic": "Bài tập và thi cử",
+    "mapStop": "上海交通大学",
+    "wordIds": [
+      "h2-0766",
+      "h2-0765",
+      "h2-0064",
+      "h2-0166",
+      "h2-0529",
+      "h2-0396",
+      "h2-0314",
+      "h2-0262",
+      "h2-0173",
+      "h2-0528",
+      "h2-0503",
+      "h2-0403",
+      "h2-0504",
+      "h2-0740",
+      "h2-0353",
+      "h2-0352",
+      "h2-0184",
+      "h2-0735",
+      "h2-0256",
+      "h2-0544",
+      "h2-0116",
+      "h2-0717"
+    ],
+    "dialogueId": "h2-d09",
+    "grammarNotes": [
+      "快 … 了: sắp …. 快考试了 là sắp thi rồi. 了 ở cuối câu báo hiệu tình hình sắp thay đổi.",
+      "通过 + danh từ / động từ + , + kết quả: nhờ, thông qua. 你可以通过练习提高水平 (bạn có thể nâng cao trình độ nhờ luyện tập).",
+      "Động từ + 出: tìm ra, rút ra. 找出 (tìm ra), 得出 (rút ra, tính ra). Phủ định khả năng chen 不 vào giữa: 找不出错在哪儿 (tìm không ra sai ở đâu). So sánh hơn kém: A + 比 + B + tính từ, như 这次比上次高很多 (lần này cao hơn lần trước nhiều)."
+    ]
+  },
+  "words": [
+    {
+      "id": "h2-0766",
+      "hanzi": "作业",
+      "pinyin": "zuò yè",
+      "tones": [4, 4],
+      "hanViet": "tác nghiệp",
+      "meaningVi": ["bài tập"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "今天的作业很多。",
+        "pinyin": "Jīn tiān de zuò yè hěn duō.",
+        "vi": "Bài tập hôm nay nhiều quá."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0765",
+      "hanzi": "作文",
+      "pinyin": "zuò wén",
+      "tones": [4, 2],
+      "hanViet": "tác văn",
+      "meaningVi": ["bài văn", "bài làm văn"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "我在写一篇作文。",
+        "pinyin": "Wǒ zài xiě yī piān zuò wén.",
+        "vi": "Tôi đang viết một bài văn."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0064",
+      "hanzi": "成绩",
+      "pinyin": "chéng jì",
+      "tones": [2, 4],
+      "hanViet": "thành tích",
+      "meaningVi": ["thành tích", "kết quả học tập"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "他的汉语成绩很好。",
+        "pinyin": "Tā de Hàn yǔ chéng jì hěn hǎo.",
+        "vi": "Điểm tiếng Hán của anh ấy rất tốt."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0166",
+      "hanzi": "分数",
+      "pinyin": "fēn shù",
+      "tones": [1, 4],
+      "hanViet": "phân số",
+      "meaningVi": ["điểm số", "điểm"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "这次考试的分数很高。",
+        "pinyin": "Zhè cì kǎo shì de fēn shù hěn gāo.",
+        "vi": "Điểm thi lần này rất cao."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0529",
+      "hanzi": "题",
+      "pinyin": "tí",
+      "tones": [2],
+      "hanViet": "đề",
+      "meaningVi": ["câu hỏi", "bài (trong đề)"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "这个题我不会做。",
+        "pinyin": "Zhè ge tí wǒ bù huì zuò.",
+        "vi": "Bài này tôi không biết làm."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0396",
+      "hanzi": "难题",
+      "pinyin": "nán tí",
+      "tones": [2, 2],
+      "hanViet": "nan đề",
+      "meaningVi": ["bài khó", "câu hỏi khó"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "这是一个难题。",
+        "pinyin": "Zhè shì yī ge nán tí.",
+        "vi": "Đây là một bài khó."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0314",
+      "hanzi": "考生",
+      "pinyin": "kǎo shēng",
+      "tones": [3, 1],
+      "hanViet": "khảo sinh",
+      "meaningVi": ["thí sinh"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "很多考生在教室外边等。",
+        "pinyin": "Hěn duō kǎo shēng zài jiào shì wài bian děng.",
+        "vi": "Nhiều thí sinh đang đợi bên ngoài phòng học."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0262",
+      "hanzi": "检查",
+      "pinyin": "jiǎn chá",
+      "tones": [3, 2],
+      "hanViet": "kiểm tra",
+      "meaningVi": ["kiểm tra", "soát lại"],
+      "pos": "V/N",
+      "level": 2,
+      "example": {
+        "zh": "请你检查你的作业。",
+        "pinyin": "Qǐng nǐ jiǎn chá nǐ de zuò yè.",
+        "vi": "Mời bạn kiểm tra lại bài tập của mình."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0173",
+      "hanzi": "改",
+      "pinyin": "gǎi",
+      "tones": [3],
+      "hanViet": "cải",
+      "meaningVi": ["sửa", "đổi"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "老师帮我改作文。",
+        "pinyin": "Lǎo shī bāng wǒ gǎi zuò wén.",
+        "vi": "Thầy giáo giúp tôi sửa bài văn."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0528",
+      "hanzi": "提高",
+      "pinyin": "tí gāo",
+      "tones": [2, 1],
+      "hanViet": "đề cao",
+      "meaningVi": ["nâng cao", "tăng lên"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "我想提高我的汉语。",
+        "pinyin": "Wǒ xiǎng tí gāo wǒ de Hàn yǔ.",
+        "vi": "Tôi muốn nâng cao tiếng Hán của mình."
+      },
+      "mnemonic": "提 là nâng lên, 高 là cao: nâng cho cao hơn.",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0503",
+      "hanzi": "水平",
+      "pinyin": "shuǐ píng",
+      "tones": [3, 2],
+      "hanViet": "thủy bình",
+      "meaningVi": ["trình độ", "mặt bằng"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "他的英语水平很高。",
+        "pinyin": "Tā de Yīng yǔ shuǐ píng hěn gāo.",
+        "vi": "Trình độ tiếng Anh của anh ấy rất cao."
+      },
+      "mnemonic": "水平 vốn là mặt nước phẳng, nghĩa mở rộng là mức độ.",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0403",
+      "hanzi": "努力",
+      "pinyin": "nǔ lì",
+      "tones": [3, 4],
+      "hanViet": "nỗ lực",
+      "meaningVi": ["cố gắng", "chăm chỉ"],
+      "pos": "Adj",
+      "level": 2,
+      "example": {
+        "zh": "他学习很努力。",
+        "pinyin": "Tā xué xí hěn nǔ lì.",
+        "vi": "Anh ấy học rất chăm chỉ."
+      },
+      "mnemonic": "力 là sức: dùng hết sức mình.",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0504",
+      "hanzi": "顺利",
+      "pinyin": "shùn lì",
+      "tones": [4, 4],
+      "hanViet": "thuận lợi",
+      "meaningVi": ["thuận lợi", "suôn sẻ"],
+      "pos": "Adj",
+      "level": 2,
+      "example": {
+        "zh": "你的工作顺利吗？",
+        "pinyin": "Nǐ de gōng zuò shùn lì ma?",
+        "vi": "Công việc của bạn có suôn sẻ không?"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0740",
+      "hanzi": "重点",
+      "pinyin": "zhòng diǎn",
+      "tones": [4, 3],
+      "hanViet": "trọng điểm",
+      "meaningVi": ["trọng điểm", "điểm chính"],
+      "pos": "N/Adv",
+      "level": 2,
+      "example": {
+        "zh": "这一课的重点是句子。",
+        "pinyin": "Zhè yī kè de zhòng diǎn shì jù zi.",
+        "vi": "Trọng điểm của bài này là câu."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0353",
+      "hanzi": "练习",
+      "pinyin": "liàn xí",
+      "tones": [4, 2],
+      "hanViet": "luyện tập",
+      "meaningVi": ["luyện tập", "bài luyện tập"],
+      "pos": "V/N",
+      "level": 2,
+      "example": {
+        "zh": "我们来练习说汉语。",
+        "pinyin": "Wǒ men lái liàn xí shuō Hàn yǔ.",
+        "vi": "Chúng ta cùng luyện nói tiếng Hán."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0352",
+      "hanzi": "练",
+      "pinyin": "liàn",
+      "tones": [4],
+      "hanViet": "luyện",
+      "meaningVi": ["luyện", "tập"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "我想练汉字。",
+        "pinyin": "Wǒ xiǎng liàn Hàn zì.",
+        "vi": "Tôi muốn luyện viết chữ Hán."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0184",
+      "hanzi": "高级",
+      "pinyin": "gāo jí",
+      "tones": [1, 2],
+      "hanViet": "cao cấp",
+      "meaningVi": ["cao cấp", "trình độ cao"],
+      "pos": "Adj",
+      "level": 2,
+      "example": {
+        "zh": "他在高级班学习。",
+        "pinyin": "Tā zài gāo jí bān xué xí.",
+        "vi": "Anh ấy học ở lớp cao cấp."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0735",
+      "hanzi": "中级",
+      "pinyin": "zhōng jí",
+      "tones": [1, 2],
+      "hanViet": "trung cấp",
+      "meaningVi": ["trung cấp", "trình độ trung bình"],
+      "pos": "Adj",
+      "level": 2,
+      "example": {
+        "zh": "我是中级班的学生。",
+        "pinyin": "Wǒ shì zhōng jí bān de xué sheng.",
+        "vi": "Tôi là học sinh lớp trung cấp."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0256",
+      "hanzi": "加油",
+      "pinyin": "jiā yóu",
+      "tones": [1, 2],
+      "hanViet": "gia du",
+      "meaningVi": ["cố lên", "cổ vũ"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "加油，你可以的！",
+        "pinyin": "Jiā yóu, nǐ kě yǐ de!",
+        "vi": "Cố lên, bạn làm được mà!"
+      },
+      "mnemonic": "Nghĩa đen là “thêm dầu” cho xe chạy tiếp; nghĩa bóng là cổ vũ ai đó cố gắng thêm.",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0544",
+      "hanzi": "通过",
+      "pinyin": "tōng guò",
+      "tones": [1, 4],
+      "hanViet": "thông qua",
+      "meaningVi": ["thông qua", "nhờ"],
+      "pos": "Prep/V",
+      "level": 2,
+      "example": {
+        "zh": "我们通过电话说话。",
+        "pinyin": "Wǒ men tōng guò diàn huà shuō huà.",
+        "vi": "Chúng tôi nói chuyện qua điện thoại."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0116",
+      "hanzi": "得出",
+      "pinyin": "dé chū",
+      "tones": [2, 1],
+      "hanViet": "đắc xuất",
+      "meaningVi": ["rút ra", "tính ra"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "我们算好了，得出这个数字。",
+        "pinyin": "Wǒ men suàn hǎo le, dé chū zhè ge shù zì.",
+        "vi": "Chúng tôi tính xong rồi, ra con số này."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0717",
+      "hanzi": "找出",
+      "pinyin": "zhǎo chū",
+      "tones": [3, 1],
+      "hanViet": "",
+      "meaningVi": ["tìm ra", "chỉ ra"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "请找出错的字。",
+        "pinyin": "Qǐng zhǎo chū cuò de zì.",
+        "vi": "Hãy tìm ra chữ sai."
+      },
+      "mnemonic": "找 (tìm) + 出 (ra): tìm cho ra, khác với 找到 là tìm thấy.",
+      "reviewed": false
+    }
+  ],
+  "dialogue": {
+    "id": "h2-d09",
+    "episode": 34,
+    "title": "Bài kiểm tra giữa kỳ",
+    "characters": ["minh", "xiaolin", "li-laoshi"],
+    "lines": [
+      {
+        "speaker": "xiaolin",
+        "zh": "阿明，这里是上海交通大学。快考试了，今天我们和同学一起复习。",
+        "pinyin": "Ā Míng, zhè lǐ shì Shàng hǎi jiāo tōng dà xué. Kuài kǎo shì le, jīn tiān wǒ men hé tóng xué yī qǐ fù xí.",
+        "vi": "A Minh, đây là Đại học Giao thông Thượng Hải. Sắp thi rồi, hôm nay chúng ta cùng các bạn học ôn bài."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我的作业还有三个题不会做，这次考试的重点是什么？",
+        "pinyin": "Wǒ de zuò yè hái yǒu sān ge tí bù huì zuò, zhè cì kǎo shì de zhòng diǎn shì shén me?",
+        "vi": "Bài tập của mình còn ba câu chưa biết làm, trọng điểm kỳ thi này là gì vậy?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "重点是第三课的词语和句子。你先检查作业，写错的地方要改。",
+        "pinyin": "Zhòng diǎn shì dì sān kè de cí yǔ hé jù zi. Nǐ xiān jiǎn chá zuò yè, xiě cuò de dì fang yào gǎi.",
+        "vi": "Trọng điểm là từ ngữ và câu của bài ba. Bạn kiểm tra bài tập trước, chỗ viết sai thì phải sửa."
+      },
+      {
+        "speaker": "minh",
+        "zh": "有一个难题，我看了三次，也找不出错在哪儿。",
+        "pinyin": "Yǒu yī ge nán tí, wǒ kàn le sān cì, yě zhǎo bù chū cuò zài nǎr.",
+        "vi": "Có một bài khó, mình xem ba lần mà vẫn không tìm ra sai ở đâu."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "没关系，我们一起想一想，就能得出这个数字。",
+        "pinyin": "Méi guān xi, wǒ men yī qǐ xiǎng yī xiǎng, jiù néng dé chū zhè ge shù zì.",
+        "vi": "Không sao, chúng ta cùng nghĩ thử, sẽ ra được con số này."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我还要写一篇作文，我的水平还不高。",
+        "pinyin": "Wǒ hái yào xiě yī piān zuò wén, wǒ de shuǐ píng hái bù gāo.",
+        "vi": "Mình còn phải viết một bài văn, trình độ của mình còn chưa cao."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "你可以通过练习提高水平，写错没关系。",
+        "pinyin": "Nǐ kě yǐ tōng guò liàn xí tí gāo shuǐ píng, xiě cuò méi guān xi.",
+        "vi": "Bạn có thể nâng cao trình độ nhờ luyện tập, viết sai cũng không sao."
+      },
+      {
+        "speaker": "li-laoshi",
+        "zh": "阿明，我是李老师，现在在北京。你们快考试了，学习顺利吗？",
+        "pinyin": "Ā Míng, wǒ shì Lǐ lǎo shī, xiàn zài zài Běi jīng. Nǐ men kuài kǎo shì le, xué xí shùn lì ma?",
+        "vi": "A Minh, cô là cô Lý, bây giờ đang ở Bắc Kinh. Các em sắp thi rồi, việc học có suôn sẻ không? (qua điện thoại)"
+      },
+      {
+        "speaker": "minh",
+        "zh": "李老师好！我很努力，但是有些难题还不会做。",
+        "pinyin": "Lǐ lǎo shī hǎo! Wǒ hěn nǔ lì, dàn shì yǒu xiē nán tí hái bù huì zuò.",
+        "vi": "Em chào cô Lý! Em rất cố gắng, nhưng còn một số bài khó em chưa biết làm ạ."
+      },
+      {
+        "speaker": "li-laoshi",
+        "zh": "你已经是中级班的学生了，要努力练习，加油！",
+        "pinyin": "Nǐ yǐ jīng shì zhōng jí bān de xué sheng le, yào nǔ lì liàn xí, jiā yóu!",
+        "vi": "Em đã là học sinh lớp trung cấp rồi, phải cố gắng luyện tập, cố lên nhé!"
+      },
+      {
+        "speaker": "minh",
+        "zh": "谢谢老师！我会加油的！",
+        "pinyin": "Xiè xie lǎo shī! Wǒ huì jiā yóu de!",
+        "vi": "Em cảm ơn cô! Em sẽ cố gắng ạ!"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "阿明，成绩出来了！你的分数是八十八分。",
+        "pinyin": "Ā Míng, chéng jì chū lái le! Nǐ de fēn shù shì bā shí bā fēn.",
+        "vi": "A Minh, có điểm rồi! Điểm của bạn là tám mươi tám."
+      },
+      {
+        "speaker": "minh",
+        "zh": "真的吗？上次是七十八分，这次比上次高很多！我可以去高级班了吗？",
+        "pinyin": "Zhēn de ma? Shàng cì shì qī shí bā fēn, zhè cì bǐ shàng cì gāo hěn duō! Wǒ kě yǐ qù gāo jí bān le ma?",
+        "vi": "Thật không? Lần trước là bảy mươi tám, lần này cao hơn lần trước nhiều! Mình có thể lên lớp cao cấp được chưa?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "这次有很多考生，你的成绩很好。你看，努力练习，水平就提高了。",
+        "pinyin": "Zhè cì yǒu hěn duō kǎo shēng, nǐ de chéng jì hěn hǎo. Nǐ kàn, nǔ lì liàn xí, shuǐ píng jiù tí gāo le.",
+        "vi": "Lần này có nhiều thí sinh, thành tích của bạn rất tốt. Bạn thấy đấy, cố gắng luyện tập thì trình độ sẽ lên."
+      }
+    ],
+    "properNouns": ["上海交通大学", "上海"]
+  }
+}

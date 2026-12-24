@@ -1,0 +1,491 @@
+{
+  "lesson": {
+    "id": "h2-l11",
+    "level": 2,
+    "order": 11,
+    "title": "Dự án nhóm ở bảo tàng",
+    "topic": "Làm việc nhóm",
+    "mapStop": "上海科技馆",
+    "wordIds": [
+      "h2-0607",
+      "h2-0761",
+      "h2-0759",
+      "h2-0760",
+      "h2-0520",
+      "h2-0470",
+      "h2-0665",
+      "h2-0313",
+      "h2-0597",
+      "h2-0203",
+      "h2-0009",
+      "h2-0085",
+      "h2-0029",
+      "h2-0505",
+      "h2-0526",
+      "h2-0527",
+      "h2-0041",
+      "h2-0593",
+      "h2-0666",
+      "h2-0630",
+      "h2-0253",
+      "h2-0317"
+    ],
+    "dialogueId": "h2-d11",
+    "grammarNotes": [
+      "Câu cầu khiến với 让: 让 + người + động từ nghĩa là bảo, để, cho ai làm gì. 老师让我做组长 (thầy để tôi làm nhóm trưởng). Phủ định: 老师不让我去.",
+      "Trình tự việc với 先 … 再 …: làm trước … rồi mới …. 我们先讨论，再选一个计划 (chúng ta thảo luận trước, rồi chọn một kế hoạch).",
+      "不用 + động từ + 了: không cần … nữa. 我们不用选了 là không cần chọn nữa. Hỏi về nghĩa: A 和 B 是一个意思吗 (A và B có cùng nghĩa không)."
+    ]
+  },
+  "words": [
+    {
+      "id": "h2-0607",
+      "hanzi": "小组",
+      "pinyin": "xiǎo zǔ",
+      "tones": [3, 3],
+      "hanViet": "tiểu tổ",
+      "meaningVi": ["nhóm nhỏ", "tổ"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "我们小组有五个人。",
+        "pinyin": "Wǒ men xiǎo zǔ yǒu wǔ ge rén.",
+        "vi": "Nhóm chúng tôi có năm người."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0761",
+      "hanzi": "组长",
+      "pinyin": "zǔ zhǎng",
+      "tones": [3, 3],
+      "hanViet": "tổ trưởng",
+      "meaningVi": ["nhóm trưởng", "tổ trưởng"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "他是我们的组长。",
+        "pinyin": "Tā shì wǒ men de zǔ zhǎng.",
+        "vi": "Anh ấy là nhóm trưởng của chúng tôi."
+      },
+      "mnemonic": "长 (zhǎng) là người đứng đầu, như 班长, 校长.",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0759",
+      "hanzi": "组",
+      "pinyin": "zǔ",
+      "tones": [3],
+      "hanViet": "tổ",
+      "meaningVi": ["tổ", "nhóm", "lập nhóm"],
+      "pos": "V/N",
+      "level": 2,
+      "example": {
+        "zh": "我们分成两组。",
+        "pinyin": "Wǒ men fēn chéng liǎng zǔ.",
+        "vi": "Chúng ta chia thành hai nhóm."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0760",
+      "hanzi": "组成",
+      "pinyin": "zǔ chéng",
+      "tones": [3, 2],
+      "hanViet": "tổ thành",
+      "meaningVi": ["hợp thành", "cấu thành"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "十个学生组成一个班。",
+        "pinyin": "Shí ge xué sheng zǔ chéng yī ge bān.",
+        "vi": "Mười học sinh hợp thành một lớp."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0520",
+      "hanzi": "讨论",
+      "pinyin": "tǎo lùn",
+      "tones": [3, 4],
+      "hanViet": "thảo luận",
+      "meaningVi": ["thảo luận"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "我们在讨论这个问题。",
+        "pinyin": "Wǒ men zài tǎo lùn zhè ge wèn tí.",
+        "vi": "Chúng tôi đang thảo luận vấn đề này."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0470",
+      "hanzi": "商量",
+      "pinyin": "shāng liang",
+      "tones": [1, 0],
+      "hanViet": "thương lượng",
+      "meaningVi": ["bàn bạc", "thương lượng"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "这件事我们商量商量。",
+        "pinyin": "Zhè jiàn shì wǒ men shāng liang shāng liang.",
+        "vi": "Việc này chúng ta bàn bạc với nhau."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0665",
+      "hanzi": "意见",
+      "pinyin": "yì jiàn",
+      "tones": [4, 4],
+      "hanViet": "ý kiến",
+      "meaningVi": ["ý kiến"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "你有什么意见？",
+        "pinyin": "Nǐ yǒu shén me yì jiàn?",
+        "vi": "Bạn có ý kiến gì không?"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0313",
+      "hanzi": "看法",
+      "pinyin": "kàn fǎ",
+      "tones": [4, 3],
+      "hanViet": "khán pháp",
+      "meaningVi": ["cách nhìn", "quan điểm"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "你对这件事有什么看法？",
+        "pinyin": "Nǐ duì zhè jiàn shì yǒu shén me kàn fǎ?",
+        "vi": "Bạn nghĩ gì về việc này?"
+      },
+      "mnemonic": "看 (nhìn) + 法 (cách): cách nhìn nhận một việc.",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0597",
+      "hanzi": "想法",
+      "pinyin": "xiǎng fǎ",
+      "tones": [3, 3],
+      "hanViet": "tưởng pháp",
+      "meaningVi": ["ý nghĩ", "suy nghĩ"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "我的想法和你不一样。",
+        "pinyin": "Wǒ de xiǎng fǎ hé nǐ bù yī yàng.",
+        "vi": "Suy nghĩ của tôi khác bạn."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0203",
+      "hanzi": "观点",
+      "pinyin": "guān diǎn",
+      "tones": [1, 3],
+      "hanViet": "quan điểm",
+      "meaningVi": ["quan điểm"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "他的观点很有意思。",
+        "pinyin": "Tā de guān diǎn hěn yǒu yì si.",
+        "vi": "Quan điểm của anh ấy rất thú vị."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0009",
+      "hanzi": "办法",
+      "pinyin": "bàn fǎ",
+      "tones": [4, 3],
+      "hanViet": "biện pháp",
+      "meaningVi": ["cách", "biện pháp"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "我想不出好办法。",
+        "pinyin": "Wǒ xiǎng bù chū hǎo bàn fǎ.",
+        "vi": "Tôi không nghĩ ra cách nào hay."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0085",
+      "hanzi": "答应",
+      "pinyin": "dā ying",
+      "tones": [1, 0],
+      "hanViet": "đáp ứng",
+      "meaningVi": ["đồng ý", "nhận lời"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "他答应明天来。",
+        "pinyin": "Tā dā ying míng tiān lái.",
+        "vi": "Anh ấy nhận lời ngày mai sẽ đến."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0029",
+      "hanzi": "表示",
+      "pinyin": "biǎo shì",
+      "tones": [3, 4],
+      "hanViet": "biểu thị",
+      "meaningVi": ["bày tỏ", "tỏ ý"],
+      "pos": "V/N",
+      "level": 2,
+      "example": {
+        "zh": "他表示很高兴。",
+        "pinyin": "Tā biǎo shì hěn gāo xìng.",
+        "vi": "Anh ấy bày tỏ là rất vui."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0505",
+      "hanzi": "说明",
+      "pinyin": "shuō míng",
+      "tones": [1, 2],
+      "hanViet": "thuyết minh",
+      "meaningVi": ["giải thích", "trình bày"],
+      "pos": "V/N",
+      "level": 2,
+      "example": {
+        "zh": "请说明你的想法。",
+        "pinyin": "Qǐng shuō míng nǐ de xiǎng fǎ.",
+        "vi": "Mời bạn trình bày suy nghĩ của mình."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0526",
+      "hanzi": "提出",
+      "pinyin": "tí chū",
+      "tones": [2, 1],
+      "hanViet": "đề xuất",
+      "meaningVi": ["đưa ra", "nêu ra"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "他提出了一个问题。",
+        "pinyin": "Tā tí chū le yī ge wèn tí.",
+        "vi": "Anh ấy nêu ra một câu hỏi."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0527",
+      "hanzi": "提到",
+      "pinyin": "tí dào",
+      "tones": [2, 4],
+      "hanViet": "đề đáo",
+      "meaningVi": ["nhắc đến", "đề cập"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "他没有提到这件事。",
+        "pinyin": "Tā méi yǒu tí dào zhè jiàn shì.",
+        "vi": "Anh ấy không nhắc đến việc này."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0041",
+      "hanzi": "不同",
+      "pinyin": "bù tóng",
+      "tones": [4, 2],
+      "hanViet": "bất đồng",
+      "meaningVi": ["khác nhau", "không giống"],
+      "pos": "",
+      "level": 2,
+      "example": {
+        "zh": "这两个字的读音不同。",
+        "pinyin": "Zhè liǎng ge zì de dú yīn bù tóng.",
+        "vi": "Hai chữ này đọc khác nhau."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0593",
+      "hanzi": "相同",
+      "pinyin": "xiāng tóng",
+      "tones": [1, 2],
+      "hanViet": "tương đồng",
+      "meaningVi": ["giống nhau", "như nhau"],
+      "pos": "Adj",
+      "level": 2,
+      "example": {
+        "zh": "他们的年级相同。",
+        "pinyin": "Tā men de nián jí xiāng tóng.",
+        "vi": "Họ học cùng một khối lớp."
+      },
+      "mnemonic": "Đối lập với 不同: 相同 giống nhau, 不同 khác nhau.",
+      "reviewed": false
+    },
+    {
+      "id": "h2-0666",
+      "hanzi": "意思",
+      "pinyin": "yì si",
+      "tones": [4, 0],
+      "hanViet": "ý tứ",
+      "meaningVi": ["ý nghĩa", "ý"],
+      "pos": "N",
+      "level": 2,
+      "example": {
+        "zh": "这个词是什么意思？",
+        "pinyin": "Zhè ge cí shì shén me yì si?",
+        "vi": "Từ này có nghĩa là gì?"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0630",
+      "hanzi": "选",
+      "pinyin": "xuǎn",
+      "tones": [3],
+      "hanViet": "tuyển",
+      "meaningVi": ["chọn"],
+      "pos": "V",
+      "level": 2,
+      "example": {
+        "zh": "我选了这本书。",
+        "pinyin": "Wǒ xuǎn le zhè běn shū.",
+        "vi": "Tôi đã chọn cuốn sách này."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0253",
+      "hanzi": "计划",
+      "pinyin": "jì huà",
+      "tones": [4, 4],
+      "hanViet": "kế hoạch",
+      "meaningVi": ["kế hoạch", "lên kế hoạch"],
+      "pos": "N/V",
+      "level": 2,
+      "example": {
+        "zh": "我们有一个学习计划。",
+        "pinyin": "Wǒ men yǒu yī ge xué xí jì huà.",
+        "vi": "Chúng tôi có một kế hoạch học tập."
+      },
+      "reviewed": false
+    },
+    {
+      "id": "h2-0317",
+      "hanzi": "科学",
+      "pinyin": "kē xué",
+      "tones": [1, 2],
+      "hanViet": "khoa học",
+      "meaningVi": ["khoa học"],
+      "pos": "N/Adj",
+      "level": 2,
+      "example": {
+        "zh": "我喜欢科学课。",
+        "pinyin": "Wǒ xǐ huan kē xué kè.",
+        "vi": "Tôi thích môn khoa học."
+      },
+      "emoji": "🔬",
+      "reviewed": false
+    }
+  ],
+  "dialogue": {
+    "id": "h2-d11",
+    "episode": 36,
+    "title": "Dự án nhóm ở bảo tàng",
+    "characters": ["minh", "xiaolin"],
+    "lines": [
+      {
+        "speaker": "xiaolin",
+        "zh": "阿明，我们小组有四个人，老师让我做组长。",
+        "pinyin": "Ā Míng, wǒ men xiǎo zǔ yǒu sì ge rén, lǎo shī ràng wǒ zuò zǔ zhǎng.",
+        "vi": "A Minh, nhóm mình có bốn người, thầy giáo để mình làm nhóm trưởng."
+      },
+      {
+        "speaker": "minh",
+        "zh": "太好了！今天我们来上海科技馆，做科学作业。",
+        "pinyin": "Tài hǎo le! Jīn tiān wǒ men lái Shàng hǎi kē jì guǎn, zuò kē xué zuò yè.",
+        "vi": "Hay quá! Hôm nay chúng ta đến Bảo tàng Khoa học Kỹ thuật Thượng Hải để làm bài tập khoa học."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "我们先讨论，再选一个计划。你有什么想法？",
+        "pinyin": "Wǒ men xiān tǎo lùn, zài xuǎn yī ge jì huà. Nǐ yǒu shén me xiǎng fǎ?",
+        "vi": "Chúng ta thảo luận trước, rồi chọn một kế hoạch. Bạn có ý gì không?"
+      },
+      {
+        "speaker": "minh",
+        "zh": "我的想法是写动物，因为这里有很多动物。",
+        "pinyin": "Wǒ de xiǎng fǎ shì xiě dòng wù, yīn wèi zhè lǐ yǒu hěn duō dòng wù.",
+        "vi": "Ý của mình là viết về động vật, vì ở đây có rất nhiều động vật."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "我的看法不同，我想写地球。别人有什么意见，我们也听一听。",
+        "pinyin": "Wǒ de kàn fǎ bù tóng, wǒ xiǎng xiě dì qiú. Bié rén yǒu shén me yì jiàn, wǒ men yě tīng yī tīng.",
+        "vi": "Cách nhìn của mình khác, mình muốn viết về Trái Đất. Người khác có ý kiến gì, chúng ta cũng nghe thử."
+      },
+      {
+        "speaker": "minh",
+        "zh": "那两个同学表示，动物和地球都可以写。",
+        "pinyin": "Nà liǎng ge tóng xué biǎo shì, dòng wù hé dì qiú dōu kě yǐ xiě.",
+        "vi": "Hai bạn kia bày tỏ là viết động vật hay Trái Đất đều được."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "这两个想法有相同的地方，都是写大自然。我们不用选了，就写大自然吧。",
+        "pinyin": "Zhè liǎng ge xiǎng fǎ yǒu xiāng tóng de dì fang, dōu shì xiě dà zì rán. Wǒ men bù yòng xuǎn le, jiù xiě dà zì rán ba.",
+        "vi": "Hai ý này có chỗ giống nhau, đều là viết về thiên nhiên. Chúng ta không cần chọn nữa, viết về thiên nhiên đi."
+      },
+      {
+        "speaker": "minh",
+        "zh": "这个办法好！我们四个人组成一个小组，一个人做一部分。",
+        "pinyin": "Zhè ge bàn fǎ hǎo! Wǒ men sì ge rén zǔ chéng yī ge xiǎo zǔ, yī ge rén zuò yī bù fen.",
+        "vi": "Cách này hay! Bốn người chúng ta lập thành một nhóm, mỗi người làm một phần."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "我来说明计划：他们去看动物，你用汉语写，我讲给老师听。",
+        "pinyin": "Wǒ lái shuō míng jì huà: tā men qù kàn dòng wù, nǐ yòng Hàn yǔ xiě, wǒ jiǎng gěi lǎo shī tīng.",
+        "vi": "Mình nói về kế hoạch: họ đi xem động vật, bạn viết bằng tiếng Hán, mình trình bày cho thầy nghe."
+      },
+      {
+        "speaker": "minh",
+        "zh": "你让我写吗？我答应，但是写错的地方，请你们帮我改。",
+        "pinyin": "Nǐ ràng wǒ xiě ma? Wǒ dā ying, dàn shì xiě cuò de dì fang, qǐng nǐ men bāng wǒ gǎi.",
+        "vi": "Bạn để mình viết à? Mình nhận lời, nhưng chỗ viết sai thì nhờ các bạn sửa giúp mình."
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "没关系，我们小组都会帮你。",
+        "pinyin": "Méi guān xi, wǒ men xiǎo zǔ dōu huì bāng nǐ.",
+        "vi": "Không sao, cả nhóm sẽ giúp bạn."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我想提出一个问题。刚才你提到“想法”和“看法”，它们是一个意思吗？",
+        "pinyin": "Wǒ xiǎng tí chū yī ge wèn tí. Gāng cái nǐ tí dào “xiǎng fǎ” hé “kàn fǎ”, tā men shì yī ge yì si ma?",
+        "vi": "Mình muốn nêu một câu hỏi. Lúc nãy bạn nhắc đến “想法” và “看法”, chúng có cùng nghĩa không?"
+      },
+      {
+        "speaker": "xiaolin",
+        "zh": "意思差不多。想法是你想做什么，看法是你觉得这件事好不好。",
+        "pinyin": "Yì si chà bu duō. Xiǎng fǎ shì nǐ xiǎng zuò shén me, kàn fǎ shì nǐ jué de zhè jiàn shì hǎo bù hǎo.",
+        "vi": "Nghĩa gần giống nhau. 想法 là bạn muốn làm gì, 看法 là bạn thấy việc này tốt hay không."
+      },
+      {
+        "speaker": "minh",
+        "zh": "我懂了！那我们去看动物吧。",
+        "pinyin": "Wǒ dǒng le! Nà wǒ men qù kàn dòng wù ba.",
+        "vi": "Mình hiểu rồi! Vậy chúng ta đi xem động vật thôi."
+      }
+    ],
+    "properNouns": ["上海科技馆", "上海"]
+  }
+}
